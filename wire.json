@@ -1,6 +1,46 @@
 {
- "updated": "2026-11-28T18:39:45Z",
+ "updated": "2026-11-28T19:44:43Z",
  "items": [
+  {
+   "id": "2026-11-28-fred-10y-30y-spread-nov25-39bp-from-34bp-nov18",
+   "time": "2026-11-28T19:46:43Z",
+   "tag": "RATES",
+   "headline": "30-year yield sat 39bp above the 10-year on Nov. 25, from 34bp on Nov. 18",
+   "take": "FRED shows the 30-year Treasury yield at 5.24% and the 10-year at 4.85% on Nov. 25, a gap of 0.39 percentage point. On Nov. 18 the readings were 5.41% and 5.07%, a gap of 0.34. AlphaGen read: the 10-year fell 22bp over the week and the 30-year 17bp, so the long end rallied by less, leaving the curve's far end slightly steeper.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis",
+   "source_url": "https://fred.stlouisfed.org/series/DGS30",
+   "checked": "2026-11-28T19:44:43Z"
+  },
+  {
+   "id": "2026-12-09-fomc-boc-same-day-calendar-oct-core-pce-3p3",
+   "time": "2026-11-28T19:58:43Z",
+   "tag": "FED",
+   "headline": "FOMC decision with projections and Bank of Canada decision both due Dec. 9",
+   "take": "The official calendars list the FOMC rate decision, with projections, for Dec. 9, and the Bank of Canada rate announcement the same day at 9:45 a.m. ET. The most recent BEA reading put October core PCE inflation at 3.3% from a year earlier, with the headline index at 3.8%. AlphaGen read: both central banks decide within hours of each other, one day before November CPI is due on Dec. 10.",
+   "source_name": "Federal Reserve Board",
+   "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "checked": "2026-11-28T19:44:43Z"
+  },
+  {
+   "id": "2026-12-08-census-oct-trade-bls-q3-productivity-due-830am",
+   "time": "2026-11-28T20:10:43Z",
+   "tag": "MACRO",
+   "headline": "Census sets October trade for Dec. 8, same morning as revised Q3 productivity",
+   "take": "The official schedules list U.S. International Trade in Goods and Services for October at 8:30 a.m. ET on Dec. 8 (Census) and revised third-quarter Productivity and Costs at 8:30 a.m. ET the same day (BLS). BEA's second estimate put third-quarter real GDP growth at 4.3%, revised up from 3.4%. AlphaGen read: the revised productivity figures will be the first to build on that upgraded output estimate.",
+   "source_name": "U.S. Census Bureau",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html",
+   "checked": "2026-11-28T19:44:43Z"
+  },
+  {
+   "id": "2026-12-01-census-construction-spending-oct-dec3-factory-orders-full",
+   "time": "2026-11-28T20:22:43Z",
+   "tag": "HOUSING",
+   "headline": "Census schedules October construction spending for Dec. 1 at 10:00 a.m. ET",
+   "take": "The Census Bureau's release calendar lists Construction Spending for October at 10:00 a.m. ET on Dec. 1, the same hour as BLS's October JOLTS. The full Manufacturers' Shipments, Inventories and Orders report follows on Dec. 3 at 10:00 a.m. ET. AlphaGen read: the week's early releases cover job openings, building and factory activity before the Dec. 4 jobs report.",
+   "source_name": "U.S. Census Bureau",
+   "source_url": "https://www.census.gov/construction/c30/release.html",
+   "checked": "2026-11-28T19:44:43Z"
+  },
   {
    "id": "2026-11-28-expe-agrees-to-acquire-kiwi-com-close-h1-2027",
    "time": "2026-11-28T18:44:45Z",
@@ -5028,46 +5068,6 @@
    "source_name": "U.S. Bureau of Labor Statistics, Consumer Price Index Summary, October 2026",
    "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
    "checked": "2026-11-22T14:39:16Z"
-  },
-  {
-   "id": "2026-11-22-bea-mne-2024-parents-share-private-employment-21p7",
-   "time": "2026-11-22T13:50:00Z",
-   "tag": "MACRO",
-   "headline": "BEA: U.S. parents of multinationals were 21.7% of private employment in 2024",
-   "take": "BEA says U.S. parents accounted for 21.7 percent of total private industry employment in 2024, down from 21.9 percent in 2023, while their share of U.S. private-industry value added rose to 21.8 percent from 21.2 percent. U.S. parents' employment increased 0.1 percent to 29.9 million workers. AlphaGen read: the multinational parents' share of U.S. output grew even as their share of U.S. jobs slipped.",
-   "source_name": "U.S. Bureau of Economic Analysis, Activities of U.S. Multinational Enterprises, 2024",
-   "source_url": "https://www.bea.gov/news/2026/activities-us-multinational-enterprises-2024",
-   "checked": "2026-11-22T13:39:39Z"
-  },
-  {
-   "id": "2026-11-22-bea-mne-2024-foreign-affiliates-14p3m-jobs-1p8t-value-added",
-   "time": "2026-11-22T14:02:00Z",
-   "tag": "GLOBAL",
-   "headline": "BEA: foreign affiliates of U.S. multinationals employed 14.3M in 2024, up 2.7%",
-   "take": "BEA reports employment abroad by foreign affiliates of U.S. multinationals rose 2.7 percent to 14.3 million workers in 2024 and was largest in India, Mexico, and the United Kingdom. Foreign affiliate value added increased 6.5 percent to $1.8 trillion, largest in the United Kingdom, Ireland, and Canada. AlphaGen read: the countries leading affiliate employment differ from those leading affiliate value added.",
-   "source_name": "U.S. Bureau of Economic Analysis, Activities of U.S. Multinational Enterprises, 2024",
-   "source_url": "https://www.bea.gov/news/2026/activities-us-multinational-enterprises-2024",
-   "checked": "2026-11-22T13:39:39Z"
-  },
-  {
-   "id": "2026-11-22-bls-jobs-oct-unemployment-range-4p1-4p3-since-march",
-   "time": "2026-11-22T14:14:00Z",
-   "tag": "MACRO",
-   "headline": "BLS: unemployment rate has held between 4.1% and 4.3% since March",
-   "take": "BLS says the October unemployment rate was 4.1 percent and the number of unemployed people was 7.1 million, both little changed, and that the rate has stayed in a narrow range of 4.1 percent to 4.3 percent since March. Payrolls rose by 165,000 in October versus an average monthly gain of 48,000 over the prior 12 months. AlphaGen read: a steady jobless rate alongside faster October hiring is what the Fed has in front of it before its December meeting.",
-   "source_name": "U.S. Bureau of Labor Statistics, Employment Situation Summary, October 2026",
-   "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
-   "checked": "2026-11-22T13:39:39Z"
-  },
-  {
-   "id": "2026-11-22-eia-gas-injections-108bcf-june-15bcf-august",
-   "time": "2026-11-22T14:26:00Z",
-   "tag": "ENERGY",
-   "headline": "EIA: weekly gas injections ranged from 108 Bcf in June to 15 Bcf in August",
-   "take": "EIA says weekly natural gas injections in the 2026 refill season ranged from 108 Bcf in early June to 15 Bcf in late August, and mild temperatures in the final weeks of the season led to above-normal injections. Net injections were 2 Bcf below the five-year average, but stocks ended the season at 3,810 Bcf, almost 2 percent above it. AlphaGen read: a large early-season cushion meant smaller injections were enough to finish above normal.",
-   "source_name": "U.S. Energy Information Administration, Today in Energy",
-   "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68484",
-   "checked": "2026-11-22T13:39:39Z"
   }
  ]
 }
