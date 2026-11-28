@@ -1,6 +1,46 @@
 {
- "updated": "2026-11-28T19:44:43Z",
+ "updated": "2026-11-28T20:39:16Z",
  "items": [
+  {
+   "id": "2026-11-28-ppi-oct-core-final-demand-4p9-12mo-from-5p0-headline-6p5",
+   "time": "2026-11-28T20:41:16Z",
+   "tag": "MACRO",
+   "headline": "PPI core gauge up 4.9% over 12 months in October, from 5.0% in September",
+   "take": "BLS reports the PPI for final demand less foods, energy, and trade services rose 0.5 percent in October, the same as in September, and advanced 4.9 percent for the 12 months ended in October. Total final demand rose 6.5 percent over 12 months (unadjusted), against 6.3 percent in September in the release's table. AlphaGen read: the core gauge eased 0.1 point while the headline rate rose 0.2, so the gap between them widened to 1.6 points from 1.3.",
+   "source_name": "U.S. Bureau of Labor Statistics, Producer Price Index",
+   "source_url": "https://www.bls.gov/news.release/ppi.nr0.htm",
+   "checked": "2026-11-28T20:39:16Z"
+  },
+  {
+   "id": "2026-11-28-ppi-oct-final-demand-energy-minus-0p1-after-10p0-foods-1p3",
+   "time": "2026-11-28T20:57:16Z",
+   "tag": "ENERGY",
+   "headline": "PPI final demand energy edged down 0.1% in October after a 10.0% September rise",
+   "take": "BLS's Table A shows the final demand energy index down 0.1 percent in October after a 10.0 percent rise in September, while final demand foods rose 1.3 percent after 1.1 percent. Diesel fuel prices fell 7.9 percent in October, and BLS lists jet fuel among the indexes that moved higher. AlphaGen read: BLS attributes over 60 percent of October's 0.5 percent rise in final demand goods to goods less foods and energy, so the goods gain did not come from energy.",
+   "source_name": "U.S. Bureau of Labor Statistics, Producer Price Index",
+   "source_url": "https://www.bls.gov/news.release/ppi.nr0.htm",
+   "checked": "2026-11-28T20:39:16Z"
+  },
+  {
+   "id": "2026-11-28-cpi-oct-medical-care-commodities-plus-0p5-after-six-declines",
+   "time": "2026-11-28T21:13:16Z",
+   "tag": "MACRO",
+   "headline": "CPI medical care commodities rose 0.5% in October after six straight declines",
+   "take": "BLS's Table A shows medical care commodities up 0.5 percent in October (not seasonally adjusted), after changes of -0.4, -0.7, -0.2, -0.6, -0.2 and -0.7 percent from April through September. The prescription drugs index rose 0.3 percent, and the overall medical care index rose 0.3 percent after 0.1 percent in September. AlphaGen read: October is the first increase for the category in the seven months the table shows, so one month does not yet establish a turn.",
+   "source_name": "U.S. Bureau of Labor Statistics, Consumer Price Index",
+   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+   "checked": "2026-11-28T20:39:16Z"
+  },
+  {
+   "id": "2026-11-28-cpi-oct-used-cars-minus-1p2-communication-minus-0p1-core-0p3-third-month",
+   "time": "2026-11-28T21:29:16Z",
+   "tag": "MACRO",
+   "headline": "Used cars (-1.2%) and communication (-0.1%) were CPI's October decliners",
+   "take": "BLS says the used cars and trucks index fell 1.2 percent in October after rising 0.7 percent in September, and the communication index fell 0.1 percent; it names both among the small number of major indexes that decreased. The personal care, airline fares and apparel indexes rose, and all items less food and energy rose 0.3 percent in October, as in September and August. AlphaGen read: the used-car swing from +0.7 to -1.2 is 1.9 points, and core still held at 0.3 percent despite it.",
+   "source_name": "U.S. Bureau of Labor Statistics, Consumer Price Index",
+   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+   "checked": "2026-11-28T20:39:16Z"
+  },
   {
    "id": "2026-11-28-fred-10y-30y-spread-nov25-39bp-from-34bp-nov18",
    "time": "2026-11-28T19:46:43Z",
@@ -5027,46 +5067,6 @@
    "take": "The Fed's H.8 release of Nov. 20 shows commercial bank total assets (not seasonally adjusted) of $26,125.8 billion in the week ending Nov. 11, versus $26,063.7 billion in the week ending Nov. 4, a $62.1 billion rise. Deposits were $19,830.0 billion, up $8.0 billion, and loans and leases in bank credit were $14,251.0 billion, up $18.5 billion. AlphaGen read: balance-sheet growth in the week came mostly from assets other than loans, since loans explained less than a third of the rise.",
    "source_name": "Federal Reserve Board, H.8 Assets and Liabilities of Commercial Banks in the United States, Nov. 20, 2026",
    "source_url": "https://www.federalreserve.gov/releases/h8/current/default.htm",
-   "checked": "2026-11-22T14:39:16Z"
-  },
-  {
-   "id": "2026-11-22-fed-h8-oct-yoy-deposits-7p2-loans-7p9",
-   "time": "2026-11-22T15:04:00Z",
-   "tag": "CREDIT",
-   "headline": "Fed H.8: October bank loans $14.20T, 7.9% above a year earlier",
-   "take": "H.8 Table 3 shows October 2026 commercial bank loans and leases in bank credit at $14,198.2 billion versus $13,161.7 billion in October 2025, a 7.9 percent increase by AlphaGen's calculation. Deposits were $19,738.8 billion versus $18,419.2 billion (up 7.2 percent) and total assets $26,009.5 billion versus $24,407.0 billion (up 6.6 percent), all not seasonally adjusted. AlphaGen read: loans grew faster than deposits over the year, which pushes the loan-to-deposit ratio higher.",
-   "source_name": "Federal Reserve Board, H.8 Assets and Liabilities of Commercial Banks in the United States, Nov. 20, 2026",
-   "source_url": "https://www.federalreserve.gov/releases/h8/current/default.htm",
-   "checked": "2026-11-22T14:39:16Z"
-  },
-  {
-   "id": "2026-11-22-fed-h8-oct-annualized-assets-10p1-deposits-9p6-ci-11p7",
-   "time": "2026-11-22T15:16:00Z",
-   "tag": "CREDIT",
-   "headline": "Fed H.8: October assets grew at 10.1% annual rate; C&I loans 11.7%",
-   "take": "H.8 Table 1 reports October percent changes, break adjusted and seasonally adjusted at annual rates: total assets 10.1 percent, deposits 9.6 percent, loans and leases in bank credit 8.9 percent, bank credit 6.5 percent, and commercial and industrial loans 11.7 percent. The Fed also noted that domestically chartered banks divested $6.8 billion in assets and liabilities to nonbank institutions in the week ending Nov. 4. AlphaGen read: commercial and industrial lending was the fastest-growing of the loan lines the Fed highlights.",
-   "source_name": "Federal Reserve Board, H.8 Assets and Liabilities of Commercial Banks in the United States, Nov. 20, 2026",
-   "source_url": "https://www.federalreserve.gov/releases/h8/current/default.htm",
-   "checked": "2026-11-22T14:39:16Z"
-  },
-  {
-   "id": "2026-11-22-cpi-oct-shelter-0p3-over-30pct-of-all-items-rise",
-   "time": "2026-11-22T15:28:00Z",
-   "tag": "MACRO",
-   "headline": "CPI: shelter rose 0.3% in October, over 30% of the all-items increase",
-   "take": "BLS says the shelter index rose 0.3 percent in October after rising 0.4 percent in September, and accounted for over thirty percent of the monthly all-items increase of 0.4 percent. Within shelter, owners' equivalent rent rose 0.3 percent, rent 0.2 percent and lodging away from home 0.6 percent after a 2.0 percent rise the prior month. AlphaGen read: shelter remained a steady contributor, while lodging's 0.6 percent rise was smaller than September's 2.0 percent gain.",
-   "source_name": "U.S. Bureau of Labor Statistics, Consumer Price Index Summary, October 2026",
-   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-   "checked": "2026-11-22T14:39:16Z"
-  },
-  {
-   "id": "2026-11-22-cpi-oct-shelter-services-3mo-pace-1p0",
-   "time": "2026-11-22T15:40:00Z",
-   "tag": "MACRO",
-   "headline": "CPI: shelter up about 1.0% over Aug-Oct; 2.1% compounded since April",
-   "take": "BLS monthly shelter changes were 0.6, 0.3, 0.1, 0.1, 0.3, 0.4 and 0.3 percent from April through October; AlphaGen compounds these to about 2.1 percent over seven months and about 1.0 percent over August to October. Services less energy services followed a similar path (0.5, 0.3, 0.0, 0.2, 0.3, 0.4, 0.3), also near 1.0 percent over the last three months. AlphaGen read: the three-month pace is roughly 4 percent annualized, built from rounded monthly figures.",
-   "source_name": "U.S. Bureau of Labor Statistics, Consumer Price Index Summary, October 2026",
-   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
    "checked": "2026-11-22T14:39:16Z"
   }
  ]
