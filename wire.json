@@ -1,6 +1,76 @@
 {
- "updated": "2026-11-28T20:39:16Z",
+ "updated": "2026-11-28T21:39:50Z",
  "items": [
+  {
+   "id": "2026-11-28-fred-2y-nov25-4p61-vs-3p43-year-ago-fed-range-same",
+   "time": "2026-11-28T21:42:41Z",
+   "tag": "RATES",
+   "headline": "2-year Treasury yield 4.61% on Nov. 25, up 118bp from 3.43% a year earlier",
+   "take": "FRED shows the 2-year constant-maturity yield at 4.61% on Nov. 25, 2026, versus 3.43% on Nov. 25, 2025. The 10-year moved from 4.01% to 4.85% (+84bp) and the 30-year from 4.67% to 5.24% (+57bp), over the same dates, while the Fed's target range is 3.75% to 4.00% on both dates. AlphaGen read: the front end rose the most, so the 10-year minus 2-year gap narrowed to 24bp from 58bp.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis (DGS2, DGS10, DGS30, DFEDTARU, DFEDTARL)",
+   "source_url": "https://fred.stlouisfed.org/series/DGS2",
+   "checked": "2026-11-28T21:39:50Z"
+  },
+  {
+   "id": "2026-11-28-fred-10y-real-yield-2p73-vs-1p79-year-ago-breakeven-2p12",
+   "time": "2026-11-28T21:49:41Z",
+   "tag": "RATES",
+   "headline": "10-year yield up 84bp on the year to 4.85%: real yield +94bp, breakeven -10bp",
+   "take": "FRED's 10-year Treasury inflation-indexed (real) yield was 2.73% on Nov. 25, 2026, versus 1.79% on Nov. 25, 2025, a rise of 94bp. The 10-year breakeven inflation rate was 2.12%, versus 2.22%, down 10bp, and the nominal 10-year went from 4.01% to 4.85%. AlphaGen read: the year's increase in the 10-year yield sits entirely in the real component, since the breakeven fell.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis (DFII10, T10YIE, DGS10)",
+   "source_url": "https://fred.stlouisfed.org/series/DFII10",
+   "checked": "2026-11-28T21:39:50Z"
+  },
+  {
+   "id": "2026-11-28-fred-mortgage30-nov25-7p21-vs-6p23-year-ago-up-98bp",
+   "time": "2026-11-28T21:56:41Z",
+   "tag": "HOUSING",
+   "headline": "30-year mortgage rate 7.21% on Nov. 25, up 98bp from 6.23% a year earlier",
+   "take": "Freddie Mac's 30-year fixed mortgage rate, as published by FRED, was 7.21% for the week of Nov. 25, 2026, versus 6.23% for the week of Nov. 26, 2025, an increase of 98bp. Over the same dates the 10-year Treasury yield rose 84bp, from 4.01% to 4.85% (Nov. 25 each year). AlphaGen read: mortgage rates rose more than the 10-year yield over the year, so the gap between them widened by 14bp.",
+   "source_name": "Freddie Mac via FRED, Federal Reserve Bank of St. Louis (MORTGAGE30US)",
+   "source_url": "https://fred.stlouisfed.org/series/MORTGAGE30US",
+   "checked": "2026-11-28T21:39:50Z"
+  },
+  {
+   "id": "2026-11-28-fred-gasoline-nov23-3p642-vs-3p061-year-ago-up-19pct",
+   "time": "2026-11-28T22:03:41Z",
+   "tag": "ENERGY",
+   "headline": "Regular gasoline $3.642 a gallon in the week of Nov. 23, up 19.0% from a year earlier",
+   "take": "FRED's weekly U.S. regular all-formulations retail gasoline price was $3.642 per gallon on Nov. 23, 2026, versus $3.061 on Nov. 24, 2025, up $0.581 or 19.0%. The weekly series was $3.805 on Nov. 16 and $4.153 on Nov. 2. AlphaGen read: pump prices are well below their early-November level but still about a fifth above a year ago.",
+   "source_name": "U.S. Energy Information Administration via FRED (GASREGW)",
+   "source_url": "https://fred.stlouisfed.org/series/GASREGW",
+   "checked": "2026-11-28T21:39:50Z"
+  },
+  {
+   "id": "2026-11-28-fred-wti-82p24-brent-91p80-vs-year-ago-henry-hub-3p30-down-20pct",
+   "time": "2026-11-28T22:10:41Z",
+   "tag": "COMMODITIES",
+   "headline": "WTI up 39.1% and Brent up 41.6% on the year at Nov. 24; Henry Hub down 20.5%",
+   "take": "FRED's daily spot series show WTI at $82.24 on Nov. 24, 2026, versus $59.11 on Nov. 24, 2025 (+39.1%), and Brent at $91.80 versus $64.83 (+41.6%). Henry Hub natural gas was $3.30 per million Btu versus $4.15 (-20.5%). AlphaGen read: over the year crude rose by roughly two-fifths while Henry Hub fell by about a fifth.",
+   "source_name": "U.S. Energy Information Administration via FRED (DCOILWTICO, DCOILBRENTEU, DHHNGSP)",
+   "source_url": "https://fred.stlouisfed.org/series/DCOILWTICO",
+   "checked": "2026-11-28T21:39:50Z"
+  },
+  {
+   "id": "2026-11-28-fred-hy-oas-3p77-vs-3p00-year-ago-ig-0p99-vs-0p82",
+   "time": "2026-11-28T22:17:41Z",
+   "tag": "CREDIT",
+   "headline": "High-yield spread 3.77% on Nov. 26, up from 3.00% a year earlier; IG 0.99% from 0.82%",
+   "take": "ICE BofA's U.S. high-yield option-adjusted spread, via FRED, was 3.77% on Nov. 26, 2026, versus 3.00% on Nov. 26, 2025, up 77bp. The investment-grade index spread was 0.99% versus 0.82%, up 17bp. AlphaGen read: high yield widened about four and a half times as much as investment grade over the year, 77bp against 17bp.",
+   "source_name": "ICE Data Indices via FRED, Federal Reserve Bank of St. Louis (BAMLH0A0HYM2, BAMLC0A0CM)",
+   "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
+   "checked": "2026-11-28T21:39:50Z"
+  },
+  {
+   "id": "2026-11-28-fred-core-pce-price-index-oct-3mo-annualized-3p6-vs-yoy-3p3",
+   "time": "2026-11-28T22:24:41Z",
+   "tag": "MACRO",
+   "headline": "Core PCE price index rose at a 3.6% annualized pace over the three months to October",
+   "take": "BEA's core PCE price index, via FRED, was 131.312 in October 2026, versus 130.148 in July, a 0.89% rise over three months that annualizes to 3.6%. October alone was up 0.29% from September's 130.929, and the 12-month rate was 3.3%. AlphaGen read: the three-month pace is above the 12-month rate, so recent inflation is running faster than the year-long figure.",
+   "source_name": "U.S. Bureau of Economic Analysis via FRED (PCEPILFE)",
+   "source_url": "https://fred.stlouisfed.org/series/PCEPILFE",
+   "checked": "2026-11-28T21:39:50Z"
+  },
   {
    "id": "2026-11-28-ppi-oct-core-final-demand-4p9-12mo-from-5p0-headline-6p5",
    "time": "2026-11-28T20:41:16Z",
@@ -4995,79 +5065,6 @@
    "time": "2026-11-22T16:49:56Z",
    "ticker": "NASDAQ:TTWO",
    "checked": "2026-11-22T16:39:56Z"
-  },
-  {
-   "id": "2026-11-22-fred-existing-home-sales-oct-3p75m",
-   "tag": "HOUSING",
-   "headline": "Existing home sales 3.75M in October, down 5.5% from September and 8.8% from a year ago",
-   "take": "FRED's existing home sales series shows 3,750,000 for October 2026, versus 3,970,000 in September, a drop of 220,000 or 5.5%, and 4,110,000 in October 2025, a decline of 8.8%. October is the lowest of the 13 monthly readings from October 2025, a span that ran from 3.75 million to 4.27 million. AlphaGen read: the 30-year mortgage rate was 7.28% on Nov. 19, and the latest sales reading came in at the bottom of its recent range.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis (Existing Home Sales)",
-   "source_url": "https://fred.stlouisfed.org/series/EXHOSLUSM495S",
-   "time": "2026-11-22T16:59:56Z",
-   "checked": "2026-11-22T16:39:56Z"
-  },
-  {
-   "id": "2026-11-22-fred-5y-breakeven-nov20-2p18",
-   "tag": "RATES",
-   "headline": "5-year breakeven inflation rate 2.18% on Nov. 20, down 0.12 point in a week",
-   "take": "FRED shows the 5-year breakeven inflation rate at 2.18% on Nov. 20, down 0.04 point from 2.22% on Nov. 19 and 0.12 point below 2.30% on Nov. 13. The 10-year breakeven was 2.15% on Nov. 20. AlphaGen read: the 5-year measure remains 0.03 point above the 10-year, so the market-implied inflation path over the nearer term still sits slightly higher.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis (T5YIE)",
-   "source_url": "https://fred.stlouisfed.org/series/T5YIE",
-   "time": "2026-11-22T17:09:56Z",
-   "checked": "2026-11-22T16:39:56Z"
-  },
-  {
-   "id": "2026-11-22-eia-venezuela-crude-imports-july-701k",
-   "tag": "COMMODITIES",
-   "headline": "EIA: U.S. crude imports from Venezuela hit 701,000 b/d in July, most since May 2017",
-   "take": "EIA's Petroleum Supply Monthly shows U.S. crude oil imports from Venezuela averaged 701,000 barrels per day in July 2026, the most since May 2017, before easing to 655,000 b/d in August. That is a fall of 46,000 b/d month over month. AlphaGen read: this is a volume series, so it describes where U.S. refiners sourced barrels, not where prices are headed.",
-   "source_name": "U.S. Energy Information Administration, Today in Energy",
-   "source_url": "https://www.eia.gov/todayinenergy/",
-   "time": "2026-11-22T17:19:56Z",
-   "checked": "2026-11-22T16:39:56Z"
-  },
-  {
-   "id": "2026-11-22-chart-jun30-balance-sheet-assets-9p87b-goodwill-3p06b",
-   "tag": "EQUITIES",
-   "headline": "Chart Industries June 30 total assets $9,868.4M; goodwill $3,061.0M, intangibles $2,411.4M",
-   "take": "The Chart statements in Baker Hughes' latest 8-K show total assets of $9,868.4 million at June 30, 2026 versus $9,806.4 million at December 31, 2025, an increase of $62.0 million. Goodwill was $3,061.0 million (from $3,067.6 million) and identifiable intangible assets, net, were $2,411.4 million (from $2,511.7 million), so goodwill and intangibles together made up $5,472.4 million of the total. AlphaGen read: these are pre-closing Chart balances under Chart's own accounting policies, not Baker Hughes' combined figures.",
-   "source_name": "Baker Hughes Form 8-K (Chart Industries unaudited financial statements)",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1701605/000170160526000038/0001701605-26-000038.txt",
-   "time": "2026-11-22T15:44:00Z",
-   "ticker": "NYSE:BKR",
-   "checked": "2026-11-22T15:39:00Z"
-  },
-  {
-   "id": "2026-11-22-chart-jun30-long-term-debt-3p86b-cash-309m",
-   "tag": "CREDIT",
-   "headline": "Chart Industries long-term debt rose to $3,859.1M at June 30 as cash fell to $309.1M",
-   "take": "Chart's unaudited balance sheet in Baker Hughes' 8-K shows long-term debt of $3,859.1 million at June 30, 2026 versus $3,565.0 million at December 31, 2025, up $294.1 million, while cash and cash equivalents were $309.1 million versus $366.0 million. Total liabilities were $6,541.6 million versus $6,430.7 million, and total equity including noncontrolling interests was $3,326.8 million versus $3,375.7 million. AlphaGen read: the half-year balance sheet moved toward more debt and less cash before Baker Hughes completed the acquisition on July 16, 2026.",
-   "source_name": "Baker Hughes Form 8-K (Chart Industries unaudited financial statements)",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1701605/000170160526000038/0001701605-26-000038.txt",
-   "time": "2026-11-22T16:04:00Z",
-   "ticker": "NYSE:BKR",
-   "checked": "2026-11-22T15:39:00Z"
-  },
-  {
-   "id": "2026-11-22-chart-jun30-working-capital-receivables-853m-inventories-621m",
-   "tag": "EQUITIES",
-   "headline": "Chart Industries June 30: receivables $853.6M, inventories $621.0M, unbilled revenue $1,078.0M",
-   "take": "In the Chart statements Baker Hughes filed on Form 8-K, accounts receivable, net, were $853.6 million at June 30, 2026 versus $782.1 million at year-end 2025, inventories, net, were $621.0 million versus $572.3 million, and unbilled contract revenue was $1,078.0 million versus $986.4 million. Accounts payable fell to $1,109.4 million from $1,236.5 million. AlphaGen read: operating assets grew while payables shrank, which is consistent with more cash being tied up in working capital over the half-year.",
-   "source_name": "Baker Hughes Form 8-K (Chart Industries unaudited financial statements)",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1701605/000170160526000038/0001701605-26-000038.txt",
-   "time": "2026-11-22T16:24:00Z",
-   "ticker": "NYSE:BKR",
-   "checked": "2026-11-22T15:39:00Z"
-  },
-  {
-   "id": "2026-11-22-fed-h8-assets-26p126t-week-nov11",
-   "time": "2026-11-22T14:52:00Z",
-   "tag": "MACRO",
-   "headline": "Fed H.8: bank assets $26,125.8B in week ended Nov. 11, up $62.1B",
-   "take": "The Fed's H.8 release of Nov. 20 shows commercial bank total assets (not seasonally adjusted) of $26,125.8 billion in the week ending Nov. 11, versus $26,063.7 billion in the week ending Nov. 4, a $62.1 billion rise. Deposits were $19,830.0 billion, up $8.0 billion, and loans and leases in bank credit were $14,251.0 billion, up $18.5 billion. AlphaGen read: balance-sheet growth in the week came mostly from assets other than loans, since loans explained less than a third of the rise.",
-   "source_name": "Federal Reserve Board, H.8 Assets and Liabilities of Commercial Banks in the United States, Nov. 20, 2026",
-   "source_url": "https://www.federalreserve.gov/releases/h8/current/default.htm",
-   "checked": "2026-11-22T14:39:16Z"
   }
  ]
 }
