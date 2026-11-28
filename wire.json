@@ -1,6 +1,46 @@
 {
- "updated": "2026-11-28T22:39:18Z",
+ "updated": "2026-11-28T23:39:22Z",
  "items": [
+  {
+   "id": "2026-11-28-fed-h15-5y-nov25-4p65-down-9bp-from-nov23",
+   "time": "2026-11-28T23:44:00Z",
+   "tag": "RATES",
+   "headline": "5-year Treasury yield 4.65% on Nov. 25, down 9bp from Nov. 23",
+   "take": "The Fed's H.15 release shows the 5-year constant-maturity Treasury yield at 4.65% on Nov. 25, versus 4.74% on Nov. 23, 4.69% on Nov. 24 and 4.71% on Nov. 20 (-9bp and -6bp from the two ends, AlphaGen calculation). The 2-year slipped only 2bp over Nov. 23-25, from 4.63% to 4.61%. AlphaGen read: the belly of the curve fell more than the front end in the final session before Thanksgiving.",
+   "source_name": "Federal Reserve Board, H.15 Selected Interest Rates (release of Nov. 27, 2026)",
+   "source_url": "https://www.federalreserve.gov/releases/h15/",
+   "checked": "2026-11-28T23:39:22Z"
+  },
+  {
+   "id": "2026-11-28-fed-h15-1m-bill-nov25-4p27-up-8bp-vs-ff-3p88",
+   "time": "2026-11-28T23:57:00Z",
+   "tag": "RATES",
+   "headline": "1-month Treasury yield 4.27% on Nov. 25, up 8bp from Nov. 20",
+   "take": "H.15 shows the 1-month constant-maturity Treasury yield at 4.27% on Nov. 25, from 4.19% on Nov. 20 and 4.21% on Nov. 24; the 3-month was 4.34% and the 1-year 4.56%. The effective federal funds rate was 3.88% in every column through Nov. 26, so the 1-month sat 39bp above it (AlphaGen calculation). AlphaGen read: bill yields are running above overnight funding, with the 3-month 7bp above the 1-month.",
+   "source_name": "Federal Reserve Board, H.15 Selected Interest Rates (release of Nov. 27, 2026)",
+   "source_url": "https://www.federalreserve.gov/releases/h15/",
+   "checked": "2026-11-28T23:39:22Z"
+  },
+  {
+   "id": "2026-11-28-fed-h15-7y-20y-nov25-4p74-5p28-down-from-nov23",
+   "time": "2026-11-29T00:10:00Z",
+   "tag": "RATES",
+   "headline": "7-year yield 4.74% and 20-year 5.28% on Nov. 25, both lower from Nov. 23",
+   "take": "H.15 shows the 7-year Treasury yield at 4.74% on Nov. 25, down 7bp from 4.81% on Nov. 23, and the 20-year at 5.28%, down 5bp from 5.33%. Against the 10-year at 4.85% the 20-year was 43bp higher (AlphaGen calculation). AlphaGen read: the 20-year stayed about 4bp above the 30-year's 5.24%, the 20-year/30-year inversion in the Fed's constant-maturity series.",
+   "source_name": "Federal Reserve Board, H.15 Selected Interest Rates (release of Nov. 27, 2026)",
+   "source_url": "https://www.federalreserve.gov/releases/h15/",
+   "checked": "2026-11-28T23:39:22Z"
+  },
+  {
+   "id": "2026-11-28-fed-h15-tips-real-yields-nov25-5y-2p52-7y-2p61-20y-2p98",
+   "time": "2026-11-29T00:23:00Z",
+   "tag": "RATES",
+   "headline": "TIPS real yields fell 6-7bp over Nov. 23-25: 5-year 2.52%, 20-year 2.98%",
+   "take": "H.15's inflation-indexed constant-maturity series shows the 5-year real yield at 2.52% on Nov. 25 (from 2.59% on Nov. 23), the 7-year at 2.61% (2.68%), the 20-year at 2.98% (3.04%) and the 30-year at 3.13% (3.17%). Subtracting from nominal yields gives breakevens of 2.13% at 5 and 7 years, 2.30% at 20 years and 2.11% at 30 years (AlphaGen calculation). AlphaGen read: the long end of the breakeven curve sits above the 5-to-7-year range.",
+   "source_name": "Federal Reserve Board, H.15 Selected Interest Rates (release of Nov. 27, 2026)",
+   "source_url": "https://www.federalreserve.gov/releases/h15/",
+   "checked": "2026-11-28T23:39:22Z"
+  },
   {
    "id": "2026-11-28-fred-existing-home-sales-oct-3p75m-from-3p97m-sep-4p11m-yr-ago",
    "time": "2026-11-28T22:42:00Z",
@@ -5023,46 +5063,6 @@
    "source_url": "https://www.federalreserve.gov/newsevents/speech/cook20261120a.htm",
    "time": "2026-11-22T19:21:00Z",
    "checked": "2026-11-22T18:43:00Z"
-  },
-  {
-   "id": "2026-11-22-fred-fed-total-assets-5wk-6p741t",
-   "tag": "FED",
-   "headline": "Fed total assets $6.741T on Nov. 18, $14.2B below Oct. 14 after a Nov. 11 high",
-   "take": "FRED's WALCL series shows Federal Reserve total assets of $6,741,452 million on Nov. 18, versus $6,755,639 million on Oct. 14, a decline of $14.2 billion. Over that window the highest weekly reading was $6,758,867 million on Nov. 11. AlphaGen read: the balance sheet has drifted in a narrow band of roughly $17B across six weekly observations.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis",
-   "source_url": "https://fred.stlouisfed.org/series/WALCL",
-   "time": "2026-11-22T19:30:00Z",
-   "checked": "2026-11-22T18:43:00Z"
-  },
-  {
-   "id": "2026-11-22-eia-refinery-utilization-above-95pct-may-sep-highest-since-1998",
-   "tag": "ENERGY",
-   "headline": "EIA: U.S. refinery utilization averaged over 95% May–September, highest since 1998",
-   "take": "EIA said in an Oct. 22 analysis that the U.S. refinery fleet has run at higher-than-normal rates this year, with utilization averaging more than 95% of capacity between May and September, the highest for those months since 1998. EIA attributed the high run rates to tight global product supplies that have boosted margins, particularly for diesel. AlphaGen read: this fits the refinery-yield shift toward distillate and jet fuel that EIA described in a separate Nov. 5 analysis.",
-   "source_name": "EIA, Today in Energy",
-   "source_url": "https://www.eia.gov/todayinenergy/",
-   "time": "2026-11-22T17:44:00Z",
-   "checked": "2026-11-22T17:39:06Z"
-  },
-  {
-   "id": "2026-11-22-eia-small-scale-solar-18812-to-92979-gwh-decade",
-   "tag": "ENERGY",
-   "headline": "EIA: U.S. small-scale solar generation rose from 18,812 GWh to 92,979 GWh in a decade",
-   "take": "EIA estimates U.S. generation from small-scale or rooftop solar systems (under 1 megawatt) increased from 18,812 gigawatthours to 92,979 GWh over the last decade, according to its Oct. 16 analysis. By AlphaGen's calculation that is about 4.9 times the starting level, consistent with EIA's description of it as having quadrupled. California, Arizona, Texas and Florida are the top four states, with New York fifth.",
-   "source_name": "EIA, Today in Energy",
-   "source_url": "https://www.eia.gov/todayinenergy/",
-   "time": "2026-11-22T17:51:00Z",
-   "checked": "2026-11-22T17:39:06Z"
-  },
-  {
-   "id": "2026-11-22-eia-hybrid-bev-phev-23pct-3q26-avg-price-over-50k",
-   "tag": "MACRO",
-   "headline": "EIA: hybrids and EVs were 23% of new U.S. light-duty sales in 3Q26, from 24% a year earlier",
-   "take": "EIA, citing Omdia data, said 23% of new light-duty vehicles sold in the U.S. in the third quarter of 2026 were hybrid, battery electric or plug-in hybrid, down slightly from 24% in 3Q25. Hybrid electric vehicles reached 16% of sales, while battery electric sales have stayed lower since the tax credit expired. EIA noted hybrid growth slowed as the average new-vehicle transaction price passed $50,000, the first time this year, according to Kelley Blue Book.",
-   "source_name": "EIA, Today in Energy",
-   "source_url": "https://www.eia.gov/todayinenergy/",
-   "time": "2026-11-22T17:58:00Z",
-   "checked": "2026-11-22T17:39:06Z"
   }
  ]
 }
