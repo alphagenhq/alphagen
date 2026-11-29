@@ -1,6 +1,46 @@
 {
- "updated": "2026-11-29T00:38:53Z",
+ "updated": "2026-11-29T01:52:00Z",
  "items": [
+  {
+   "id": "2026-11-28-bls-oct-avg-hourly-earnings-38p00-up-14c-3p1pct-12mo",
+   "time": "2026-11-29T01:42:00Z",
+   "tag": "MACRO",
+   "headline": "BLS: average hourly earnings rose 14 cents to $38.00 in October, up 3.1% in 12 months",
+   "take": "BLS reports average hourly earnings for all employees on private nonfarm payrolls rose 14 cents, or 0.4 percent, to $38.00 in October, and are up 3.1 percent over the past 12 months. Earnings of production and nonsupervisory employees rose 12 cents, or 0.4 percent, to $32.75. AlphaGen read: the 12-month wage gain of 3.1% sits below the 3.8% 12-month PCE price rise BEA reported for October, so pay growth is trailing price growth on those two measures.",
+   "source_name": "U.S. Bureau of Labor Statistics, Employment Situation Summary, October 2026",
+   "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+   "checked": "2026-11-29T01:50:00Z"
+  },
+  {
+   "id": "2026-11-28-bls-oct-discouraged-workers-448k-want-job-6p0m",
+   "time": "2026-11-29T01:52:00Z",
+   "tag": "MACRO",
+   "headline": "BLS: discouraged workers numbered 448,000 in October; 6.0M outside labor force wanted a job",
+   "take": "BLS reports 6.0 million people not in the labor force currently wanted a job in October, little changed, and 1.6 million of them were marginally attached to the labor force. Discouraged workers, a subset who believed no jobs were available for them, also changed little at 448,000. AlphaGen read: discouraged workers are roughly 28% of the marginally attached group (448,000 of 1.6 million, AlphaGen calculation, using the rounded published figure).",
+   "source_name": "U.S. Bureau of Labor Statistics, Employment Situation Summary, October 2026",
+   "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+   "checked": "2026-11-29T01:50:00Z"
+  },
+  {
+   "id": "2026-11-28-bls-oct-transport-warehousing-25k-couriers-17k-104k-since-feb",
+   "time": "2026-11-29T02:02:00Z",
+   "tag": "MACRO",
+   "headline": "BLS: transportation and warehousing added 25,000 jobs in October, couriers 17,000",
+   "take": "BLS reports transportation and warehousing added 25,000 jobs in October, with couriers and messengers up 17,000 and air transportation up 4,000. The industry has added 104,000 jobs since a recent employment low in February, with couriers and messengers (+71,000) contributing most of the gain. AlphaGen read: couriers account for about 68% of the gain since February (71,000 of 104,000, AlphaGen calculation).",
+   "source_name": "U.S. Bureau of Labor Statistics, Employment Situation Summary, October 2026",
+   "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+   "checked": "2026-11-29T01:50:00Z"
+  },
+  {
+   "id": "2026-11-28-bls-oct-unemployed-7p1m-rate-4p1-range-since-march",
+   "time": "2026-11-29T02:12:00Z",
+   "tag": "MACRO",
+   "headline": "BLS: unemployment rate 4.1% in October, in a 4.1%-4.3% range since March",
+   "take": "BLS reports the unemployment rate was 4.1 percent in October and the number of unemployed people was 7.1 million, both little changed. The rate has remained in a narrow range of 4.1 percent to 4.3 percent since March. AlphaGen read: the rate has moved at most 0.2 percentage point across seven months, while October payrolls rose 165,000.",
+   "source_name": "U.S. Bureau of Labor Statistics, Employment Situation Summary, October 2026",
+   "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+   "checked": "2026-11-29T01:50:00Z"
+  },
   {
    "id": "2026-11-28-census-adv-goods-deficit-oct-149p5b-from-135p1b",
    "time": "2026-11-29T00:40:53Z",
@@ -5023,46 +5063,6 @@
    "source_url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-september-2026",
    "time": "2026-11-22T20:00:23Z",
    "checked": "2026-11-22T19:44:23Z"
-  },
-  {
-   "id": "2026-11-22-trade-sept-goods-imports-346p9-pharma-2p9b-industrial-supplies-3p7b",
-   "tag": "GLOBAL",
-   "headline": "BEA: September goods imports $346.9B; pharmaceuticals +$2.9B",
-   "take": "BEA and Census said imports of goods increased $4.4 billion to $346.9 billion in September. Consumer goods rose $2.4 billion, with pharmaceutical preparations up $2.9 billion, while industrial supplies and materials fell $3.7 billion, including nonmonetary gold (-$2.7 billion) and crude oil (-$1.3 billion). AlphaGen read: a pharmaceuticals rise and an industrial-supplies decline pulled in opposite directions within the monthly import total.",
-   "source_name": "BEA, U.S. International Trade in Goods and Services, September 2026",
-   "source_url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-september-2026",
-   "time": "2026-11-22T20:11:23Z",
-   "checked": "2026-11-22T19:44:23Z"
-  },
-  {
-   "id": "2026-11-22-trade-sept-surpluses-netherlands-7p7b-s-central-america-6p2b-uk-3p0b",
-   "tag": "GLOBAL",
-   "headline": "BEA: Sept. goods surpluses with Netherlands $7.7B, S. & Central America $6.2B",
-   "take": "BEA and Census listed September goods surpluses (Census basis, seasonally adjusted) with the Netherlands ($7.7 billion), South and Central America ($6.2 billion), the United Kingdom ($3.0 billion), Hong Kong ($2.5 billion), Australia ($2.1 billion) and Brazil ($1.1 billion). The release lists the largest deficits with Mexico ($28.7 billion), Vietnam ($25.3 billion) and Taiwan ($21.9 billion). AlphaGen read: the surplus list is made up of European, Latin American and other partners, while the largest deficits are with Mexico and Asian partners.",
-   "source_name": "BEA, U.S. International Trade in Goods and Services, September 2026",
-   "source_url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-september-2026",
-   "time": "2026-11-22T20:22:23Z",
-   "checked": "2026-11-22T19:44:23Z"
-  },
-  {
-   "id": "2026-11-22-cpi-oct-gasoline-nsa-minus-0p7-sa-plus-1p0-electricity-0p9",
-   "tag": "ENERGY",
-   "headline": "BLS: October CPI gasoline +1.0% seasonally adjusted, -0.7% before adjustment",
-   "take": "BLS said the gasoline index rose 1.0 percent in October after advancing 9.1 percent in September; before seasonal adjustment, gasoline prices decreased 0.7 percent. The electricity index rose 0.9 percent while the natural gas index fell 0.8 percent, and the overall energy index increased 0.7 percent after a 5.2-percent rise in September. AlphaGen read: seasonal adjustment turned a raw monthly gasoline decline into a reported increase.",
-   "source_name": "BLS, Consumer Price Index, October 2026",
-   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-   "time": "2026-11-22T20:33:23Z",
-   "checked": "2026-11-22T19:44:23Z"
-  },
-  {
-   "id": "2026-11-22-bls-manufacturing-oct-19k-101k-since-dec-low",
-   "tag": "MACRO",
-   "headline": "BLS: manufacturing added 19,000 jobs in October, 101,000 since a December 2025 low",
-   "take": "BLS said manufacturing employment continued to trend up in October (+19,000) and has increased by 101,000 since a recent low in December 2025. October gains came in computer and electronic product manufacturing (+7,000), machinery manufacturing (+4,000) and primary metal manufacturing (+4,000). AlphaGen read: manufacturing's 19,000 is a portion of the 165,000 total nonfarm payroll gain BLS reported for October.",
-   "source_name": "BLS, Employment Situation",
-   "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
-   "time": "2026-11-22T18:45:00Z",
-   "checked": "2026-11-22T18:43:00Z"
   }
  ]
 }
