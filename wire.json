@@ -1,6 +1,66 @@
 {
- "updated": "2026-11-29T13:40:03Z",
+ "updated": "2026-11-29T14:40:32Z",
  "items": [
+  {
+   "id": "2026-11-29-fred-retail-sales-oct-748p2b-up-6p8pct-vs-oct-2025",
+   "time": "2026-11-29T14:40:32Z",
+   "tag": "MACRO",
+   "headline": "Retail and food services sales $748.2B in October, 6.8% above a year earlier",
+   "take": "FRED's Census-sourced series shows seasonally adjusted retail and food services sales of $748,220 million in October 2026, versus $700,427 million in October 2025, a gain of 6.8% by our calculation. September was $746,637 million, so the monthly rise was 0.2%. AlphaGen read: the series is in current dollars, so the year-over-year gain includes price increases and is not a measure of real volumes.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis (Census Bureau)",
+   "source_url": "https://fred.stlouisfed.org/series/RSAFS",
+   "checked": "2026-11-29T14:40:32Z"
+  },
+  {
+   "id": "2026-11-29-fred-3mo-bill-4p34-above-fed-target-top-4p00",
+   "time": "2026-11-29T14:50:32Z",
+   "tag": "RATES",
+   "headline": "3-month Treasury yield 4.34% on Nov. 25, 34bp above the Fed's target range ceiling",
+   "take": "FRED shows the 3-month constant-maturity Treasury yield at 4.34% on Nov. 25, up from 4.19% on Nov. 6 and below a Nov. 23 reading of 4.37%. The Federal Reserve's federal funds target range on the series is 3.75% to 4.00%, so the 3-month yield sits 34 basis points above the top of the range. AlphaGen read: short bills are yielding more than the policy rate band.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis",
+   "source_url": "https://fred.stlouisfed.org/series/DGS3MO",
+   "checked": "2026-11-29T14:40:32Z"
+  },
+  {
+   "id": "2026-11-29-bls-cpi-oct-shelter-0p3-over-30pct-of-monthly-increase",
+   "time": "2026-11-29T15:00:32Z",
+   "tag": "MACRO",
+   "headline": "BLS: shelter index up 0.3% in October, over 30% of the monthly CPI increase",
+   "take": "BLS reports the CPI-U rose 0.4% in October on a seasonally adjusted basis after 0.6% in September, and that the shelter index rose 0.3%, accounting for over thirty percent of the monthly all items increase. The food index rose 0.5% and the energy index 0.7%. AlphaGen read: shelter is a large weight in the basket, so even a modest monthly rise there contributes a notable share of the headline change.",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+   "checked": "2026-11-29T14:40:32Z"
+  },
+  {
+   "id": "2026-11-29-ppi-oct-services-machinery-vehicle-wholesale-margins-minus-4p2",
+   "time": "2026-11-29T15:10:32Z",
+   "tag": "MACRO",
+   "headline": "PPI: machinery and vehicle wholesale margins fell 4.2% in October as services rose 0.2%",
+   "take": "BLS says the PPI for final demand services rose 0.2% in October, the fifth consecutive advance, while margins for final demand trade services decreased 0.2%. Margins for machinery and vehicle wholesaling fell 4.2%, and prices for system software publishing and airline passenger services also declined. Fuels and lubricants retailing, food and alcohol wholesaling, hospital outpatient care and traveler accommodation services moved higher. AlphaGen read: the services gain came from transportation, not broad-based strength across trade margins.",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": "https://www.bls.gov/news.release/ppi.nr0.htm",
+   "checked": "2026-11-29T14:40:32Z"
+  },
+  {
+   "id": "2026-11-29-ppi-oct-goods-detail-passenger-cars-pork-down-chickens-vegetables-up",
+   "time": "2026-11-29T15:20:32Z",
+   "tag": "COMMODITIES",
+   "headline": "PPI: passenger cars and pork fell in October while young chickens and vegetables rose",
+   "take": "Within BLS's October PPI for final demand goods, which rose 0.5% after a 2.5% increase in September, indexes for fresh and dry vegetables, gas fuels, aeronautical, nautical and navigational instruments, jet fuel and processed young chickens moved higher. Diesel fuel fell 7.9%, and the indexes for pork and for passenger cars also declined. AlphaGen read: the goods advance was spread across food, fuel and equipment categories rather than concentrated in one.",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": "https://www.bls.gov/news.release/ppi.nr0.htm",
+   "checked": "2026-11-29T14:40:32Z"
+  },
+  {
+   "id": "2026-11-29-eia-coal-generation-5p8t-to-10p5t-kwh-2000-2024-up-83pct",
+   "time": "2026-11-29T15:30:32Z",
+   "tag": "ENERGY",
+   "headline": "EIA: world coal generation rose 83% from 2000 to 2024 even as its share fell",
+   "take": "EIA says coal was the largest global source of electricity from 2000 to 2024, with generation increasing 83% from 5.8 trillion kWh to 10.5 trillion kWh. Coal's share of world generation fell from a 41% peak in 2007 to 33% in 2025, when renewables at 34% became the largest source. AlphaGen read: a shrinking share and rising volumes can coexist when total demand grows quickly.",
+   "source_name": "U.S. Energy Information Administration",
+   "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68525",
+   "checked": "2026-11-29T14:40:32Z"
+  },
   {
    "id": "2026-11-29-bls-cpi-oct-gasoline-12mo-plus-37p4-oct-2025-data-not-collected",
    "time": "2026-11-29T13:50:00Z",
@@ -5004,66 +5064,6 @@
    "source_name": "FRED, Federal Reserve Bank of St. Louis (Census data)",
    "source_url": "https://fred.stlouisfed.org/series/PERMIT",
    "checked": "2026-11-23T03:39:39Z"
-  },
-  {
-   "id": "2026-11-22-eia-nov-gas-storage-forecast-70bcf-higher-hh-2p87",
-   "time": "2026-11-23T01:49:13Z",
-   "tag": "ENERGY",
-   "headline": "EIA lifts end-November gas storage forecast by almost 70 Bcf after warm start",
-   "take": "EIA said on Nov. 10 that it expects almost 70 billion cubic feet more natural gas in U.S. storage at the end of November than it forecast in October, citing a warm start to the month. In its November Short-Term Energy Outlook, it forecasts the Henry Hub spot price averaging $2.87 per MMBtu from November through March, 16% lower than the October forecast for that period. Milder early-winter weather is feeding straight into the gas price outlook.",
-   "source_name": "EIA press release (Nov. 10, 2026)",
-   "source_url": "https://www.eia.gov/pressroom/releases/press594.php",
-   "checked": "2026-11-23T01:39:13Z"
-  },
-  {
-   "id": "2026-11-22-eia-nov-steo-gasoline-2027-3p73-vs-3p56",
-   "time": "2026-11-23T01:59:13Z",
-   "tag": "COMMODITIES",
-   "headline": "EIA raises 2027 gasoline forecast to $3.73/gal from $3.56 on tight fuel supply",
-   "take": "EIA's November STEO forecasts U.S. retail gasoline at $3.73 per gallon in 2027, up from $3.56 in its October forecast, a rise of 17 cents. EIA says refined-fuel supplies are expected to stay tight through 2027, and still forecasts both gasoline and diesel to fall in 2027. Its table puts 2026 gasoline at $3.89 against $3.10 in 2025.",
-   "source_name": "EIA press release (Nov. 10, 2026)",
-   "source_url": "https://www.eia.gov/pressroom/releases/press594.php",
-   "checked": "2026-11-23T01:39:13Z"
-  },
-  {
-   "id": "2026-11-22-eia-nov-steo-record-power-generation-4390bn-kwh-2026",
-   "time": "2026-11-23T02:09:13Z",
-   "tag": "ENERGY",
-   "headline": "EIA: U.S. power generation on track for a record near 4,390 billion kWh in 2026",
-   "take": "EIA's November STEO expects power-sector generation of almost 4,390 billion kilowatthours in 2026, a record and 2.7% above 2025. EIA expects most generation growth over the forecast period to come from utility-scale solar, with solar's share of U.S. generation going from 8% in 2026 to 10% in 2027. Rising power demand is now a core part of the energy outlook rather than a side note.",
-   "source_name": "EIA press release (Nov. 10, 2026)",
-   "source_url": "https://www.eia.gov/pressroom/releases/press594.php",
-   "checked": "2026-11-23T01:39:13Z"
-  },
-  {
-   "id": "2026-11-22-eia-nov-steo-crude-stocks-lowest-october-since-2014-output-14p3m",
-   "time": "2026-11-23T02:19:13Z",
-   "tag": "COMMODITIES",
-   "headline": "EIA: U.S. crude stocks at lowest October level since 2014; 2027 output seen at 14.3M b/d",
-   "take": "EIA says U.S. commercial crude oil inventories fell to their lowest October level since 2014. It expects inventories to rise in 2027 as net imports increase and U.S. crude production reaches a record 14.3 million barrels per day, up from 13.9 million in 2026. EIA's table puts Brent at $97 per barrel for 2026 and $86 for 2027, so the outlook is for a supply cushion rebuilding only gradually.",
-   "source_name": "EIA press release (Nov. 10, 2026)",
-   "source_url": "https://www.eia.gov/pressroom/releases/press594.php",
-   "checked": "2026-11-23T01:39:13Z"
-  },
-  {
-   "id": "2026-11-22-eia-southwest-hydropower-record-low-apr-aug-19pct-below",
-   "time": "2026-11-23T02:29:13Z",
-   "tag": "ENERGY",
-   "headline": "EIA: Southwest hydropower hit record lows this summer, 19% below a year earlier",
-   "take": "EIA reported on Nov. 13 that prolonged drought in the Colorado River Basin led to record-low hydropower generation this summer in the Southwestern electricity supply region (Arizona, New Mexico, and small parts of Nevada and California). Generation from April through August 2026 was 19% lower than the same period last year and 28% lower than the 10-year average, per Form EIA-923 data. Drought is now a direct input to regional power supply, not just a water story.",
-   "source_name": "EIA, Today in Energy (Nov. 13, 2026)",
-   "source_url": "https://www.eia.gov/todayinenergy/",
-   "checked": "2026-11-23T01:39:13Z"
-  },
-  {
-   "id": "2026-11-22-fred-eurusd-nov13-1p1034-lowest-in-year-window",
-   "time": "2026-11-23T00:44:00Z",
-   "tag": "FX",
-   "headline": "EUR/USD at 1.1034 on Nov. 13 is the lowest in a year of daily FRED readings",
-   "take": "FRED shows the euro at $1.1034 on Nov. 13, below every daily observation since Nov. 13, 2025, when it was $1.1649. That is a decline of about 5.3% over the 12 months. The euro-dollar rate has sat near its year low alongside the broad dollar index's trailing-year high, a combination that points to broad dollar strength rather than a single-currency story.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis (DEXUSEU)",
-   "source_url": "https://fred.stlouisfed.org/series/DEXUSEU",
-   "checked": "2026-11-23T00:39:00Z"
   }
  ]
 }
