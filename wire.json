@@ -1,6 +1,46 @@
 {
- "updated": "2026-11-29T02:39:00Z",
+ "updated": "2026-11-29T03:39:00Z",
  "items": [
+  {
+   "id": "2026-11-29-bls-oct-manufacturing-plus-19k-101k-since-dec-2025-low",
+   "time": "2026-11-29T04:19:00Z",
+   "tag": "MACRO",
+   "headline": "BLS: manufacturing added 19,000 jobs in October, 101,000 since a December 2025 low",
+   "take": "In its October Employment Situation report (released Nov. 6), BLS says manufacturing employment continued to trend up (+19,000) and has increased by 101,000 since a recent low in December 2025. October gains occurred in computer and electronic product manufacturing (+7,000), machinery manufacturing (+4,000), and primary metal manufacturing (+4,000). BLS also reports the manufacturing average workweek was unchanged at 40.5 hours, with overtime up 0.1 hour to 3.1 hours. AlphaGen read: the three named industries account for 15,000 of the month's 19,000 gain (computed).",
+   "source_name": "U.S. Bureau of Labor Statistics, The Employment Situation - October 2026",
+   "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+   "checked": "2026-11-29T03:39:00Z"
+  },
+  {
+   "id": "2026-11-29-ecb-gc-payment-attitudes-study-2026-digital-payments-cash-role",
+   "time": "2026-11-29T03:41:00Z",
+   "tag": "GLOBAL",
+   "headline": "ECB: 2026 study finds euro-area consumers using more digital payments, cash still important",
+   "take": "The ECB's Governing Council took note of the results of the 2026 study on the payment attitudes of consumers in the euro area on 12 November 2026 and approved its publication. The results show that consumers are increasingly using digital means of payment, while cash continues to play an important role, and that consumers' own preferences remain stable. AlphaGen read: the ECB is describing a shift in how people pay, not a shift in what they say they prefer.",
+   "source_name": "European Central Bank, Decisions taken by the Governing Council (November 2026)",
+   "source_url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html",
+   "checked": "2026-11-29T03:39:00Z"
+  },
+  {
+   "id": "2026-11-29-bea-mne-2024-us-parents-21p7pct-private-employment-india-mexico-uk",
+   "time": "2026-11-29T03:53:00Z",
+   "tag": "MACRO",
+   "headline": "BEA: U.S. parents were 21.7% of U.S. private employment in 2024; affiliates largest in India, Mexico, UK",
+   "take": "BEA reports U.S. parents accounted for 21.7 percent of total U.S. private industry employment in 2024, down from 21.9 percent in 2023, and 67.6 percent of worldwide U.S. multinational employment, down from 68.1 percent. Employment abroad by foreign affiliates rose 2.7 percent to 14.3 million and was largest in India, Mexico, and the United Kingdom. AlphaGen read: employment growth at foreign affiliates (2.7%) outpaced that at U.S. parents in the U.S. (0.1%) in 2024.",
+   "source_name": "U.S. Bureau of Economic Analysis, Activities of U.S. Multinational Enterprises, 2024",
+   "source_url": "https://www.bea.gov/news/2026/activities-us-multinational-enterprises-2024",
+   "checked": "2026-11-29T03:39:00Z"
+  },
+  {
+   "id": "2026-11-29-bea-mne-2023-revisions-parent-capex-891p9b-rd-481p5b",
+   "time": "2026-11-29T04:05:00Z",
+   "tag": "MACRO",
+   "headline": "BEA revises 2023 U.S. parent capex to $891.9B and R&D to $481.5B in multinational data",
+   "take": "BEA's update to 2023 multinational statistics lifts U.S. parents' expenditures for property, plant, and equipment to $891.9 billion from a preliminary $886.1 billion, and their R&D expenditures to $481.5 billion from $476.6 billion. For majority-owned foreign affiliates, 2023 capex was revised down to $214.0 billion from $216.2 billion and R&D up to $84.1 billion from $81.7 billion. AlphaGen read: the 2023 base for the 2024 growth rates moved by about 0.7% for parent capex, 1.0% for parent R&D and 2.9% for affiliate R&D (computed).",
+   "source_name": "U.S. Bureau of Economic Analysis, Activities of U.S. Multinational Enterprises, 2024",
+   "source_url": "https://www.bea.gov/news/2026/activities-us-multinational-enterprises-2024",
+   "checked": "2026-11-29T03:39:00Z"
+  },
   {
    "id": "2026-11-29-ppi-oct-processed-intermediate-goods-14p6-12mo-largest-since-jul-2022",
    "time": "2026-11-29T02:45:00Z",
@@ -5023,46 +5063,6 @@
    "source_name": "U.S. Bureau of Labor Statistics, Consumer Price Index Summary, October 2026",
    "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
    "checked": "2026-11-22T21:38:47Z"
-  },
-  {
-   "id": "2026-11-22-cpi-oct-energy-services-0p6-apr-oct-1p9",
-   "time": "2026-11-22T22:13:00Z",
-   "tag": "ENERGY",
-   "headline": "BLS: energy services CPI rose 0.6% in October; electricity +0.9%, natural gas -0.8%",
-   "take": "BLS reports the energy services index rose 0.6% in October after 0.1% in September, with electricity up 0.9% and utility (piped) gas service down 0.8%. The monthly changes from April to October (1.6, 0.4, -0.7, 0.3, -0.4, 0.1, 0.6) compound to about 1.9%, by AlphaGen's calculation from rounded figures. AlphaGen read: household energy-service costs have risen over the period even as natural gas service prices softened in October.",
-   "source_name": "U.S. Bureau of Labor Statistics, Consumer Price Index Summary, October 2026",
-   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-   "checked": "2026-11-22T21:38:47Z"
-  },
-  {
-   "id": "2026-11-22-fred-gasoline-eight-weekly-declines-sep21-4p478-nov16-3p805",
-   "time": "2026-11-22T20:45:00Z",
-   "tag": "ENERGY",
-   "headline": "Retail gasoline fell eight straight weeks to $3.805/gal from Sept. 21 peak of $4.478",
-   "take": "FRED's weekly U.S. regular all-formulations retail gasoline price was $4.478 per gallon for the week of Sept. 21, 2026 and has fallen in each weekly observation since, to $3.805 for the week of Nov. 16. That is a decline of $0.673, or 15.0%, by AlphaGen's calculation. AlphaGen read: the weekly pump-price series has retraced a large part of the September run-up.",
-   "source_name": "FRED (EIA series GASREGW)",
-   "source_url": "https://fred.stlouisfed.org/series/GASREGW",
-   "checked": "2026-11-22T20:58:00Z"
-  },
-  {
-   "id": "2026-11-22-cpi-oct-gasoline-12mo-37p4-vs-pump-price-24p3",
-   "time": "2026-11-22T20:56:00Z",
-   "tag": "ENERGY",
-   "headline": "BLS: gasoline CPI up 37.4% over 12 months ended October, even after Oct. +1.0% monthly",
-   "take": "BLS's October CPI table lists the gasoline (all types) index at +37.4% unadjusted over the 12 months ended October 2026, alongside seasonally adjusted monthly changes of +9.1% in September and +1.0% in October. AlphaGen read: the 12-month CPI gasoline change is far larger than the 24.3% year-on-year gap in FRED's weekly regular gasoline price for Nov. 16, because the two measures cover different dates and are built differently.",
-   "source_name": "BLS, Consumer Price Index news release (October 2026)",
-   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-   "checked": "2026-11-22T20:58:00Z"
-  },
-  {
-   "id": "2026-11-22-cpi-oct-apparel-0p1-after-0p3-compounded-apr-oct-0p8",
-   "time": "2026-11-22T21:07:00Z",
-   "tag": "MACRO",
-   "headline": "BLS: apparel CPI rose 0.1% in October after 0.3% in September",
-   "take": "BLS's October CPI table shows the apparel index up 0.1% in October, after +0.3% in September and unchanged in August, with a 0.6% rise in April and a 0.6% decline in June. Compounding the seven monthly changes from April through October gives about 0.8%, by AlphaGen's calculation from rounded figures. AlphaGen read: apparel has been a small contributor to core goods prices this year.",
-   "source_name": "BLS, Consumer Price Index news release (October 2026)",
-   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-   "checked": "2026-11-22T20:58:00Z"
   }
  ]
 }
