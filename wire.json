@@ -1,6 +1,46 @@
 {
- "updated": "2026-11-28T23:39:22Z",
+ "updated": "2026-11-29T00:38:53Z",
  "items": [
+  {
+   "id": "2026-11-28-census-adv-goods-deficit-oct-149p5b-from-135p1b",
+   "time": "2026-11-29T00:40:53Z",
+   "tag": "MACRO",
+   "headline": "Advance goods trade deficit widened to $149.5B in October from $135.1B",
+   "take": "Census's advance report puts the October goods deficit at $149.5 billion, up $14.4 billion from $135.1 billion in September; exports were $215.8 billion (up $6.7 billion) and imports $365.3 billion (up $21.1 billion). The October 2025 deficit was $61.4 billion, so the gap is about 2.4 times its year-earlier size (AlphaGen calculation). AlphaGen read: imports rose by more than three times the increase in exports, and Census notes the figures are advance, with complete data due in the FT-900.",
+   "source_name": "U.S. Census Bureau, Advance Economic Indicators Report, October 2026 (released Nov. 27, 2026)",
+   "source_url": "https://www.census.gov/econ/indicators/2026/advance_report2610.pdf",
+   "checked": "2026-11-29T00:38:53Z"
+  },
+  {
+   "id": "2026-11-28-census-adv-retail-inventories-oct-893p2b-up-0p8",
+   "time": "2026-11-29T00:52:53Z",
+   "tag": "MACRO",
+   "headline": "Advance retail inventories $893.2B in October, up 0.8% on the month",
+   "take": "Census reports advance retail inventories of $893.2 billion at the end of October (seasonally adjusted), up 0.8% from September and up 5.1% from October 2025. September was revised to $886.2 billion, with the August-to-September change revised up from 0.4% to 0.7%. AlphaGen read: stockbuilding at retailers has run ahead of the year-earlier pace heading into the holiday quarter.",
+   "source_name": "U.S. Census Bureau, Advance Economic Indicators Report, October 2026 (released Nov. 27, 2026)",
+   "source_url": "https://www.census.gov/econ/indicators/2026/advance_report2610.pdf",
+   "checked": "2026-11-29T00:38:53Z"
+  },
+  {
+   "id": "2026-11-28-census-adv-wholesale-inventories-oct-1023p4b-up-0p9",
+   "time": "2026-11-29T01:04:53Z",
+   "tag": "MACRO",
+   "headline": "Advance wholesale inventories $1,023.4B in October, up 0.9% on the month",
+   "take": "Census's advance estimate puts wholesale inventories at $1,023.4 billion at the end of October (seasonally adjusted), up 0.9% from September and up 8.5% from a year earlier. September was revised to $1,014.3 billion, with its monthly change revised from 0.7% to 0.8%. AlphaGen read: wholesale stocks are growing faster than retail stocks (8.5% vs. 5.1% year over year), a gap worth watching in the next retail sales data.",
+   "source_name": "U.S. Census Bureau, Advance Economic Indicators Report, October 2026 (released Nov. 27, 2026)",
+   "source_url": "https://www.census.gov/econ/indicators/2026/advance_report2610.pdf",
+   "checked": "2026-11-29T00:38:53Z"
+  },
+  {
+   "id": "2026-11-28-ecb-ces-oct-credit-access-tightening-expected-highest-since-oct-2023",
+   "time": "2026-11-29T01:16:53Z",
+   "tag": "GLOBAL",
+   "headline": "Euro-area households expect tighter credit; net share highest since Oct. 2023",
+   "take": "The ECB's October Consumer Expectations Survey says the net percentage of households expecting tighter credit conditions over the next 12 months rose from September to its highest value since October 2023. Employed respondents put the three-month probability of job loss at 9.4% (9.8% in July) while unemployed respondents put the probability of finding a job at 29.6% (30.8% in July). AlphaGen read: labor-market sentiment is mixed, but credit-access worries are rising.",
+   "source_name": "European Central Bank, Consumer Expectations Survey results - October 2026 (Nov. 27, 2026)",
+   "source_url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html",
+   "checked": "2026-11-29T00:38:53Z"
+  },
   {
    "id": "2026-11-28-fed-h15-5y-nov25-4p65-down-9bp-from-nov23",
    "time": "2026-11-28T23:44:00Z",
@@ -5022,46 +5062,6 @@
    "source_name": "BLS, Employment Situation",
    "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
    "time": "2026-11-22T18:45:00Z",
-   "checked": "2026-11-22T18:43:00Z"
-  },
-  {
-   "id": "2026-11-22-bls-transport-warehousing-oct-25k-couriers",
-   "tag": "MACRO",
-   "headline": "BLS: transportation and warehousing added 25,000 jobs in October; couriers +17,000",
-   "take": "BLS reported transportation and warehousing added 25,000 jobs in October, reflecting growth in couriers and messengers (+17,000) and air transportation (+4,000). The sector has added 104,000 jobs since a recent employment low in February, with couriers and messengers (+71,000) contributing most of the gain. AlphaGen read: the recovery in the sector is concentrated in delivery services rather than spread evenly across modes.",
-   "source_name": "BLS, Employment Situation",
-   "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
-   "time": "2026-11-22T18:54:00Z",
-   "checked": "2026-11-22T18:43:00Z"
-  },
-  {
-   "id": "2026-11-22-bls-avg-hourly-earnings-38-oct-3p1pct",
-   "tag": "MACRO",
-   "headline": "BLS: average hourly earnings rose 14 cents to $38.00 in October; up 3.1% in 12 months",
-   "take": "BLS said average hourly earnings for all private nonfarm employees increased by 14 cents, or 0.4 percent, to $38.00 in October, and have risen 3.1 percent over the past 12 months. For production and nonsupervisory employees, earnings rose 12 cents, or 0.4 percent, to $32.75. AlphaGen read: the 3.1% annual pace in pay sits below the 3.8% 12-month PCE inflation rate Fed Governor Cook cited for October.",
-   "source_name": "BLS, Employment Situation",
-   "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
-   "time": "2026-11-22T19:03:00Z",
-   "checked": "2026-11-22T18:43:00Z"
-  },
-  {
-   "id": "2026-11-22-bls-discouraged-workers-448k-oct",
-   "tag": "MACRO",
-   "headline": "BLS: 6.0M people outside the labor force wanted a job in October; 448,000 discouraged",
-   "take": "BLS said the number of people not in the labor force who currently want a job changed little at 6.0 million in October. The marginally attached numbered 1.6 million, and discouraged workers, a subset who believed no jobs were available for them, were little changed at 448,000. AlphaGen read: these slack measures sit alongside a 4.1% unemployment rate that BLS said has held in a 4.1%-to-4.3% range since March.",
-   "source_name": "BLS, Employment Situation",
-   "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
-   "time": "2026-11-22T19:12:00Z",
-   "checked": "2026-11-22T18:43:00Z"
-  },
-  {
-   "id": "2026-11-22-cook-imf-ai-gains-advanced-economies-share",
-   "tag": "FED",
-   "headline": "Cook: IMF analysis suggests advanced economies may capture a larger share of AI gains",
-   "take": "Fed Governor Cook said in a Nov. 20 speech that recent IMF analysis suggests advanced economies may be positioned to capture a disproportionate share of global AI-driven productivity growth over the next decade, relative to developing economies. She asked where countries like Chile will land in that distribution and what will determine the outcome. AlphaGen read: Cook framed this as an open question, not a forecast, in remarks she delivered to a Central Bank of Chile conference.",
-   "source_name": "Federal Reserve Board, Governor Cook speech",
-   "source_url": "https://www.federalreserve.gov/newsevents/speech/cook20261120a.htm",
-   "time": "2026-11-22T19:21:00Z",
    "checked": "2026-11-22T18:43:00Z"
   }
  ]
