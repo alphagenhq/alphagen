@@ -1,6 +1,47 @@
 {
- "updated": "2026-11-29T12:43:00Z",
+ "updated": "2026-11-29T13:40:03Z",
  "items": [
+  {
+   "id": "2026-11-29-bls-cpi-oct-gasoline-12mo-plus-37p4-oct-2025-data-not-collected",
+   "time": "2026-11-29T13:50:00Z",
+   "tag": "ENERGY",
+   "headline": "BLS: gasoline up 37.4% over 12 months to October; few indexes have a 12-month figure",
+   "take": "BLS Table A shows the gasoline (all types) index up 37.4 percent for the 12 months ended October 2026, unadjusted. BLS says it did not collect October 2025 survey data because of a lapse in appropriations, so it cannot publish 12-month changes for indexes where October 2025 data are unavailable; headline, core and shelter show dashes in that column. AlphaGen read: gasoline, new vehicles (0.7 percent) and used cars and trucks (-3.3 percent) are the rows in that table with a 12-month figure, so year-over-year comparisons for most of the CPI basket are unavailable this month.",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+   "checked": "2026-11-29T13:40:03Z"
+  },
+  {
+   "id": "2026-11-29-bls-cpi-oct-gasoline-sa-plus-1p0-vs-unadjusted-minus-0p7",
+   "time": "2026-11-29T14:02:00Z",
+   "tag": "ENERGY",
+   "headline": "BLS: gasoline index up 1.0% in October adjusted, but down 0.7% before adjustment",
+   "take": "BLS says the gasoline index increased 1.0 percent in October after advancing 9.1 percent in September, and that before seasonal adjustment gasoline prices decreased 0.7 percent. The overall energy index rose 0.7 percent in October after 5.2 percent in September. AlphaGen read: the 1.7-point gap between the adjusted and unadjusted gasoline readings is the seasonal adjustment itself, so the unadjusted series fell even as the adjusted CPI energy component rose.",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+   "checked": "2026-11-29T13:40:03Z"
+  },
+  {
+   "id": "2026-11-29-bls-cpi-oct-new-vehicles-0p2-12mo-0p7-used-cars-12mo-minus-3p3",
+   "time": "2026-11-29T14:14:00Z",
+   "tag": "MACRO",
+   "headline": "BLS: new vehicles up 0.7% over 12 months to October, used cars and trucks down 3.3%",
+   "take": "BLS reports the new vehicles index rose 0.2 percent in October and is up 0.7 percent for the 12 months ended October 2026, while used cars and trucks declined 1.2 percent in October after rising 0.7 percent in September and are down 3.3 percent over 12 months (unadjusted). AlphaGen read: the 4.0-point gap between the two 12-month readings shows used-vehicle prices running below new-vehicle prices over the past year.",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+   "checked": "2026-11-29T13:40:03Z"
+  },
+  {
+   "id": "2026-11-29-nwsa-second-asx-buyback-notices-nov27-8k-357m-class-a-shares",
+   "time": "2026-11-29T14:26:00Z",
+   "tag": "EQUITIES",
+   "ticker": "NASDAQ:NWSA",
+   "headline": "News Corp files two more ASX daily buy-back notices under $1B program",
+   "take": "News Corp's Form 8-K filed Nov. 27 (Item 8.01) attaches two ASX Appendix 3C daily buy-back notifications as Exhibits 99.1 and 99.2; the first is dated Nov. 26, 2026 and lists 357,131,404 Class A shares on issue and Goldman Sachs & Co. LLC as broker. The program permits repurchases of up to an aggregate US$1 billion of Class A and Class B common stock, and no ASX-listed CDIs will be repurchased. AlphaGen read: the filing is an ASX-rule disclosure and, in the text read here, does not itself state a repurchase amount.",
+   "source_name": "SEC EDGAR, NWSA Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1564708/000156470826000270/0001564708-26-000270.txt",
+   "checked": "2026-11-29T13:40:03Z"
+  },
   {
    "id": "2026-11-29-fred-10yr-485-46bp-below-oct-peak-88bp-above-feb-low",
    "time": "2026-11-29T12:44:00Z",
@@ -5022,46 +5063,6 @@
    "take": "FRED shows the euro at $1.1034 on Nov. 13, below every daily observation since Nov. 13, 2025, when it was $1.1649. That is a decline of about 5.3% over the 12 months. The euro-dollar rate has sat near its year low alongside the broad dollar index's trailing-year high, a combination that points to broad dollar strength rather than a single-currency story.",
    "source_name": "FRED, Federal Reserve Bank of St. Louis (DEXUSEU)",
    "source_url": "https://fred.stlouisfed.org/series/DEXUSEU",
-   "checked": "2026-11-23T00:39:00Z"
-  },
-  {
-   "id": "2026-11-22-fred-brent-nov17-9294-vs-138p21-apr-peak",
-   "time": "2026-11-23T00:55:00Z",
-   "tag": "COMMODITIES",
-   "headline": "Brent at $92.94 on Nov. 17 sits 33% below its April 7 peak of $138.21",
-   "take": "FRED shows Brent crude at $92.94 per barrel on Nov. 17. Over the trailing year of daily readings, it peaked at $138.21 on April 7, 2026 and bottomed at $59.93 on Dec. 16, 2025. Today's reading is about 32.8% below the peak and $33.01 above the trough, so the market sits well inside that range, not at either end.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis (DCOILBRENTEU)",
-   "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
-   "checked": "2026-11-23T00:39:00Z"
-  },
-  {
-   "id": "2026-11-22-fred-retail-sales-oct-748p2b-vs-700p4b-yoy-6p8",
-   "time": "2026-11-23T01:06:00Z",
-   "tag": "MACRO",
-   "headline": "Retail sales $748.2B in October, up 6.8% from $700.4B a year earlier, FRED shows",
-   "take": "FRED's advance retail and food services series shows $748.2B in October 2026 versus $700.4B in October 2025, a gain of $47.8B or 6.8% in nominal terms. The series is not adjusted for price changes, and headline CPI is running at roughly 4% over 12 months by FRED's index, so a large share of the nominal gain is prices.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis (RSAFS)",
-   "source_url": "https://fred.stlouisfed.org/series/RSAFS",
-   "checked": "2026-11-23T00:39:00Z"
-  },
-  {
-   "id": "2026-11-22-fred-2y-treasury-nov19-4p76-vs-4p92-sep28-high",
-   "time": "2026-11-23T01:17:00Z",
-   "tag": "RATES",
-   "headline": "2-year Treasury at 4.76% on Nov. 19, 16 bp under its Sept. 28 high of 4.92%",
-   "take": "FRED shows the 2-year Treasury constant-maturity yield at 4.76% on Nov. 19. Across the trailing year of daily data it ranged from 3.38% on Feb. 27, 2026 to 4.92% on Sept. 28, 2026, putting the latest reading 138 basis points above the low and 16 basis points below the high. With the fed funds effective rate at 3.88%, the 2-year remains well above where policy is today.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis (DGS2)",
-   "source_url": "https://fred.stlouisfed.org/series/DGS2",
-   "checked": "2026-11-23T00:39:00Z"
-  },
-  {
-   "id": "2026-11-22-fred-usdjpy-nov13-159p93-vs-163p86-jul29-high",
-   "time": "2026-11-23T01:28:00Z",
-   "tag": "FX",
-   "headline": "USD/JPY at 159.93 on Nov. 13, 3.93 yen below its July 29 high of 163.86",
-   "take": "FRED shows 159.93 yen per dollar on Nov. 13. The trailing-year high in the series was 163.86 on July 29, 2026, and the series stood at 154.40 on Nov. 13, 2025. The yen is therefore weaker than a year earlier by 5.53 yen, though it has recovered part of the way from its summer low.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis (DEXJPUS)",
-   "source_url": "https://fred.stlouisfed.org/series/DEXJPUS",
    "checked": "2026-11-23T00:39:00Z"
   }
  ]
