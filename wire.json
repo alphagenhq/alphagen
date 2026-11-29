@@ -1,6 +1,46 @@
 {
- "updated": "2026-11-29T15:39:27Z",
+ "updated": "2026-11-29T16:45:23Z",
  "items": [
+  {
+   "id": "2026-11-29-fred-building-permits-oct-1297k-lowest-since-may-2020",
+   "time": "2026-11-29T16:47:23Z",
+   "tag": "HOUSING",
+   "headline": "Building permits 1.297M in October, down 7.2% from September; lowest since May 2020",
+   "take": "Census building permits, as published on FRED, were 1,297 thousand at a seasonally adjusted annual rate in October versus 1,398 thousand in September (down 7.2%) and 1,418 thousand in October 2025 (down 8.5%). AlphaGen's check of the FRED history finds no lower reading since May 2020 (1,251 thousand). Permits came in 12 thousand below the 1,309 thousand October housing starts figure, so the pipeline of newly authorized units did not keep pace with the month's starts.",
+   "source_name": "U.S. Census Bureau via FRED (PERMIT)",
+   "source_url": "https://fred.stlouisfed.org/series/PERMIT",
+   "checked": "2026-11-29T16:45:23Z"
+  },
+  {
+   "id": "2026-11-29-bls-oct-aug-sep-payroll-revisions-combined-plus-84k",
+   "time": "2026-11-29T16:59:23Z",
+   "tag": "MACRO",
+   "headline": "BLS: August and September payroll gains revised up a combined 84,000",
+   "take": "BLS said August's payroll change was revised up by 53,000, from +133,000 to +186,000, and September's by 31,000, from +29,000 to +60,000. With these revisions, employment in August and September combined is 84,000 higher than previously reported. The upward revisions leave the prior two months' gains stronger than first published, so October's 165,000 follows a firmer base than the first estimates showed.",
+   "source_name": "U.S. Bureau of Labor Statistics (Employment Situation, October 2026)",
+   "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+   "checked": "2026-11-29T16:45:23Z"
+  },
+  {
+   "id": "2026-11-29-bls-oct-payrolls-165k-vs-48k-12-month-average",
+   "time": "2026-11-29T17:11:23Z",
+   "tag": "MACRO",
+   "headline": "BLS: October payroll gain of 165,000 was above the 48,000 average of the prior 12 months",
+   "take": "Total nonfarm payroll employment rose by 165,000 in October, versus an average monthly gain of 48,000 over the prior 12 months, BLS reported. AlphaGen's calculation puts October at about 3.4 times that average. The unemployment rate was 4.1 percent, within the 4.1 to 4.3 percent range BLS says it has held since March.",
+   "source_name": "U.S. Bureau of Labor Statistics (Employment Situation, October 2026)",
+   "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+   "checked": "2026-11-29T16:45:23Z"
+  },
+  {
+   "id": "2026-11-29-fred-walcl-5wk-oct21-nov25-6732b-down-21p6b",
+   "time": "2026-11-29T17:23:23Z",
+   "tag": "FED",
+   "headline": "Fed balance sheet $6.732T on Nov. 25, down $21.6B from Oct. 21",
+   "take": "The Federal Reserve's total assets (WALCL on FRED) were $6,732,044 million on Nov. 25, versus $6,753,604 million on Oct. 21, a decline of $21.6 billion over five weeks. In between, the weekly readings were 6,745,635 (Oct. 28), 6,748,145 (Nov. 4), 6,758,867 (Nov. 11) and 6,741,452 (Nov. 18), in millions. AlphaGen read: the balance sheet has drifted in a narrow band rather than moving in one direction.",
+   "source_name": "Board of Governors of the Federal Reserve System via FRED (WALCL)",
+   "source_url": "https://fred.stlouisfed.org/series/WALCL",
+   "checked": "2026-11-29T16:45:23Z"
+  },
   {
    "id": "2026-11-29-cook-chile-data-center-plans-2t-fraction-realized",
    "time": "2026-11-29T15:39:27Z",
@@ -5024,46 +5064,6 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/1792789/000114036126045152/0001140361-26-045152.txt",
    "ticker": "NASDAQ:DASH",
    "checked": "2026-11-23T12:40:23Z"
-  },
-  {
-   "id": "2026-11-23-ecb-dlt-assets-eligible-collateral",
-   "time": "2026-11-23T13:19:23Z",
-   "tag": "GLOBAL",
-   "headline": "ECB to accept DLT-issued assets as eligible Eurosystem collateral",
-   "take": "The ECB Governing Council approved accepting marketable assets issued on DLT platforms licensed under the EU DLT Pilot Regime Regulation, and available on TARGET2-Securities, as eligible collateral for Eurosystem credit operations. The assets must meet all standard eligibility criteria, and the Eurosystem expects to communicate dedicated platform requirements in spring 2027. AlphaGen read: this is a collateral-framework change, not a monetary policy decision.",
-   "source_name": "European Central Bank press release",
-   "source_url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261123~76b6f57b74.en.html",
-   "checked": "2026-11-23T12:40:23Z"
-  },
-  {
-   "id": "2026-11-23-boe-dygist-2026-insurers-reinsurance-72pct",
-   "time": "2026-11-23T13:28:23Z",
-   "tag": "CREDIT",
-   "headline": "BoE stress test: reinsurance cut insurers' gross scenario losses by about 72%",
-   "take": "The Prudential Regulation Authority published results of its 2026 Dynamic General Insurance Stress Test (DyGIST) on Nov. 23, involving 25 major insurers representing more than 80% of the UK general insurance market. Reinsurance reduced gross losses from the insurance events by around 72% in the scenario of catastrophes, cyber events and financial market stress. AlphaGen read: the PRA's emphasis was on testing crisis and recovery plans, including concentrations in reinsurance and group-support arrangements.",
-   "source_name": "Bank of England / PRA news release",
-   "source_url": "https://www.bankofengland.co.uk/news/2026/november/general-insurance-stress-test-highlights-value-of-rehearsing-crisis-response-and-recovery",
-   "checked": "2026-11-23T12:40:23Z"
-  },
-  {
-   "id": "2026-11-23-fred-gbpusd-nov13-1p3212-vs-1p3483-nov5",
-   "time": "2026-11-23T11:47:00Z",
-   "tag": "FX",
-   "headline": "GBP/USD at 1.3212 on Nov. 13 is 2.71 cents below its Nov. 5 reading of 1.3483",
-   "take": "FRED's daily Federal Reserve H.10 series shows the dollar buying 1.3212 per pound (USD per GBP) on Nov. 13, versus 1.3483 on Nov. 5 and 1.3459 on Nov. 4. That is the lowest reading in the Nov. 2 to Nov. 13 window of observations. AlphaGen read: the pound's slide over the second week of November ran alongside a 2-year Treasury yield that rose to 4.88% on Nov. 13 from 4.51% on Nov. 6.",
-   "source_name": "Federal Reserve Board H.10 via FRED (DEXUSUK)",
-   "source_url": "https://fred.stlouisfed.org/series/DEXUSUK",
-   "checked": "2026-11-23T11:45:36Z"
-  },
-  {
-   "id": "2026-11-23-fred-yuan-nov13-6p6710-range-6p6680-6p6760",
-   "time": "2026-11-23T11:59:00Z",
-   "tag": "FX",
-   "headline": "Yuan steady: 6.6710 per dollar on Nov. 13 within a 6.6680 to 6.6760 band since Nov. 3",
-   "take": "FRED's H.10 series shows 6.6710 Chinese yuan per U.S. dollar on Nov. 13, after 6.6704 on Nov. 12 and 6.6760 on Nov. 6. Every observation from Nov. 3 to Nov. 13 sits between 6.6680 and 6.6760, a spread of 0.0080. AlphaGen read: the 0.0080 spread over eight observations is narrow, with no breakout in the series.",
-   "source_name": "Federal Reserve Board H.10 via FRED (DEXCHUS)",
-   "source_url": "https://fred.stlouisfed.org/series/DEXCHUS",
-   "checked": "2026-11-23T11:45:36Z"
   }
  ]
 }
