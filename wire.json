@@ -1,6 +1,46 @@
 {
- "updated": "2026-11-29T01:52:00Z",
+ "updated": "2026-11-29T02:39:00Z",
  "items": [
+  {
+   "id": "2026-11-29-ppi-oct-processed-intermediate-goods-14p6-12mo-largest-since-jul-2022",
+   "time": "2026-11-29T02:45:00Z",
+   "tag": "MACRO",
+   "headline": "PPI: processed intermediate goods up 14.6% in 12 months to October, most since July 2022",
+   "take": "BLS reports prices for processed goods for intermediate demand advanced 0.4 percent in October, the third consecutive rise, and increased 14.6 percent for the 12 months ended in October, the largest 12-month rise since 17.2 percent in July 2022. Within the month, processed materials less foods and energy moved up 0.9 percent and processed foods and feeds advanced 1.0 percent, while processed energy goods declined 1.6 percent. AlphaGen read: the upstream goods gauge is running at its fastest 12-month pace in more than four years, even with energy goods lower on the month.",
+   "source_name": "U.S. Bureau of Labor Statistics, Producer Price Index, October 2026",
+   "source_url": "https://www.bls.gov/news.release/ppi.nr0.htm",
+   "checked": "2026-11-29T02:39:00Z"
+  },
+  {
+   "id": "2026-11-29-ppi-oct-unprocessed-intermediate-goods-minus-3p1-crude-petroleum-minus-10p3",
+   "time": "2026-11-29T03:00:00Z",
+   "tag": "COMMODITIES",
+   "headline": "PPI: unprocessed intermediate goods fell 3.1% in October, crude petroleum down 10.3%",
+   "take": "BLS reports prices for unprocessed goods for intermediate demand fell 3.1 percent in October, the largest decline since 6.6 percent in June, led by unprocessed energy materials, down 7.7 percent. A 10.3 percent decrease in crude petroleum prices was a major factor, and the index is still up 16.9 percent for the 12 months ended in October. AlphaGen read: the October drop is a one-month move against a much higher year-on-year level.",
+   "source_name": "U.S. Bureau of Labor Statistics, Producer Price Index, October 2026",
+   "source_url": "https://www.bls.gov/news.release/ppi.nr0.htm",
+   "checked": "2026-11-29T02:39:00Z"
+  },
+  {
+   "id": "2026-11-29-ppi-oct-basic-organic-chemicals-3p9-over-40pct-processed-goods-advance",
+   "time": "2026-11-29T03:15:00Z",
+   "tag": "MACRO",
+   "headline": "PPI: basic organic chemicals up 3.9% in October, over 40% of processed-goods rise",
+   "take": "BLS reports more than 40 percent of the October advance in processed goods for intermediate demand can be traced to basic organic chemicals, which moved up 3.9 percent; the same product group also led the final demand goods rise. Jet fuel, electronic components and accessories, natural gas liquids, fabricated structural metal products and prepared animal feeds also increased, while diesel fuel fell 7.9 percent and pork and lumber decreased. AlphaGen read: one product group explaining over 40% of the monthly gain shows the processed-goods increase was concentrated in a few categories.",
+   "source_name": "U.S. Bureau of Labor Statistics, Producer Price Index, October 2026",
+   "source_url": "https://www.bls.gov/news.release/ppi.nr0.htm",
+   "checked": "2026-11-29T02:39:00Z"
+  },
+  {
+   "id": "2026-11-29-ppi-oct-unprocessed-raw-milk-8p2-corn-hogs-wheat-down-foodstuffs-minus-0p2",
+   "time": "2026-11-29T03:30:00Z",
+   "tag": "COMMODITIES",
+   "headline": "PPI: raw milk up 8.2% in October as corn, slaughter hogs and wheat prices fell",
+   "take": "BLS reports prices for raw milk advanced 8.2 percent in October, while the indexes for corn, slaughter hogs, wheat, aluminum base scrap, and hay and hayseeds moved down. Unprocessed foodstuffs and feedstuffs fell 0.2 percent and unprocessed nonfood materials less energy fell 0.9 percent. AlphaGen read: farm-side raw materials were mixed in October, with milk the notable gain against declines in the grain and hog indexes BLS names.",
+   "source_name": "U.S. Bureau of Labor Statistics, Producer Price Index, October 2026",
+   "source_url": "https://www.bls.gov/news.release/ppi.nr0.htm",
+   "checked": "2026-11-29T02:39:00Z"
+  },
   {
    "id": "2026-11-28-bls-oct-avg-hourly-earnings-38p00-up-14c-3p1pct-12mo",
    "time": "2026-11-29T01:42:00Z",
@@ -5023,46 +5063,6 @@
    "source_name": "BLS, Consumer Price Index news release (October 2026)",
    "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
    "checked": "2026-11-22T20:58:00Z"
-  },
-  {
-   "id": "2026-11-22-cpi-oct-core-services-vs-core-goods-apr-oct-2p0-vs-0p6",
-   "time": "2026-11-22T21:18:00Z",
-   "tag": "MACRO",
-   "headline": "BLS: services less energy services outpaced core goods CPI from April to October",
-   "take": "BLS's October CPI table shows services less energy services up 0.3% in October after 0.4% in September, and commodities less food and energy commodities up 0.2% after 0.3%. Compounding the seven monthly changes from April through October gives about 2.0% for services less energy services and 0.6% for core goods, by AlphaGen's calculation from rounded figures. AlphaGen read: the core services index has run roughly three times as fast as core goods over the period.",
-   "source_name": "BLS, Consumer Price Index news release (October 2026)",
-   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-   "checked": "2026-11-22T20:58:00Z"
-  },
-  {
-   "id": "2026-11-22-fred-retail-sales-oct-748p2b-3mo-2p5pct",
-   "time": "2026-11-22T21:29:00Z",
-   "tag": "MACRO",
-   "headline": "Retail and food services sales $748.2B in October, up 0.2% from September, FRED shows",
-   "take": "FRED's seasonally adjusted retail and food services sales series (Census) shows $748,220 million for October 2026 versus $746,637 million for September, a gain of 0.21%, and 2.5% above July's $729,915 million, by AlphaGen's calculation. Sales have risen in each month since July's dip. AlphaGen read: the monthly pace slowed to 0.2% from larger gains in August and September.",
-   "source_name": "FRED, Census Advance Retail Sales (RSAFS)",
-   "source_url": "https://fred.stlouisfed.org/series/RSAFS",
-   "checked": "2026-11-22T20:58:00Z"
-  },
-  {
-   "id": "2026-11-22-trade-sept-services-exports-110p5-imports-79p7",
-   "tag": "MACRO",
-   "headline": "BEA: September services exports $110.5B, imports $79.7B; surplus $30.9B",
-   "take": "BEA and Census said exports of services rose $0.7 billion to $110.5 billion in September while imports of services rose $0.8 billion to $79.7 billion, leaving the services surplus at $30.9 billion, down less than $0.1 billion. Travel added $0.3 billion to exports and $0.5 billion to imports. AlphaGen read: services were a small, steady offset to the $135.9 billion goods deficit in the September report.",
-   "source_name": "BEA, U.S. International Trade in Goods and Services, September 2026",
-   "source_url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-september-2026",
-   "time": "2026-11-22T19:49:23Z",
-   "checked": "2026-11-22T19:44:23Z"
-  },
-  {
-   "id": "2026-11-22-trade-sept-goods-exports-211b-capital-goods-soybeans-gold",
-   "tag": "GLOBAL",
-   "headline": "BEA: September goods exports rose $5.1B to $211.0B; capital goods +$3.8B",
-   "take": "BEA and Census said exports of goods increased $5.1 billion to $211.0 billion in September. Capital goods rose $3.8 billion (computers +$1.3 billion, civilian aircraft +$0.7 billion) and foods, feeds and beverages rose $1.9 billion, with soybeans up $1.3 billion. Industrial supplies and materials fell $1.0 billion as nonmonetary gold dropped $3.4 billion and crude oil rose $1.2 billion. AlphaGen read: capital goods and food shipments, not industrial supplies, accounted for the monthly gain.",
-   "source_name": "BEA, U.S. International Trade in Goods and Services, September 2026",
-   "source_url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-september-2026",
-   "time": "2026-11-22T20:00:23Z",
-   "checked": "2026-11-22T19:44:23Z"
   }
  ]
 }
