@@ -1,6 +1,46 @@
 {
-  "updated": "2026-11-29T18:44:47Z",
+  "updated": "2026-11-29T19:39:56Z",
   "items": [
+    {
+      "id": "2026-11-29-fed-h41-nov25-treasuries-4p593t-mbs-1p870t-71pct-of-outright",
+      "time": "2026-11-29T19:47:56Z",
+      "tag": "FED",
+      "headline": "Fed H.4.1: Treasuries $4.593T, MBS $1.870T on Nov. 25; Treasuries 71.0% of outright",
+      "take": "The Fed's H.4.1 released Nov. 27 shows U.S. Treasury securities of $4,592,998 million and mortgage-backed securities of $1,869,590 million on Wednesday, Nov. 25, against securities held outright of $6,464,936 million. Treasuries are 71.0% of the outright total by our calculation. AlphaGen read: the portfolio is now weighted more heavily toward Treasuries than MBS.",
+      "source_name": "Federal Reserve Board (H.4.1)",
+      "source_url": "https://www.federalreserve.gov/releases/h41/20261127/",
+      "checked": "2026-11-29T19:39:56Z"
+    },
+    {
+      "id": "2026-11-29-fed-h41-weekavg-treasuries-up-398p6b-mbs-down-183p3b-vs-year-ago",
+      "time": "2026-11-29T19:59:56Z",
+      "tag": "FED",
+      "headline": "Fed H.4.1: Treasury holdings up $398.6B, MBS down $183.3B from a year ago (week avg.)",
+      "take": "In the week ended Nov. 25, average Treasury holdings were $4,589,732 million, up $398,630 million from the comparable week a year earlier, while average MBS holdings of $1,879,552 million were down $183,301 million, per the H.4.1. Securities held outright rose $215,329 million over the same span (average $6,471,631 million). AlphaGen read: Treasury additions have more than offset the MBS decline.",
+      "source_name": "Federal Reserve Board (H.4.1)",
+      "source_url": "https://www.federalreserve.gov/releases/h41/20261127/",
+      "checked": "2026-11-29T19:39:56Z"
+    },
+    {
+      "id": "2026-11-29-fed-h41-nov25-wednesday-tga-923p6b-reserves-2p929t",
+      "time": "2026-11-29T20:11:56Z",
+      "tag": "RATES",
+      "headline": "Fed H.4.1: Treasury cash balance $923.6B and reserve balances $2.929T on Wednesday, Nov. 25",
+      "take": "The H.4.1 shows the Treasury General Account at $923,563 million and reserve balances with Federal Reserve Banks at $2,928,659 million on Wednesday, Nov. 25. The week averages were $902,038 million and $2,963,667 million, so the Wednesday TGA ran $21.5B above its average and reserves $35.0B below theirs. AlphaGen read: a higher Treasury cash balance and lower reserves moved in opposite directions within the week.",
+      "source_name": "Federal Reserve Board (H.4.1)",
+      "source_url": "https://www.federalreserve.gov/releases/h41/20261127/",
+      "checked": "2026-11-29T19:39:56Z"
+    },
+    {
+      "id": "2026-11-29-fed-h41-nov25-reverse-repos-327p1b-avg-320p0b-down-8p2b-yoy",
+      "time": "2026-11-29T20:23:56Z",
+      "tag": "FED",
+      "headline": "Fed H.4.1: reverse repurchase agreements $327.1B on Nov. 25; week average $320.0B",
+      "take": "The H.4.1 lists reverse repurchase agreements of $327,128 million on Wednesday, Nov. 25, and a week average of $320,031 million, down $4,392 million from the prior week and $8,227 million from a year earlier. This is the Fed's total reverse-repo line, a broader item than the overnight facility take-up of $0.300B that FRED showed for the same day. AlphaGen read: the two series measure different things and should not be compared directly.",
+      "source_name": "Federal Reserve Board (H.4.1)",
+      "source_url": "https://www.federalreserve.gov/releases/h41/20261127/",
+      "checked": "2026-11-29T19:39:56Z"
+    },
     {
       "id": "2026-11-29-fed-cal-bowman-house-fsc-dec1-1000",
       "time": "2026-11-29T18:44:47Z",
@@ -5018,48 +5058,6 @@
       "source_url": "https://www.sec.gov/Archives/edgar/data/1535527/000153552726000035/crwd-20261123xex991.htm",
       "ticker": "NASDAQ:CRWD",
       "checked": "2026-11-23T14:39:39Z"
-    },
-    {
-      "id": "2026-11-23-crwd-q3-fy27-nongaap-operating-income-405p5m-subscription-1p50b",
-      "time": "2026-11-23T15:15:39Z",
-      "tag": "EARNINGS",
-      "headline": "CrowdStrike Q3 non-GAAP operating income $405.5M; subscription revenue $1.50B",
-      "take": "CrowdStrike reported non-GAAP income from operations of $405.5 million versus $264.6 million a year earlier, up 53.3% by AlphaGen's calculation, while GAAP loss from operations narrowed to $0.8 million from $62.2 million. Subscription revenue was $1.50 billion, up 29%, and non-GAAP subscription gross margin was 82% versus 81%. AlphaGen read: the gap between GAAP and non-GAAP operating results remains wide.",
-      "source_name": "CrowdStrike Holdings Q3 FY2027 results (SEC 8-K Exhibit 99.1)",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1535527/000153552726000035/crwd-20261123xex991.htm",
-      "ticker": "NASDAQ:CRWD",
-      "checked": "2026-11-23T14:39:39Z"
-    },
-    {
-      "id": "2026-11-23-dash-term-loan-sofr-plus-1pct-ticking-fee-bridge-cut-to-11p2b",
-      "time": "2026-11-23T15:24:39Z",
-      "tag": "DEBT",
-      "headline": "DoorDash Instacart term loan prices at SOFR + 1.00%; bridge cut to $11.208B",
-      "take": "DoorDash's new $1.792 billion delayed draw term loan bears interest at Term SOFR plus an initial margin of 1.00%, with step-downs to 0.875% or 0.750% based on credit ratings, matures three years after funding, and carries a ticking fee of 0.08% to 0.10% a year from Feb. 25, 2027. The 364-day bridge commitment for the Instacart deal was cut from $13.0 billion to $11.208 billion. AlphaGen read: the bridge is a commitment, not drawn debt.",
-      "source_name": "DoorDash, Inc. Form 8-K (SEC EDGAR)",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1792789/000114036126045152/0001140361-26-045152.txt",
-      "ticker": "NASDAQ:DASH",
-      "checked": "2026-11-23T14:39:39Z"
-    },
-    {
-      "id": "2026-11-23-boe-dygist-25-insurers-80pct-market-not-pass-fail",
-      "time": "2026-11-23T13:43:15Z",
-      "tag": "CREDIT",
-      "headline": "BoE insurer stress test covered 25 firms, over 80% of UK general insurance market",
-      "take": "The PRA's 2026 Dynamic General Insurance Stress Test used a scenario of severe insurance events over three weeks in May 2026, including natural catastrophes and cyber events, coupled with a financial market stress. The Bank of England says the exercise involved 25 major insurers representing more than 80% of the UK general insurance market, and that it was not a pass-or-fail exercise. AlphaGen read: the regulator frames the results as a test of crisis-response arrangements, not a verdict on capital adequacy.",
-      "source_name": "Bank of England (PRA)",
-      "source_url": "https://www.bankofengland.co.uk/news/2026/november/general-insurance-stress-test-highlights-value-of-rehearsing-crisis-response-and-recovery",
-      "checked": "2026-11-23T13:40:15Z"
-    },
-    {
-      "id": "2026-11-23-fred-brent-wti-gap-nov17-3p41-vs-3p12-nov12",
-      "time": "2026-11-23T13:51:15Z",
-      "tag": "COMMODITIES",
-      "headline": "Brent premium to WTI $3.41 on Nov. 17, from $3.12 on Nov. 12",
-      "take": "FRED shows Brent at $92.94 and WTI at $89.53 on Nov. 17, a $3.41 gap by AlphaGen's calculation. On Nov. 12, Brent was $95.42 and WTI $92.30, a $3.12 gap. AlphaGen read: both benchmarks fell between the two dates and Brent fell by less than WTI, so the spread widened by $0.29.",
-      "source_name": "FRED, Federal Reserve Bank of St. Louis (EIA data)",
-      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
-      "checked": "2026-11-23T13:40:15Z"
     }
   ]
 }
