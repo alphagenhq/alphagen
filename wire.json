@@ -1,6 +1,66 @@
 {
- "updated": "2026-11-29T14:40:32Z",
+ "updated": "2026-11-29T15:39:27Z",
  "items": [
+  {
+   "id": "2026-11-29-cook-chile-data-center-plans-2t-fraction-realized",
+   "time": "2026-11-29T15:39:27Z",
+   "tag": "FED",
+   "headline": "Cook: announced U.S. data-center plans top $2 trillion, only a fraction realized",
+   "take": "In a Nov. 20 speech to the Central Bank of Chile's annual conference, Governor Lisa Cook said companies have announced plans for \"more than $2 trillion in specific data center construction projects\" and that \"so far, only a fraction of this has been realized.\" She also said roughly one-half of the world's data-center capacity under construction is being built outside the U.S. AlphaGen read: the gap between announced and realized projects is a reminder that AI-investment figures are plans, not spending already in the data.",
+   "source_name": "Federal Reserve Board (Gov. Cook speech)",
+   "source_url": "https://www.federalreserve.gov/newsevents/speech/cook20261120a.htm",
+   "checked": "2026-11-29T15:39:27Z"
+  },
+  {
+   "id": "2026-11-29-cook-chile-waiting-to-act-has-a-cost-inflation-67-months",
+   "time": "2026-11-29T15:49:27Z",
+   "tag": "FED",
+   "headline": "Cook: inflation above 2% target for 67 months; \"waiting to act\" has a cost",
+   "take": "Governor Lisa Cook said in her Nov. 20 Santiago speech that inflation \"is well above the Fed's 2 percent target and has been for 67 months,\" and that \"waiting to act when a policy adjustment is required has a cost.\" She noted the FOMC raised the target range to 3-3/4 to 4 percent in September and that she supported that decision. AlphaGen read: the speech puts price stability, not employment, at the front of her framing of the dual mandate.",
+   "source_name": "Federal Reserve Board (Gov. Cook speech)",
+   "source_url": "https://www.federalreserve.gov/newsevents/speech/cook20261120a.htm",
+   "checked": "2026-11-29T15:39:27Z"
+  },
+  {
+   "id": "2026-11-29-cook-chile-ai-labor-demand-cooled-coding-translation",
+   "time": "2026-11-29T15:59:27Z",
+   "tag": "MACRO",
+   "headline": "Cook: little AI imprint on unemployment, but coding and translation demand cooled",
+   "take": "Governor Lisa Cook said on Nov. 20 that \"there is little evidence that AI is producing a significant imprint on the aggregate unemployment rate,\" while \"there is already some evidence that labor demand has cooled for coding jobs in the software industry and in simultaneous translation.\" She described the U.S. labor market as solid with still-low unemployment and modest hiring, citing a 4.1 percent unemployment rate and payroll gains of 165,000 in October. AlphaGen read: AI effects are showing up in specific occupations before they appear in the headline jobless rate.",
+   "source_name": "Federal Reserve Board (Gov. Cook speech)",
+   "source_url": "https://www.federalreserve.gov/newsevents/speech/cook20261120a.htm",
+   "checked": "2026-11-29T15:39:27Z"
+  },
+  {
+   "id": "2026-11-29-barr-ny-fed-inflation-too-high-expects-further-hikes-conditional",
+   "time": "2026-11-29T16:09:27Z",
+   "tag": "FED",
+   "headline": "Barr (Nov. 18): inflation \"too high\"; expects further rate increases if forecast holds",
+   "take": "Governor Michael Barr said at a New York Fed conference on Nov. 18 that \"the economy is strong, with low unemployment, solid consumer spending, and robust business investment\" but \"inflation is too high.\" He said that if the economy evolves as he forecasts, \"I expect it will be appropriate to raise rates further\" to return inflation to 2 percent, adding the views are his own and not necessarily those of the FOMC. AlphaGen read: the statement is conditional on his forecast and reflects one policymaker, not a committee decision.",
+   "source_name": "Federal Reserve Board (Gov. Barr speech)",
+   "source_url": "https://www.federalreserve.gov/newsevents/speech/barr20261118a.htm",
+   "checked": "2026-11-29T15:39:27Z"
+  },
+  {
+   "id": "2026-11-29-barr-ny-fed-44pct-low-income-communities-lihtc-4m-units",
+   "time": "2026-11-29T16:19:27Z",
+   "tag": "HOUSING",
+   "headline": "Barr: 44% of Americans live in low-income communities; LIHTC backed ~4M units",
+   "take": "In the same Nov. 18 speech, Governor Barr said recent estimates are that 44 percent of Americans live in low-income communities, where a fifth or more of people live below the poverty line, and that the Low-Income Housing Tax Credit \"has helped to create or preserve nearly 4 million units of housing over the past 40 years.\" He also cited a Syracuse fund with $30 million in seed money and $120 million from private partners. AlphaGen read: the speech frames community development finance as a supply-side tool for housing and local investment.",
+   "source_name": "Federal Reserve Board (Gov. Barr speech)",
+   "source_url": "https://www.federalreserve.gov/newsevents/speech/barr20261118a.htm",
+   "checked": "2026-11-29T15:39:27Z"
+  },
+  {
+   "id": "2026-11-29-waller-clearing-house-tokenized-markets-several-solutions",
+   "time": "2026-11-29T16:29:27Z",
+   "tag": "FED",
+   "headline": "Waller: tokenization \"still in the early innings\"; expects several solutions to emerge",
+   "take": "Governor Christopher Waller told The Clearing House annual conference on Nov. 17 that \"tokenization is still in the early innings of robust competition among new entrants, established firms, and combinations of each\" and that he finds it \"more likely that several different solutions will emerge to support different customers and use cases.\" He said open blockchain networks operating 24/7/365 offer a new paradigm for competition with traditional payment rails. AlphaGen read: the speech is about market structure and carries no figures or policy-rate signal.",
+   "source_name": "Federal Reserve Board (Gov. Waller speech)",
+   "source_url": "https://www.federalreserve.gov/newsevents/speech/waller20261117a.htm",
+   "checked": "2026-11-29T15:39:27Z"
+  },
   {
    "id": "2026-11-29-fred-retail-sales-oct-748p2b-up-6p8pct-vs-oct-2025",
    "time": "2026-11-29T14:40:32Z",
@@ -5004,66 +5064,6 @@
    "source_name": "Federal Reserve Board H.10 via FRED (DEXCHUS)",
    "source_url": "https://fred.stlouisfed.org/series/DEXCHUS",
    "checked": "2026-11-23T11:45:36Z"
-  },
-  {
-   "id": "2026-11-23-fred-2y-treasury-nov19-4p76-76bp-above-fed-target-top",
-   "time": "2026-11-23T12:11:00Z",
-   "tag": "RATES",
-   "headline": "2-year Treasury at 4.76% on Nov. 19 is 76 bp above the top of the 3.75%-4.00% fed funds range",
-   "take": "FRED shows the 2-year constant-maturity yield at 4.76% on Nov. 19, versus the 4.00% upper bound of the fed funds target range and a 3.88% effective rate. The 2-year was 4.51% on Nov. 6 and peaked at 4.88% on Nov. 13 in that window. AlphaGen read: the front end of the curve is pricing a policy path well above today's range, consistent with the FOMC minutes' emphasis on elevated inflation.",
-   "source_name": "U.S. Treasury yields and Federal Reserve target range via FRED (DGS2, DFEDTARU, DFF)",
-   "source_url": "https://fred.stlouisfed.org/series/DGS2",
-   "checked": "2026-11-23T11:45:36Z"
-  },
-  {
-   "id": "2026-11-23-fred-10y-3m-spread-nov19-70bp-vs-83bp-nov13",
-   "time": "2026-11-23T12:23:00Z",
-   "tag": "RATES",
-   "headline": "10-year minus 3-month Treasury gap is 70 bp on Nov. 19, down from 83 bp on Nov. 13",
-   "take": "FRED data show the 10-year yield at 5.04% and the 3-month bill at 4.34% on Nov. 19, a 70 bp gap, versus 5.15% and 4.32% (83 bp) on Nov. 13 and 4.86% and 4.19% (67 bp) on Nov. 6. The narrowing came from the 10-year easing 11 bp while the 3-month rose 2 bp. AlphaGen read: the long end gave back part of its early-November rise while bills stayed anchored near 4.3%.",
-   "source_name": "U.S. Treasury yields via FRED (DGS10, DGS3MO)",
-   "source_url": "https://fred.stlouisfed.org/series/DGS10",
-   "checked": "2026-11-23T11:45:36Z"
-  },
-  {
-   "id": "2026-11-23-feds-note-productivity-news-10y-yield-lepetit-miller",
-   "time": "2026-11-23T03:39:00Z",
-   "tag": "FED",
-   "headline": "Fed note: AI-driven productivity optimism does not explain the rise in 10-year yields",
-   "take": "A Nov. 20 FEDS Note by Antoine Lepetit and David Miller finds the 10-year Treasury yield falls after a positive productivity news shock, and that the real 10-year yield actually rose only 90 basis points between 2022Q3 and 2026Q2, against a model-implied forecast error of 200 basis points by early 2026. The authors conclude AI-related optimism cannot explain the recent surge in long-term yields. AlphaGen read: the note reflects the authors' views, not the Board's, and rests on a 1990–2019 sample dominated by the late-1990s tech boom.",
-   "source_name": "Federal Reserve Board, FEDS Notes",
-   "source_url": "https://www.federalreserve.gov/econres/notes/feds-notes/when-productivity-booms-do-interest-rates-rise-20261120.html",
-   "checked": "2026-11-23T03:39:39Z"
-  },
-  {
-   "id": "2026-11-23-fred-core-pce-sep-yoy-3p1-vs-aug-3p0",
-   "time": "2026-11-23T03:49:00Z",
-   "tag": "MACRO",
-   "headline": "Core PCE prices up 3.1% from a year earlier in September, FRED shows",
-   "take": "FRED's core PCE price index (excluding food and energy) was 130.902 in September versus 126.940 in September 2025, a 3.1% year-over-year rise by AlphaGen's calculation. August's 130.489 against 126.646 a year earlier works out to 3.0%. AlphaGen read: the year-over-year pace edged up a tenth, which keeps the Fed's preferred inflation gauge above its 2% target.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis (BEA data)",
-   "source_url": "https://fred.stlouisfed.org/series/PCEPILFE",
-   "checked": "2026-11-23T03:39:39Z"
-  },
-  {
-   "id": "2026-11-23-fred-payrolls-level-oct-159293k-up-885k-yoy",
-   "time": "2026-11-23T04:01:00Z",
-   "tag": "MACRO",
-   "headline": "Payroll jobs total 159.29M in October, 885,000 above a year earlier, FRED shows",
-   "take": "FRED's total nonfarm payrolls series stood at 159,293 thousand in October 2026, versus 158,408 thousand in October 2025, a gain of 885 thousand or 0.56% (AlphaGen calculations). Since April's 158,798 thousand the level has risen 495 thousand. AlphaGen read: job growth over the past year has been modest in level terms, consistent with an unemployment rate that has stayed in a narrow band.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis (BLS data)",
-   "source_url": "https://fred.stlouisfed.org/series/PAYEMS",
-   "checked": "2026-11-23T03:39:39Z"
-  },
-  {
-   "id": "2026-11-23-fred-permits-1295k-below-starts-1309k-oct",
-   "time": "2026-11-23T04:13:00Z",
-   "tag": "HOUSING",
-   "headline": "October permits of 1.295M ran 14,000 below starts of 1.309M, FRED shows",
-   "take": "FRED's Census-sourced series show housing starts at 1,309 thousand and building permits at 1,295 thousand, both seasonally adjusted annual rates, for October 2026. Permits were 14 thousand below starts, or about 99% of them (AlphaGen calculations). AlphaGen read: permits lead construction, so a reading below starts suggests no further build-up in the pipeline.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis (Census data)",
-   "source_url": "https://fred.stlouisfed.org/series/PERMIT",
-   "checked": "2026-11-23T03:39:39Z"
   }
  ]
 }
