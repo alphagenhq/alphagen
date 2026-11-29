@@ -1,6 +1,26 @@
 {
- "updated": "2026-11-29T16:45:23Z",
+ "updated": "2026-11-29T17:44:33Z",
  "items": [
+  {
+   "id": "2026-11-29-boc-mpr-oct-inflation-around-3pct-through-2027-near-2pct-mid-2028",
+   "time": "2026-11-29T18:10:00Z",
+   "tag": "GLOBAL",
+   "headline": "Bank of Canada: inflation seen near 3% through much of 2027, near 2% by mid-2028",
+   "take": "The Bank of Canada's summary of its October 2026 Monetary Policy Report says inflation in Canada has been higher than anticipated and is projected to remain around 3% through much of 2027, then return close to 2% by the middle of 2028. The Bank's framework, renewed for January 2027 to December 2031, keeps total CPI inflation near the 2% target. AlphaGen read: the projection implies roughly two years above target, which frames why Governor Macklem's Nov. 24 speech stressed the 2% anchor.",
+   "source_name": "Bank of Canada (Monetary Policy Report, October 2026, as summarized on its Nov. 24 speech page)",
+   "source_url": "https://www.bankofcanada.ca/2026/11/keeping-inflation-low-and-stable-in-an-uncertain-world/",
+   "checked": "2026-11-29T17:44:33Z"
+  },
+  {
+   "id": "2026-11-29-boc-gravelle-edmonton-nov18-scenario-analysis-risk-management",
+   "time": "2026-11-29T17:50:00Z",
+   "tag": "GLOBAL",
+   "headline": "BoC's Gravelle (Nov. 18) on scenario analysis and risk management in monetary policy",
+   "take": "Bank of Canada Deputy Governor Toni Gravelle spoke on Nov. 18 to the Edmonton Chamber of Commerce on \"Scenario analysis and risk-management approach to monetary policy,\" according to the Bank's media advisory; the text was embargoed until 12:30 p.m. ET and the event included audience Q&A. AlphaGen read: a deputy governor devoting a speech to scenario analysis shows the Bank framing policy around a range of outcomes rather than a single forecast, consistent with the elevated-inflation projections in its October report.",
+   "source_name": "Bank of Canada",
+   "source_url": "https://www.bankofcanada.ca/2026/11/speech-toni-gravelle-2026-11-18/",
+   "checked": "2026-11-29T17:44:33Z"
+  },
   {
    "id": "2026-11-29-fred-building-permits-oct-1297k-lowest-since-may-2020",
    "time": "2026-11-29T16:47:23Z",
@@ -5041,28 +5061,6 @@
    "source_name": "CrowdStrike Q3 FY2027 results (SEC 8-K Exhibit 99.1)",
    "source_url": "https://www.sec.gov/Archives/edgar/data/1535527/000153552726000035/crwd-20261123xex991.htm",
    "ticker": "NASDAQ:CRWD",
-   "checked": "2026-11-23T12:40:23Z"
-  },
-  {
-   "id": "2026-11-23-crwd-raises-fy27-outlook-revenue-6p08b",
-   "time": "2026-11-23T13:01:23Z",
-   "tag": "EARNINGS",
-   "headline": "CrowdStrike lifts FY27 outlook: revenue $6,078.1M-$6,084.1M, EPS $1.28",
-   "take": "CrowdStrike's guidance for the year ending Jan. 31, 2027 calls for total revenue of $6,078.1 million to $6,084.1 million and non-GAAP diluted EPS of $1.28, with fourth-quarter revenue of $1,638.1 million to $1,644.1 million and EPS of $0.36. The company said it increased fiscal 2027 net new ARR growth guidance by 1,060 basis points to 45% at the midpoint. AlphaGen read: the pending Zscaler acquisition is not expected to close until the second half of fiscal 2028.",
-   "source_name": "CrowdStrike Q3 FY2027 results (SEC 8-K Exhibit 99.1)",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1535527/000153552726000035/crwd-20261123xex991.htm",
-   "ticker": "NASDAQ:CRWD",
-   "checked": "2026-11-23T12:40:23Z"
-  },
-  {
-   "id": "2026-11-23-doordash-revolver-3p5b-term-loan-1p792b-instacart",
-   "time": "2026-11-23T13:10:23Z",
-   "tag": "DEBT",
-   "headline": "DoorDash upsizes revolver to $3.5B and adds $1.792B loan for Instacart deal",
-   "take": "In an 8-K filed Nov. 23, DoorDash said a commitment increase raised its revolving credit commitments by $1.5 billion, from $2.0 billion to $3.5 billion, maturing Aug. 5, 2031. It also entered a $1.792 billion senior unsecured delayed draw term loan tied to its pending acquisition of Maplebear Inc. (Instacart), which can be increased to as much as $2.0 billion. AlphaGen read: the term loan is committed financing for the Instacart merger signed Oct. 28, not new debt already drawn.",
-   "source_name": "DoorDash, Inc. Form 8-K (SEC EDGAR)",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1792789/000114036126045152/0001140361-26-045152.txt",
-   "ticker": "NASDAQ:DASH",
    "checked": "2026-11-23T12:40:23Z"
   }
  ]
