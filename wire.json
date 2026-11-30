@@ -1,6 +1,56 @@
 {
- "updated": "2026-11-30T02:44:25Z",
+ "updated": "2026-11-30T03:44:39Z",
  "items": [
+  {
+   "id": "2026-11-30-eia-steo-nov-electric-generation-record-4390bn-kwh-2026-up-2p7pct",
+   "time": "2026-11-30T03:44:39Z",
+   "tag": "ENERGY",
+   "headline": "EIA expects record U.S. power generation of almost 4,390 billion kWh in 2026",
+   "take": "EIA's Nov. 10 release says U.S. electric power sector generation should reach a record of almost 4,390 billion kilowatthours in 2026, up 2.7% from 2025. Its November outlook table puts natural gas at 40% of generation in 2026 and solar at 8%, rising to 10% in 2027. AlphaGen read: solar's share is forecast to grow two points in a year while gas holds roughly steady.",
+   "source_name": "EIA Press Release (11/10/2026), Short-Term Energy Outlook",
+   "source_url": "https://www.eia.gov/pressroom/releases/press594.php",
+   "checked": "2026-11-30T03:44:39Z"
+  },
+  {
+   "id": "2026-11-30-eia-steo-nov-henry-hub-2p87-nov-mar-16pct-below-october-forecast",
+   "time": "2026-11-30T03:55:39Z",
+   "tag": "COMMODITIES",
+   "headline": "EIA sees Henry Hub gas averaging $2.87 from November through March",
+   "take": "EIA forecasts the Henry Hub spot price will average $2.87 per million British thermal units from November through March, 16% below its forecast of a month earlier. It also expects almost 70 billion cubic feet more gas in storage at the end of November than it projected in October, after a warm start to the month. AlphaGen read: the lower price forecast and the higher storage forecast move in the same direction.",
+   "source_name": "EIA Press Release (11/10/2026), Short-Term Energy Outlook",
+   "source_url": "https://www.eia.gov/pressroom/releases/press594.php",
+   "checked": "2026-11-30T03:44:39Z"
+  },
+  {
+   "id": "2026-11-30-eia-steo-nov-lng-exports-15-bcfd-2025-19-bcfd-2027",
+   "time": "2026-11-30T04:06:39Z",
+   "tag": "ENERGY",
+   "headline": "EIA: U.S. LNG gross exports to rise from about 15 to about 19 Bcf/d by 2027",
+   "take": "EIA's November outlook shows U.S. liquefied natural gas gross exports of 15 billion cubic feet per day in 2025, 18 in 2026 and 19 in 2027. In the same table, Henry Hub averages $3.53 in 2025, $3.37 in 2026 and $2.88 in 2027 per million British thermal units, with annual Henry Hub forecasts noted as pending reconciliation. AlphaGen read: EIA projects export volumes rising while its price forecast falls.",
+   "source_name": "EIA Press Release (11/10/2026), Short-Term Energy Outlook",
+   "source_url": "https://www.eia.gov/pressroom/releases/press594.php",
+   "checked": "2026-11-30T03:44:39Z"
+  },
+  {
+   "id": "2026-11-30-eia-gas-heating-season-withdrawals-1900-bcf-march-inventories-4pct-above-avg",
+   "time": "2026-11-30T04:17:39Z",
+   "tag": "COMMODITIES",
+   "headline": "EIA forecasts 1,900 Bcf of gas withdrawals this winter, March stocks 4% above average",
+   "take": "In a Nov. 18 analysis EIA forecasts natural gas withdrawals of 1,900 billion cubic feet over the Nov. 1 to March 31 heating season, leaving inventories 4% above the 2022-2026 five-year average at the end of March 2027. Storage ended the injection season at 3,810 Bcf, almost 2% above the five-year average. AlphaGen read: EIA expects the cushion over the average to widen by the end of winter.",
+   "source_name": "EIA Today in Energy (Nov. 18, 2026)",
+   "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68484",
+   "checked": "2026-11-30T03:44:39Z"
+  },
+  {
+   "id": "2026-11-30-eia-gas-2026-refill-season-weekly-injections-108-to-15-bcf-surplus-peak-198-bcf",
+   "time": "2026-11-30T04:28:39Z",
+   "tag": "COMMODITIES",
+   "headline": "EIA: 2026 gas refill surplus peaked at 198 Bcf in early August",
+   "take": "EIA says the surplus over the five-year average peaked at 198 billion cubic feet, or 7%, for the week ending Aug. 7. Weekly injections ranged from 108 Bcf in early June to 15 Bcf in late August, and net injections for the season were 2 Bcf less than the five-year average. AlphaGen read: the cushion shrank from 7% above the five-year average at its peak to almost 2% at season end.",
+   "source_name": "EIA Today in Energy (Nov. 18, 2026)",
+   "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68484",
+   "checked": "2026-11-30T03:44:39Z"
+  },
   {
    "id": "2026-11-30-cpi-oct-full-service-meals-0p7-limited-0p4",
    "time": "2026-11-30T02:44:25Z",
@@ -5006,56 +5056,6 @@
    "source_name": "BEA, Activities of U.S. Multinational Enterprises, 2024",
    "source_url": "https://www.bea.gov/news/2026/activities-us-multinational-enterprises-2024",
    "checked": "2026-11-23T22:44:48Z"
-  },
-  {
-   "id": "2026-11-23-fed-warsh-opening-remarks-productivity-jobs-task-force-nov16",
-   "time": "2026-11-23T23:15:48Z",
-   "tag": "FED",
-   "headline": "Fed Chairman Warsh opened Productivity and Jobs Task Force Conference on Nov. 16",
-   "take": "The Federal Reserve Board's 2026 speeches page lists Chairman Kevin Warsh's \"Opening Remarks\" at the Productivity and Jobs Task Force Conference in San Francisco, dated Nov. 16. It sits alongside Vice Chair Jefferson's Nov. 13 UC San Diego talk on productivity puzzles and the macroeconomy. AlphaGen read: productivity was the subject of two Board speeches that week; this item reflects the listing only, not the speech text.",
-   "source_name": "Federal Reserve Board, 2026 Speeches",
-   "source_url": "https://www.federalreserve.gov/newsevents/2026-speeches.htm",
-   "checked": "2026-11-23T22:44:48Z"
-  },
-  {
-   "id": "2026-11-23-fed-barr-ai-financial-stability-milan-underserved-communities-ny",
-   "time": "2026-11-23T23:29:48Z",
-   "tag": "FED",
-   "headline": "Fed Governor Barr gave two speeches: AI and financial stability, underserved communities",
-   "take": "The Federal Reserve Board's speeches page lists Governor Michael Barr's \"Some Potential Financial Stability Implications of Artificial Intelligence\" in Milan on Nov. 16 and \"Investing in America's Underserved Communities\" at the Federal Reserve Bank of New York on Nov. 18. AlphaGen read: the Board listed eight speeches from Nov. 13 to Nov. 20 across five speakers; this item reflects the listing only, not the speech text.",
-   "source_name": "Federal Reserve Board, 2026 Speeches",
-   "source_url": "https://www.federalreserve.gov/newsevents/2026-speeches.htm",
-   "checked": "2026-11-23T22:44:48Z"
-  },
-  {
-   "id": "2026-11-23-ppi-oct-core-final-demand-4p9-12mo-vs-5p0-sep",
-   "time": "2026-11-23T21:40:05Z",
-   "tag": "MACRO",
-   "headline": "PPI excluding foods, energy and trade rose 0.5% in October; 12-month rate 4.9%",
-   "take": "BLS reports final demand less foods, energy and trade rose 0.5% in October, the same as September, and 4.9% over the 12 months ended in October, versus 5.0% in September and 3.5% in October 2025 (Table A). AlphaGen read: the narrower gauge eased a tenth of a point on the year but remains well above its level a year ago.",
-   "source_name": "BLS, Producer Price Index (October 2026)",
-   "source_url": "https://www.bls.gov/news.release/ppi.nr0.htm",
-   "checked": "2026-11-23T21:40:05Z"
-  },
-  {
-   "id": "2026-11-23-ppi-oct-final-demand-jan-oct-compounded-5p7",
-   "time": "2026-11-23T21:56:05Z",
-   "tag": "MACRO",
-   "headline": "Compounded, PPI final demand rose about 5.7% from January through October",
-   "take": "Compounding the seasonally adjusted monthly changes in BLS Table A for January through October 2026 (0.6, 0.5, 0.8, 1.1, 0.5, -0.1, 0.1, 0.4, 1.4 and 0.3 percent) gives a 5.7% rise in final demand prices. AlphaGen read: this is our calculation from rounded monthly figures and revised data, so treat it as approximate; BLS's own 12-month rate is 6.5%.",
-   "source_name": "BLS, Producer Price Index (October 2026)",
-   "source_url": "https://www.bls.gov/news.release/ppi.nr0.htm",
-   "checked": "2026-11-23T21:40:05Z"
-  },
-  {
-   "id": "2026-11-23-ppi-oct-final-demand-energy-minus-0p1-after-10p0-sep",
-   "time": "2026-11-23T22:12:05Z",
-   "tag": "ENERGY",
-   "headline": "PPI final demand energy edged down 0.1% in October after a 10.0% September jump",
-   "take": "BLS says prices for final demand energy edged down 0.1% in October; its Table A shows the index rose 10.0% in September. Final demand goods less foods and energy rose 0.5% in October, against 0.3% in September. AlphaGen read: energy swung from the largest gain in Table A's final demand columns in September to a small decline, while headline final demand slowed from 1.4% to 0.3%.",
-   "source_name": "BLS, Producer Price Index (October 2026)",
-   "source_url": "https://www.bls.gov/news.release/ppi.nr0.htm",
-   "checked": "2026-11-23T21:40:05Z"
   }
  ]
 }
