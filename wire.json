@@ -1,6 +1,26 @@
 {
- "updated": "2026-11-30T12:41:00Z",
+ "updated": "2026-11-30T13:44:48Z",
  "items": [
+  {
+   "id": "2026-11-30-jefferson-contained-prices-prioritize-employment-downside-risks",
+   "time": "2026-11-30T13:56:00Z",
+   "tag": "FED",
+   "headline": "Fed's Jefferson: if price pressures are contained, weigh employment downside risks",
+   "take": "In a Nov. 19 speech in Brasília, Fed Vice Chair Philip Jefferson said an energy price shock \"can push up inflation while weighing on real incomes and demand,\" and that \"if price pressures are contained, it may be prudent to prioritize downside risks to employment.\" He paired that with the opposite case: a stronger reaction to inflation is warranted if expectations risk becoming unanchored. AlphaGen read: the speech lays out a two-way reaction function that depends on whether inflation expectations hold.",
+   "source_name": "Federal Reserve Board (Vice Chair Jefferson speech, Nov. 19)",
+   "source_url": "https://www.federalreserve.gov/newsevents/speech/files/jefferson20261119a.pdf",
+   "checked": "2026-11-30T13:44:48Z"
+  },
+  {
+   "id": "2026-11-30-jefferson-ai-could-automate-augment-tasks-displace-jobs-create-new",
+   "time": "2026-11-30T14:21:00Z",
+   "tag": "MACRO",
+   "headline": "Fed's Jefferson: AI could raise productivity but also displace some jobs",
+   "take": "In the same Nov. 19 speech, Jefferson said AI \"is likely to automate some tasks and augment others, which could raise productivity,\" and that it \"could cause some job displacement, a meaningful challenge for affected households.\" He added that it could also lead to new jobs and new firms \"that we have not yet imagined.\" AlphaGen read: the labor-market effect he describes is uneven by household, which complicates any single employment-rate read of AI.",
+   "source_name": "Federal Reserve Board (Vice Chair Jefferson speech, Nov. 19)",
+   "source_url": "https://www.federalreserve.gov/newsevents/speech/files/jefferson20261119a.pdf",
+   "checked": "2026-11-30T13:44:48Z"
+  },
   {
    "id": "2026-11-30-ecb-cipollone-digital-euro-no-interest-holding-limit-36-psps",
    "time": "2026-11-30T12:53:00Z",
@@ -5035,26 +5055,6 @@
    "source_name": "FRED, Federal Reserve Bank of St. Louis (DFII10, T10YIE)",
    "source_url": "https://fred.stlouisfed.org/series/DFII10",
    "time": "2026-11-24T00:50:13Z",
-   "checked": "2026-11-24T00:39:13Z"
-  },
-  {
-   "id": "2026-11-23-fred-fed-total-assets-nov18-6p741t-vs-6p759t-nov11",
-   "tag": "FED",
-   "headline": "Fed total assets $6.741 trillion on Nov. 18, down $17.4B from the prior week",
-   "take": "FRED shows Federal Reserve total assets (WALCL) at $6,741,452 million on Nov. 18, from $6,758,867 million on Nov. 11, a decline of $17.4 billion. The Oct. 14 level was $6,755,639 million. AlphaGen read: the balance sheet has stayed within a band of about $6.74 trillion to $6.76 trillion over the last six weekly readings.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis (WALCL)",
-   "source_url": "https://fred.stlouisfed.org/series/WALCL",
-   "time": "2026-11-24T00:58:13Z",
-   "checked": "2026-11-24T00:39:13Z"
-  },
-  {
-   "id": "2026-11-23-cftc-staff-advisory-crypto-assets-financial-resources-26-31",
-   "tag": "CRYPTO",
-   "headline": "CFTC staff advisory: bitcoin, ether, stablecoins may count toward 12-month resources",
-   "take": "CFTC staff said on Nov. 23 that certain crypto assets, including bitcoin, ether and payment stablecoins, may be counted, subject to appropriate haircuts, toward the requirement that swap execution facilities, designated contract markets and derivatives clearing organizations hold financial resources covering at least 12 months of operating costs. The advisory says crypto assets do not count as \"cash\" or \"highly liquid securities\" under GAAP and so are not eligible toward the separate liquidity requirement. It represents staff views only and creates no new rules (Staff Letter No. 26-31). AlphaGen read: the guidance addresses how exchanges and clearinghouses may hold reserves, not how customers trade.",
-   "source_name": "CFTC",
-   "source_url": "https://www.cftc.gov/PressRoom/PressReleases/9331-26",
-   "time": "2026-11-24T01:06:13Z",
    "checked": "2026-11-24T00:39:13Z"
   }
  ]
