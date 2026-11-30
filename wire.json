@@ -1,6 +1,46 @@
 {
- "updated": "2026-11-30T18:44:41Z",
+ "updated": "2026-11-30T19:39:50Z",
  "items": [
+  {
+   "id": "2026-11-30-fred-hy-spread-3p68-nov27-from-3p77-ig-0p97",
+   "time": "2026-11-30T19:41:41Z",
+   "tag": "CREDIT",
+   "headline": "High-yield spread 3.68% on Nov. 27, down 9bp from 3.77%; investment-grade 0.97%",
+   "take": "FRED's ICE BofA option-adjusted spreads show the high-yield index at 3.68% on Nov. 27, down from 3.77% on Nov. 26, and the corporate (investment-grade) index at 0.97%, down from 0.99%. The gap between the two narrowed to 2.71 points from 2.78. AlphaGen read: both measures are still above their Nov. 27, 2025 readings of 3.00% and 0.82%, so one day's easing leaves the year-over-year widening of 68bp in high yield intact.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis (ICE BofA US High Yield and US Corporate Index OAS)",
+   "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
+   "checked": "2026-11-30T19:39:50Z"
+  },
+  {
+   "id": "2026-11-30-fred-credit-tiers-nov27-bbb-1p22-bb-2p19-ccc-14p09",
+   "time": "2026-11-30T19:53:41Z",
+   "tag": "CREDIT",
+   "headline": "Credit spreads eased Nov. 27: BBB 1.22%, BB 2.19%, CCC 14.09%",
+   "take": "FRED's ICE BofA option-adjusted spreads on Nov. 27 were 1.22% for BBB (down 2bp from Nov. 26), 2.19% for BB (down 9bp) and 14.09% for CCC and lower (down 8bp). A year earlier the readings were 1.05%, 1.79% and 9.14%. AlphaGen read: the CCC tier sits 4.95 points above its year-ago level versus 17bp for BBB, so the widening over the year is concentrated in the weakest credits.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis (ICE BofA BBB, BB and CCC & lower US High Yield Index OAS)",
+   "source_url": "https://fred.stlouisfed.org/series/BAMLH0A3HYC",
+   "checked": "2026-11-30T19:39:50Z"
+  },
+  {
+   "id": "2026-11-30-fred-sloos-ci-large-mid-firms-net-tightening-1p7-q4-from-0p0",
+   "time": "2026-11-30T20:05:41Z",
+   "tag": "CREDIT",
+   "headline": "Bank loan survey: net 1.7% of banks tightened C&I standards for large firms in Q4",
+   "take": "FRED's series DRTSCILM, the net percentage of domestic banks tightening standards on commercial and industrial loans to large and middle-market firms (Fed Senior Loan Officer Survey), reads 1.7 for the quarter dated Oct. 1, 2026, up from 0.0 for the July quarter and 8.1 for April. The four quarters of 2026 average 3.8, against 6.5 in the October 2025 quarter. AlphaGen read: a small net tightening readout alongside wider junk-bond spreads points to credit conditions that have firmed at the margin rather than seized up.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis (Senior Loan Officer Opinion Survey, C&I loans to large and middle-market firms)",
+   "source_url": "https://fred.stlouisfed.org/series/DRTSCILM",
+   "checked": "2026-11-30T19:39:50Z"
+  },
+  {
+   "id": "2026-11-30-fred-hy-spread-2026-range-2p60-aug28-3p77-nov25",
+   "time": "2026-11-30T20:17:50Z",
+   "tag": "CREDIT",
+   "headline": "High-yield spread has ranged 2.60%-3.77% in 2026; Nov. 27 reading 1.08 points above low",
+   "take": "FRED's ICE BofA high-yield option-adjusted spread has ranged from 2.60% on Aug. 28 to 3.77% on Nov. 25 and Nov. 26 in 2026. The Nov. 27 reading of 3.68% is 1.08 points above that low and 9bp below the high. AlphaGen read: the move from the late-summer low came in about three months, and the latest print is the first retreat after the run to 3.77%.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis (ICE BofA US High Yield Index OAS)",
+   "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
+   "checked": "2026-11-30T19:39:50Z"
+  },
   {
    "id": "2026-11-30-bls-oct-unemployment-by-group-black-6p6-white-3p7-asian-2p8",
    "time": "2026-11-30T18:46:41Z",
@@ -5010,49 +5050,6 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/0000935703/000093570326000136/ex991q3-26earningspressrel.htm",
    "ticker": "NASDAQ:DLTR",
    "checked": "2026-11-24T13:38:57Z"
-  },
-  {
-   "id": "2026-11-24-bby-raises-fy27-outlook-eps-6p90-7p05",
-   "time": "2026-11-24T14:05:57Z",
-   "tag": "EQUITIES",
-   "headline": "Best Buy raises FY27 outlook: adjusted EPS $6.90-$7.05, revenue $43.0B-$43.3B",
-   "take": "Best Buy's release raises its fiscal 2027 outlook to revenue of $43.0 billion to $43.3 billion, from $42.3 billion to $42.8 billion, and adjusted diluted EPS of $6.90 to $7.05, from $6.70 to $6.90. Comparable sales are guided to 3.4% to 4.0%, from 1.9% to 3.0%. The company also declared a $0.96 quarterly dividend payable Jan. 5, 2027 to holders of record Dec. 15, 2026.",
-   "source_name": "Best Buy (SEC 8-K Exhibit 99.1)",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/0000764478/000076447826000045/bby-fy27q3xexx99.htm",
-   "ticker": "NYSE:BBY",
-   "checked": "2026-11-24T13:38:57Z"
-  },
-  {
-   "id": "2026-11-24-dltr-fy26-adj-eps-guide-8p05-8p25-tariff-refunds",
-   "time": "2026-11-24T14:14:57Z",
-   "tag": "EQUITIES",
-   "headline": "Dollar Tree lifts FY26 adjusted EPS outlook to $8.05-$8.25",
-   "take": "Dollar Tree's release raises fiscal 2026 adjusted diluted EPS guidance to $8.05 to $8.25, which it says includes about $0.65 of benefit from net tariff refunds. It guides fiscal 2026 net sales from continuing operations of $20.6 billion to $20.7 billion and fourth-quarter adjusted EPS of $2.46 to $2.66, including about $0.25 of cost tied to tariff refund reinvestments. AlphaGen read: a meaningful part of the full-year EPS range comes from tariff refunds, not core operations.",
-   "source_name": "Dollar Tree (SEC 8-K Exhibit 99.1)",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/0000935703/000093570326000136/ex991q3-26earningspressrel.htm",
-   "ticker": "NASDAQ:DLTR",
-   "checked": "2026-11-24T13:38:57Z"
-  },
-  {
-   "id": "2026-11-24-adi-q1-fy27-guide-rev-4p4b-adj-eps-3p82-dividend-1p10",
-   "time": "2026-11-24T14:23:57Z",
-   "tag": "EQUITIES",
-   "headline": "ADI guides Q1 revenue $4.4B, adjusted EPS $3.82; $1.10 dividend",
-   "take": "Analog Devices guides first-quarter fiscal 2027 revenue to $4.4 billion, plus or minus $150 million, and adjusted EPS to $3.82, plus or minus $0.20. It declared a quarterly dividend of $1.10 per share, payable Dec. 21, 2026 to holders of record Dec. 7. AlphaGen read: the midpoint implies adjusted EPS below the $4.06 reported for the fourth quarter.",
-   "source_name": "Analog Devices (SEC 8-K Exhibit 99.1)",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/0000006281/000000628126000087/adiq426exhibit991.htm",
-   "ticker": "NASDAQ:ADI",
-   "checked": "2026-11-24T13:38:57Z"
-  },
-  {
-   "id": "2026-11-24-fred-10y-yield-fall-nov16-20-real-15bp-breakeven-5bp",
-   "time": "2026-11-24T12:42:00Z",
-   "tag": "RATES",
-   "headline": "10-year yield fell 20 bp Nov. 16-20: real yield 15 bp, breakeven 5 bp",
-   "take": "FRED shows the 10-year Treasury yield at 4.92% on Nov. 20 versus 5.12% on Nov. 16, a 20 bp drop. The 10-year real yield went from 2.92% to 2.77% (down 15 bp) and the 10-year breakeven from 2.20% to 2.15% (down 5 bp), which add up to the nominal move. AlphaGen read: three-quarters of the week's decline came from the real component rather than from lower inflation compensation.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis",
-   "source_url": "https://fred.stlouisfed.org/series/DFII10",
-   "checked": "2026-11-24T12:44:53Z"
   }
  ]
 }
