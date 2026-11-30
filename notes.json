@@ -1,6 +1,90 @@
 {
- "updated": "2026-11-27T12:40:30Z",
+ "updated": "2026-11-30T12:41:00Z",
  "items": [
+  {
+   "id": "2026-11-30-morning-brief",
+   "time": "2026-11-30T12:41:00Z",
+   "tag": "MACRO",
+   "series": "morning-brief",
+   "title": "Morning Brief: Jobs week opens with PCE prices at 3.8% and the Fed meeting eight days out",
+   "dek": "The November jobs report arrives Friday, Dec. 4 at 8:30 a.m. ET; JOLTS and Bowman's House testimony come Tuesday at 10:00 a.m. ET.",
+   "key_points": [
+    "This week: JOLTS and construction spending Dec. 1 at 10:00 a.m. ET, factory orders Dec. 3 at 10:00 a.m., the November jobs report Dec. 4 at 8:30 a.m.; Bowman testifies to House Financial Services Dec. 1 at 10:00 a.m.",
+    "BEA: October PCE prices rose 3.8% from a year earlier and 3.3% excluding food and energy; BLS: October CPI rose 0.4%, 0.3% excluding food and energy.",
+    "BLS: October payrolls rose 165,000 and unemployment was 4.1%; initial claims were 189,000 for the week ended Nov. 21 (FRED).",
+    "FRED, Nov. 25: Treasury yields 4.61% (2-year), 4.85% (10-year), 5.24% (30-year); Brent $91.80 and WTI $82.24 a barrel on Nov. 24.",
+    "Treasury lists 13- and 26-week bill auctions today and 3-, 10- and 30-year auctions Dec. 7, 8 and 10; the FOMC meets Dec. 8-9."
+   ],
+   "talking_points": [
+    "Is inflation still a problem? Yes, by the latest official data. BEA reported that the PCE price index rose 3.8% from a year earlier in October, and 3.3% excluding food and energy, while BLS had October CPI up 0.4% on the month. For savers, it is a reminder to compare what your cash earns with inflation, not just with last year's balance.",
+    "Will Friday's jobs report change what the Fed does? It can inform the decision, not settle it. BLS reported 165,000 payrolls and a 4.1% unemployment rate for October, and the November report arrives Dec. 4, five days before the Dec. 9 FOMC decision. If your income depends on the job market, a steady report is a good moment to review your emergency savings.",
+    "Are mortgage rates coming down? A little. Freddie Mac's 30-year rate was 7.21% on Nov. 25, from 7.28% on Nov. 19 per FRED, while the 10-year Treasury yield fell from 5.04% to 4.85% over the same days. If you are shopping for a loan, compare lenders and size the payment at today's rate rather than a lower one you hope for."
+   ],
+   "body": [
+    "The week opens with the Fed's December meeting eight days away and the November jobs report due Friday. Official calendars list October JOLTS job openings and construction spending on Tuesday, Dec. 1 at 10:00 a.m. ET, the full manufacturers' shipments, inventories and orders report on Thursday, Dec. 3 at 10:00 a.m., and the November Employment Situation on Friday, Dec. 4 at 8:30 a.m. Vice Chair for Supervision Michelle Bowman testifies to the House Financial Services Committee on Dec. 1 at 10:00 a.m., a hearing titled Oversight of Prudential Regulators. Treasury's schedule lists 13-week and 26-week bill auctions today and 3-year, 10-year and 30-year auctions on Dec. 7, 8 and 10.",
+    {
+     "h": "Inflation is still the Fed's problem"
+    },
+    "BEA's October release put the PCE price index up 3.8% from a year earlier and 0.3% on the month, with the measure excluding food and energy up 3.3% on the year and 0.3% on the month. BLS reported October CPI up 0.4% after 0.6% in September, with the index excluding food and energy up 0.3% for a third straight month. BEA's second estimate had real GDP growing at a 4.3% annual rate in the third quarter, revised up 0.9 percentage point, and personal income rose 0.7% in October with the saving rate at 4.1%.",
+    {
+     "h": "Labor market and the jobs report"
+    },
+    "BLS reported that nonfarm payrolls rose by 165,000 in October and the unemployment rate was 4.1%, within a range of 4.1% to 4.3% since March. Initial jobless claims were 189,000 for the week ended Nov. 21 on FRED, from 202,000 the previous week. The November report on Friday is the last full employment reading before the FOMC decision on Dec. 9, when the Fed's calendar also lists a 2:30 p.m. ET press conference.",
+    {
+     "h": "Yields, oil and mortgages"
+    },
+    "FRED shows Treasury yields on Nov. 25 of 4.61% for the 2-year, 4.85% for the 10-year and 5.24% for the 30-year, against 4.80%, 5.07% and 5.41% on Nov. 18. The 10-year real yield was 2.73% and the 10-year breakeven rate 2.12% on Nov. 25. Brent was $91.80 a barrel and WTI $82.24 on Nov. 24. Freddie Mac's 30-year mortgage rate was 7.21% on Nov. 25, from 7.28% on Nov. 19; the 2.36-point gap to the 10-year yield was 2.24 points on Nov. 19 (AlphaGen calculation).",
+    "Today, the ECB published an interview with Executive Board member Piero Cipollone, who described three safeguards for a digital euro, a pilot planned for 2027, and the Eurosystem's link to India's UPI payment system. The Bank of England said Bank Sepah International Plc will seek an administration order, with eligible deposits payable by the FSCS up to £120,000 subject to the court.",
+    "The official record therefore points into the jobs report with inflation measures near or above 3%, a policy range of 3.75% to 4.00% and lower yields than a week earlier."
+   ],
+   "sources": [
+    {
+     "name": "BEA, Personal Income and Outlays, October 2026",
+     "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026"
+    },
+    {
+     "name": "BEA, GDP (Second Estimate) and Corporate Profits, 3rd Quarter 2026",
+     "url": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026"
+    },
+    {
+     "name": "BLS, Employment Situation, October 2026",
+     "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
+    },
+    {
+     "name": "BLS, Consumer Price Index, October 2026",
+     "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
+    },
+    {
+     "name": "BLS, release schedule",
+     "url": "https://www.bls.gov/schedule/news_release/current_year.asp"
+    },
+    {
+     "name": "Federal Reserve Board, December 2026 calendar",
+     "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+    },
+    {
+     "name": "U.S. Treasury, tentative auction schedule Q4 2026",
+     "url": "https://home.treasury.gov/system/files/221/TentativeAuctionScheduleQ42026.pdf"
+    },
+    {
+     "name": "FRED, 10-year Treasury yield",
+     "url": "https://fred.stlouisfed.org/series/DGS10"
+    },
+    {
+     "name": "FRED, 30-year fixed mortgage rate (Freddie Mac)",
+     "url": "https://fred.stlouisfed.org/series/MORTGAGE30US"
+    },
+    {
+     "name": "ECB, interview with Piero Cipollone",
+     "url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html"
+    },
+    {
+     "name": "Bank of England, statement on Bank Sepah International Plc",
+     "url": "https://www.bankofengland.co.uk/news/2026/november/boe-statement-bank-sepah-international-plc"
+    }
+   ],
+   "checked": "2026-11-30T12:41:00Z"
+  },
   {
    "id": "2026-11-27-morning-brief",
    "time": "2026-11-27T12:40:30Z",
