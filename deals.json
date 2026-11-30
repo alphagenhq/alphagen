@@ -1,6 +1,26 @@
 {
- "updated": "2026-11-30T17:44:58Z",
+ "updated": "2026-11-30T23:38:54Z",
  "items": [
+  {
+   "id": "2026-11-30-cheniere-spl-term-loan",
+   "time": "2026-11-30T23:38:54Z",
+   "type": "Debt",
+   "headline": "Sabine Pass Liquefaction closes $3.25B senior secured term loan for LNG expansion",
+   "parties": "Borrower: Sabine Pass Liquefaction, LLC (subsidiary of Cheniere Energy Partners, L.P.)",
+   "value": 3.25,
+   "value_text": "$3.25B senior secured term loan",
+   "status": "Completed",
+   "announced": "2026-11-30",
+   "sector": "Energy / LNG",
+   "take": "Cheniere said the loan closed Nov. 24, 2026 and will fund approximately half of the total expected cost of Phase 1 of the SPL Expansion Project. The remaining costs are expected to be funded with cash flows from Cheniere Partners.",
+   "source_name": "Cheniere Energy (Form 8-K, Exhibit 99.1)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/3570/000119312526482241/d149491dex991.htm",
+   "tickers": [
+    "NYSE:LNG",
+    "NYSE:CQP"
+   ],
+   "checked": "2026-11-30T23:38:54Z"
+  },
   {
    "id": "2026-11-30-targa-kinetik",
    "time": "2026-11-30T17:44:58Z",

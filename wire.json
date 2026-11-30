@@ -1,6 +1,80 @@
 {
- "updated": "2026-11-30T22:40:16Z",
+ "updated": "2026-11-30T23:38:54Z",
  "items": [
+  {
+   "id": "2026-11-30-cheniere-spl-expansion-phase1-fid-6p5-7p0-mtpa",
+   "time": "2026-11-30T23:47:00Z",
+   "tag": "ENERGY",
+   "headline": "Cheniere takes FID on Sabine Pass Phase 1, adding 6.5-7.0 mtpa of LNG capacity",
+   "take": "Cheniere said Nov. 30 its board made a positive final investment decision on Phase 1 of the SPL Expansion Project and issued full notice to proceed to Bechtel for a single train (Train 7) plus supporting infrastructure. Inclusive of estimated debottlenecking, Phase 1 has expected total capacity of approximately 6.5 to 7.0 million tonnes per annum. AlphaGen read: the company describes it as an over 10% increase in combined liquefaction capacity.",
+   "source_name": "Cheniere Energy (Form 8-K, Exhibit 99.1)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/3570/000119312526482241/d149491dex991.htm",
+   "ticker": "NYSE:LNG",
+   "checked": "2026-11-30T23:38:54Z"
+  },
+  {
+   "id": "2026-11-30-cheniere-spl-3p25b-term-loan-funds-about-half-phase1",
+   "time": "2026-11-30T23:57:00Z",
+   "tag": "CREDIT",
+   "headline": "Sabine Pass closed a $3.25B term loan to fund about half of Phase 1 cost",
+   "take": "Cheniere said Sabine Pass Liquefaction, a subsidiary of Cheniere Partners, closed a $3.25 billion Senior Secured Term Loan on Nov. 24, 2026. Borrowings will fund approximately half of the total expected cost of Phase 1 of the SPL Expansion Project, with the remaining costs expected to come from Cheniere Partners cash flows. AlphaGen read: the project is financed roughly half with new secured debt at the subsidiary level, per the company.",
+   "source_name": "Cheniere Energy (Form 8-K, Exhibit 99.1)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/3570/000119312526482241/d149491dex991.htm",
+   "ticker": "NYSE:CQP",
+   "checked": "2026-11-30T23:38:54Z"
+  },
+  {
+   "id": "2026-11-30-cheniere-run-rate-guidance-66-70-mtpa-dcf-27-30-per-share",
+   "time": "2026-12-01T00:08:00Z",
+   "tag": "EQUITIES",
+   "headline": "Cheniere updates run-rate outlook: 66-70 mtpa and $27-$30 DCF per share with Phase 1",
+   "take": "Cheniere's updated run-rate table shows production of 66-70 mtpa with Phase 1 of the SPL Expansion, versus 60-63 mtpa before it, with consolidated adjusted EBITDA of $8.5-$9.3 billion and distributable cash flow of $4.7-$5.3 billion. It now forecasts over $30 billion of available cash through 2030 (previously over $25 billion), of which over $20 billion remains to be deployed. AlphaGen read: the company's run-rate DCF per share assumes about 175 million shares and leverage below 4.0x.",
+   "source_name": "Cheniere Energy (Form 8-K, Exhibit 99.1)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/3570/000119312526482241/d149491dex991.htm",
+   "ticker": "NYSE:LNG",
+   "checked": "2026-11-30T23:38:54Z"
+  },
+  {
+   "id": "2026-11-30-ecb-lagarde-euro-area-q3-gdp-0p4-oct-inflation-4p0-energy-21p0",
+   "time": "2026-12-01T00:18:00Z",
+   "tag": "GLOBAL",
+   "headline": "Lagarde: euro area Q3 GDP +0.4% q/q; October inflation 4.0%, energy 21.0%",
+   "take": "In her Nov. 30 hearing before the European Parliament's ECON Committee, ECB President Christine Lagarde said euro area real GDP grew 0.4% quarter on quarter in Q3 after 0.6% in Q2, and headline inflation rose to 4.0% in October from 3.8% in September. Energy inflation stood at 21.0% after 19.0%, and inflation excluding energy and food edged up from 2.5% to 2.6%. AlphaGen read: she described risks as skewed to the upside for inflation and the downside for growth.",
+   "source_name": "European Central Bank",
+   "source_url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html",
+   "checked": "2026-11-30T23:38:54Z"
+  },
+  {
+   "id": "2026-11-30-ecb-lagarde-rates-held-oct-after-two-25bp-hikes-projections-dec-17",
+   "time": "2026-12-01T00:28:00Z",
+   "tag": "GLOBAL",
+   "headline": "Lagarde: ECB held rates in October after 25bp hikes in June and September",
+   "take": "Lagarde told the European Parliament on Nov. 30 that the ECB kept its three key interest rates unchanged at its October meeting, after raising them by 25 basis points in both June and September. She said the ECB is following a data-dependent, meeting-by-meeting approach and is not pre-committing to a particular rate path, and that the next Eurosystem staff projections are due Dec. 17. AlphaGen read: she also noted euro area unemployment edged up to 6.5% in September.",
+   "source_name": "European Central Bank",
+   "source_url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html",
+   "checked": "2026-11-30T23:38:54Z"
+  },
+  {
+   "id": "2026-11-30-fred-10y-2y-spread-0p19-nov30-from-0p25-nov27",
+   "time": "2026-12-01T00:38:00Z",
+   "tag": "DEBT",
+   "headline": "Treasury 10-year minus 2-year spread 0.19 pt on Nov. 30, down from 0.25 on Nov. 27",
+   "take": "FRED's T10Y2Y series shows the 10-year minus 2-year Treasury spread at 0.19 percentage point on Nov. 30, versus 0.25 on Nov. 27 and 0.29 on Nov. 20, a 6bp narrowing over the latest session and 10bp since Nov. 20. AlphaGen read: the latest observation is a spread, not a yield level, so it does not show whether the move came from the front end or the long end.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis",
+   "source_url": "https://fred.stlouisfed.org/series/T10Y2Y",
+   "checked": "2026-11-30T23:38:54Z"
+  },
+  {
+   "id": "2026-11-30-duke-energy-indiana-431m-multi-year-rate-plan-10p2-roe",
+   "time": "2026-12-01T00:48:00Z",
+   "tag": "EQUITIES",
+   "headline": "Duke Energy Indiana files for about $431M rate increase, 10.2% ROE requested",
+   "take": "Duke Energy Indiana filed a Multi-Year Rate Plan with the IURC on Nov. 30 requesting an approximately $431 million overall increase in retail revenues, about 11% by the final year, or an annualized 3.6%. It requests a 10.2% return on equity and a 6.88% overall rate of return; Step 1 rates of $275.1 million are expected to take effect in October 2027 with an IURC order expected in September 2027. AlphaGen read: the filing is a request, and the schedule shown is the company's assumption.",
+   "source_name": "Duke Energy (Form 8-K, Exhibit 99.1)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1326160/000110465926132820/tm2630694d1_ex99-1.htm",
+   "ticker": "NYSE:DUK",
+   "checked": "2026-11-30T23:38:54Z"
+  },
   {
    "id": "2026-11-30-cpi-fuel-oil-apr-oct-about-26p9pct-cumulative",
    "time": "2026-11-30T22:42:16Z",
@@ -4977,76 +5051,6 @@
    "source_name": "Federal Reserve Bank of New York",
    "source_url": "https://www.newyorkfed.org/newsevents/speeches/2026/wil261123",
    "checked": "2026-11-24T17:40:08Z"
-  },
-  {
-   "id": "2026-11-24-williams-gdp-2p75",
-   "time": "2026-11-24T18:02:08Z",
-   "tag": "MACRO",
-   "headline": "Williams expects real GDP growth of about 2¾% this year, near that pace next year",
-   "take": "Williams said real GDP rose about 2 percent last year and has grown at about a 2-3/4 percent annual rate so far this year. He expects growth of about 2-3/4 percent this year and near that pace next year. AlphaGen read: the New York Fed's baseline is steady growth rather than a slowdown, which leaves inflation as the main policy concern in his remarks.",
-   "source_name": "Federal Reserve Bank of New York",
-   "source_url": "https://www.newyorkfed.org/newsevents/speeches/2026/wil261123",
-   "checked": "2026-11-24T17:40:08Z"
-  },
-  {
-   "id": "2026-11-24-williams-inflation-path-2028",
-   "time": "2026-11-24T17:52:08Z",
-   "tag": "FED",
-   "headline": "Williams sees inflation just above 2% next year, reaching 2% in 2028",
-   "take": "Williams said he anticipates inflation will slow to just above 2 percent next year, then reach the Fed's longer-run goal of 2 percent in 2028. He added that it is imperative to restore inflation to the 2 percent target in a timely manner and on a sustained basis. AlphaGen read: the forecast puts the return to target about two years out, which frames how long officials may want policy to stay restrictive.",
-   "source_name": "Federal Reserve Bank of New York",
-   "source_url": "https://www.newyorkfed.org/newsevents/speeches/2026/wil261123",
-   "checked": "2026-11-24T17:40:08Z"
-  },
-  {
-   "id": "2026-11-24-williams-inflation-3p5",
-   "time": "2026-11-24T17:42:08Z",
-   "tag": "FED",
-   "headline": "Williams: inflation about 3½%, well above 2%; expects about 3½% this year",
-   "take": "New York Fed President John Williams said in remarks prepared for delivery on Nov. 23 that inflation is currently about 3-1/2 percent, \"well above\" the FOMC's 2 percent definition of price stability; a footnote in the speech identifies the measure as PCE. He expects overall inflation to come in at about 3-1/2 percent this year. AlphaGen read: the New York Fed president is anchoring his message on how far inflation sits from target.",
-   "source_name": "Federal Reserve Bank of New York",
-   "source_url": "https://www.newyorkfed.org/newsevents/speeches/2026/wil261123",
-   "checked": "2026-11-24T17:40:08Z"
-  },
-  {
-   "id": "2026-11-24-fred-new-home-months-supply-sep-8p4",
-   "time": "2026-11-24T17:36:10Z",
-   "tag": "HOUSING",
-   "headline": "New-home months' supply 8.4 in September, lowest since December 2025",
-   "take": "FRED's monthly supply of new houses series shows 8.4 months' supply in September, from 8.5 in August and 8.9 in July. It is the lowest reading since December 2025 and compares with 9.3 in February. AlphaGen read: unsold new-home stock is shrinking relative to the sales pace, even as pending existing-home contracts fell in October.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis",
-   "source_url": "https://fred.stlouisfed.org/series/MSACSR",
-   "checked": "2026-11-24T16:39:42Z"
-  },
-  {
-   "id": "2026-11-24-fred-broad-dollar-nov20-123p60-highest-since-apr-2025",
-   "time": "2026-11-24T17:24:10Z",
-   "tag": "FX",
-   "headline": "Fed broad dollar index 123.5978 on Nov. 20, up 0.95 from Nov. 13",
-   "take": "FRED shows the broad dollar index at 123.5978 on Nov. 20, from 122.6503 on Nov. 13 and 123.1376 on Nov. 18. It is the highest daily reading since Apr. 15, 2025, when it was 123.776. AlphaGen read: a firmer dollar index raises the cost of dollar debt for foreign borrowers and trims the dollar value of overseas earnings.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis",
-   "source_url": "https://fred.stlouisfed.org/series/DTWEXBGS",
-   "checked": "2026-11-24T16:39:42Z"
-  },
-  {
-   "id": "2026-11-24-fred-uk-long-bond-oct-5p34-highest-since-2007",
-   "time": "2026-11-24T17:12:10Z",
-   "tag": "GLOBAL",
-   "headline": "UK long-term bond yield 5.34% in October, highest since July 2007 in FRED",
-   "take": "FRED's monthly long-term government bond yield series shows the UK at 5.34% in October, up from 5.24% in September and the highest since July 2007. Germany's was 3.42%, down 5.8 bp from 3.47%, and Japan's 2.76%, down 29.5 bp from 3.05%. AlphaGen read: the UK-Germany gap on this measure was 1.92 points in October, the widest of the four months from July.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis",
-   "source_url": "https://fred.stlouisfed.org/series/IRLTLT01GBM156N",
-   "checked": "2026-11-24T16:39:42Z"
-  },
-  {
-   "id": "2026-11-24-fred-gasoline-nov23-3p642-ninth-weekly-fall",
-   "time": "2026-11-24T17:00:10Z",
-   "tag": "COMMODITIES",
-   "headline": "Regular gasoline $3.642 a gallon for week of Nov. 23, down 16.3 cents",
-   "take": "FRED shows U.S. regular gasoline at $3.642 a gallon for the week of Nov. 23, from $3.805 on Nov. 16 and $4.478 on Sept. 21, a drop of 83.6 cents or 18.7% since September. It is the lowest weekly reading since the week of Mar. 9 and the ninth straight weekly decline. AlphaGen read: for households that drive, the fall since late September is a visible offset to other price pressures.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis",
-   "source_url": "https://fred.stlouisfed.org/series/GASREGW",
-   "checked": "2026-11-24T16:39:42Z"
   }
  ]
 }
