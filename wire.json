@@ -1,6 +1,46 @@
 {
- "updated": "2026-11-30T15:50:00Z",
+ "updated": "2026-11-30T16:44:33Z",
  "items": [
+  {
+   "id": "2026-11-30-nar-pending-home-sales-oct-63p0-down-4p7-mom-16p7-yoy",
+   "time": "2026-11-30T17:05:00Z",
+   "tag": "HOUSING",
+   "headline": "NAR: October pending home sales index 63.0, down 4.7% on month and 16.7% on year",
+   "take": "NAR's Nov. 18 report says the Pending Home Sales Index was 63.0 in October, down 4.7% from September and 16.7% from a year earlier. Pending sales declined in all four major regions both month over month and year over year. AlphaGen read: contract signings are the leading edge of closings, so a decline of this size on both comparisons points to soft existing-home closings ahead.",
+   "source_name": "National Association of Realtors (Pending Home Sales, October 2026)",
+   "source_url": "https://www.nar.realtor/newsroom/pending-home-sales-decreased-4-7-percent-october-2026",
+   "checked": "2026-11-30T16:44:33Z"
+  },
+  {
+   "id": "2026-11-30-nar-pending-home-sales-oct-regions-west-45p8-south-74p5",
+   "time": "2026-11-30T17:15:00Z",
+   "tag": "HOUSING",
+   "headline": "NAR: pending sales fell most in the West (-6.9%) and South (-6.3%) in October",
+   "take": "Per NAR, October pending sales fell 6.9% in the West to an index of 45.8 and 6.3% in the South to 74.5, versus 2.7% in the Midwest (65.5) and 0.8% in the Northeast (58.5). Year over year, the declines were 20.3% in the West, 18.7% in the South, 14.0% in the Midwest and 11.1% in the Northeast. AlphaGen read: the weakness was broad, with the West the lowest index and the steepest annual drop.",
+   "source_name": "National Association of Realtors (Pending Home Sales, October 2026)",
+   "source_url": "https://www.nar.realtor/newsroom/pending-home-sales-decreased-4-7-percent-october-2026",
+   "checked": "2026-11-30T16:44:33Z"
+  },
+  {
+   "id": "2026-11-30-nar-yun-october-could-be-low-point-two-record-lows-existing-sales-mid-1990s",
+   "time": "2026-11-30T17:28:00Z",
+   "tag": "HOUSING",
+   "headline": "NAR's Yun: October may mark contract low; annual existing sales could be lowest since mid-1990s",
+   "take": "NAR Chief Economist Lawrence Yun said \"October could mark the low point in contract signings for this housing cycle, as mortgage rates appear to have topped out.\" He added that two consecutive months of record-low pending contracts point to very sluggish fourth-quarter closings and that annual existing-home sales could be the lowest since the mid-1990s. AlphaGen read: this is NAR's own outlook, not a forecast we are making; the next pending-sales report will show whether contracts stabilized.",
+   "source_name": "National Association of Realtors (Pending Home Sales, October 2026)",
+   "source_url": "https://www.nar.realtor/newsroom/pending-home-sales-decreased-4-7-percent-october-2026",
+   "checked": "2026-11-30T16:44:33Z"
+  },
+  {
+   "id": "2026-11-30-nar-pending-sales-oct-metros-cincinnati-4p7-austin-9p7-smallest-declines",
+   "time": "2026-11-30T17:40:00Z",
+   "tag": "HOUSING",
+   "headline": "NAR: Cincinnati (-4.7%) and Austin (-9.7%) had the smallest October pending-sales declines",
+   "take": "NAR's ranking of the 10 metros with the smallest year-over-year pending-sales declines, using Realtor.com Economics data, led with Cincinnati at -4.7% and Austin at -9.7%, followed by Hartford (-10.0%), Indianapolis (-11.3%) and Chicago (-11.9%). Pittsburgh (-12.4%), Nashville and Buffalo (-12.7% each), Jacksonville (-12.8%) and Cleveland (-12.8%) completed the list. AlphaGen read: even the best-performing metros declined, consistent with NAR's finding that all four regions fell.",
+   "source_name": "National Association of Realtors (Pending Home Sales, October 2026)",
+   "source_url": "https://www.nar.realtor/newsroom/pending-home-sales-decreased-4-7-percent-october-2026",
+   "checked": "2026-11-30T16:44:33Z"
+  },
   {
    "id": "2026-11-30-bea-multinational-activities-employment",
    "time": "2026-11-30T15:46:00Z",
@@ -5015,49 +5055,6 @@
    "source_name": "FRED, Federal Reserve Bank of St. Louis",
    "source_url": "https://fred.stlouisfed.org/series/T10Y2Y",
    "checked": "2026-11-24T03:44:30Z"
-  },
-  {
-   "id": "2026-11-23-bls-jobs-oct-unemployment-by-group-men-3p9-women-3p6-asian-2p8-hispanic-4p7",
-   "time": "2026-11-24T04:14:30Z",
-   "tag": "MACRO",
-   "headline": "BLS October jobs: Asian unemployment 2.8%, Hispanic 4.7%, adult men 3.9%",
-   "take": "In the Employment Situation report released Nov. 6, BLS listed October unemployment rates of 3.9% for adult men, 3.6% for adult women, 3.7% for White, 6.6% for Black, 2.8% for Asian and 4.7% for Hispanic workers, with the overall rate at 4.1%. BLS said the rates showed little or no change in October. AlphaGen read: the November report, due Dec. 4, will show whether the spread between groups holds.",
-   "source_name": "BLS",
-   "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
-   "checked": "2026-11-24T03:44:30Z"
-  },
-  {
-   "id": "2026-11-24-hpe-q4-fy26-revenue-14p5b-up-50pct",
-   "time": "2026-11-24T02:41:17Z",
-   "tag": "EARNINGS",
-   "headline": "HPE Q4 revenue $14.5B, up 50%; non-GAAP EPS $1.43 above its outlook range",
-   "take": "HPE reported fourth-quarter revenue of $14.5 billion, up 50% from the prior-year period ($14,547M vs $9,679M), for the quarter ended Oct. 31, 2026. GAAP diluted EPS was $1.26 versus $0.11 a year earlier and non-GAAP diluted EPS was $1.43 versus $0.62, both above the company's outlook ranges of $1.12-$1.22 and $1.20-$1.30. AlphaGen read: Cloud & AI, at $11.3 billion, accounted for most of the revenue base.",
-   "source_name": "HPE fiscal 2026 fourth quarter results (SEC 8-K Exhibit 99.1)",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/0001645590/000164559026000097/ex-991x11232026x8k.htm",
-   "ticker": "NYSE:HPE",
-   "checked": "2026-11-24T02:39:17Z"
-  },
-  {
-   "id": "2026-11-24-hpe-fy27-guidance-raised-rev-59p4-63p1b",
-   "time": "2026-11-24T02:49:17Z",
-   "tag": "EARNINGS",
-   "headline": "HPE guides fiscal 2027 revenue $59.4B-$63.1B and non-GAAP EPS $5.05-$5.35",
-   "take": "HPE's release says it is raising fiscal 2027 guidance: revenue growth of 27% to 35%, or $59.4 billion to $63.1 billion, non-GAAP diluted EPS of $5.05 to $5.35, and free cash flow of at least $5.5 billion. For the first quarter it guided revenue to $14.0 billion-$14.6 billion and non-GAAP diluted EPS to $1.30-$1.40. AlphaGen read: fiscal 2026 revenue was $46,739M, so the guided range implies growth from that base.",
-   "source_name": "HPE fiscal 2026 fourth quarter results (SEC 8-K Exhibit 99.1)",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/0001645590/000164559026000097/ex-991x11232026x8k.htm",
-   "ticker": "NYSE:HPE",
-   "checked": "2026-11-24T02:39:17Z"
-  },
-  {
-   "id": "2026-11-24-hpe-q4-cloud-ai-11p3b-networking-3p1b-capital-return",
-   "time": "2026-11-24T02:57:17Z",
-   "tag": "EQUITIES",
-   "headline": "HPE Q4: Cloud & AI $11.3B, Networking $3.1B; $979M returned to holders",
-   "take": "HPE's Cloud & AI segment had Q4 revenue of $11.3 billion, up 68.6%, and Networking had $3.1 billion, up 12.3%. HPE returned $979 million through dividends and share repurchases, declared a $0.17 quarterly dividend payable on or about Jan. 8, 2027, and raised its repurchase authorization by $5 billion to about $7.3 billion. AlphaGen read: free cash flow was $1.9 billion, flat from the prior-year period.",
-   "source_name": "HPE fiscal 2026 fourth quarter results (SEC 8-K Exhibit 99.1)",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/0001645590/000164559026000097/ex-991x11232026x8k.htm",
-   "ticker": "NYSE:HPE",
-   "checked": "2026-11-24T02:39:17Z"
   }
  ]
 }
