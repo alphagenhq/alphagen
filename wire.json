@@ -1,6 +1,48 @@
 {
- "updated": "2026-11-30T13:44:48Z",
+ "updated": "2026-11-30T14:39:23Z",
  "items": [
+  {
+   "id": "2026-11-30-fred-sofr-3p98-nov27-from-3p95-nov25-10bp-above-effr",
+   "time": "2026-11-30T14:41:00Z",
+   "tag": "RATES",
+   "headline": "SOFR 3.98% on Nov. 27, up from 3.95% on Nov. 25 and 3.92% on Nov. 20",
+   "take": "FRED shows the Secured Overnight Financing Rate at 3.98% on Nov. 27, versus 3.95% on Nov. 25 and 3.92% on both Nov. 20 and Nov. 23 (no rate was posted for Nov. 26). The effective federal funds rate was 3.88% on Nov. 26, so SOFR sat 10 basis points above it, against 7 basis points on Nov. 25. AlphaGen read: overnight secured funding has drifted higher through the target range of 3.75%-4.00% over the past week.",
+   "source_name": "Federal Reserve Bank of New York via FRED (SOFR, DFF)",
+   "source_url": "https://fred.stlouisfed.org/series/SOFR",
+   "checked": "2026-11-30T14:39:23Z"
+  },
+  {
+   "id": "2026-11-30-eia-gasoline-5-straight-weekly-declines-4p284-to-3p642-nov23",
+   "time": "2026-11-30T14:51:00Z",
+   "tag": "ENERGY",
+   "headline": "Regular gasoline down five straight weeks, 64.2 cents since Oct. 19",
+   "take": "EIA's weekly U.S. regular retail gasoline price, via FRED, fell from $4.284 a gallon on Oct. 19 to $4.269, $4.153, $3.995, $3.805 and $3.642 on Nov. 23, a drop of 64.2 cents or 15.0% over five weekly readings. AlphaGen read: the pump-price relief since late October is large, though the price remains above the year-earlier level.",
+   "source_name": "U.S. Energy Information Administration via FRED (GASREGW)",
+   "source_url": "https://fred.stlouisfed.org/series/GASREGW",
+   "checked": "2026-11-30T14:39:23Z"
+  },
+  {
+   "id": "2026-11-30-kdp-8k-item-502-executive-board-change-filed-nov30",
+   "time": "2026-11-30T15:01:00Z",
+   "tag": "EQUITIES",
+   "headline": "Keurig Dr Pepper files 8-K reporting an officer or director change",
+   "take": "Keurig Dr Pepper filed a Form 8-K under Item 5.02 (departure or appointment of directors or certain officers) at 9:11 AM ET on Nov. 30. Item 5.02 covers changes among directors and named officers. AlphaGen read: the filing's own text names the change; check the 8-K before drawing conclusions.",
+   "source_name": "SEC EDGAR, KDP Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1418135/000141813526000069/0001418135-26-000069-index.htm",
+   "ticker": "NASDAQ:KDP",
+   "checked": "2026-11-30T14:39:23Z"
+  },
+  {
+   "id": "2026-11-30-hon-8k-item-502-executive-board-change-filed-nov30",
+   "time": "2026-11-30T15:11:00Z",
+   "tag": "EQUITIES",
+   "headline": "Honeywell files 8-K reporting an officer or director change",
+   "take": "Honeywell International filed a Form 8-K under Item 5.02 (departure or appointment of directors or certain officers) at 7:09 AM ET on Nov. 30. Item 5.02 covers changes among directors and named officers. AlphaGen read: the filing's own text names the change; check the 8-K before drawing conclusions.",
+   "source_name": "SEC EDGAR, HON Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/773840/000077384026000146/0000773840-26-000146-index.htm",
+   "ticker": "NASDAQ:HON",
+   "checked": "2026-11-30T14:39:23Z"
+  },
   {
    "id": "2026-11-30-jefferson-contained-prices-prioritize-employment-downside-risks",
    "time": "2026-11-30T13:56:00Z",
@@ -5016,46 +5058,6 @@
    "source_url": "https://fred.stlouisfed.org/series/MORTGAGE30US",
    "time": "2026-11-24T02:04:00Z",
    "checked": "2026-11-24T01:50:00Z"
-  },
-  {
-   "id": "2026-11-23-fred-sofr-nov20-392-rrp-nov23-0p35b",
-   "tag": "RATES",
-   "headline": "SOFR 3.92% on Nov. 20; overnight reverse repo usage $0.350B on Nov. 23",
-   "take": "FRED shows the secured overnight financing rate at 3.92% on Nov. 20, from 3.90% on Nov. 13. Overnight reverse repurchase agreements at the New York Fed stood at $0.350 billion on Nov. 23, from $0.182 billion on Nov. 16. AlphaGen read: usage of the facility remains well under $1 billion.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis (SOFR, RRPONTSYD)",
-   "source_url": "https://fred.stlouisfed.org/series/SOFR",
-   "time": "2026-11-24T02:16:00Z",
-   "checked": "2026-11-24T01:50:00Z"
-  },
-  {
-   "id": "2026-11-23-eia-gas-storage-3810-bcf-end-injection-season-2pct-above-avg",
-   "tag": "ENERGY",
-   "headline": "EIA: gas storage ended injection season at 3,810 Bcf, almost 2% above average",
-   "take": "EIA estimates Lower 48 working gas ended the April 1-October 31 injection season at 3,810 Bcf, almost 2% above the five-year average. Stocks began the season at 1,878 Bcf, 3% (63 Bcf) above average, and EIA's November STEO forecasts end-March 2027 inventories 4% above the five-year average on a relatively mild winter and higher production. AlphaGen read: a large starting cushion, not heavier injections, explains the surplus.",
-   "source_name": "EIA, Today in Energy",
-   "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68484",
-   "time": "2026-11-24T02:28:00Z",
-   "checked": "2026-11-24T01:50:00Z"
-  },
-  {
-   "id": "2026-11-23-fred-10y-yield-nov20-492-down-12bp-day-23bp-week",
-   "tag": "RATES",
-   "headline": "10-year Treasury yield 4.92% on Nov. 20, down 12 bp on the day and 23 bp on the week",
-   "take": "FRED shows the constant-maturity 10-year yield at 4.92% on Nov. 20, from 5.04% on Nov. 19 and 5.15% on Nov. 13. The 2-year fell to 4.63% from 4.76% (13 bp lower) and the 30-year to 5.31% from 5.40%. AlphaGen read: the front end fell slightly more than the 10-year on the day, so the 10-year minus 2-year spread stayed at 0.29 points.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis (DGS10, DGS2, DGS30)",
-   "source_url": "https://fred.stlouisfed.org/series/DGS10",
-   "time": "2026-11-24T00:42:13Z",
-   "checked": "2026-11-24T00:39:13Z"
-  },
-  {
-   "id": "2026-11-23-fred-10y-real-yield-nov20-277-vs-288-breakeven-213",
-   "tag": "RATES",
-   "headline": "10-year real yield 2.77% on Nov. 20 from 2.88%; 10-year breakeven 2.13% on Nov. 23",
-   "take": "FRED shows the 10-year TIPS real yield at 2.77% on Nov. 20, down 11 bp from 2.88% on Nov. 19. The 10-year breakeven inflation rate was 2.15% on Nov. 20 and 2.13% on Nov. 23, from 2.16% on Nov. 19. AlphaGen read: the Nov. 20 drop in the nominal 10-year yield came mostly through the real component, with breakevens little changed.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis (DFII10, T10YIE)",
-   "source_url": "https://fred.stlouisfed.org/series/DFII10",
-   "time": "2026-11-24T00:50:13Z",
-   "checked": "2026-11-24T00:39:13Z"
   }
  ]
 }
