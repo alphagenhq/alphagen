@@ -1,6 +1,56 @@
 {
- "updated": "2026-11-30T01:38:35Z",
+ "updated": "2026-11-30T02:44:25Z",
  "items": [
+  {
+   "id": "2026-11-30-cpi-oct-full-service-meals-0p7-limited-0p4",
+   "time": "2026-11-30T02:44:25Z",
+   "tag": "MACRO",
+   "headline": "BLS: October CPI full service meals rose 0.7%, limited service meals 0.4%",
+   "take": "BLS reports the food away from home index rose 0.5% in October, with the full service meals index up 0.7% and the limited service meals index up 0.4%. AlphaGen read: the sit-down category rose faster than the quick-service category, so the restaurant increase was not driven by fast food alone.",
+   "source_name": "U.S. Bureau of Labor Statistics, Consumer Price Index",
+   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+   "checked": "2026-11-30T02:44:25Z"
+  },
+  {
+   "id": "2026-11-30-cpi-oct-food-away-0p5-largest-of-seven-monthly-readings",
+   "time": "2026-11-30T02:54:25Z",
+   "tag": "MACRO",
+   "headline": "BLS: October food away from home CPI +0.5%, largest of seven monthly readings",
+   "take": "BLS Table A shows seasonally adjusted food away from home changes of 0.2% in April, 0.3% in May, 0.2% in June, 0.3% in July, 0.3% in August and 0.2% in September, then 0.5% in October. AlphaGen read: October's 0.5% was the biggest of those seven readings, about double the 0.25% April-September average.",
+   "source_name": "U.S. Bureau of Labor Statistics, Consumer Price Index",
+   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+   "checked": "2026-11-30T02:44:25Z"
+  },
+  {
+   "id": "2026-11-30-cpi-oct-core-goods-0p2-after-0p3-sep-0p1-aug",
+   "time": "2026-11-30T03:04:25Z",
+   "tag": "MACRO",
+   "headline": "BLS: October core goods CPI +0.2% after +0.3% in September, +0.1% in August",
+   "take": "BLS reports commodities less food and energy commodities rose 0.2% in October, after 0.3% in September and 0.1% in August; the index fell 0.1% in each of May and June. AlphaGen read: goods prices outside food and energy have risen for four straight months after the spring declines.",
+   "source_name": "U.S. Bureau of Labor Statistics, Consumer Price Index",
+   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+   "checked": "2026-11-30T02:44:25Z"
+  },
+  {
+   "id": "2026-11-30-cpi-oct-medical-care-services-0p3-after-0p3-sep-minus-0p2-aug",
+   "time": "2026-11-30T03:14:25Z",
+   "tag": "MACRO",
+   "headline": "BLS: October CPI medical care services +0.3% after +0.3% in September, -0.2% in August",
+   "take": "BLS Table A shows the medical care services index rose 0.3% in October and 0.3% in September, after a 0.2% decline in August and a 0.6% rise in July. AlphaGen read: the service side of medical costs has steadied, while the separate medical care commodities index rose 0.5% in October.",
+   "source_name": "U.S. Bureau of Labor Statistics, Consumer Price Index",
+   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+   "checked": "2026-11-30T02:44:25Z"
+  },
+  {
+   "id": "2026-11-30-cpi-oct-energy-services-0p6-after-0p1-sep-electricity-0p9",
+   "time": "2026-11-30T03:24:25Z",
+   "tag": "ENERGY",
+   "headline": "BLS: October CPI energy services +0.6%, second-largest monthly gain since April's 1.6%",
+   "take": "BLS Table A shows the energy services index rose 0.6% in October after 0.1% in September, with changes of -0.7% in June, 0.3% in July, -0.4% in August and 1.6% in April. Electricity rose 0.9% in October while utility (piped) gas service fell 0.8%. AlphaGen read: electricity was the upward pull in October's energy services reading.",
+   "source_name": "U.S. Bureau of Labor Statistics, Consumer Price Index",
+   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+   "checked": "2026-11-30T02:44:25Z"
+  },
   {
    "id": "2026-11-30-fred-long-yields-yoy-uk-de-jp",
    "time": "2026-11-30T01:46:00Z",
@@ -5006,56 +5056,6 @@
    "source_name": "BLS, Producer Price Index (October 2026)",
    "source_url": "https://www.bls.gov/news.release/ppi.nr0.htm",
    "checked": "2026-11-23T21:40:05Z"
-  },
-  {
-   "id": "2026-11-23-ppi-oct-headline-vs-core-gap-1p6-pts-vs-minus-0p7-year-ago",
-   "time": "2026-11-23T22:28:05Z",
-   "tag": "MACRO",
-   "headline": "PPI headline now runs 1.6 points above the narrower measure, after trailing it a year ago",
-   "take": "BLS Table A shows 12-month final demand inflation of 6.5% in October 2026 and 4.9% for final demand less foods, energy and trade, a gap of 1.6 percentage points by our calculation. In October 2025 the figures were 2.8% and 3.5%, a gap of -0.7 points. AlphaGen read: the headline index has moved from below to above the narrower measure, pointing to food, energy and trade components.",
-   "source_name": "BLS, Producer Price Index (October 2026)",
-   "source_url": "https://www.bls.gov/news.release/ppi.nr0.htm",
-   "checked": "2026-11-23T21:40:05Z"
-  },
-  {
-   "id": "2026-11-23-nar-pending-home-sales-oct-minus-4p7-mom-minus-16p7-yoy",
-   "time": "2026-11-23T20:50:47Z",
-   "tag": "HOUSING",
-   "headline": "NAR: pending home sales fell 4.7% in October and 16.7% from a year earlier",
-   "take": "NAR's Nov. 18 release says pending home sales declined 4.7% month over month and 16.7% year over year in October, with declines in all four regions on both measures. AlphaGen read: contract signings, which lead closings, remain well below last year's pace.",
-   "source_name": "National Association of Realtors, Pending Home Sales (October 2026)",
-   "source_url": "https://www.nar.realtor/newsroom/pending-home-sales-decreased-4-7-percent-october-2026",
-   "checked": "2026-11-23T20:45:47Z"
-  },
-  {
-   "id": "2026-11-23-nar-pending-sales-oct-west-minus-6p9-south-minus-6p3-ne-minus-0p8",
-   "time": "2026-11-23T21:02:47Z",
-   "tag": "HOUSING",
-   "headline": "NAR pending sales: West -6.9% and South -6.3% in October, Northeast -0.8%",
-   "take": "Month over month in October, NAR reports pending home sales fell 6.9% in the West, 6.3% in the South, 2.7% in the Midwest and 0.8% in the Northeast. Year over year, the West was down 20.3%, the South 18.7%, the Midwest 14.0% and the Northeast 11.1%. AlphaGen read: the South and West posted the largest drops on both measures.",
-   "source_name": "National Association of Realtors, Pending Home Sales (October 2026)",
-   "source_url": "https://www.nar.realtor/newsroom/pending-home-sales-decreased-4-7-percent-october-2026",
-   "checked": "2026-11-23T20:45:47Z"
-  },
-  {
-   "id": "2026-11-23-nar-yun-october-could-be-low-point-fred-mortgage-728",
-   "time": "2026-11-23T21:14:47Z",
-   "tag": "HOUSING",
-   "headline": "NAR's Yun says October could mark low point for contract signings as rates topped out",
-   "take": "NAR chief economist Lawrence Yun said October could mark the low point in contract signings for this housing cycle, as mortgage rates appear to have topped out, and that the weak contract count points to sluggish fourth-quarter closings. FRED's Freddie Mac series shows the 30-year mortgage rate at 7.28% on Nov. 19, up from 7.11% on Nov. 12. AlphaGen read: the latest weekly rate rose, so the low-point case is NAR's view rather than something the rate data yet confirms.",
-   "source_name": "National Association of Realtors and Freddie Mac, via FRED (MORTGAGE30US)",
-   "source_url": "https://www.nar.realtor/newsroom/pending-home-sales-decreased-4-7-percent-october-2026",
-   "checked": "2026-11-23T20:45:47Z"
-  },
-  {
-   "id": "2026-11-23-nar-pending-sales-metros-cincinnati-minus-4p7-austin-minus-9p7",
-   "time": "2026-11-23T21:26:47Z",
-   "tag": "HOUSING",
-   "headline": "NAR metros: Cincinnati pending sales -4.7% and Austin -9.7% from a year ago",
-   "take": "In NAR's October release, which cites Realtor.com Economics data for the 50 largest metros, Cincinnati had the smallest year-over-year decline in pending sales at 4.7%, followed by Austin (9.7%), Hartford (10.0%), Indianapolis (11.3%) and Chicago (11.9%). AlphaGen read: even the best-performing large metros were down from a year earlier.",
-   "source_name": "National Association of Realtors, Pending Home Sales (October 2026)",
-   "source_url": "https://www.nar.realtor/newsroom/pending-home-sales-decreased-4-7-percent-october-2026",
-   "checked": "2026-11-23T20:45:47Z"
   }
  ]
 }
