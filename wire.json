@@ -1,6 +1,36 @@
 {
- "updated": "2026-11-30T19:39:50Z",
+ "updated": "2026-11-30T20:45:07Z",
  "items": [
+  {
+   "id": "2026-11-30-fred-on-rrp-nov30-0p242b-from-0p350b-nov27",
+   "time": "2026-11-30T20:48:07Z",
+   "tag": "RATES",
+   "headline": "Fed overnight reverse repo take-up $0.242B on Nov. 30, down from $0.350B on Nov. 27",
+   "take": "FRED's series for overnight reverse repurchase agreements shows take-up of $0.242 billion on Nov. 30, down $0.108 billion from $0.350 billion on Nov. 27 and below $0.401 billion on Nov. 20. The series has been below $1 billion on most days since early October. AlphaGen read: the facility remains a very small piece of Fed liability flows, so day-to-day moves of a few hundred million dollars say little about funding conditions.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis (Overnight Reverse Repurchase Agreements)",
+   "source_url": "https://fred.stlouisfed.org/series/RRPONTSYD",
+   "checked": "2026-11-30T20:45:07Z"
+  },
+  {
+   "id": "2026-11-30-bls-oct-unemployment-adult-men-3p9-women-3p6-hispanic-4p7",
+   "time": "2026-11-30T21:05:07Z",
+   "tag": "MACRO",
+   "headline": "BLS: October jobless rate 3.9% for adult men, 3.6% for adult women, 4.7% for Hispanic workers",
+   "take": "BLS reports unemployment rates showed little or no change in October for adult men (3.9%), adult women (3.6%), teenagers (13.9%) and Hispanic workers (4.7%), alongside White (3.7%), Black (6.6%) and Asian (2.8%) workers. The overall rate was 4.1%. AlphaGen read: the Hispanic rate sits 0.6 point above the overall rate, a smaller gap than the 2.5 points for Black workers.",
+   "source_name": "Bureau of Labor Statistics",
+   "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+   "checked": "2026-11-30T20:45:07Z"
+  },
+  {
+   "id": "2026-11-30-bls-oct-unemployed-7p1m-rate-4p1-band-4p1-4p3-since-march",
+   "time": "2026-11-30T21:23:07Z",
+   "tag": "MACRO",
+   "headline": "BLS: 7.1 million unemployed in October; jobless rate in 4.1%-4.3% range since March",
+   "take": "BLS reports the unemployment rate, at 4.1%, and the number of unemployed people, at 7.1 million, changed little in October, and that the rate has stayed in a narrow range of 4.1% to 4.3% since March. Payrolls rose by 165,000 in the same report. AlphaGen read: a steady jobless rate alongside faster payroll gains is consistent with a labor market that is neither tightening nor loosening much, with the November report due Dec. 4.",
+   "source_name": "Bureau of Labor Statistics",
+   "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+   "checked": "2026-11-30T20:45:07Z"
+  },
   {
    "id": "2026-11-30-fred-hy-spread-3p68-nov27-from-3p77-ig-0p97",
    "time": "2026-11-30T19:41:41Z",
@@ -5017,39 +5047,6 @@
    "source_name": "FRED, Federal Reserve Bank of St. Louis (IMF global price of maize)",
    "source_url": "https://fred.stlouisfed.org/series/PMAIZMTUSDM",
    "checked": "2026-11-24T14:44:44Z"
-  },
-  {
-   "id": "2026-11-24-adi-q4-fy26-revenue-4p37b-vs-3p08b",
-   "time": "2026-11-24T13:38:57Z",
-   "tag": "EARNINGS",
-   "headline": "ADI Q4 revenue $4.37B vs $3.08B; adjusted EPS $4.06 vs $2.26",
-   "take": "Analog Devices reported fiscal fourth-quarter revenue of $4,373 million versus $3,076 million a year earlier, GAAP diluted EPS of $3.40 versus $1.60, and adjusted diluted EPS of $4.06 versus $2.26. Revenue is up 42.2% by AlphaGen's calculation. AlphaGen read: full-year revenue of $15.18 billion against $11.02 billion shows the step-up was not limited to one quarter.",
-   "source_name": "Analog Devices (SEC 8-K Exhibit 99.1)",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/0000006281/000000628126000087/adiq426exhibit991.htm",
-   "ticker": "NASDAQ:ADI",
-   "checked": "2026-11-24T13:38:57Z"
-  },
-  {
-   "id": "2026-11-24-bby-q3-fy27-revenue-10p24b-adj-eps-1p62",
-   "time": "2026-11-24T13:47:57Z",
-   "tag": "EARNINGS",
-   "headline": "Best Buy Q3 revenue $10.24B vs $9.67B; adjusted EPS $1.62 vs $1.40",
-   "take": "Best Buy reported third-quarter fiscal 2027 revenue of $10,236 million versus $9,672 million, GAAP diluted EPS of $1.66 versus $0.66, and adjusted diluted EPS of $1.62 versus $1.40. Revenue is up 5.8% by AlphaGen's calculation. AlphaGen read: the GAAP EPS comparison is much wider than the adjusted one, so the adjusted figure is the cleaner year-over-year gauge.",
-   "source_name": "Best Buy (SEC 8-K Exhibit 99.1)",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/0000764478/000076447826000045/bby-fy27q3xexx99.htm",
-   "ticker": "NYSE:BBY",
-   "checked": "2026-11-24T13:38:57Z"
-  },
-  {
-   "id": "2026-11-24-dltr-q3-2026-revenue-5p08b-adj-eps-1p16",
-   "time": "2026-11-24T13:56:57Z",
-   "tag": "EARNINGS",
-   "headline": "Dollar Tree Q3 revenue $5.08B vs $4.75B; adjusted EPS $1.16 vs $1.21",
-   "take": "Dollar Tree reported third-quarter fiscal 2026 total revenue of $5,078.4 million versus $4,751.0 million, diluted EPS from continuing operations of $1.24 versus $1.20, and adjusted diluted EPS of $1.16 versus $1.21. Revenue is up 6.9% by AlphaGen's calculation. AlphaGen read: GAAP and adjusted EPS moved in opposite directions, so the choice of measure changes the story.",
-   "source_name": "Dollar Tree (SEC 8-K Exhibit 99.1)",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/0000935703/000093570326000136/ex991q3-26earningspressrel.htm",
-   "ticker": "NASDAQ:DLTR",
-   "checked": "2026-11-24T13:38:57Z"
   }
  ]
 }
