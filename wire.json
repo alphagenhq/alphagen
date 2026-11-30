@@ -1,6 +1,46 @@
 {
- "updated": "2026-11-30T17:44:58Z",
+ "updated": "2026-11-30T18:44:41Z",
  "items": [
+  {
+   "id": "2026-11-30-bls-oct-unemployment-by-group-black-6p6-white-3p7-asian-2p8",
+   "time": "2026-11-30T18:46:41Z",
+   "tag": "MACRO",
+   "headline": "BLS: October jobless rate 6.6% for Black workers, 3.7% for White, 2.8% for Asian",
+   "take": "In BLS's October Employment Situation report (released Nov. 6), unemployment rates showed little or no change for adult men (3.9%), adult women (3.6%), teenagers (13.9%), and people who are White (3.7%), Black (6.6%), Asian (2.8%) or Hispanic (4.7%); the overall rate was 4.1%. The gap between the Black and White rates is 2.9 percentage points. AlphaGen read: the 4.1% headline hides wide spreads by group, which is why the Dec. 4 November report's detail tables matter as much as the top line.",
+   "source_name": "U.S. Bureau of Labor Statistics, Employment Situation Summary (October 2026)",
+   "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+   "checked": "2026-11-30T18:44:41Z"
+  },
+  {
+   "id": "2026-11-30-cpi-services-less-energy-3mo-annualized-4p1-vs-goods-0p6-apr-oct",
+   "time": "2026-11-30T18:56:41Z",
+   "tag": "MACRO",
+   "headline": "CPI services less energy services up 2.0% Apr-Oct; last three months run near 4.1% annualized",
+   "take": "BLS's October CPI table shows services less energy services rose 0.3% in October after 0.4% in September and 0.3% in August, against 0.5% in April and 0.0% in June. Compounding the published rounded monthly changes gives about 2.0% over April-October and about 4.1% annualized over the last three months, versus about 0.6% over seven months for commodities less food and energy commodities. AlphaGen read: the recent price pressure in the report is concentrated in services rather than core goods.",
+   "source_name": "U.S. Bureau of Labor Statistics, Consumer Price Index Summary (October 2026)",
+   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+   "checked": "2026-11-30T18:44:41Z"
+  },
+  {
+   "id": "2026-11-30-ppi-final-demand-apr-oct-3p75-cumulative-12mo-6p5-from-4p3-mar",
+   "time": "2026-11-30T19:06:41Z",
+   "tag": "MACRO",
+   "headline": "PPI final demand up about 3.8% cumulatively Apr-Oct; 12-month rate 6.5% vs 4.3% in March",
+   "take": "BLS's October PPI report shows final demand rose 0.3% in October after 1.4% in September and 0.4% in August, and the unadjusted 12-month rise was 6.5%, the largest since 7.4% in November 2022; the table has the 12-month rate at 4.3% for March. Compounding the published monthly changes for April through October (1.1, 0.5, -0.1, 0.1, 0.4, 1.4, 0.3) gives about 3.8%, with September alone contributing the largest single step. AlphaGen read: the producer-price surge is a spring-to-fall build-up rather than a one-month jump.",
+   "source_name": "U.S. Bureau of Labor Statistics, Producer Price Indexes (October 2026)",
+   "source_url": "https://www.bls.gov/news.release/ppi.nr0.htm",
+   "checked": "2026-11-30T18:44:41Z"
+  },
+  {
+   "id": "2026-11-30-ppi-transportation-warehousing-services-apr-oct-12p8pct-oct-2p0",
+   "time": "2026-11-30T19:16:41Z",
+   "tag": "MACRO",
+   "headline": "PPI transportation and warehousing services up about 12.8% Apr-Oct, led by 3.4% in September",
+   "take": "In BLS's October PPI table, final demand transportation and warehousing services rose 2.0% in October after 3.4% in September and 2.4% in August, but fell 0.3% in June and 1.1% in July. Compounding the published monthly changes for April-October gives about 12.8%, and about 8.0% over the last three months. BLS attributes over 80% of October's rise in final demand services to a 3.9% increase in truck transportation of freight. AlphaGen read: freight costs are the main moving part in producer-side services inflation.",
+   "source_name": "U.S. Bureau of Labor Statistics, Producer Price Indexes (October 2026)",
+   "source_url": "https://www.bls.gov/news.release/ppi.nr0.htm",
+   "checked": "2026-11-30T18:44:41Z"
+  },
   {
    "id": "2026-11-30-targa-kinetik-56-per-share-13p3b-incl-net-debt",
    "time": "2026-11-30T17:44:58Z",
@@ -5013,47 +5053,6 @@
    "source_name": "FRED, Federal Reserve Bank of St. Louis",
    "source_url": "https://fred.stlouisfed.org/series/DFII10",
    "checked": "2026-11-24T12:44:53Z"
-  },
-  {
-   "id": "2026-11-24-fred-2y-sofr-gap-nov20-71bp-vs-98bp-nov13",
-   "time": "2026-11-24T12:52:00Z",
-   "tag": "RATES",
-   "headline": "2-year Treasury yield 71 bp above SOFR on Nov. 20, from 98 bp on Nov. 13",
-   "take": "FRED shows the 2-year Treasury yield at 4.63% and SOFR at 3.92% on Nov. 20, a gap of 0.71 percentage point, compared with 4.88% and 3.90% on Nov. 13 (0.98 point). SOFR moved only 2 bp while the 2-year yield fell 25 bp. AlphaGen read: the narrowing is entirely a two-year yield story, with overnight funding rates steady.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis",
-   "source_url": "https://fred.stlouisfed.org/series/DGS2",
-   "checked": "2026-11-24T12:44:53Z"
-  },
-  {
-   "id": "2026-11-24-fred-30y-10y-spread-nov20-039-vs-032-nov13",
-   "time": "2026-11-24T13:02:00Z",
-   "tag": "RATES",
-   "headline": "30-year yield 39 bp above the 10-year on Nov. 20, from 32 bp on Nov. 13",
-   "take": "FRED shows the 30-year Treasury yield at 5.31% and the 10-year at 4.92% on Nov. 20, a 0.39 percentage-point gap, versus 5.47% and 5.15% on Nov. 13 (0.32 point). The 10-year fell 23 bp over the week and the 30-year fell 16 bp. AlphaGen read: the long end fell less than the 10-year, widening the 10s-30s gap by 7 bp.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis",
-   "source_url": "https://fred.stlouisfed.org/series/DGS30",
-   "checked": "2026-11-24T12:44:53Z"
-  },
-  {
-   "id": "2026-11-24-fred-brent-up-278-nov10-17-wti-flat",
-   "time": "2026-11-24T13:12:00Z",
-   "tag": "COMMODITIES",
-   "headline": "Brent $92.94 on Nov. 17, up $2.78 from Nov. 10; WTI $89.53, nearly unchanged",
-   "take": "FRED shows Brent crude at $92.94 a barrel on Nov. 17 versus $90.16 on Nov. 10, while WTI was $89.53 versus $89.62. Brent reached $95.42 on Nov. 12 within that stretch. AlphaGen read: the Brent-WTI gap widened to $3.41 from $0.54 over the week even though WTI barely moved.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis",
-   "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
-   "checked": "2026-11-24T12:44:53Z"
-  },
-  {
-   "id": "2026-11-24-cmbt-q3-2026-revenue-802p9m-profit-373p9m",
-   "time": "2026-11-24T11:47:06Z",
-   "tag": "EARNINGS",
-   "headline": "CMB.TECH Q3 2026 revenue $802.9M vs $454.2M; profit $373.9M",
-   "take": "CMB.TECH's unaudited third-quarter 2026 results show revenue of $802.9 million versus $454.2 million in the third quarter of 2025, profit for the period of $373.9 million versus $17.3 million, and basic EPS of $1.29 versus $0.08. Revenue is up 76.8% from a year earlier by AlphaGen's calculation. AlphaGen read: the profit comparison is far wider than the revenue comparison, and the release also cites about $100.2 million of gains on vessel sales in the quarter.",
-   "source_name": "CMB.TECH (GlobeNewswire)",
-   "source_url": "https://www.globenewswire.com/news-release/2026/11/24/3409001/0/en/press-release-cmb-tech-announces-q3-2026-results.html",
-   "ticker": "NYSE:CMBT",
-   "checked": "2026-11-24T11:45:06Z"
   }
  ]
 }
