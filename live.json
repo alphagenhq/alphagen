@@ -1,6 +1,28 @@
 {
- "updated": "2026-11-27T19:40:16Z",
+ "updated": "2026-11-30T14:34:34Z",
  "items": [
+  {
+   "id": "live-0001418135-26-000069-5.02",
+   "time": "2026-11-30T14:11:17Z",
+   "tag": "EQUITIES",
+   "live": true,
+   "headline": "Keurig DR Pepper reports an executive or board change",
+   "take": "Keurig DR Pepper reported a change among its officers or directors in an SEC filing (Form 8-K, Item 5.02). Filed 9:11 AM ET, Nov 30.",
+   "source_name": "SEC EDGAR, KDP Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1418135/000141813526000069/0001418135-26-000069-index.htm",
+   "ticker": "NASDAQ:KDP"
+  },
+  {
+   "id": "live-0000773840-26-000146-5.02",
+   "time": "2026-11-30T12:09:40Z",
+   "tag": "EQUITIES",
+   "live": true,
+   "headline": "Honeywell International reports an executive or board change",
+   "take": "Honeywell International reported a change among its officers or directors in an SEC filing (Form 8-K, Item 5.02). Filed 7:09 AM ET, Nov 30.",
+   "source_name": "SEC EDGAR, HON Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/773840/000077384026000146/0000773840-26-000146-index.htm",
+   "ticker": "NASDAQ:HON"
+  },
   {
    "id": "live-0000815097-26-000117-5.02",
    "time": "2026-11-27T18:09:27Z",
@@ -3278,28 +3300,6 @@
    "source_name": "SEC EDGAR, C Form 8-K",
    "source_url": "https://www.sec.gov/Archives/edgar/data/831001/000110465926118193/0001104659-26-118193-index.htm",
    "ticker": "NYSE:C"
-  },
-  {
-   "id": "live-0001193125-26-429079-5.02",
-   "time": "2026-10-22T21:00:13Z",
-   "tag": "EQUITIES",
-   "live": true,
-   "headline": "Brown & Brown reports an executive or board change",
-   "take": "Brown & Brown reported a change among its officers or directors in an SEC filing (Form 8-K, Item 5.02). Filed 5:00 PM ET, Oct 22. AlphaGen's breakdown follows on the Wire.",
-   "source_name": "SEC EDGAR, BRO Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/79282/000119312526429079/0001193125-26-429079-index.htm",
-   "ticker": "NYSE:BRO"
-  },
-  {
-   "id": "live-0001397187-26-000135-5.02",
-   "time": "2026-10-22T20:15:47Z",
-   "tag": "EQUITIES",
-   "live": true,
-   "headline": "Lululemon Athletica reports an executive or board change",
-   "take": "Lululemon Athletica reported a change among its officers or directors in an SEC filing (Form 8-K, Item 5.02). Filed 4:15 PM ET, Oct 22. AlphaGen's breakdown follows on the Wire.",
-   "source_name": "SEC EDGAR, LULU Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1397187/000139718726000135/0001397187-26-000135-index.htm",
-   "ticker": "NASDAQ:LULU"
   }
  ]
 }
