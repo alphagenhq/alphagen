@@ -1,6 +1,56 @@
 {
- "updated": "2026-11-30T20:45:07Z",
+ "updated": "2026-11-30T21:39:52Z",
  "items": [
+  {
+   "id": "2026-11-30-cpi-shelter-apr-oct-about-2p1-cumulative-vs-core-1p7",
+   "time": "2026-11-30T21:39:52Z",
+   "tag": "MACRO",
+   "headline": "CPI shelter up about 2.1% Apr-Oct vs about 1.7% for all items less food and energy",
+   "take": "BLS's October CPI table shows seasonally adjusted monthly shelter changes of 0.6%, 0.3%, 0.1%, 0.1%, 0.3%, 0.4% and 0.3% from April through October, which compounds to about 2.1%. All items less food and energy rose 0.4%, 0.2%, 0.0%, 0.2%, 0.3%, 0.3% and 0.3% over the same months, about 1.7% cumulatively. AlphaGen read: shelter has moved faster than the core index over seven months, though the compounding uses BLS's rounded monthly figures and is approximate.",
+   "source_name": "BLS, Consumer Price Index Summary, October 2026",
+   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+   "checked": "2026-11-30T21:39:52Z"
+  },
+  {
+   "id": "2026-11-30-cpi-gasoline-apr-oct-monthly-swings-5p4-to-minus-9p7-about-13pct",
+   "time": "2026-11-30T21:47:52Z",
+   "tag": "ENERGY",
+   "headline": "CPI gasoline swung from +7.0% in May to -9.7% in June; up about 13.2% Apr-Oct",
+   "take": "BLS's seasonally adjusted gasoline index changed 5.4% in April, 7.0% in May, -9.7% in June, -2.9% in July, 3.9% in August, 9.1% in September and 1.0% in October. Compounded, those seven monthly changes are about 13.2%, using BLS's rounded figures. AlphaGen read: the path matters more than the endpoint, with three monthly moves of 7% or more in one direction or the other.",
+   "source_name": "BLS, Consumer Price Index Summary, October 2026",
+   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+   "checked": "2026-11-30T21:39:52Z"
+  },
+  {
+   "id": "2026-11-30-cpi-food-away-from-home-apr-oct-about-2p0-vs-food-at-home-1p2",
+   "time": "2026-11-30T21:55:52Z",
+   "tag": "MACRO",
+   "headline": "CPI food away from home up about 2.0% Apr-Oct, ahead of about 1.2% for food at home",
+   "take": "BLS's October CPI table shows food away from home rising 0.2%, 0.3%, 0.2%, 0.3%, 0.3%, 0.2% and 0.5% from April through October, about 2.0% compounded. Food at home changed 0.7%, 0.1%, 0.2%, -0.1%, 0.0%, -0.1% and 0.4% over the same months, about 1.2%. AlphaGen read: restaurant prices have risen steadily every month in the period, while grocery prices have been uneven, and the totals are approximate because they compound rounded monthly figures.",
+   "source_name": "BLS, Consumer Price Index Summary, October 2026",
+   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+   "checked": "2026-11-30T21:39:52Z"
+  },
+  {
+   "id": "2026-11-30-cpi-electricity-apr-oct-about-2p7-after-minus-1p0-june-oct-0p9",
+   "time": "2026-11-30T22:03:52Z",
+   "tag": "ENERGY",
+   "headline": "CPI electricity up about 2.7% Apr-Oct, with October at 0.9% after a 1.0% June drop",
+   "take": "BLS's seasonally adjusted electricity index changed 2.1% in April, 0.6% in May, -1.0% in June, 0.1% in July, -0.2% in August, 0.2% in September and 0.9% in October, about 2.7% compounded. Utility (piped) gas service fell 0.8% in October, after -0.3% in September. AlphaGen read: October's electricity gain was the largest monthly rise since April, while the natural gas utility index moved the other way.",
+   "source_name": "BLS, Consumer Price Index Summary, October 2026",
+   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+   "checked": "2026-11-30T21:39:52Z"
+  },
+  {
+   "id": "2026-11-30-boe-sepah-sanctions-pra-restricted-new-deposits-since-aug-2025",
+   "time": "2026-11-30T22:11:52Z",
+   "tag": "GLOBAL",
+   "headline": "BoE: Sepah barred from new deposits since Aug. 2025, under UK sanctions since Oct. 2025",
+   "take": "The Bank of England's Nov. 30 statement on Bank Sepah International Plc says UK sanctions were reintroduced for the firm on Oct. 1, 2025, after UN sanctions were reimposed on Sept. 28, 2025. The PRA had imposed additional business restrictions on Aug. 29, 2025, including no new deposits other than interest credited to existing depositors. The Bank also said Sepah's circumstances do not reflect the stability of the wider UK banking sector. AlphaGen read: the notes show the firm's position was already restricted well before the Nov. 27 failing-or-likely-to-fail decision.",
+   "source_name": "Bank of England, Statement on Bank Sepah International Plc",
+   "source_url": "https://www.bankofengland.co.uk/news/2026/november/boe-statement-bank-sepah-international-plc",
+   "checked": "2026-11-30T21:39:52Z"
+  },
   {
    "id": "2026-11-30-fred-on-rrp-nov30-0p242b-from-0p350b-nov27",
    "time": "2026-11-30T20:48:07Z",
@@ -4997,56 +5047,6 @@
    "source_name": "Bureau of Labor Statistics",
    "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
    "checked": "2026-11-24T15:44:03Z"
-  },
-  {
-   "id": "2026-11-24-fred-5y-breakeven-nov23-215-from-230",
-   "time": "2026-11-24T14:46:44Z",
-   "tag": "RATES",
-   "headline": "5-year breakeven inflation rate 2.15% on Nov. 23, down 15 bp from Nov. 13",
-   "take": "FRED shows the 5-year breakeven inflation rate at 2.15% on Nov. 23, from 2.18% on Nov. 20 and 2.30% on Nov. 13. That is a 15 bp decline over six trading days and the lowest reading in the Nov. 12-23 window (2.31% on Nov. 12). AlphaGen read: the market-implied inflation compensation embedded in 5-year Treasuries has eased even as the Nov. 25 PCE report approaches.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis",
-   "source_url": "https://fred.stlouisfed.org/series/T5YIE",
-   "checked": "2026-11-24T14:44:44Z"
-  },
-  {
-   "id": "2026-11-24-fred-10y-3m-gap-nov20-60bp-from-83bp",
-   "time": "2026-11-24T14:57:44Z",
-   "tag": "RATES",
-   "headline": "10-year minus 3-month Treasury gap 60 bp on Nov. 20, from 83 bp on Nov. 13",
-   "take": "FRED shows the 10-year Treasury yield at 4.92% and the 3-month yield at 4.32% on Nov. 20, a 60 bp gap, versus 70 bp on Nov. 19 and 83 bp on Nov. 13 (5.15% and 4.32%). The 3-month yield was unchanged at 4.32% across Nov. 13 and Nov. 20, so the narrowing came entirely from the 10-year. AlphaGen read: the front end held still while long-end yields did the moving.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis",
-   "source_url": "https://fred.stlouisfed.org/series/DGS10",
-   "checked": "2026-11-24T14:44:44Z"
-  },
-  {
-   "id": "2026-11-24-fred-yuan-nov20-6p6770-top-of-range",
-   "time": "2026-11-24T15:08:44Z",
-   "tag": "FX",
-   "headline": "Yuan at 6.6770 per dollar on Nov. 20, above its Nov. 3-19 range of 6.6642-6.6760",
-   "take": "FRED shows the yuan at 6.6770 per dollar on Nov. 20, up from 6.6665 on Nov. 19. Between Nov. 3 and Nov. 19 the series ranged from 6.6642 (Nov. 16) to 6.6760 (Nov. 6), so the Nov. 20 reading is the weakest yuan print in that window. AlphaGen read: the one-day move is about 0.16%, small in absolute terms.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis",
-   "source_url": "https://fred.stlouisfed.org/series/DEXCHUS",
-   "checked": "2026-11-24T14:44:44Z"
-  },
-  {
-   "id": "2026-11-24-fred-gbpusd-nov20-1p3104-from-1p3420-nov9",
-   "time": "2026-11-24T15:19:44Z",
-   "tag": "FX",
-   "headline": "GBP/USD at 1.3104 on Nov. 20, 3.16 cents below its Nov. 9 reading of 1.3420",
-   "take": "FRED shows the dollar price of the pound at 1.3104 on Nov. 20, down from 1.3212 on Nov. 13 and 1.3420 on Nov. 9. Of the eight daily changes since Nov. 9, seven were declines; the only gain came on Nov. 17 (1.3217). AlphaGen read: a steady decline over two weeks, with no single-day break.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis",
-   "source_url": "https://fred.stlouisfed.org/series/DEXUSUK",
-   "checked": "2026-11-24T14:44:44Z"
-  },
-  {
-   "id": "2026-11-24-fred-maize-sep-236p92-up-20p8pct",
-   "time": "2026-11-24T15:30:44Z",
-   "tag": "COMMODITIES",
-   "headline": "Global maize price $236.92 a tonne in September, up 20.8% from a year earlier",
-   "take": "FRED's IMF-sourced global price of maize averaged $236.92 per tonne in September 2026, versus $221.30 in August and $196.15 in September 2025. That is up 7.1% on the month and 20.8% on the year by AlphaGen's calculation. AlphaGen read: the series has risen in each of July, August and September ($213.19 in July).",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis (IMF global price of maize)",
-   "source_url": "https://fred.stlouisfed.org/series/PMAIZMTUSDM",
-   "checked": "2026-11-24T14:44:44Z"
   }
  ]
 }
