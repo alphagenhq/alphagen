@@ -1,6 +1,46 @@
 {
- "updated": "2026-11-30T14:39:23Z",
+ "updated": "2026-11-30T15:50:00Z",
  "items": [
+  {
+   "id": "2026-11-30-bea-multinational-activities-employment",
+   "time": "2026-11-30T15:46:00Z",
+   "tag": "MACRO",
+   "headline": "BEA: U.S. multinationals employed 44.2 million worldwide in 2024, up 0.9%",
+   "take": "BEA's Nov. 20 release says worldwide employment by U.S. multinational enterprises increased 0.9 percent to 44.2 million workers in 2024 (preliminary), from 43.8 million in 2023 (revised). Employment in the United States by U.S. parents rose 0.1 percent to 29.9 million, while employment abroad by foreign affiliates rose 2.7 percent to 14.3 million. AlphaGen read: the growth in headcount came mostly from overseas affiliates, which is why the U.S. parent share slipped to 67.6 percent from 68.1 percent.",
+   "source_name": "U.S. Bureau of Economic Analysis (Activities of U.S. Multinational Enterprises, 2024)",
+   "source_url": "https://www.bea.gov/news/2026/activities-us-multinational-enterprises-2024",
+   "checked": "2026-11-30T15:50:00Z"
+  },
+  {
+   "id": "2026-11-30-bea-multinational-activities-value-added",
+   "time": "2026-11-30T15:55:00Z",
+   "tag": "MACRO",
+   "headline": "BEA: U.S. parents' value added up 8.5% to $5.7 trillion in 2024, 21.8% of private output",
+   "take": "BEA reports worldwide current-dollar value added of U.S. multinational enterprises increased 8.0 percent to $7.4 trillion in 2024. Value added by U.S. parents rose 8.5 percent to $5.7 trillion, and foreign affiliate value added rose 6.5 percent to $1.8 trillion. U.S. parents accounted for 21.8 percent of total U.S. private-industry value added, up from 21.2 percent in 2023. AlphaGen read: large multinationals' direct contribution to U.S. output grew faster than their affiliates abroad.",
+   "source_name": "U.S. Bureau of Economic Analysis (Activities of U.S. Multinational Enterprises, 2024)",
+   "source_url": "https://www.bea.gov/news/2026/activities-us-multinational-enterprises-2024",
+   "checked": "2026-11-30T15:50:00Z"
+  },
+  {
+   "id": "2026-11-30-bea-multinational-activities-capex-rd",
+   "time": "2026-11-30T16:07:00Z",
+   "tag": "MACRO",
+   "headline": "BEA: U.S. multinationals' R&D rose 10.1% to $622.7B in 2024; capex up 7.1% to $1.2T",
+   "take": "BEA says worldwide R&D expenditures of U.S. multinational enterprises increased 10.1 percent to $622.7 billion in 2024, of which U.S. parents accounted for $536.5 billion, or 69.6 percent of business R&D performed in the United States. Worldwide property, plant, and equipment expenditures rose 7.1 percent to $1.2 trillion, with U.S. parents at $968.7 billion, or 36.5 percent of all U.S. private-business capital expenditures. AlphaGen read: R&D outgrew capital spending, and the release publishes these U.S.-parent shares of domestic activity for the first time.",
+   "source_name": "U.S. Bureau of Economic Analysis (Activities of U.S. Multinational Enterprises, 2024)",
+   "source_url": "https://www.bea.gov/news/2026/activities-us-multinational-enterprises-2024",
+   "checked": "2026-11-30T15:50:00Z"
+  },
+  {
+   "id": "2026-11-30-bea-multinational-activities-2023-revisions",
+   "time": "2026-11-30T16:20:00Z",
+   "tag": "MACRO",
+   "headline": "BEA revises 2023 multinational data: parent R&D to $481.5B, employment to 29.84M",
+   "take": "In the same release, BEA revised its 2023 statistics: U.S. parent R&D expenditures went to $481.5 billion from $476.6 billion preliminary, and U.S. parent PP&E expenditures to $891.9 billion from $886.1 billion. U.S. parent employment was revised to 29,841.8 thousand from 29,890.6 thousand, and foreign affiliate employment to 13,958.5 thousand from 14,008.4 thousand. AlphaGen read: the base-year changes are small, so 2024's growth rates sit on a slightly lower employment base and a slightly higher spending base.",
+   "source_name": "U.S. Bureau of Economic Analysis (Activities of U.S. Multinational Enterprises, 2024)",
+   "source_url": "https://www.bea.gov/news/2026/activities-us-multinational-enterprises-2024",
+   "checked": "2026-11-30T15:50:00Z"
+  },
   {
    "id": "2026-11-30-fred-sofr-3p98-nov27-from-3p95-nov25-10bp-above-effr",
    "time": "2026-11-30T14:41:00Z",
@@ -5018,46 +5058,6 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/0001645590/000164559026000097/ex-991x11232026x8k.htm",
    "ticker": "NYSE:HPE",
    "checked": "2026-11-24T02:39:17Z"
-  },
-  {
-   "id": "2026-11-24-fred-2y-yield-nov20-463-down-13bp-25bp-week",
-   "time": "2026-11-24T03:05:17Z",
-   "tag": "RATES",
-   "headline": "2-year Treasury yield 4.63% on Nov. 20, down 13 bp on the day and 25 bp in a week",
-   "take": "FRED shows the 2-year Treasury yield at 4.63% on Nov. 20, from 4.76% on Nov. 19 and 4.88% on Nov. 13. AlphaGen read: the 10-year minus 2-year spread was 0.29 point, so the front end fell about as much as the 10-year yield did over the same days.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis (DGS2)",
-   "source_url": "https://fred.stlouisfed.org/series/DGS2",
-   "checked": "2026-11-24T02:39:17Z"
-  },
-  {
-   "id": "2026-11-24-fred-30y-yield-nov20-531-down-9bp-16bp-week",
-   "time": "2026-11-24T03:13:17Z",
-   "tag": "RATES",
-   "headline": "30-year Treasury yield 5.31% on Nov. 20, down 9 bp on the day and 16 bp in a week",
-   "take": "FRED shows the 30-year Treasury yield at 5.31% on Nov. 20, from 5.40% on Nov. 19 and 5.47% on Nov. 13. AlphaGen read: the 30-year was 0.68 point above the 2-year's 4.63% that day, and the 10-year was 4.92%.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis (DGS30)",
-   "source_url": "https://fred.stlouisfed.org/series/DGS30",
-   "checked": "2026-11-24T02:39:17Z"
-  },
-  {
-   "id": "2026-11-23-fred-brent-wti-nov17-9294-8953",
-   "tag": "COMMODITIES",
-   "headline": "Brent crude $92.94 and WTI $89.53 a barrel on Nov. 17, both below Nov. 12",
-   "take": "FRED shows Brent at $92.94 on Nov. 17 from $95.42 on Nov. 12, a drop of $2.48. WTI was $89.53 from $92.30, down $2.77. AlphaGen read: the Brent-WTI gap was $3.41 on Nov. 17, and Brent is still $2.78 above its Nov. 10 level of $90.16.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis (DCOILBRENTEU, DCOILWTICO)",
-   "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
-   "time": "2026-11-24T01:52:00Z",
-   "checked": "2026-11-24T01:50:00Z"
-  },
-  {
-   "id": "2026-11-23-fred-mortgage30-nov19-728-vs-711",
-   "tag": "HOUSING",
-   "headline": "30-year fixed mortgage rate 7.28% for week of Nov. 19, up from 7.11%",
-   "take": "FRED's series for the Freddie Mac survey shows the 30-year fixed rate at 7.28% on Nov. 19, up 17 bp from 7.11% on Nov. 12. It was 7.40% on Oct. 15, so the rate is still 12 bp lower than a month earlier. AlphaGen read: the weekly rise ended a four-week decline from 7.40%.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis (MORTGAGE30US, Freddie Mac)",
-   "source_url": "https://fred.stlouisfed.org/series/MORTGAGE30US",
-   "time": "2026-11-24T02:04:00Z",
-   "checked": "2026-11-24T01:50:00Z"
   }
  ]
 }
