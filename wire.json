@@ -1,6 +1,59 @@
 {
- "updated": "2026-12-01T12:39:17Z",
+ "updated": "2026-12-01T13:38:55Z",
  "items": [
+  {
+   "id": "2026-12-01-cheniere-ccl-expansion-phase1-6-7mtpa-platform-73-77-mtpa-early-2030s",
+   "time": "2026-12-01T13:40:55Z",
+   "tag": "ENERGY",
+   "headline": "Cheniere: Corpus Christi expansion Phase 1 would lift platform to 73-77 mtpa",
+   "take": "In its Nov. 30 release, Cheniere said the first phase of its Corpus Christi expansion would add up to about 6 to 7 mtpa of liquefaction capacity, and that a positive FID is subject to regulatory approvals and acceptable commercial and financing arrangements. Together with Sabine Pass Phase 1, the company expects its platform to grow over 20% by the early 2030s to approximately 73 to 77 mtpa, with run-rate consolidated adjusted EBITDA of $9.3-$10.2 billion. AlphaGen read: the Corpus Christi phase is still a conditional step, not a sanctioned project.",
+   "source_name": "SEC EDGAR, Cheniere Energy Form 8-K (Ex. 99.1)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/3570/000119312526482241/d149491dex991.htm",
+   "ticker": "NYSE:LNG",
+   "checked": "2026-12-01T13:46:55Z"
+  },
+  {
+   "id": "2026-12-01-duke-energy-indiana-rate-base-13p2b-to-14p0b-four-steps-hearing-apr-2027",
+   "time": "2026-12-01T13:52:55Z",
+   "tag": "EQUITIES",
+   "headline": "Duke Energy Indiana plan: rate base from ~$13.2B to $14.0B over four steps",
+   "take": "Duke Energy Indiana's Nov. 30 filing shows a four-step plan with forecast rate base of about $13.2 billion at June 30, 2027, $13.5 billion at Dec. 31, 2027, $13.9 billion at Dec. 31, 2028 and $14.0 billion at Dec. 31, 2029. Of the roughly $431 million requested increase, about $353 million is base rate changes and about $78 million relates to riders; the company anticipates an evidentiary hearing beginning in April 2027. AlphaGen read: the rate base path, not just the revenue ask, shows the size of the capital program regulators will review.",
+   "source_name": "SEC EDGAR, Duke Energy Form 8-K (Ex. 99.1)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1326160/000110465926132820/tm2630694d1_ex99-1.htm",
+   "ticker": "NYSE:DUK",
+   "checked": "2026-12-01T13:46:55Z"
+  },
+  {
+   "id": "2026-12-01-duke-energy-indiana-step-increases-275m-oct-2027-then-71m-43m-43m",
+   "time": "2026-12-01T14:04:55Z",
+   "tag": "EQUITIES",
+   "headline": "Duke Energy Indiana: $275.1M of $431.3M request would start in Oct. 2027",
+   "take": "Duke Energy Indiana's requested retail revenue increases by step are $275.1 million (effective October 2027), $71.1 million (April 2028), $42.6 million (April 2029) and $42.5 million (April 2030), for a combined $431.3 million. The filing cites investments at the Gibson and Edwardsport generating stations, a 50 MW battery at Edwardsport and infrastructure to serve more than 36,000 new customers. AlphaGen read: about 64% of the request would land in the first step, if approved as filed.",
+   "source_name": "SEC EDGAR, Duke Energy Form 8-K (Ex. 99.1)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1326160/000110465926132820/tm2630694d1_ex99-1.htm",
+   "ticker": "NYSE:DUK",
+   "checked": "2026-12-01T13:46:55Z"
+  },
+  {
+   "id": "2026-12-01-bls-oct-part-time-economic-reasons-up-339k-to-4p8m",
+   "time": "2026-12-01T14:16:55Z",
+   "tag": "MACRO",
+   "headline": "BLS: part-time for economic reasons rose 339,000 to 4.8M in October",
+   "take": "BLS's October Employment Situation report said the number of people employed part time for economic reasons increased by 339,000 to 4.8 million; these workers would have preferred full-time work but had hours cut or could not find full-time jobs. The unemployment rate was little changed at 4.1% and payrolls rose 165,000. AlphaGen read: the jump in involuntary part-time work is a softer note beside the headline payroll gain.",
+   "source_name": "BLS, Employment Situation",
+   "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+   "checked": "2026-12-01T13:46:55Z"
+  },
+  {
+   "id": "2026-12-01-bls-oct-long-term-unemployed-2p0m-27p6pct-participation-61p9-epop-59p3",
+   "time": "2026-12-01T14:28:55Z",
+   "tag": "MACRO",
+   "headline": "BLS: long-term unemployed 2.0M, 27.6% of jobless; participation 61.9%",
+   "take": "BLS's October report put the long-term unemployed (jobless 27 weeks or more) at 2.0 million, or 27.6% of all unemployed people, little changed over the month. The labor force participation rate was 61.9% and the employment-population ratio 59.3%, both little changed and showing little net change since January. AlphaGen read: the duration and participation figures show a labor market that is steady rather than tightening.",
+   "source_name": "BLS, Employment Situation",
+   "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+   "checked": "2026-12-01T13:46:55Z"
+  },
   {
    "id": "2026-12-01-ecb-cipollone-banker-digital-euro-pilot-sept-2027-launch-2029",
    "time": "2026-12-01T12:41:17Z",
@@ -4994,59 +5047,6 @@
    "source_name": "Federal Reserve Board, G.17 Industrial Production and Capacity Utilization",
    "source_url": "https://www.federalreserve.gov/releases/g17/20261117/g17.txt",
    "checked": "2026-11-25T00:39:28Z"
-  },
-  {
-   "id": "2026-11-25-census-durable-goods-oct-due-nov25-830",
-   "time": "2026-11-25T01:05:00Z",
-   "tag": "MACRO",
-   "headline": "Census lists October durable goods orders for Nov. 25 at 8:30 a.m. ET",
-   "take": "The Census Bureau's release schedule has the October durable goods report out Wednesday, Nov. 25, at 8:30 a.m. ET, the same time as BEA's Q3 GDP second estimate and October personal income and outlays. AlphaGen read: with Thanksgiving on Thursday, three major data sets land in one morning.",
-   "source_name": "U.S. Census Bureau, Manufacturing and Trade release schedule",
-   "source_url": "https://www.census.gov/manufacturing/m3/release_schedule.html",
-   "checked": "2026-11-25T00:39:28Z"
-  },
-  {
-   "id": "2026-11-25-census-new-home-sales-oct-due-nov25-1000",
-   "time": "2026-11-25T01:17:00Z",
-   "tag": "HOUSING",
-   "headline": "Census lists October new home sales for Nov. 25 at 10:00 a.m. ET",
-   "take": "The Census Bureau's new residential sales schedule has the October report due Wednesday, Nov. 25, at 10:00 a.m. ET. AlphaGen read: it follows a September reading of 8.4 months of new-home supply and is the main housing data point before the holiday.",
-   "source_name": "U.S. Census Bureau, New Residential Sales release schedule",
-   "source_url": "https://www.census.gov/construction/soc/schedule.html",
-   "checked": "2026-11-25T00:39:28Z"
-  },
-  {
-   "id": "2026-11-24-hpq-q4-fy26-revenue-16p0b-up-9p3pct",
-   "time": "2026-11-24T23:41:00Z",
-   "tag": "EARNINGS",
-   "headline": "HP Q4 FY26 revenue $16.0B, up 9.3%; GAAP EPS $0.84, non-GAAP $0.83",
-   "take": "HP reported fiscal Q4 net revenue of $16,004M versus $14,639M a year earlier, up 9.3% (8.6% in constant currency). GAAP diluted EPS was $0.84, flat on the year, while non-GAAP diluted EPS was $0.83 versus $0.93, down 10.8%. AlphaGen read: revenue growth did not carry through to non-GAAP earnings per share in the quarter.",
-   "source_name": "HP Inc., Form 8-K Exhibit 99.1 (Q4 FY26 results)",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/0000047217/000004721726000054/hp103126exhibit991q426.htm",
-   "ticker": "NYSE:HPQ",
-   "checked": "2026-11-24T23:39:08Z"
-  },
-  {
-   "id": "2026-11-24-hpq-q4-tariff-refund-0p15-fy26-0p26",
-   "time": "2026-11-24T23:53:00Z",
-   "tag": "EQUITIES",
-   "headline": "HP: tariff refund added $0.15 to Q4 EPS and $0.26 to full-year EPS",
-   "take": "HP's release says both GAAP and non-GAAP Q4 FY26 EPS include a $0.15 favorable tariff refund impact, and full-year EPS includes $0.26. Full-year FY26 non-GAAP diluted EPS was $3.33 versus $3.12 (up 6.7%) and GAAP was $2.62 versus $2.65 (down 1.1%). AlphaGen read: the refund is a large share of the Q4 non-GAAP figure of $0.83.",
-   "source_name": "HP Inc., Form 8-K Exhibit 99.1 (Q4 FY26 results)",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/0000047217/000004721726000054/hp103126exhibit991q426.htm",
-   "ticker": "NYSE:HPQ",
-   "checked": "2026-11-24T23:39:08Z"
-  },
-  {
-   "id": "2026-11-24-hpq-fy27-outlook-eps-3p15-3p45-fcf-2p9-3p1b",
-   "time": "2026-11-25T00:05:00Z",
-   "tag": "EQUITIES",
-   "headline": "HP FY27 outlook: non-GAAP EPS $3.15-$3.45, free cash flow $2.9-$3.1B",
-   "take": "HP guided fiscal 2027 non-GAAP diluted EPS to $3.15 to $3.45 and Q1 FY27 to $0.66 to $0.76, with free cash flow of $2.9 billion to $3.1 billion and a 17% non-GAAP tax rate. Starting Q1 FY27 HP will exclude stock-based compensation from non-GAAP measures, a change the release says would have a net impact of $0.38 per share in fiscal 2026. AlphaGen read: the new definition limits direct comparison with the FY26 non-GAAP figure of $3.33.",
-   "source_name": "HP Inc., Form 8-K Exhibit 99.1 (Q4 FY26 results)",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/0000047217/000004721726000054/hp103126exhibit991q426.htm",
-   "ticker": "NYSE:HPQ",
-   "checked": "2026-11-24T23:39:08Z"
   }
  ]
 }
