@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-01T03:44:28Z",
+ "updated": "2026-12-01T11:45:46Z",
  "items": [
+  {
+   "id": "2026-12-01-rba-nov3-cash-rate-4p85-hike-25bp",
+   "time": "2026-12-01T11:45:46Z",
+   "tag": "GLOBAL",
+   "headline": "RBA raised cash rate target 25bp to 4.85% on Nov. 3",
+   "take": "The Reserve Bank of Australia's Board decided on Nov. 3 to increase the cash rate target by 25 basis points to 4.85 per cent (Media Release 2026-30). The RBA's calendar lists its next Monetary Policy Board meeting for Dec. 7-8. AlphaGen read: the move came about a week after the Bank of Canada's Oct. 28 hike, and both banks have raised rates this autumn.",
+   "source_name": "Reserve Bank of Australia",
+   "source_url": "https://www.rba.gov.au/media-releases/2026/mr-26-30.html",
+   "checked": "2026-12-01T11:45:46Z"
+  },
+  {
+   "id": "2026-12-01-rba-nov3-vote-6-3-hike-vs-hold-4p60",
+   "time": "2026-12-01T11:57:46Z",
+   "tag": "GLOBAL",
+   "headline": "RBA's Nov. 3 hike was a split decision: six for 4.85%, three to hold at 4.60%",
+   "take": "The RBA's statement says the increase was agreed by majority: six members voted to raise the cash rate target to 4.85 per cent and three voted to leave it unchanged at 4.60 per cent. AlphaGen read: a 6-3 vote shows meaningful internal disagreement over the pace of tightening going into the December meeting.",
+   "source_name": "Reserve Bank of Australia",
+   "source_url": "https://www.rba.gov.au/media-releases/2026/mr-26-30.html",
+   "checked": "2026-12-01T11:45:46Z"
+  },
+  {
+   "id": "2026-12-01-boc-oct28-policy-rate-2p5-hike-25bp-energy-prices",
+   "time": "2026-12-01T12:09:46Z",
+   "tag": "GLOBAL",
+   "headline": "Bank of Canada raised policy rate 25bp to 2.5% on Oct. 28, citing energy prices",
+   "take": "The Bank of Canada raised its target for the overnight rate by 25 basis points to 2.5%, with the Bank Rate at 2.75% and the deposit rate at 2.45%. It said Governing Council decided to increase the policy rate to reduce the risk that continuing high energy prices spread broadly to the prices of other goods and services. AlphaGen read: the Bank framed the move around the risk of energy prices spreading to other prices.",
+   "source_name": "Bank of Canada",
+   "source_url": "https://www.bankofcanada.ca/2026/10/fad-press-release-2026-10-28/",
+   "checked": "2026-12-01T11:45:46Z"
+  },
+  {
+   "id": "2026-12-01-boc-next-decision-dec9-0945et-mpr-jan27",
+   "time": "2026-12-01T12:21:46Z",
+   "tag": "GLOBAL",
+   "headline": "Bank of Canada's next rate decision is Dec. 9 at 9:45 a.m. ET; next MPR Jan. 27",
+   "take": "The Bank of Canada's calendar lists the interest rate announcement for Dec. 9, 2026 at 09:45 ET and the Summary of Deliberations for Dec. 23 at 13:30 ET; the next Monetary Policy Report is Jan. 27, 2027. AlphaGen read: the Fed's FOMC meeting also concludes Dec. 9, per the Board's calendar, so both North American decisions fall on the same day.",
+   "source_name": "Bank of Canada",
+   "source_url": "https://www.bankofcanada.ca/press/upcoming-events/",
+   "checked": "2026-12-01T11:45:46Z"
+  },
   {
    "id": "2026-12-01-fred-30y-2y-spread-0p64-nov27-from-0p63-nov25",
    "time": "2026-12-01T03:49:28Z",
@@ -5007,46 +5047,6 @@
    "take": "FRED shows the 2-year Treasury yield at 4.63% on Nov. 20, the 10-year at 4.92% and the 30-year at 5.31%. Each is the lowest reading in FRED's series since Nov. 9, when they were 4.56%, 4.88% and 5.26%. AlphaGen read: the three yields remain above their Nov. 9 levels by 7, 4 and 5 basis points, so the latest drop retraced most but not all of the Nov. 10-13 rise.",
    "source_name": "FRED, Federal Reserve Bank of St. Louis (DGS2, DGS10, DGS30)",
    "source_url": "https://fred.stlouisfed.org/series/DGS10",
-   "checked": "2026-11-24T21:45:15Z"
-  },
-  {
-   "id": "2026-11-24-fred-nov20-biggest-one-day-yield-drop-since-oct22",
-   "time": "2026-11-24T21:57:15Z",
-   "tag": "RATES",
-   "headline": "Nov. 20 drops of 13 bp in 2-year and 12 bp in 10-year were largest since Oct. 22",
-   "take": "FRED shows the 2-year Treasury yield fell 13 basis points on Nov. 20, to 4.63% from 4.76%, and the 10-year fell 12 basis points, to 4.92% from 5.04%. The last larger one-day declines in FRED's series came on Oct. 22, when the 2-year fell 16 basis points and the 10-year fell 17. AlphaGen read: the 30-year fell 9 basis points on Nov. 20, to 5.31% from 5.40%.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis (DGS2, DGS10, DGS30)",
-   "source_url": "https://fred.stlouisfed.org/series/DGS2",
-   "checked": "2026-11-24T21:45:15Z"
-  },
-  {
-   "id": "2026-11-24-fred-hy-oas-nov23-363-from-376",
-   "time": "2026-11-24T22:07:15Z",
-   "tag": "CREDIT",
-   "headline": "High-yield spread eased to 3.63% on Nov. 23 from 3.76%; investment grade 0.97%",
-   "take": "FRED shows the ICE BofA US High Yield option-adjusted spread at 3.63% on Nov. 23, down from 3.76% on Nov. 20 and above 3.34% on Nov. 16. The investment-grade spread was 0.97%, from 0.98%. AlphaGen read: the high-yield minus investment-grade gap was 2.66 points versus 2.78 on Nov. 20, so about half of the prior day's 24 basis point widening reversed.",
-   "source_name": "FRED, ICE BofA indexes (BAMLH0A0HYM2, BAMLC0A0CM)",
-   "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-   "checked": "2026-11-24T21:45:15Z"
-  },
-  {
-   "id": "2026-11-24-eia-btu-conversion-heat-content-natural-gas-1010",
-   "time": "2026-11-24T22:17:15Z",
-   "tag": "ENERGY",
-   "headline": "EIA explains Btu conversion: natural gas methane at 1,010 Btu per cubic foot",
-   "take": "In a Nov. 24 Today in Energy note, EIA says it converts fuels to British thermal units to compare production and consumption across resources, and publishes heat content data for more than 30 petroleum products, 4 types of coal and natural gas. Methane has a heat content of 1,010 Btu per cubic foot, and EIA says natural gas estimates have stayed in a narrow range because pipeline specifications are highly consistent. AlphaGen read: EIA updates its conversion factors each year, so Btu comparisons across years reflect fuel mix as well as volumes.",
-   "source_name": "U.S. Energy Information Administration, Today in Energy",
-   "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68504",
-   "checked": "2026-11-24T21:45:15Z"
-  },
-  {
-   "id": "2026-11-24-eia-heat-rates-gas-down-coal-petroleum-up-3412",
-   "time": "2026-11-24T22:27:15Z",
-   "tag": "ENERGY",
-   "headline": "EIA: gas power-plant heat rate fell since 2001 while coal and petroleum rose slightly",
-   "take": "EIA's Nov. 24 note says that since 2001, the earliest year in its data, heat rates for electricity generation from coal and petroleum have risen slightly, while the rate for natural gas has gone down, due in part to more efficient combined-cycle plants. For noncombustible renewables EIA uses a captured-energy approach with a constant heat content of electricity, 3,412 Btu/kWh. AlphaGen read: a lower heat rate means less fuel burned per kilowatthour, per EIA's definition.",
-   "source_name": "U.S. Energy Information Administration, Today in Energy",
-   "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68504",
    "checked": "2026-11-24T21:45:15Z"
   }
  ]
