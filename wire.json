@@ -1,6 +1,56 @@
 {
-  "updated": "2026-12-01T21:39:50Z",
+  "updated": "2026-12-01T22:38:44Z",
   "items": [
+    {
+      "id": "2026-12-01-fred-yields-nov30-2y-4p74-10y-4p93-30y-5p31",
+      "time": "2026-12-01T22:39:44Z",
+      "tag": "RATES",
+      "headline": "FRED: 2-year yield rose to 4.74% on Nov. 30 as the 10-year eased to 4.93%",
+      "take": "The 2-year Treasury yield was 4.74% on Nov. 30, up 5 bp from 4.69% on Nov. 27 and 13 bp above its 4.61% close on Nov. 25. The 10-year yield was 4.93%, down 1 bp, and the 30-year was 5.31%, down 2 bp, FRED constant-maturity data show. The 2-year rising while longer maturities eased is what flattened the 10-year-minus-2-year gap to 0.19 points (AlphaGen computation).",
+      "source_name": "FRED, Federal Reserve Bank of St. Louis (DGS2, DGS10, DGS30)",
+      "source_url": "https://fred.stlouisfed.org/series/DGS2",
+      "checked": "2026-12-01T22:38:44Z"
+    },
+    {
+      "id": "2026-12-01-fred-3m-yield-4p32-nov30-32bp-above-fed-target-top",
+      "time": "2026-12-01T22:50:44Z",
+      "tag": "RATES",
+      "headline": "FRED: 3-month Treasury yield of 4.32% sat 32 bp above the Fed's 4.00% ceiling",
+      "take": "The 3-month constant-maturity Treasury yield was 4.32% on Nov. 30, down 3 bp from 4.35% on Nov. 27, while the Fed's federal funds target range stood at 3.75% to 4.00%, FRED data show. That puts the bill yield 32 bp above the top of the range (AlphaGen computation), while the effective fed funds rate printed 3.89%. Bill yields and the policy rate are measured differently, so the gap is a data point rather than a verdict on the next Fed move.",
+      "source_name": "FRED, Federal Reserve Bank of St. Louis (DGS3MO, DFEDTARU, DFEDTARL, DFF)",
+      "source_url": "https://fred.stlouisfed.org/series/DGS3MO",
+      "checked": "2026-12-01T22:38:44Z"
+    },
+    {
+      "id": "2026-12-01-fred-10y-real-yield-2p78-breakeven-2p15-nov30-nominal-4p93",
+      "time": "2026-12-01T23:01:44Z",
+      "tag": "MACRO",
+      "headline": "FRED: 10-year yield of 4.93% = 2.78% real yield plus 2.15% breakeven (Nov. 30)",
+      "take": "The 10-year Treasury yield was 4.93% on Nov. 30, with the 10-year inflation-indexed (real) yield at 2.78% and the 10-year breakeven inflation rate at 2.15%, FRED data show. Since Nov. 18, the nominal yield fell 14 bp from 5.07%, the real yield fell 10 bp from 2.88% and breakeven inflation fell 4 bp from 2.19% (AlphaGen computation). Most of the recent pullback in the 10-year therefore came through the real component, not through lower inflation compensation.",
+      "source_name": "FRED, Federal Reserve Bank of St. Louis (DGS10, DFII10, T10YIE)",
+      "source_url": "https://fred.stlouisfed.org/series/DFII10",
+      "checked": "2026-12-01T22:38:44Z"
+    },
+    {
+      "id": "2026-12-01-fred-on-rrp-dec1-0p570b-from-0p242b-nov30",
+      "time": "2026-12-01T23:12:44Z",
+      "tag": "RATES",
+      "headline": "FRED: Fed reverse repo take-up rose to $0.570 billion on Dec. 1 from $0.242 billion",
+      "take": "Take-up at the Fed's overnight reverse repurchase facility was $0.570 billion on Dec. 1, up from $0.242 billion on Nov. 30 and $0.350 billion on Nov. 27, FRED data show. The facility has stayed below $0.6 billion on every observation since Nov. 19 (AlphaGen check of the dated series), so the daily moves are small in dollar terms.",
+      "source_name": "FRED, Federal Reserve Bank of St. Louis (RRPONTSYD)",
+      "source_url": "https://fred.stlouisfed.org/series/RRPONTSYD",
+      "checked": "2026-12-01T22:38:44Z"
+    },
+    {
+      "id": "2026-12-01-fred-broad-dollar-123p99-nov27-0p12-below-nov25-1p1pct-above-nov17",
+      "time": "2026-12-01T23:23:44Z",
+      "tag": "FX",
+      "headline": "FRED: Fed broad dollar index was 123.99 on Nov. 27, 1.1% above Nov. 17",
+      "take": "The Federal Reserve's nominal broad dollar index was 123.9881 on Nov. 27, down 0.1153 from 124.1034 on Nov. 25 and 1.1% above 122.6097 on Nov. 17 (AlphaGen computation), FRED data show. The index is a trade-weighted measure of the dollar against a basket of foreign currencies, so the Nov. 27 reading marks a slight easing within a rise over the period.",
+      "source_name": "FRED, Federal Reserve Bank of St. Louis (DTWEXBGS)",
+      "source_url": "https://fred.stlouisfed.org/series/DTWEXBGS",
+      "checked": "2026-12-01T22:38:44Z"
+    },
     {
       "id": "2026-12-01-fred-claims-189k-nov21-ties-2026-low-12-of-47-weeks-under-200k",
       "time": "2026-12-01T21:47:50Z",
@@ -4991,56 +5041,6 @@
       "source_name": "FRED, Federal Reserve Bank of St. Louis",
       "source_url": "https://fred.stlouisfed.org/series/SOFR",
       "checked": "2026-11-25T16:44:48Z"
-    },
-    {
-      "id": "2026-11-25-bea-gdp-q3-final-sales-private-domestic-5p8-revised-up-0p9",
-      "tag": "MACRO",
-      "headline": "BEA: Q3 real final sales to private domestic purchasers up 5.8%, revised up 0.9 pt",
-      "take": "Real final sales to private domestic purchasers, the sum of consumer spending and gross private fixed investment, increased 5.8% at an annual rate in the third quarter, revised up 0.9 percentage point from the advance estimate of 4.9%. BEA said the revision to investment was led by intellectual property products, notably software. Headline real GDP was revised up by the same 0.9 point, to 4.3%.",
-      "source_name": "U.S. Bureau of Economic Analysis",
-      "source_url": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026",
-      "time": "2026-11-25T15:43:49Z",
-      "checked": "2026-11-25T15:38:49Z"
-    },
-    {
-      "id": "2026-11-25-bea-gdp-q3-gdi-4p4-profits-206b",
-      "tag": "MACRO",
-      "headline": "BEA: Q3 real GDI up 4.4%; profits from current production up $206.0B",
-      "take": "Real gross domestic income increased 4.4% in the third quarter versus a revised 2.3% in the second quarter, and the average of real GDP and real GDI rose 4.4% versus 2.2%. Profits from current production increased $206.0 billion in the third quarter, compared with an increase of $384.0 billion in the second. Income-side growth matching the revised GDP figure is a cross-check on the output-side estimate, though both remain subject to revision on Dec. 23.",
-      "source_name": "U.S. Bureau of Economic Analysis",
-      "source_url": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026",
-      "time": "2026-11-25T15:52:49Z",
-      "checked": "2026-11-25T15:38:49Z"
-    },
-    {
-      "id": "2026-11-25-bea-gdp-q3-prices-gross-domestic-purchases-2p7-pce-2p1-core-2p5",
-      "tag": "MACRO",
-      "headline": "BEA: Q3 gross domestic purchases prices 2.7%, revised down 0.3 pt; PCE prices 2.1%",
-      "take": "The price index for gross domestic purchases increased 2.7% in the third quarter, revised down 0.3 percentage point from 3.0%. The PCE price index rose 2.1% and the PCE price index excluding food and energy rose 2.5%, both unchanged from the advance estimate. Current-dollar GDP growth was revised to 6.2% from 5.6%, so the upward revision to real growth came from volume rather than prices.",
-      "source_name": "U.S. Bureau of Economic Analysis",
-      "source_url": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026",
-      "time": "2026-11-25T16:01:49Z",
-      "checked": "2026-11-25T15:38:49Z"
-    },
-    {
-      "id": "2026-11-25-bea-gdp-q3-consumer-revision-goods-up-pharma-health-care-down",
-      "tag": "MACRO",
-      "headline": "BEA: Q3 GDP revision lifted goods spending, trimmed services led by health care",
-      "take": "BEA said the upward revision to consumer spending reflected higher goods, led by other nondurable goods (mainly pharmaceuticals), recreational goods and vehicles, and gasoline and other energy goods, partly offset by lower services. Within services, the largest downward contributor was health care, based on newly available third-quarter Census Quarterly Services Survey data. The mix shows the 0.9-point GDP revision rested on retail and energy data plus a services survey, not on a single category.",
-      "source_name": "U.S. Bureau of Economic Analysis",
-      "source_url": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026",
-      "time": "2026-11-25T16:10:49Z",
-      "checked": "2026-11-25T15:38:49Z"
-    },
-    {
-      "id": "2026-11-25-bea-oct-disposable-income-0p8-real-dpi-0p5",
-      "tag": "MACRO",
-      "headline": "BEA: October disposable income up $200.5B (0.8%); real DPI up 0.5% after -0.2%",
-      "take": "Disposable personal income rose $200.5 billion, or 0.8%, in October, and real disposable income rose 0.5% after a 0.2% decline in September. BEA said the $201.8 billion rise in personal income reflected compensation, government social benefits and income receipts on assets, with social benefits boosted by one-time Medicare Improvement Fund premium rebate payments. Because part of the gain is one-time, the October jump in real income is a weaker guide to underlying household cash flow.",
-      "source_name": "U.S. Bureau of Economic Analysis",
-      "source_url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
-      "time": "2026-11-25T16:19:49Z",
-      "checked": "2026-11-25T15:38:49Z"
     }
   ]
 }
