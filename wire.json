@@ -1,6 +1,56 @@
 {
-  "updated": "2026-12-01T17:39:57Z",
+  "updated": "2026-12-01T19:39:32Z",
   "items": [
+    {
+      "id": "2026-12-01-fred-10y-3m-spread-0p59-nov27-from-0p51-nov25",
+      "time": "2026-12-01T19:40:32Z",
+      "tag": "RATES",
+      "headline": "FRED: 10-year minus 3-month Treasury yield was 0.59 pts on Nov. 27, from 0.51 on Nov. 25",
+      "take": "FRED's constant-maturity series show the 10-year Treasury at 4.94% and the 3-month at 4.35% on Nov. 27, a 0.59 percentage-point gap (AlphaGen calculation). On Nov. 25 the 10-year was 4.85% and the 3-month 4.34%, a 0.51-point gap, and on Nov. 19 the gap was 0.70 points at 5.04% and 4.34%. The front end barely moved across the period while the 10-year drove the swings in the gap.",
+      "source_name": "FRED, Federal Reserve Bank of St. Louis (DGS10, DGS3MO)",
+      "source_url": "https://fred.stlouisfed.org/series/DGS10",
+      "checked": "2026-12-01T19:39:32Z"
+    },
+    {
+      "id": "2026-12-01-fred-broad-dollar-124p10-nov25-2p0pct-above-year-ago",
+      "time": "2026-12-01T19:50:32Z",
+      "tag": "FX",
+      "headline": "FRED: Fed broad dollar index hit 124.10 on Nov. 25, 2.0% above a year earlier",
+      "take": "FRED's Nominal Broad U.S. Dollar Index (DTWEXBGS) was 124.1034 on Nov. 25, versus 121.6335 on Nov. 25, 2025, a 2.0% increase (AlphaGen calculation). It eased to 123.9881 on Nov. 27 and had been 122.6097 on Nov. 17. The index measures the dollar against a broad basket of trading partners' currencies, so a firmer reading raises the dollar cost of imports and foreign-currency earnings for U.S. multinationals.",
+      "source_name": "FRED, Federal Reserve Bank of St. Louis (DTWEXBGS)",
+      "source_url": "https://fred.stlouisfed.org/series/DTWEXBGS",
+      "checked": "2026-12-01T19:39:32Z"
+    },
+    {
+      "id": "2026-12-01-fred-retail-sales-oct-748p2b-up-6p6pct-from-january",
+      "time": "2026-12-01T20:00:32Z",
+      "tag": "MACRO",
+      "headline": "FRED: retail sales were $748.2B in October, 6.6% above January",
+      "take": "FRED's advance retail and food services sales series (RSAFS) shows $748,220 million for October versus $701,860 million for January, a $46.4 billion increase, or 6.6% (AlphaGen calculation). The series is nominal, so the rise includes price changes. Monthly growth was 0.2% from September's $746,637 million.",
+      "source_name": "FRED, Federal Reserve Bank of St. Louis (RSAFS)",
+      "source_url": "https://fred.stlouisfed.org/series/RSAFS",
+      "checked": "2026-12-01T19:39:32Z"
+    },
+    {
+      "id": "2026-12-01-fred-industrial-production-oct-102p24-down-0p4pct-after-sept-gain",
+      "time": "2026-12-01T20:10:32Z",
+      "tag": "MACRO",
+      "headline": "FRED: industrial production fell 0.4% in October to 102.24 after a 0.6% gain",
+      "take": "FRED's Industrial Production Index (INDPRO, 2017=100) was 102.2421 in October, down from 102.6785 in September, a 0.4% decline (AlphaGen calculation). September had risen 0.6% from August's 102.0644, and October's level remains 1.9% above January's 100.3329. The pullback leaves output slightly below its September peak for the year.",
+      "source_name": "FRED, Federal Reserve Bank of St. Louis (INDPRO)",
+      "source_url": "https://fred.stlouisfed.org/series/INDPRO",
+      "checked": "2026-12-01T19:39:32Z"
+    },
+    {
+      "id": "2026-12-01-fred-yuan-6p677-nov20-vs-7p110-year-ago-down-6pct",
+      "time": "2026-12-01T20:20:32Z",
+      "tag": "FX",
+      "headline": "FRED: yuan per dollar was 6.6770 on Nov. 20, 6.1% below a year earlier",
+      "take": "FRED's China/U.S. exchange-rate series (DEXCHUS) shows 6.6770 yuan per U.S. dollar on Nov. 20, versus 7.1098 on Nov. 20, 2025, a 6.1% decline (AlphaGen calculation), meaning the yuan bought more dollars. The 2026 range in the series runs from 6.9965 on Jan. 7 to 6.6480 on Nov. 2. The latest observation, 6.6643 on Nov. 23, is near the bottom of that range.",
+      "source_name": "FRED, Federal Reserve Bank of St. Louis (DEXCHUS)",
+      "source_url": "https://fred.stlouisfed.org/series/DEXCHUS",
+      "checked": "2026-12-01T19:39:32Z"
+    },
     {
       "id": "2026-12-01-fred-gasoline-3p505-nov30-down-13p7c-wk-76p4c-5wk",
       "time": "2026-12-01T17:41:57Z",
@@ -4993,58 +5043,6 @@
       "source_url": "https://www.federalreserve.gov/newsevents/speech/bowman20261125a.htm",
       "time": "2026-11-25T14:14:52Z",
       "checked": "2026-11-25T13:38:52Z"
-    },
-    {
-      "id": "2026-11-25-ecb-space-cards-45pct-cash-44pct-shops",
-      "tag": "GLOBAL",
-      "headline": "ECB study: cards 45% of in-store payments, cash 44%, a first since 2016",
-      "take": "The ECB's 2026 SPACE study found cards accounted for 45% of point-of-sale payments in euro area shops versus 44% for cash, the first time cards led since comparable data began in 2016. Mobile payments rose to 9% from 6% in 2024, while 82% of consumers said the option to pay digitally matters and 62% said the same for cash. Payment choice, not a switch away from cash, is what consumers say they want.",
-      "source_name": "European Central Bank",
-      "source_url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261125~26d1ade228.en.html",
-      "time": "2026-11-25T14:21:52Z",
-      "checked": "2026-11-25T13:38:52Z"
-    },
-    {
-      "id": "2026-11-25-boe-pra-fca-securitisation-rules-168m-savings",
-      "tag": "GLOBAL",
-      "headline": "PRA and FCA publish revised securitisation rules, est. £168M cost cut over decade",
-      "take": "The Prudential Regulation Authority and Financial Conduct Authority published revised securitisation rules that simplify due diligence and transparency requirements and add more flexible risk retention options, while firms must still keep at least 5% of a securitisation's value at risk. They also allow some simple re-securitisations while keeping the ban on the wider practice. The regulators estimate industry costs fall by around £168 million over the next decade.",
-      "source_name": "Bank of England",
-      "source_url": "https://www.bankofengland.co.uk/news/2026/november/regulators-implement-growth-friendly-securitisation-reforms",
-      "time": "2026-11-25T14:28:52Z",
-      "checked": "2026-11-25T13:38:52Z"
-    },
-    {
-      "id": "2026-11-25-googl-closes-c6b-canadian-senior-notes-offering",
-      "time": "2026-11-25T12:45:19Z",
-      "tag": "DEBT",
-      "headline": "Alphabet closes C$6B Canadian-dollar senior notes offering",
-      "take": "Alphabet said in an 8-K that on Nov. 24, 2026 it closed an underwritten public offering of C$6 billion aggregate principal amount of Canadian dollar-denominated senior notes, issued under its Form S-3 registration statement. The notes come in four tranches maturing in 2029, 2034, 2038 and 2066. AlphaGen read: the four tranches span maturities from 2029 to 2066.",
-      "source_name": "Alphabet Inc., Form 8-K (SEC EDGAR)",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526475973/0001193125-26-475973.txt",
-      "ticker": "NASDAQ:GOOGL",
-      "checked": "2026-11-25T12:40:19Z"
-    },
-    {
-      "id": "2026-11-25-googl-cad-notes-tranches-4p100-2029-to-6p000-2066",
-      "time": "2026-11-25T12:52:19Z",
-      "tag": "CREDIT",
-      "headline": "Alphabet's C$6B notes: 4.100% due 2029 up to 6.000% due 2066",
-      "take": "Alphabet's Canadian-dollar offering comprises C$2.0 billion of 4.100% notes due 2029, C$1.25 billion of 4.800% notes due 2034, C$1.5 billion of 5.325% notes due 2038 and C$1.25 billion of 6.000% notes due 2066. The four tranches sum to the C$6 billion total. AlphaGen read: the coupons rise with maturity, from 4.100% on the 2029 notes to 6.000% on the 2066 notes.",
-      "source_name": "Alphabet Inc., Form 8-K (SEC EDGAR)",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526475973/0001193125-26-475973.txt",
-      "ticker": "NASDAQ:GOOGL",
-      "checked": "2026-11-25T12:40:19Z"
-    },
-    {
-      "id": "2026-11-25-fred-10y-2y-spread-nov24-0p28-vs-0p30-nov17",
-      "time": "2026-11-25T13:00:19Z",
-      "tag": "RATES",
-      "headline": "10-year minus 2-year Treasury spread 0.28 point on Nov. 24, from 0.30 on Nov. 17",
-      "take": "FRED's 10-year minus 2-year Treasury constant maturity spread was 0.28 percentage point on Nov. 24, versus 0.30 on Nov. 17, with readings of 0.27 to 0.29 in between. The spread stayed positive throughout. AlphaGen read: the curve has held in a narrow band for a week even as yield levels moved.",
-      "source_name": "FRED, Federal Reserve Bank of St. Louis",
-      "source_url": "https://fred.stlouisfed.org/series/T10Y2Y",
-      "checked": "2026-11-25T12:40:19Z"
     }
   ]
 }
