@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-01T05:02:44Z",
+ "updated": "2026-12-01T23:44:08Z",
  "items": [
+  {
+   "id": "live-0001193125-26-483761-1.01",
+   "time": "2026-12-01T21:27:52Z",
+   "tag": "DEALS",
+   "live": true,
+   "headline": "Rockwell Automation discloses a material agreement",
+   "take": "Rockwell Automation reported entering a material definitive agreement in an SEC filing (Form 8-K, Item 1.01). Filed 4:27 PM ET, Dec 1.",
+   "source_name": "SEC EDGAR, ROK Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1024478/000119312526483761/0001193125-26-483761-index.htm",
+   "ticker": "NYSE:ROK"
+  },
+  {
+   "id": "live-0001628280-26-076462-2.02",
+   "time": "2026-12-01T21:06:27Z",
+   "tag": "EARNINGS",
+   "live": true,
+   "headline": "Mongodb releases financial results",
+   "take": "Mongodb filed its results announcement with the SEC (Form 8-K, Item 2.02). Filed 4:06 PM ET, Dec 1.",
+   "source_name": "SEC EDGAR, MDB Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1441816/000162828026076462/0001628280-26-076462-index.htm",
+   "ticker": "NASDAQ:MDB"
+  },
+  {
+   "id": "live-0001104659-26-133339-2.02",
+   "time": "2026-12-01T21:06:11Z",
+   "tag": "EARNINGS",
+   "live": true,
+   "headline": "Marvell Technology releases financial results",
+   "take": "Marvell Technology filed its results announcement with the SEC (Form 8-K, Item 2.02). Filed 4:06 PM ET, Dec 1.",
+   "source_name": "SEC EDGAR, MRVL Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133339/0001104659-26-133339-index.htm",
+   "ticker": "NASDAQ:MRVL"
+  },
+  {
+   "id": "live-0001193125-26-483696-1.01",
+   "time": "2026-12-01T21:06:00Z",
+   "tag": "DEALS",
+   "live": true,
+   "headline": "Linde discloses a material agreement",
+   "take": "Linde reported entering a material definitive agreement in an SEC filing (Form 8-K, Item 1.01). Filed 4:06 PM ET, Dec 1.",
+   "source_name": "SEC EDGAR, LIN Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1707925/000119312526483696/0001193125-26-483696-index.htm",
+   "ticker": "NASDAQ:LIN"
+  },
   {
    "id": "live-0001193125-26-482241-1.01",
    "time": "2026-11-30T22:11:13Z",
@@ -3256,50 +3300,6 @@
    "source_name": "SEC EDGAR, AZO Form 8-K",
    "source_url": "https://www.sec.gov/Archives/edgar/data/866787/000117184326006805/0001171843-26-006805-index.htm",
    "ticker": "NYSE:AZO"
-  },
-  {
-   "id": "live-0001140361-26-040706-5.02",
-   "time": "2026-10-26T10:35:32Z",
-   "tag": "EQUITIES",
-   "live": true,
-   "headline": "KKR & Co. reports an executive or board change",
-   "take": "KKR & Co. reported a change among its officers or directors in an SEC filing (Form 8-K, Item 5.02). Filed 6:35 AM ET, Oct 26. AlphaGen's breakdown follows on the Wire.",
-   "source_name": "SEC EDGAR, KKR Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1404912/000114036126040706/0001140361-26-040706-index.htm",
-   "ticker": "NYSE:KKR"
-  },
-  {
-   "id": "live-0001104659-26-118496-1.01",
-   "time": "2026-10-23T20:34:15Z",
-   "tag": "DEALS",
-   "live": true,
-   "headline": "Workday discloses a material agreement",
-   "take": "Workday reported entering a material definitive agreement in an SEC filing (Form 8-K, Item 1.01). Filed 4:34 PM ET, Oct 23. AlphaGen's breakdown follows on the Wire.",
-   "source_name": "SEC EDGAR, WDAY Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1327811/000110465926118496/0001104659-26-118496-index.htm",
-   "ticker": "NASDAQ:WDAY"
-  },
-  {
-   "id": "live-0001193125-26-430424-1.01",
-   "time": "2026-10-23T20:05:52Z",
-   "tag": "DEALS",
-   "live": true,
-   "headline": "Marvell Technology discloses a material agreement",
-   "take": "Marvell Technology reported entering a material definitive agreement in an SEC filing (Form 8-K, Item 1.01). Filed 4:05 PM ET, Oct 23. AlphaGen's breakdown follows on the Wire.",
-   "source_name": "SEC EDGAR, MRVL Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1835632/000119312526430424/0001193125-26-430424-index.htm",
-   "ticker": "NASDAQ:MRVL"
-  },
-  {
-   "id": "live-0001193125-26-429481-5.02",
-   "time": "2026-10-23T12:09:09Z",
-   "tag": "EQUITIES",
-   "live": true,
-   "headline": "Fiserv reports an executive or board change",
-   "take": "Fiserv reported a change among its officers or directors in an SEC filing (Form 8-K, Item 5.02). Filed 8:09 AM ET, Oct 23. AlphaGen's breakdown follows on the Wire.",
-   "source_name": "SEC EDGAR, FISV Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/798354/000119312526429481/0001193125-26-429481-index.htm",
-   "ticker": "NASDAQ:FISV"
   }
  ]
 }
