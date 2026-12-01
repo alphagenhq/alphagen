@@ -1,89 +1,77 @@
 {
-  "updated": "2026-11-25T14:44:40Z",
-  "items": [
-    {
-      "id": "2026-11-25-DE",
-      "time": "2026-11-25T14:44:40Z",
-      "ticker": "DE",
-      "name": "Deere & Company",
-      "headline": "Q4 net income $1.051B; FY27 net income outlook $4.50-$5.25B",
-      "catalyst": "Nov. 25 fiscal Q4 results.",
-      "thesis": "Net sales and revenues were $12,115 million versus $12,394 million, and net income was $1,051 million, or $3.89 per diluted share. Deere forecast FY27 net income of $4.50 to $5.25 billion, including a pension settlement charge.",
-      "source_name": "Deere & Company (SEC 8-K)",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/315189/000110465926131741/de-ex99d1.htm",
-      "checked": "2026-11-25T14:44:40Z"
-    },
-    {
-      "id": "2026-11-25-HPQ",
-      "time": "2026-11-25T14:44:40Z",
-      "ticker": "HPQ",
-      "name": "HP Inc.",
-      "headline": "Q4 revenue $16.0B; non-GAAP EPS $0.83 includes tariff refund",
-      "catalyst": "Nov. 24 fiscal Q4 results.",
-      "thesis": "Revenue was $16,004 million versus $14,639 million. Non-GAAP diluted EPS was $0.83 versus $0.93, and both GAAP and non-GAAP results include a $0.15 favorable tariff refund impact.",
-      "source_name": "HP Inc. (SEC 8-K Exhibit 99.1)",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/0000047217/000004721726000054/hp103126exhibit991q426.htm",
-      "checked": "2026-11-25T14:44:40Z"
-    },
-    {
-      "id": "2026-11-25-MDT",
-      "time": "2026-11-25T14:44:40Z",
-      "ticker": "MDT",
-      "name": "Medtronic",
-      "headline": "Q2 FY27 revenue $9.36B; GAAP EPS includes $2.0B MiniMed separation gain",
-      "catalyst": "Nov. 24 fiscal Q2 results.",
-      "thesis": "Revenue was $9,364 million versus $8,961 million, with GAAP diluted EPS of $2.20 against non-GAAP of $1.34. The GAAP figure includes a $2.0 billion gain on the MiniMed separation, and fiscal 2027 guidance was maintained.",
-      "source_name": "Medtronic (SEC 8-K Exhibit 99.1)",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/0001613103/000162828026075604/exhibit991-fy27q2earningsr.htm",
-      "checked": "2026-11-25T14:44:40Z"
-    },
-    {
-      "id": "2026-11-25-AMGN",
-      "time": "2026-11-25T14:44:40Z",
-      "ticker": "AMGN",
-      "name": "Amgen",
-      "headline": "Settles with BMS; Opdivo biosimilar ABP 206 U.S. launch set for Oct. 1, 2028",
-      "catalyst": "Nov. 24 settlement announcement.",
-      "thesis": "Amgen reached a settlement with Bristol-Myers Squibb and Ono to resolve U.S. patent litigation over ABP 206, its investigational biosimilar to Opdivo. Launch is planned for October 1, 2028, subject to FDA approval, which the agency is expected to act on by the end of 2026.",
-      "source_name": "Amgen (SEC 8-K Exhibit 99.1)",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/318154/000119312526475833/amgn-ex99_1.htm",
-      "checked": "2026-11-25T14:44:40Z"
-    },
-    {
-      "id": "2026-11-25-ADI",
-      "time": "2026-11-25T14:44:40Z",
-      "ticker": "ADI",
-      "name": "Analog Devices",
-      "headline": "Q4 FY26 revenue $4.37B; Q1 guide $4.4B revenue, adjusted EPS $3.82",
-      "catalyst": "Nov. 24 fiscal Q4 results and outlook.",
-      "thesis": "Revenue was $4,373 million versus $3,076 million and adjusted diluted EPS was $4.06 versus $2.26. ADI guided first-quarter fiscal 2027 revenue to $4.4 billion, plus or minus $150 million, with adjusted EPS of $3.82, plus or minus $0.20.",
-      "source_name": "Analog Devices (SEC 8-K Exhibit 99.1)",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/0000006281/000000628126000087/adiq426exhibit991.htm",
-      "checked": "2026-11-25T14:44:40Z"
-    },
-    {
-      "id": "2026-11-25-BBY",
-      "time": "2026-11-25T14:44:40Z",
-      "ticker": "BBY",
-      "name": "Best Buy",
-      "headline": "Q3 revenue $10.24B; raises fiscal 2027 outlook",
-      "catalyst": "Nov. 24 fiscal Q3 results.",
-      "thesis": "Revenue was $10,236 million versus $9,672 million, with adjusted diluted EPS of $1.62 versus $1.40. The company raised its fiscal 2027 outlook.",
-      "source_name": "Best Buy (SEC 8-K Exhibit 99.1)",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/0000764478/000076447826000045/bby-fy27q3xexx99.htm",
-      "checked": "2026-11-25T14:44:40Z"
-    },
-    {
-      "id": "2026-11-25-DLTR",
-      "time": "2026-11-25T14:44:40Z",
-      "ticker": "DLTR",
-      "name": "Dollar Tree",
-      "headline": "Q3 revenue $5.08B; fiscal 2026 adjusted EPS outlook raised to $8.05-$8.25",
-      "catalyst": "Nov. 24 fiscal Q3 results.",
-      "thesis": "Total revenue was $5,078.4 million versus $4,751.0 million, and adjusted diluted EPS was $1.16 versus $1.21. Dollar Tree raised its fiscal 2026 adjusted EPS outlook to $8.05 to $8.25.",
-      "source_name": "Dollar Tree (SEC 8-K Exhibit 99.1)",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/0000935703/000093570326000136/ex991q3-26earningspressrel.htm",
-      "checked": "2026-11-25T14:44:40Z"
-    }
-  ]
+ "updated": "2026-12-01T16:40:06Z",
+ "items": [
+  {
+   "id": "2026-12-01-LNG",
+   "time": "2026-12-01T16:40:06Z",
+   "ticker": "LNG",
+   "name": "Cheniere Energy",
+   "headline": "Phase 1 of SPL Expansion reaches final investment decision",
+   "catalyst": "Nov. 30 8-K and news release.",
+   "thesis": "Cheniere said its board made a positive final investment decision on Phase 1 of the SPL Expansion Project and issued full notice to proceed to Bechtel. Inclusive of estimated debottlenecking, Phase 1 has expected total capacity of approximately 6.5 to 7.0 mtpa, and the company forecasts over $30 billion of available cash through 2030.",
+   "source_name": "Cheniere Energy (SEC 8-K)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/3570/000119312526482241/d149491dex991.htm",
+   "checked": "2026-12-01T16:40:06Z"
+  },
+  {
+   "id": "2026-12-01-DUK",
+   "time": "2026-12-01T16:40:06Z",
+   "ticker": "DUK",
+   "name": "Duke Energy",
+   "headline": "Duke Energy Indiana files multi-year rate plan",
+   "catalyst": "Nov. 30 8-K with rate case summary.",
+   "thesis": "Duke Energy Indiana filed a Multi-Year Rate Plan with the IURC requesting an approximately $431 million overall increase in retail revenues, or about 11% by the final year. The plan assumes a 10.2% return on equity, with an IURC order expected in September 2027 and Step 1 in October 2027.",
+   "source_name": "Duke Energy (SEC 8-K)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1326160/000110465926132820/tm2630694d1_ex99-1.htm",
+   "checked": "2026-12-01T16:40:06Z"
+  },
+  {
+   "id": "2026-12-01-NWSA",
+   "time": "2026-12-01T16:40:06Z",
+   "ticker": "NWSA",
+   "name": "News Corp",
+   "headline": "ASX buy-back notices filed under $1B repurchase program",
+   "catalyst": "Dec. 1 8-K (Item 8.01).",
+   "thesis": "News Corp filed an 8-K attaching ASX notices of transactions under its stock repurchase program. The program authorizes up to $1 billion of Class A and Class B common stock, and the company discloses transactions to the ASX daily under ASX rules.",
+   "source_name": "News Corp (SEC 8-K)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1564708/000156470826000272/0001564708-26-000272.txt",
+   "checked": "2026-12-01T16:40:06Z"
+  },
+  {
+   "id": "2026-12-01-COIN",
+   "time": "2026-12-01T16:40:06Z",
+   "ticker": "COIN",
+   "name": "Coinbase Global",
+   "headline": "Board appoints Saqib Baig as Chief Accounting Officer",
+   "catalyst": "Nov. 30 8-K (Item 5.02).",
+   "thesis": "Coinbase said its board appointed Saqib Baig as Chief Accounting Officer and principal accounting officer, effective Nov. 30, 2026. He joins from Peloton, where he was Chief Accounting Officer since November 2022 and interim Chief Financial Officer from March to June 2026.",
+   "source_name": "Coinbase Global (SEC 8-K)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000125/0001679788-26-000125.txt",
+   "checked": "2026-12-01T16:40:06Z"
+  },
+  {
+   "id": "2026-12-01-NOC",
+   "time": "2026-12-01T16:40:06Z",
+   "ticker": "NOC",
+   "name": "Northrop Grumman",
+   "headline": "Davies elected Aeronautics Systems president effective Jan. 1",
+   "catalyst": "Nov. 30 8-K (Item 5.02).",
+   "thesis": "Northrop Grumman said its board elected Ben Davies corporate vice president and president of Aeronautics Systems effective January 1, 2027, succeeding Tom Jones, who intends to retire on February 19, 2027. A successor as president of Defense Systems will be announced later.",
+   "source_name": "Northrop Grumman (SEC 8-K)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1133421/000162828026076247/noc-form8xk113026xex991",
+   "checked": "2026-12-01T16:40:06Z"
+  },
+  {
+   "id": "2026-12-01-HON",
+   "time": "2026-12-01T16:40:06Z",
+   "ticker": "HON",
+   "name": "Honeywell",
+   "headline": "Form 8-K Item 5.02 filed on officer or director change",
+   "catalyst": "Nov. 30 8-K (Item 5.02).",
+   "thesis": "Honeywell reported a change among its officers or directors in a Form 8-K filed at 7:09 a.m. ET on Nov. 30. The alert does not carry the filing's details, so the specifics rest with the filing text.",
+   "source_name": "Honeywell (SEC 8-K)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/773840/000077384026000146/0000773840-26-000146-index.htm",
+   "checked": "2026-12-01T16:40:06Z"
+  }
+ ]
 }

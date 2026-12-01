@@ -1,6 +1,58 @@
 {
- "updated": "2026-12-01T15:44:20Z",
+ "updated": "2026-12-01T16:40:06Z",
  "items": [
+  {
+   "id": "2026-12-01-eia-california-gasoline-jet-fuel-share-1-in-10-gallons-2024",
+   "time": "2026-12-01T16:41:06Z",
+   "tag": "ENERGY",
+   "headline": "EIA: California used almost 1 in 10 U.S. gasoline gallons in 2024, most jet fuel",
+   "take": "EIA said California is the second-largest U.S. consumer of motor gasoline and distillate fuel oil after Texas and the largest consumer of jet fuel. In 2024 the state consumed almost 1 in every 10 gallons of U.S. gasoline and more than 1 of every 10 gallons of jet fuel. AlphaGen read: West Coast fuel conditions carry national weight because one state is such a large share of demand.",
+   "source_name": "EIA, Today in Energy (Nov. 30, 2026)",
+   "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68544",
+   "checked": "2026-12-01T16:40:06Z"
+  },
+  {
+   "id": "2026-12-01-eia-california-pipelines-nevada-arizona-refinery-outages-reverberate",
+   "time": "2026-12-01T16:53:06Z",
+   "tag": "ENERGY",
+   "headline": "EIA: California supplies Nevada and Arizona, so refinery outages ripple West Coast",
+   "take": "EIA said Nevada and Arizona have virtually no internal transportation fuel refining, and that on net California ships more petroleum products out of the state to those inland markets through pipelines. EIA added that refinery contractions and unplanned outages in California reverberate across the West Coast, and that the state's two refinery closures since the start of 2025 raised its reliance on gasoline and jet fuel imports. AlphaGen read: per EIA, California's supply position matters to neighboring states, not only its own.",
+   "source_name": "EIA, Today in Energy (Nov. 30, 2026)",
+   "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68544",
+   "checked": "2026-12-01T16:40:06Z"
+  },
+  {
+   "id": "2026-12-01-fred-hy-ig-spread-gap-2p71-nov27-vs-2p78-nov25",
+   "time": "2026-12-01T17:05:06Z",
+   "tag": "CREDIT",
+   "headline": "FRED: high-yield spread was 2.71 pts above investment grade on Nov. 27, from 2.78",
+   "take": "FRED's ICE BofA option-adjusted spreads showed high yield at 3.68 and investment grade at 0.97 on Nov. 27, a gap of 2.71 percentage points. The gap was 2.78 on Nov. 25 and Nov. 26 (3.77 vs. 0.99) and 2.66 on Nov. 23 (3.63 vs. 0.97). AlphaGen read: the extra yield investors demand for junk over investment-grade credit stayed in a narrow range of about 0.1 point over the week.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis (ICE BofA OAS series, Nov. 27, 2026)",
+   "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
+   "checked": "2026-12-01T16:40:06Z"
+  },
+  {
+   "id": "2026-12-01-honeywell-8k-item-502-officer-director-change-nov30",
+   "time": "2026-12-01T17:17:06Z",
+   "tag": "EQUITIES",
+   "headline": "Honeywell files 8-K Item 5.02 on an officer or director change",
+   "take": "Honeywell International reported a change among its officers or directors in a Form 8-K (Item 5.02), filed at 7:09 a.m. ET on Nov. 30. The SEC alert does not carry the filing's details. AlphaGen read: Item 5.02 covers departures, appointments and compensatory arrangements, so the filing itself is the place to read the specifics.",
+   "source_name": "SEC EDGAR, HON Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/773840/000077384026000146/0000773840-26-000146-index.htm",
+   "ticker": "NASDAQ:HON",
+   "checked": "2026-12-01T16:40:06Z"
+  },
+  {
+   "id": "2026-12-01-keurig-dr-pepper-8k-item-502-officer-director-change-nov30",
+   "time": "2026-12-01T17:29:06Z",
+   "tag": "EQUITIES",
+   "headline": "Keurig Dr Pepper files 8-K Item 5.02 on an officer or director change",
+   "take": "Keurig Dr Pepper reported a change among its officers or directors in a Form 8-K (Item 5.02), filed at 9:11 a.m. ET on Nov. 30. The SEC alert does not carry the filing's details. AlphaGen read: the filing text, not the alert, says who is leaving or joining and on what terms.",
+   "source_name": "SEC EDGAR, KDP Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1418135/000141813526000069/0001418135-26-000069-index.htm",
+   "ticker": "NASDAQ:KDP",
+   "checked": "2026-12-01T16:40:06Z"
+  },
   {
    "id": "2026-12-01-bowman-testimony-exam-cycle-threshold-3b-to-6b",
    "time": "2026-12-01T15:44:14Z",
@@ -4996,57 +5048,6 @@
    "source_name": "FRED, Federal Reserve Bank of St. Louis (WALCL)",
    "source_url": "https://fred.stlouisfed.org/series/WALCL",
    "checked": "2026-11-25T03:44:12Z"
-  },
-  {
-   "id": "2026-11-25-nws-8k-nov23-asx-buyback-disclosure",
-   "time": "2026-11-25T04:01:00Z",
-   "tag": "EQUITIES",
-   "headline": "News Corp files 8-K attaching ASX buyback disclosures",
-   "take": "News Corporation filed an 8-K (Item 8.01) dated Nov. 23 attaching information it provided to the Australian Securities Exchange under its stock repurchase program. The filing states the program authorizes up to $1 billion in aggregate of Class A and Class B common stock. AlphaGen read: the 8-K text itself does not state transaction amounts.",
-   "source_name": "SEC EDGAR, NWSA Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1564708/000156470826000268/0001564708-26-000268.txt",
-   "ticker": "NASDAQ:NWSA",
-   "checked": "2026-11-25T03:44:12Z"
-  },
-  {
-   "id": "2026-11-25-fred-ig-oas-nov16-23-090-to-097",
-   "time": "2026-11-25T04:13:00Z",
-   "tag": "CREDIT",
-   "headline": "Investment-grade OAS 0.97% on Nov 23, up from 0.90% on Nov 16",
-   "take": "The ICE BofA US Corporate Index option-adjusted spread was 0.97% on Nov. 23, versus 0.90% on Nov. 16, a 7 basis point rise over the span. It peaked at 0.98% on Nov. 20 in the FRED observations. AlphaGen read: IG spreads widened over the week while remaining below 1%.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis (BAMLC0A0CM)",
-   "source_url": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
-   "checked": "2026-11-25T03:44:12Z"
-  },
-  {
-   "id": "2026-11-25-fred-fx-week-nov13-20-yen-eur",
-   "time": "2026-11-25T04:25:00Z",
-   "tag": "FX",
-   "headline": "Yen at 158.76 per dollar on Nov 20 vs 159.93 on Nov 13; euro $1.0981",
-   "take": "FRED shows USD/JPY at 158.76 yen per dollar on Nov. 20, down 1.17 yen from 159.93 on Nov. 13, and USD/EUR at $1.0981 per euro versus $1.1034, a 0.0053 decline. Both are the Fed H.10 noon buying-rate series. AlphaGen read: the dollar was lower against the yen but higher against the euro over that week.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis (DEXJPUS, DEXUSEU)",
-   "source_url": "https://fred.stlouisfed.org/series/DEXJPUS",
-   "checked": "2026-11-25T03:44:12Z"
-  },
-  {
-   "id": "2026-11-25-fred-case-shiller-sep-335p754-down-second-month",
-   "time": "2026-11-25T02:44:00Z",
-   "tag": "HOUSING",
-   "headline": "Case-Shiller national index slipped to 335.754 in September, up 2.1% from a year ago",
-   "take": "FRED's S&P Cotality Case-Shiller U.S. National Home Price Index (not seasonally adjusted) was 335.754 in September, down from 336.779 in August and 337.204 in July, and up from 328.877 in September 2025. AlphaGen's calculation: that is a 0.30% monthly decline and a 2.1% year-over-year gain. AlphaGen read: the index has fallen two months in a row, and July's 337.204 is the highest reading since at least May.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis (CSUSHPINSA)",
-   "source_url": "https://fred.stlouisfed.org/series/CSUSHPINSA",
-   "checked": "2026-11-25T02:39:19Z"
-  },
-  {
-   "id": "2026-11-25-fred-30y-nov23-529-lowest-since-nov9",
-   "time": "2026-11-25T02:58:00Z",
-   "tag": "RATES",
-   "headline": "30-year Treasury yield eased to 5.29% on Nov. 23, lowest since Nov. 9",
-   "take": "FRED shows the 30-year constant-maturity Treasury yield at 5.29% on Nov. 23, down from 5.31% on Nov. 20 and 5.47% on Nov. 13. It was last at or below that level on Nov. 9, at 5.26%. The 2-year yield was unchanged at 4.63% and the 10-year at 4.92%. AlphaGen read: after the Nov. 20 drop, longer yields held their lower level on Monday rather than extending it.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis (DGS30)",
-   "source_url": "https://fred.stlouisfed.org/series/DGS30",
-   "checked": "2026-11-25T02:39:19Z"
   }
  ]
 }

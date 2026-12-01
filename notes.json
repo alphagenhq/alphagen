@@ -1,6 +1,59 @@
 {
- "updated": "2026-12-01T12:39:17Z",
+ "updated": "2026-12-01T16:40:06Z",
  "items": [
+  {
+   "id": "2026-12-01-growth-and-inflation-diverge-before-dec-9-fomc",
+   "time": "2026-12-01T16:40:06Z",
+   "tag": "MACRO",
+   "title": "Strong growth, sticky prices: the data heading into the Dec. 9 FOMC",
+   "dek": "Q3 GDP was revised up to 4.3%, while October PCE prices ran 3.8% from a year earlier.",
+   "key_points": [
+    "BEA: Q3 real GDP rose at a 4.3% annual rate in the second estimate, revised up 0.9 point from 3.4%; real GDI rose 4.4%.",
+    "BEA: October PCE prices rose 3.8% from a year earlier and 3.3% excluding food and energy; the saving rate was 4.1%.",
+    "BLS: October payrolls rose 165,000, unemployment was 4.1%, and real average hourly earnings for all employees were unchanged.",
+    "FRED: the 10-year minus 2-year Treasury spread was 0.19 point on Nov. 30; the 2-year yield was 4.69% on Nov. 27."
+   ],
+   "body": [
+    "Three official releases from the past week point in different directions. BEA's second estimate put third-quarter real GDP growth at a 4.3% annual rate, revised up 0.9 percentage point from 3.4%, and real GDI at 4.4%. Real final sales to private domestic purchasers rose 5.8%. On the price side, BEA's October release put the PCE price index up 3.8% from a year earlier and 3.3% excluding food and energy.",
+    "The monthly detail is less uniform than the quarterly headline. October real PCE was unchanged in percent terms (a decrease of $5.8 billion, less than 0.1 percent), while real disposable income rose 0.5% after falling 0.2% in September. BEA's saving rate was 4.1%. BLS reported October payrolls up 165,000 with unemployment at 4.1%, and BLS real average hourly earnings for all employees were unchanged because a 0.4% rise in earnings matched a 0.4% rise in CPI-U.",
+    {
+     "h": "What markets show"
+    },
+    "On FRED's latest readings, the 2-year Treasury yield was 4.69% and the 10-year 4.94% on Nov. 27, and the 10-year minus 2-year spread was 0.19 percentage point on Nov. 30. The ICE BofA high-yield spread was 3.68 on Nov. 27 against 0.97 for investment grade. Initial jobless claims were 189,000 for the week ended Nov. 21.",
+    "Put together, the data describe an economy growing quickly on the quarterly measure while the PCE price index is up 3.8% from a year earlier. That is the backdrop for the FOMC decision, scheduled for Dec. 9 with projections, and for the November jobs report due Dec. 4 and November CPI due Dec. 10.",
+    {
+     "h": "What to watch"
+    },
+    "Third-estimate GDP and the November personal income release are both scheduled for Dec. 23 per BEA. Because the Q3 revision was driven largely by investment and consumer spending, later revisions could shift the growth picture again. For everyday investors, the practical point is that growth and inflation are being reported side by side, so cash and bond returns are best judged against the 3.8% inflation reading rather than a single headline number. This is general education, not a recommendation."
+   ],
+   "sources": [
+    {
+     "name": "BEA, GDP (Second Estimate) and Corporate Profits, 3rd Quarter 2026",
+     "url": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026"
+    },
+    {
+     "name": "BEA, Personal Income and Outlays, October 2026",
+     "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026"
+    },
+    {
+     "name": "BLS, Employment Situation, October 2026",
+     "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
+    },
+    {
+     "name": "BLS, Real Earnings, October 2026",
+     "url": "https://www.bls.gov/news.release/realer.nr0.htm"
+    },
+    {
+     "name": "FRED, Federal Reserve Bank of St. Louis",
+     "url": "https://fred.stlouisfed.org/"
+    },
+    {
+     "name": "Federal Reserve, FOMC calendar",
+     "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    }
+   ],
+   "checked": "2026-12-01T16:40:06Z"
+  },
   {
    "id": "2026-12-01-morning-brief",
    "time": "2026-12-01T12:39:17Z",
