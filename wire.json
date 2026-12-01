@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-01T13:38:55Z",
+ "updated": "2026-12-01T14:44:49Z",
  "items": [
+  {
+   "id": "2026-12-01-ecb-cipollone-asian-banker-tips-upi-pilot-h1-2027",
+   "time": "2026-12-01T14:49:49Z",
+   "tag": "GLOBAL",
+   "headline": "Cipollone: ECB plans TIPS-India UPI link pilot in first half of 2027",
+   "take": "In a Nov. 30 interview with The Asian Banker, the ECB's Piero Cipollone said the Eurosystem is working to link its TARGET Instant Payment Settlement (TIPS) service with India's Unified Payments Interface, with a pilot planned for the first half of 2027. He said the link would give banks in India a direct connection with banks in Europe without a long chain of correspondent banks, making payments faster and cheaper. AlphaGen read: this is a pilot plan, not a launched service.",
+   "source_name": "ECB, Interview with The Asian Banker (Nov. 30, 2026)",
+   "source_url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html",
+   "checked": "2026-12-01T14:44:49Z"
+  },
+  {
+   "id": "2026-12-01-ecb-cipollone-asian-banker-pontes-esm-1bn-bond-eib-french-cp-300bn",
+   "time": "2026-12-01T15:03:49Z",
+   "tag": "DEBT",
+   "headline": "Cipollone: Pontes settled ESM's EUR 1B digital bond; EIB to follow",
+   "take": "Cipollone told The Asian Banker that Pontes, launched in September, lets participants settle tokenised asset trades in central bank money, and that the European Stability Mechanism's EUR 1 billion digitally native bond was settled through it. He said the European Investment Bank will also issue on distributed ledger technology and that the French commercial paper market, a EUR 300 billion market, is moving fully onto DLT. AlphaGen read: he described this as a move from experimentation to adoption, while saying he could not say how many transactions there will be.",
+   "source_name": "ECB, Interview with The Asian Banker (Nov. 30, 2026)",
+   "source_url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html",
+   "checked": "2026-12-01T14:44:49Z"
+  },
+  {
+   "id": "2026-12-01-ecb-cipollone-asian-banker-stablecoins-shift-retail-to-corporate-deposits",
+   "time": "2026-12-01T15:17:49Z",
+   "tag": "CRYPTO",
+   "headline": "Cipollone: stablecoin uptake could swap retail deposits for corporate ones",
+   "take": "Cipollone said that if retail customers convert deposits into stablecoins, total deposits may not change but their composition would: retail deposits would be replaced by corporate deposits, which he described as more volatile and more expensive. He said that affects banks' ability to lend, and that they may lend less or charge more. He also said stablecoins are backed one-to-one by assets, unlike central bank money, which central banks can supply elastically. AlphaGen read: this is the ECB's stated concern about funding mix, not a measured effect.",
+   "source_name": "ECB, Interview with The Asian Banker (Nov. 30, 2026)",
+   "source_url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html",
+   "checked": "2026-12-01T14:44:49Z"
+  },
+  {
+   "id": "2026-12-01-eia-heat-content-electricity-3412-btu-kwh-captured-energy-gas-heat-rate-down",
+   "time": "2026-12-01T15:31:49Z",
+   "tag": "ENERGY",
+   "headline": "EIA: renewables counted at 3,412 Btu/kWh; gas heat rate down since 2001",
+   "take": "In a Nov. 24 Today in Energy note, EIA said it converts noncombustible renewables such as hydro, wind, solar and geothermal to Btu using the heat content of electricity, a constant 3,412 Btu/kWh, under a captured-energy approach that is net of conversion losses. EIA said heat rates for coal and petroleum generation have risen slightly since 2001, while the natural gas heat rate has gone down, due in part to more efficient combined-cycle plants. AlphaGen read: this is a methodology note, relevant to how energy-mix comparisons are built.",
+   "source_name": "EIA, Today in Energy (Nov. 24, 2026)",
+   "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68504",
+   "checked": "2026-12-01T14:44:49Z"
+  },
   {
    "id": "2026-12-01-cheniere-ccl-expansion-phase1-6-7mtpa-platform-73-77-mtpa-early-2030s",
    "time": "2026-12-01T13:40:55Z",
@@ -5006,47 +5046,6 @@
    "source_name": "FRED, Federal Reserve Bank of St. Louis (BAMLH0A1HYBB, BAMLH0A3HYC, BAMLC0A4CBBB)",
    "source_url": "https://fred.stlouisfed.org/series/BAMLH0A1HYBB",
    "checked": "2026-11-25T01:39:08Z"
-  },
-  {
-   "id": "2026-11-25-fred-oecd-10y-yields-oct-gilt-534-bund-342-jgb-276",
-   "time": "2026-11-25T02:05:00Z",
-   "tag": "GLOBAL",
-   "headline": "October long-term yields: UK 5.34%, Germany 3.42%, Japan 2.76%",
-   "take": "OECD monthly long-term government bond yields on FRED for October 2026 were 5.34% in the UK (up from 5.24% in September, highest monthly reading since July 2007), 3.42% in Germany (down from 3.47%) and 2.76% in Japan (down from 3.05%). The UK-Germany gap widened to 192 bp from 177 bp. AlphaGen read: the three markets moved in different directions in October, with UK yields continuing a climb that began in February.",
-   "source_name": "OECD via FRED, Federal Reserve Bank of St. Louis (IRLTLT01GBM156N, IRLTLT01DEM156N, IRLTLT01JPM156N)",
-   "source_url": "https://fred.stlouisfed.org/series/IRLTLT01GBM156N",
-   "checked": "2026-11-25T01:39:08Z"
-  },
-  {
-   "id": "2026-11-25-fred-housing-starts-oct-1309k-up-9p9pct-from-sep",
-   "time": "2026-11-25T02:13:00Z",
-   "tag": "HOUSING",
-   "headline": "Housing starts rose to 1.309M annual rate in October, up 9.9% from September",
-   "take": "Census housing starts, as published on FRED, were 1,309 thousand at a seasonally adjusted annual rate in October, up 9.9% from 1,191 thousand in September and 2.8% above the 1,273 thousand of October 2025. Starts had fallen in July, August and September, from 1,439 thousand in June. Building permits were 1,295 thousand in October. AlphaGen read: October's rebound ended a three-month decline, with starts running 14 thousand above permits.",
-   "source_name": "U.S. Census Bureau / HUD via FRED (HOUST, PERMIT)",
-   "source_url": "https://fred.stlouisfed.org/series/HOUST",
-   "checked": "2026-11-25T01:39:08Z"
-  },
-  {
-   "id": "2026-11-25-qsr-completes-1b-secured-notes-6p000-2031-6p400-2036",
-   "time": "2026-11-25T00:41:00Z",
-   "tag": "DEBT",
-   "headline": "Restaurant Brands completes $1.0B secured notes: 6.000% 2031, 6.400% 2036",
-   "take": "Restaurant Brands International's 8-K says its subsidiaries 1011778 B.C. Unlimited Liability Company and New Red Finance completed the offering on Nov. 24, 2026: $500.0M of 6.000% Senior Secured Notes due 2031 and $500.0M of 6.400% due 2036. Proceeds are to repay part of its term loan B borrowings, plus fees and expenses. AlphaGen read: the filing shows a swap of floating-rate bank debt for fixed-rate secured notes with maturities in 2031 and 2036.",
-   "source_name": "Restaurant Brands International, Form 8-K (Nov. 24, 2026)",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/0001618756/000161875626000061/qsr-20261124.htm",
-   "ticker": "NYSE:QSR",
-   "checked": "2026-11-25T00:39:28Z"
-  },
-  {
-   "id": "2026-11-25-fed-g17-oct-capacity-utilization-76p4",
-   "time": "2026-11-25T00:53:00Z",
-   "tag": "MACRO",
-   "headline": "Fed G.17: October capacity utilization fell to 76.4%, 3.0 points below long-run average",
-   "take": "The Federal Reserve's Nov. 17 release says capacity utilization dropped to 76.4% in October, 3.0 percentage points below its 1972-2025 average. By sector it was 76.0% in manufacturing, 86.4% in mining and 70.2% in utilities. AlphaGen read: the Board's annual revision, planned for Nov. 24, will restate these indexes, so the October rates may be revised.",
-   "source_name": "Federal Reserve Board, G.17 Industrial Production and Capacity Utilization",
-   "source_url": "https://www.federalreserve.gov/releases/g17/20261117/g17.txt",
-   "checked": "2026-11-25T00:39:28Z"
   }
  ]
 }
