@@ -1,6 +1,57 @@
 {
- "updated": "2026-12-01T14:44:49Z",
+ "updated": "2026-12-01T15:44:20Z",
  "items": [
+  {
+   "id": "2026-12-01-bowman-testimony-exam-cycle-threshold-3b-to-6b",
+   "time": "2026-12-01T15:44:14Z",
+   "tag": "FED",
+   "headline": "Bowman: agencies raised 18-month exam-cycle asset threshold from $3B to $6B",
+   "take": "In testimony to the House Financial Services Committee on Dec. 1, Fed Vice Chair for Supervision Michelle Bowman said the federal banking agencies issued an interim final rule in September increasing the applicable asset threshold from $3 billion to $6 billion, expanding eligibility for the 18-month exam cycle as required by the 21st Century ROAD to Housing Act. She said the Board will also consider broader reforms to asset-based thresholds, including the $10 billion community bank definition. AlphaGen read: more small banks fall under a lighter exam calendar.",
+   "source_name": "Federal Reserve Board, Bowman testimony to House Financial Services Committee (Dec. 1, 2026)",
+   "source_url": "https://www.federalreserve.gov/newsevents/testimony/bowman20261201a.htm",
+   "checked": "2026-12-01T15:44:20Z"
+  },
+  {
+   "id": "2026-12-01-bowman-testimony-basel-iii-gsib-finalize-shortly-stress-test-averaging",
+   "time": "2026-12-01T15:54:14Z",
+   "tag": "FED",
+   "headline": "Bowman: Fed expects to finalize Basel III and GSIB surcharge 'shortly'",
+   "take": "Bowman told the House Financial Services Committee on Dec. 1 that the Fed expects to finalize the Basel III proposal and the GSIB surcharge framework shortly. She also said the Board finalized stress-testing reforms on Sept. 30, which reduce stress capital buffer volatility by averaging results from the two most recent annual tests. AlphaGen read: no final rule or effective date was announced in the testimony.",
+   "source_name": "Federal Reserve Board, Bowman testimony to House Financial Services Committee (Dec. 1, 2026)",
+   "source_url": "https://www.federalreserve.gov/newsevents/testimony/bowman20261201a.htm",
+   "checked": "2026-12-01T15:44:20Z"
+  },
+  {
+   "id": "2026-12-01-bowman-testimony-regulation-o-thresholds-1979-auto-adjust-5-years",
+   "time": "2026-12-01T16:04:14Z",
+   "tag": "FED",
+   "headline": "Bowman: Reg O proposal would auto-adjust thresholds every five years",
+   "take": "In her Dec. 1 testimony, Bowman said the Board requested comment in July on modernizing Regulation O, whose thresholds in many cases had not been updated since 1979. She said the proposal would include a mechanism to automatically adjust fixed-dollar thresholds every five years. AlphaGen read: this is a proposal out for comment, not a final rule.",
+   "source_name": "Federal Reserve Board, Bowman testimony to House Financial Services Committee (Dec. 1, 2026)",
+   "source_url": "https://www.federalreserve.gov/newsevents/testimony/bowman20261201a.htm",
+   "checked": "2026-12-01T15:44:20Z"
+  },
+  {
+   "id": "2026-12-01-bowman-testimony-starling-second-report-svb-fragmented-responsibility",
+   "time": "2026-12-01T16:14:14Z",
+   "tag": "FED",
+   "headline": "Bowman: Starling's second SVB report cites fragmented Board-Reserve Bank authority",
+   "take": "Bowman said in Dec. 1 testimony that Starling Advisory Group's second report found supervisory actions failed to mitigate SVB's key vulnerabilities, which it attributed to fragmented responsibility, authority and accountability between the Board and Reserve Banks. She said the first report found supervisory staff knew, or should have known, about SVB's key vulnerabilities as early as March 2022. AlphaGen read: the Fed is tying its supervision restructuring to these findings.",
+   "source_name": "Federal Reserve Board, Bowman testimony to House Financial Services Committee (Dec. 1, 2026)",
+   "source_url": "https://www.federalreserve.gov/newsevents/testimony/bowman20261201a.htm",
+   "checked": "2026-12-01T15:44:20Z"
+  },
+  {
+   "id": "2026-12-01-news-corp-nws-8k-dec1-buyback-1b-program-357m-class-a-shares",
+   "time": "2026-12-01T16:24:14Z",
+   "tag": "EQUITIES",
+   "headline": "News Corp 8-K: ASX buy-back notices cite $1B repurchase program",
+   "take": "News Corp filed a Form 8-K dated Dec. 1 attaching ASX Appendix 3C daily buy-back notifications under its repurchase program of up to an aggregate of US$1 billion of Class A and Class B common stock, authorized as of July 15, 2025. The Class A notice lists 357,131,404 securities on issue in the class and Goldman Sachs & Co. LLC as broker. AlphaGen read: this is routine ASX disclosure of an existing program, not a new authorization.",
+   "source_name": "SEC EDGAR, News Corp Form 8-K (Dec. 1, 2026)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1564708/000156470826000272/0001564708-26-000272.txt",
+   "ticker": "NASDAQ:NWSA",
+   "checked": "2026-12-01T15:44:20Z"
+  },
   {
    "id": "2026-12-01-ecb-cipollone-asian-banker-tips-upi-pilot-h1-2027",
    "time": "2026-12-01T14:49:49Z",
@@ -4996,56 +5047,6 @@
    "source_name": "FRED, Federal Reserve Bank of St. Louis (DGS30)",
    "source_url": "https://fred.stlouisfed.org/series/DGS30",
    "checked": "2026-11-25T02:39:19Z"
-  },
-  {
-   "id": "2026-11-25-fred-30y-2y-gap-nov23-66bp-vs-59bp-nov13",
-   "time": "2026-11-25T03:12:00Z",
-   "tag": "RATES",
-   "headline": "30-year yield sat 66 bp above the 2-year on Nov. 23, up from 59 bp on Nov. 13",
-   "take": "FRED data put the 30-year Treasury yield at 5.29% and the 2-year at 4.63% on Nov. 23, a gap of 66 basis points by AlphaGen's calculation. On Nov. 13 the yields were 5.47% and 4.88%, a 59 bp gap, and on Nov. 20 the gap was 68 bp. AlphaGen read: the long end has fallen less than the short end over the period, so the curve is steeper than it was ten days earlier.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis (DGS30, DGS2)",
-   "source_url": "https://fred.stlouisfed.org/series/DGS30",
-   "checked": "2026-11-25T02:39:19Z"
-  },
-  {
-   "id": "2026-11-25-fred-10y-real-279-plus-breakeven-213-nov23",
-   "time": "2026-11-25T03:26:00Z",
-   "tag": "RATES",
-   "headline": "10-year yield of 4.92% on Nov. 23 split into 2.79% real yield and 2.13% breakeven",
-   "take": "FRED shows the 10-year Treasury yield at 4.92% on Nov. 23, the 10-year inflation-indexed (TIPS) yield at 2.79%, up from 2.77% on Nov. 20, and the 10-year breakeven inflation rate at 2.13%, down from 2.15%. The real yield plus breakeven equals the nominal yield. AlphaGen read: with the nominal yield unchanged on the day, the small shift was from inflation compensation to the real component.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis (DGS10, DFII10, T10YIE)",
-   "source_url": "https://fred.stlouisfed.org/series/DFII10",
-   "checked": "2026-11-25T02:39:19Z"
-  },
-  {
-   "id": "2026-11-25-fred-breakevens-nov24-5y-211-10y-212-lowest-since-2024",
-   "time": "2026-11-25T01:41:00Z",
-   "tag": "RATES",
-   "headline": "Treasury breakevens fall again: 5-year 2.11%, 10-year 2.12% on Nov. 24",
-   "take": "FRED shows the 5-year breakeven inflation rate at 2.11% on Nov. 24, down from 2.26% on Nov. 17, and the 10-year at 2.12%, down from 2.21%. The 5-year was last at or below 2.11% on Oct. 3, 2024, and the 10-year last at or below 2.12% on Sept. 18, 2024. AlphaGen read: breakevens are the gap between nominal and inflation-protected Treasury yields, so they measure what the market is pricing for inflation compensation, not an official forecast.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis (T5YIE, T10YIE)",
-   "source_url": "https://fred.stlouisfed.org/series/T5YIE",
-   "checked": "2026-11-25T01:39:08Z"
-  },
-  {
-   "id": "2026-11-25-fred-3m-bill-nov23-437-37bp-above-fed-range-top",
-   "time": "2026-11-25T01:49:00Z",
-   "tag": "FED",
-   "headline": "3-month Treasury yield rose to 4.37% on Nov. 23, 37 bp above Fed range top",
-   "take": "FRED shows the 3-month constant-maturity Treasury yield at 4.37% on Nov. 23, up from 4.32% on Nov. 20 and the highest since July 31, 2025. The Fed's federal funds target range is 3.75% to 4.00%, so the bill yield sat 37 bp above the top of the range. With the 10-year at 4.92%, the 10-year minus 3-month gap narrowed to 55 bp from 60 bp. AlphaGen read: the front end of the curve moved up while longer yields were unchanged on the day.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis (DGS3MO, DGS10, DFEDTARU)",
-   "source_url": "https://fred.stlouisfed.org/series/DGS3MO",
-   "checked": "2026-11-25T01:39:08Z"
-  },
-  {
-   "id": "2026-11-25-fred-hy-tiers-nov23-bb-219-ccc-1387-bbb-120",
-   "time": "2026-11-25T01:57:00Z",
-   "tag": "CREDIT",
-   "headline": "Credit spreads narrowed across tiers on Nov. 23: BB 2.19%, CCC 13.87%, BBB 1.20%",
-   "take": "ICE BofA option-adjusted spreads on FRED fell on Nov. 23 from Nov. 20: BB 2.19% (from 2.29%, down 10 bp), CCC and lower 13.87% (from 14.02%, down 15 bp) and BBB 1.20% (from 1.22%, down 2 bp). The BB and CCC readings were still above their Nov. 16 levels of 1.96% and 13.10%. AlphaGen read: the pullback was broad, but weekly levels remain wider than at the start of the week.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis (BAMLH0A1HYBB, BAMLH0A3HYC, BAMLC0A4CBBB)",
-   "source_url": "https://fred.stlouisfed.org/series/BAMLH0A1HYBB",
-   "checked": "2026-11-25T01:39:08Z"
   }
  ]
 }
