@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-01T01:39:30Z",
+ "updated": "2026-12-01T02:50:00Z",
  "items": [
+  {
+   "id": "2026-11-30-fred-dollar-per-euro-1p0894-nov23-from-1p0981-nov20",
+   "time": "2026-12-01T02:50:00Z",
+   "tag": "FX",
+   "headline": "FRED: dollars per euro 1.0894 on Nov. 23, from 1.0981 on Nov. 20",
+   "take": "FRED's latest dated observation for U.S. dollars per euro (DEXUSEU, H.10 noon buying rates) was 1.0894 on Nov. 23, versus 1.0981 on Nov. 20 and 1.1004 on Nov. 16. The series reads 1.0968 to 1.1016 across Nov. 17-20. AlphaGen read: the Nov. 23 print is the lowest of the six observations in the latest FRED pull, which stops at that date.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis",
+   "source_url": "https://fred.stlouisfed.org/series/DEXUSEU",
+   "checked": "2026-12-01T02:50:00Z"
+  },
+  {
+   "id": "2026-11-30-fred-yen-159p28-nov23-from-158p76-nov20",
+   "time": "2026-12-01T03:05:00Z",
+   "tag": "FX",
+   "headline": "FRED: yen per dollar 159.28 on Nov. 23, from 158.76 on Nov. 20",
+   "take": "FRED's latest dated observation for Japanese yen per U.S. dollar (DEXJPUS) was 159.28 on Nov. 23, up 0.52 from 158.76 on Nov. 20; the Nov. 16-23 range in the pull was 158.76 to 159.76. AlphaGen read: the series stayed within about one yen of 159 across the six observations.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis",
+   "source_url": "https://fred.stlouisfed.org/series/DEXJPUS",
+   "checked": "2026-12-01T02:50:00Z"
+  },
   {
    "id": "2026-12-01-bea-oct-personal-income-0p7pct-dpi-0p8-saving-rate-4p1",
    "time": "2026-12-01T01:47:30Z",
@@ -5028,26 +5048,6 @@
    "take": "The Federal Reserve Board on Nov. 24, 2026 released at 2:00 p.m. EST the minutes of its meetings on Oct. 19 and Oct. 28 to review and determine discount rates on credit provided to depository institutions through the discount window. The Board says its process for setting the discount rate is distinct from the process the FOMC follows in setting the federal funds rate target range. AlphaGen read: these minutes are a separate record from the FOMC minutes, so they are not a guide to the funds-rate path.",
    "source_name": "Federal Reserve Board",
    "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
-   "checked": "2026-11-24T20:39:05Z"
-  },
-  {
-   "id": "2026-11-24-fred-rrp-nov24-0p301b-from-0p350b",
-   "time": "2026-11-24T20:57:05Z",
-   "tag": "FED",
-   "headline": "Overnight reverse repo take-up $0.301B on Nov. 24, down from $0.350B",
-   "take": "FRED shows overnight reverse repurchase agreement take-up (RRPONTSYD) at $0.301 billion on Nov. 24, versus $0.350 billion on Nov. 23 (-$0.049 billion) and $0.405 billion on Nov. 19. It is the lowest of the six daily readings from Nov. 17 to Nov. 24. AlphaGen read: the facility remains a sub-$1 billion footnote to funding markets.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis",
-   "source_url": "https://fred.stlouisfed.org/series/RRPONTSYD",
-   "checked": "2026-11-24T20:39:05Z"
-  },
-  {
-   "id": "2026-11-24-boe-pinto-fpc-external-member-jan-2027",
-   "time": "2026-11-24T21:05:05Z",
-   "tag": "GLOBAL",
-   "headline": "Bank of England: Daniel Pinto appointed external FPC member from Jan. 4, 2027",
-   "take": "The Chancellor of the Exchequer has appointed Daniel E. Pinto, most recently Vice Chairman of JPMorgan Chase, as an external member of the Financial Policy Committee for a 3-year term beginning Jan. 4, 2027. He fills the seat of Jonathan Hall, who steps down on Dec. 31, 2026, and the appointment is subject to Treasury Select Committee scrutiny on Dec. 15, 2026. AlphaGen read: the FPC has thirteen members, five of them external.",
-   "source_name": "Bank of England",
-   "source_url": "https://www.bankofengland.co.uk/news/2026/november/daniel-pinto-appointment-fpc",
    "checked": "2026-11-24T20:39:05Z"
   }
  ]
