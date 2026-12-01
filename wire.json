@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-01T02:50:00Z",
+ "updated": "2026-12-01T03:44:28Z",
  "items": [
+  {
+   "id": "2026-12-01-fred-30y-2y-spread-0p64-nov27-from-0p63-nov25",
+   "time": "2026-12-01T03:49:28Z",
+   "tag": "DEBT",
+   "headline": "Treasury 30-year minus 2-year spread 0.64 pt on Nov. 27, from 0.63 on Nov. 25",
+   "take": "FRED's constant-maturity series show the 30-year yield at 5.33% and the 2-year at 4.69% on Nov. 27, a 0.64 percentage-point gap versus 0.63 (5.24% less 4.61%) on Nov. 25. Across the six observations from Nov. 19 to Nov. 27 the gap ran between 0.63 and 0.68, the high coming on Nov. 20. AlphaGen read: the 2-year and 30-year rose by 8bp and 9bp over Nov. 25-27, so the gap barely moved even as both ends repriced.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis",
+   "source_url": "https://fred.stlouisfed.org/series/DGS30",
+   "checked": "2026-12-01T03:44:28Z"
+  },
+  {
+   "id": "2026-12-01-fred-2y-yield-0p71-above-sofr-nov27",
+   "time": "2026-12-01T04:04:28Z",
+   "tag": "RATES",
+   "headline": "2-year Treasury yield 4.69% sat 71bp above SOFR's 3.98% on Nov. 27",
+   "take": "On Nov. 27, FRED shows the 2-year Treasury constant-maturity yield at 4.69% and the secured overnight financing rate (SOFR) at 3.98%, a 0.71 percentage-point gap. On Nov. 25 the figures were 4.61% and 3.95%, a 0.66-point gap. AlphaGen read: the gap widened by 5bp over those two days, as the 2-year yield rose 8bp while SOFR rose 3bp.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis",
+   "source_url": "https://fred.stlouisfed.org/series/DGS2",
+   "checked": "2026-12-01T03:44:28Z"
+  },
   {
    "id": "2026-11-30-fred-dollar-per-euro-1p0894-nov23-from-1p0981-nov20",
    "time": "2026-12-01T02:50:00Z",
@@ -5028,27 +5048,6 @@
    "source_name": "U.S. Energy Information Administration, Today in Energy",
    "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68504",
    "checked": "2026-11-24T21:45:15Z"
-  },
-  {
-   "id": "2026-11-24-fcx-ptfi-completes-6p90-notes-redeems-4p763-2027",
-   "time": "2026-11-24T20:41:05Z",
-   "tag": "DEBT",
-   "headline": "Freeport unit completes $750M 6.90% notes, will redeem $750M 4.763% 2027 notes",
-   "take": "Freeport-McMoRan's 8-K says PT Freeport Indonesia, a 48.76%-owned subsidiary, announced completion on Nov. 24, 2026 (Indonesia time) of its US$750.0 million offering of 6.90% senior notes due 2033. PTFI also issued notice to redeem all of its US$750.0 million 4.763% Senior Notes due 2027 on Dec. 24, 2026, funded by the offering proceeds and cash on hand. AlphaGen read: the filing describes a refinancing of equal principal at a stated coupon 2.137 points higher.",
-   "source_name": "Freeport-McMoRan Inc., Form 8-K (SEC EDGAR)",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/831259/000083125926000055/0000831259-26-000055.txt",
-   "ticker": "NYSE:FCX",
-   "checked": "2026-11-24T20:39:05Z"
-  },
-  {
-   "id": "2026-11-24-fed-discount-rate-minutes-oct19-oct28",
-   "time": "2026-11-24T20:49:05Z",
-   "tag": "FED",
-   "headline": "Fed releases discount-rate meeting minutes for Oct. 19 and Oct. 28",
-   "take": "The Federal Reserve Board on Nov. 24, 2026 released at 2:00 p.m. EST the minutes of its meetings on Oct. 19 and Oct. 28 to review and determine discount rates on credit provided to depository institutions through the discount window. The Board says its process for setting the discount rate is distinct from the process the FOMC follows in setting the federal funds rate target range. AlphaGen read: these minutes are a separate record from the FOMC minutes, so they are not a guide to the funds-rate path.",
-   "source_name": "Federal Reserve Board",
-   "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
-   "checked": "2026-11-24T20:39:05Z"
   }
  ]
 }
