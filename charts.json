@@ -1,6 +1,25 @@
 {
- "updated": "2026-11-30T12:41:00Z",
+ "updated": "2026-12-01T12:39:17Z",
  "items": [
+  {
+   "id": "2026-12-01-10y-2y-spread-nov30",
+   "time": "2026-12-01T12:39:17Z",
+   "title": "10-year minus 2-year Treasury spread 0.19 point on Nov. 30, from 0.29 on Nov. 20",
+   "subtitle": "Treasury constant-maturity spread via FRED, percentage points",
+   "series": [
+    {
+     "id": "T10Y2Y",
+     "label": "10-year minus 2-year spread",
+     "t": "lvl"
+    }
+   ],
+   "start": "2025-12-01",
+   "units": "Percentage points",
+   "take": "FRED shows the 10-year minus 2-year Treasury spread at 0.19 percentage point on Nov. 30, from 0.25 on Nov. 27 and 0.29 on Nov. 20. Between Nov. 20 and Nov. 27 the 2-year yield rose from 4.63% to 4.69% and the 10-year from 4.92% to 4.94%. AlphaGen read: the spread narrowed 0.10 point from Nov. 20 to Nov. 30 (our calculation), and through Nov. 27 the move came from the 2-year yield rising more than the 10-year.",
+   "source": "FRED, Federal Reserve Bank of St. Louis (U.S. Treasury)",
+   "source_url": "https://fred.stlouisfed.org/series/T10Y2Y",
+   "checked": "2026-12-01T12:43:17Z"
+  },
   {
    "id": "2026-11-30-mortgage-vs-10yr-nov25",
    "time": "2026-11-30T12:41:00Z",

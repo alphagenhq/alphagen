@@ -1,6 +1,78 @@
 {
- "updated": "2026-11-30T21:40:15Z",
+ "updated": "2026-12-01T12:39:17Z",
  "items": [
+  {
+   "id": "2026-12-01-morning-brief",
+   "time": "2026-12-01T12:39:17Z",
+   "tag": "MACRO",
+   "series": "morning-brief",
+   "title": "Morning Brief: JOLTS and Bowman's testimony at 10 a.m., with the jobs report Friday and the Fed Dec. 9",
+   "dek": "October JOLTS and construction spending are due at 10:00 a.m. ET; the November jobs report follows Friday, Dec. 4 at 8:30 a.m., ahead of the Dec. 9 FOMC decision.",
+   "key_points": [
+    "Today at 10:00 a.m. ET: BLS JOLTS job openings (October) and Census construction spending (October); Fed Vice Chair for Supervision Bowman testifies to House Financial Services at 10:00 a.m. ET.",
+    "This week and next: November jobs report Dec. 4 at 8:30 a.m. ET, FOMC decision Dec. 9, and November CPI Dec. 10 at 8:30 a.m. ET.",
+    "BEA: October PCE prices rose 3.8% from a year earlier and 3.3% excluding food and energy; real consumer spending fell $5.8 billion and the saving rate was 4.1%.",
+    "BLS: October payrolls rose 165,000 and unemployment was 4.1%; FRED shows initial jobless claims of 189,000 for the week ended Nov. 21.",
+    "FRED: the 10-year minus 2-year Treasury spread was 0.19 percentage point on Nov. 30, from 0.29 on Nov. 20, and the 2-year yield was 4.69% on Nov. 27."
+   ],
+   "talking_points": [
+    "Is inflation still a problem? Yes, by the latest official data. BEA reported that the PCE price index rose 3.8% from a year earlier in October, and 3.3% excluding food and energy. For savers, that is a reason to compare what your cash earns with inflation, not just with last year's balance.",
+    "Will Friday's jobs report decide what the Fed does? Not on its own. BLS reported 165,000 payrolls and a 4.1% unemployment rate for October, and the November report arrives Dec. 4, five days before the Dec. 9 FOMC decision. If your income depends on the job market, a steady report is a good prompt to review your emergency savings.",
+    "Is the economy slowing down? The data are mixed. BEA's second estimate put third-quarter real GDP growth at a 4.3% annual rate, but October real consumer spending fell $5.8 billion. Because one month does not make a trend, long-term investors are usually better served by sticking to their plan than reacting to a single report."
+   ],
+   "body": [
+    "Tuesday's calendar is built around 10:00 a.m. ET. BLS lists the October JOLTS job openings report and Census lists October construction spending, and the Federal Reserve Board's December calendar lists testimony by Vice Chair for Supervision Michelle Bowman before the House Financial Services Committee in a hearing titled Oversight of Prudential Regulators. The larger events follow this week: the November Employment Situation on Friday, Dec. 4 at 8:30 a.m., the FOMC rate decision on Dec. 9 and November CPI on Dec. 10 at 8:30 a.m.",
+    {
+     "h": "Inflation and spending"
+    },
+    "BEA's October release put the PCE price index up 0.3% on the month and 3.8% from a year earlier, with the measure excluding food and energy up 0.3% on the month and 3.3% on the year. Personal income increased $201.8 billion, or 0.7%, disposable personal income rose 0.8%, and the personal saving rate was 4.1%. Real PCE decreased $5.8 billion, less than 0.1% at a monthly rate. BLS reported October CPI up 0.4% after 0.6% in September, with the index excluding food and energy up 0.3%, as it was in September and August.",
+    {
+     "h": "Growth and the labor market"
+    },
+    "BEA's second estimate had real GDP rising at a 4.3% annual rate in the third quarter, revised up 0.9 percentage point from the advance estimate, with real final sales to private domestic purchasers up 5.8%. The third estimate is scheduled for Dec. 23. BLS reported that nonfarm payrolls rose by 165,000 in October and the unemployment rate was 4.1%, in a range of 4.1% to 4.3% since March. FRED shows initial claims at 189,000 for the week ended Nov. 21, from 202,000 the week before.",
+    {
+     "h": "Rates"
+    },
+    "FRED shows the 2-year Treasury yield at 4.69% and the 10-year at 4.94% on Nov. 27, from 4.61% and 4.85% on Nov. 25. The 10-year minus 2-year spread was 0.19 percentage point on Nov. 30, from 0.25 on Nov. 27 and 0.29 on Nov. 20. SOFR was 3.98% on Nov. 27. The 10-year breakeven inflation rate was 2.15% on Nov. 30 (all FRED).",
+    "In Europe, the ECB published an interview with Executive Board member Piero Cipollone. He said a digital euro pilot would begin in September 2027 with around 40,000 Eurosystem employees, and that a 2029 launch depends on legislation being in place by the end of 2026.",
+    "Taken together, the official record heads into the jobs report with PCE inflation measures above 3%, a labor market that has held in a narrow unemployment range, and a flatter Treasury curve than ten days ago. The next set of readings, JOLTS today and payrolls Friday, are the last major labor-market inputs before the Fed meets on Dec. 9."
+   ],
+   "sources": [
+    {
+     "name": "BEA, Personal Income and Outlays, October 2026",
+     "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026"
+    },
+    {
+     "name": "BEA, GDP (Second Estimate) and Corporate Profits, 3rd Quarter 2026",
+     "url": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026"
+    },
+    {
+     "name": "BLS, Employment Situation, October 2026",
+     "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
+    },
+    {
+     "name": "BLS, Consumer Price Index, October 2026",
+     "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
+    },
+    {
+     "name": "BLS, release schedule",
+     "url": "https://www.bls.gov/schedule/news_release/current_year.asp"
+    },
+    {
+     "name": "Federal Reserve Board, December 2026 calendar",
+     "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+    },
+    {
+     "name": "FRED, Federal Reserve Bank of St. Louis",
+     "url": "https://fred.stlouisfed.org/series/T10Y2Y"
+    },
+    {
+     "name": "ECB, Interview with The Banker",
+     "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html"
+    }
+   ],
+   "checked": "2026-12-01T12:43:17Z"
+  },
   {
    "id": "2026-11-30-the-close",
    "time": "2026-11-30T21:40:15Z",

@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-01T11:45:46Z",
+ "updated": "2026-12-01T12:39:17Z",
  "items": [
+  {
+   "id": "2026-12-01-ecb-cipollone-banker-digital-euro-pilot-sept-2027-launch-2029",
+   "time": "2026-12-01T12:41:17Z",
+   "tag": "GLOBAL",
+   "headline": "Cipollone: digital euro pilot set for Sept. 2027; 2029 launch needs 2026 law",
+   "take": "In an interview published Dec. 1 (conducted Nov. 20), ECB Executive Board member Piero Cipollone said a \"family and friends\" pilot would start in September 2027, open to around 40,000 Eurosystem employees and running about a year. He said that if digital euro legislation is in place by the end of 2026 the ECB will be ready to launch in 2029, and otherwise the timeline would have to be adjusted. AlphaGen read: the legislative step, not the ECB's own build, is the stated gating item.",
+   "source_name": "ECB, Interview with The Banker",
+   "source_url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
+   "checked": "2026-12-01T12:43:17Z"
+  },
+  {
+   "id": "2026-12-01-ecb-cipollone-banker-stablecoins-310b-to-280b",
+   "time": "2026-12-01T12:49:17Z",
+   "tag": "CRYPTO",
+   "headline": "Cipollone: stablecoins grew to $310B and are now about $280B",
+   "take": "Cipollone told The Banker that stablecoins \"grew rapidly to USD 310 billion and are now declining\", at around USD 280 billion, while the number of transactions is reported to be rising even as total value outstanding falls. He said he sees the system moving toward a two-tier structure similar to today's, partly because tokenised deposits operate within the existing legal framework, including deposit insurance. AlphaGen read: the gap he cites is about USD 30 billion, roughly 10% of the peak by our calculation.",
+   "source_name": "ECB, Interview with The Banker",
+   "source_url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
+   "checked": "2026-12-01T12:43:17Z"
+  },
+  {
+   "id": "2026-12-01-ecb-cipollone-banker-merchant-acceptance-staggered-approach",
+   "time": "2026-12-01T12:57:17Z",
+   "tag": "GLOBAL",
+   "headline": "Cipollone: legislators weighing staggered merchant acceptance of digital euro",
+   "take": "Cipollone said the digital euro would be legal tender, so all merchants in Europe would be obliged to accept it, and that the market is signalling some shops may need more time. He said legislators are considering a staggered approach and that the ECB will enable digital euro payments from day one, with a short period in which acceptance would be optional before becoming mandatory. He added that he does not know where the legislation will land.",
+   "source_name": "ECB, Interview with The Banker",
+   "source_url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
+   "checked": "2026-12-01T12:43:17Z"
+  },
+  {
+   "id": "2026-12-01-ecb-cipollone-banker-130-firms-digital-euro-ai-call",
+   "time": "2026-12-01T13:05:17Z",
+   "tag": "GLOBAL",
+   "headline": "ECB: 130 banks, fintechs and universities answered digital euro innovation call",
+   "take": "Cipollone said that in September the ECB invited private companies and organisations to explore how the digital euro can foster innovation, including applications of AI, and that 130 banks, fintechs and universities expressed interest. He cited agentic AI, fraud detection and conditional payments as possible uses, such as automating compensation claims for train delays. He called the biggest question the impact of AI on productivity, saying there is a lot of uncertainty but AI could be \"really transformational\".",
+   "source_name": "ECB, Interview with The Banker",
+   "source_url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
+   "checked": "2026-12-01T12:43:17Z"
+  },
+  {
+   "id": "2026-12-01-eia-global-electricity-31p8t-kwh-2025-vs-15p1t-2000-renewables-34pct",
+   "time": "2026-12-01T13:13:17Z",
+   "tag": "ENERGY",
+   "headline": "EIA: world generated 31.8T kWh in 2025, more than double 2000; renewables at 34%",
+   "take": "EIA said the world generated 31.8 trillion kWh of electricity in 2025 versus 15.1 trillion in 2000, a 2.1-fold increase by our calculation. Renewables rose from 2.9 trillion to 10.6 trillion kWh, lifting their share from 19% to 34% and surpassing coal, whose share fell from a 41% peak in 2007 to 33% in 2025. AlphaGen read: EIA says renewables became the world's largest source of generation in 2025, ahead of coal.",
+   "source_name": "EIA, Today in Energy",
+   "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68525",
+   "checked": "2026-12-01T12:43:17Z"
+  },
+  {
+   "id": "2026-12-01-eia-china-us-india-17p3t-kwh-2025-more-than-rest-of-world",
+   "time": "2026-12-01T13:21:17Z",
+   "tag": "ENERGY",
+   "headline": "EIA: China, U.S. and India generated 17.3T kWh in 2025, more than the rest of the world",
+   "take": "EIA said China, the United States and India have been the world's three largest electricity generators since 2013 and together produced 17.3 trillion kWh in 2025, more than the rest of the world combined. China generated 10.7 trillion kWh in 2025, up from 1.4 trillion in 2000, an average annual growth rate of 9%, while the U.S. produced 4.5 trillion kWh, with natural gas at 40%, renewables 26% and nuclear 17%. AlphaGen read: China alone was about one-third of the world's 31.8 trillion kWh.",
+   "source_name": "EIA, Today in Energy",
+   "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68525",
+   "checked": "2026-12-01T12:43:17Z"
+  },
   {
    "id": "2026-12-01-rba-nov3-cash-rate-4p85-hike-25bp",
    "time": "2026-12-01T11:45:46Z",
@@ -4987,67 +5047,6 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/0000047217/000004721726000054/hp103126exhibit991q426.htm",
    "ticker": "NYSE:HPQ",
    "checked": "2026-11-24T23:39:08Z"
-  },
-  {
-   "id": "2026-11-24-hpq-dividend-0p31-payable-jan-6-2027",
-   "time": "2026-11-25T00:17:00Z",
-   "tag": "EQUITIES",
-   "headline": "HP announces quarterly dividend of $0.31, up from $0.30",
-   "take": "HP declared a quarterly cash dividend of $0.31 per share, payable January 6, 2027 to stockholders of record at the close of business on December 9, 2026. The Q4 FY26 dividend paid was $0.30 per share. AlphaGen read: the increase is $0.01 per share per quarter.",
-   "source_name": "HP Inc., Form 8-K Exhibit 99.1 (Q4 FY26 results)",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/0000047217/000004721726000054/hp103126exhibit991q426.htm",
-   "ticker": "NYSE:HPQ",
-   "checked": "2026-11-24T23:39:08Z"
-  },
-  {
-   "id": "2026-11-24-fed-h10-won-nov20-1342p41-from-1332p44",
-   "time": "2026-11-24T22:40:00Z",
-   "tag": "FX",
-   "headline": "Fed H.10: South Korean won at 1,342.41 per dollar on Nov. 20, up from 1,332.44",
-   "take": "The Federal Reserve's H.10 release lists 1,342.41 South Korean won per U.S. dollar for Nov. 20, versus 1,332.44 on Nov. 19, a rise of 9.97 won. The five rates published for Nov. 16-20 were 1,335.53, 1,334.71, 1,332.32, 1,332.44 and 1,342.41. AlphaGen read: Nov. 20 was the highest of those five readings, with more than half of the week's range covered in one day.",
-   "source_name": "Federal Reserve Board, H.10 Foreign Exchange Rates",
-   "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ko.htm",
-   "checked": "2026-11-24T22:46:00Z"
-  },
-  {
-   "id": "2026-11-24-fed-h15-5s30s-nov20-60bp-from-53bp-nov16",
-   "time": "2026-11-24T22:55:00Z",
-   "tag": "RATES",
-   "headline": "Fed H.15: 5-year to 30-year Treasury gap was 60 bp on Nov. 20, up from 53 bp on Nov. 16",
-   "take": "The Fed's H.15 release shows the 5-year Treasury yield at 4.71% and the 30-year at 5.31% on Nov. 20, a gap of 60 basis points. On Nov. 16 they were 4.93% and 5.46%, a gap of 53 bp, and on Nov. 19 they were 4.86% and 5.40%, a gap of 54 bp. AlphaGen read: the 5-year yield fell 22 bp over the period against 15 bp for the 30-year, so the long end fell less than the middle of the curve.",
-   "source_name": "Federal Reserve Board, H.15 Selected Interest Rates",
-   "source_url": "https://www.federalreserve.gov/releases/h15/",
-   "checked": "2026-11-24T22:46:00Z"
-  },
-  {
-   "id": "2026-11-24-fed-h15-2y-effr-gap-nov20-75bp-from-95bp",
-   "time": "2026-11-24T23:10:00Z",
-   "tag": "FED",
-   "headline": "Fed H.15: 2-year yield 75 bp above effective fed funds on Nov. 20, vs 95 bp Nov. 16",
-   "take": "The Fed's H.15 release shows the effective federal funds rate at 3.88% on each day from Nov. 16 to Nov. 20, while the 2-year Treasury yield fell from 4.83% to 4.63%. The gap between them narrowed from 95 basis points to 75 bp. AlphaGen read: with the overnight rate unchanged, the whole move in the gap came from the 2-year yield.",
-   "source_name": "Federal Reserve Board, H.15 Selected Interest Rates",
-   "source_url": "https://www.federalreserve.gov/releases/h15/",
-   "checked": "2026-11-24T22:46:00Z"
-  },
-  {
-   "id": "2026-11-23-cftc-event-contracts-guidebook-part-16-trader-identifying-info",
-   "time": "2026-11-24T23:25:00Z",
-   "tag": "COMMODITIES",
-   "headline": "CFTC publishes guidebook for event-contract data under new Section 16.03",
-   "take": "With its Nov. 23 final rule on certain event contracts, the CFTC said its Division of Data is publishing a guidebook under Section 16.02 on the content, timing, and form and manner for designated contract markets to submit trader-identifying information, including information required under Section 16.03(g). The guidebook also covers how to submit information on the settlement of covered event contracts required by Section 16.03(b)(2). AlphaGen read: the guidebook sets the filing mechanics that the rule's compliance dates will apply to.",
-   "source_name": "CFTC, Release 9330-26",
-   "source_url": "https://www.cftc.gov/PressRoom/PressReleases/9330-26",
-   "checked": "2026-11-24T22:46:00Z"
-  },
-  {
-   "id": "2026-11-24-fred-yields-nov20-lowest-since-nov9",
-   "time": "2026-11-24T21:47:15Z",
-   "tag": "RATES",
-   "headline": "Treasury yields on Nov. 20 were lowest since Nov. 9: 2-year 4.63%, 10-year 4.92%",
-   "take": "FRED shows the 2-year Treasury yield at 4.63% on Nov. 20, the 10-year at 4.92% and the 30-year at 5.31%. Each is the lowest reading in FRED's series since Nov. 9, when they were 4.56%, 4.88% and 5.26%. AlphaGen read: the three yields remain above their Nov. 9 levels by 7, 4 and 5 basis points, so the latest drop retraced most but not all of the Nov. 10-13 rise.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis (DGS2, DGS10, DGS30)",
-   "source_url": "https://fred.stlouisfed.org/series/DGS10",
-   "checked": "2026-11-24T21:45:15Z"
   }
  ]
 }
