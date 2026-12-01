@@ -1,6 +1,76 @@
 {
- "updated": "2026-12-01T16:40:06Z",
+ "updated": "2026-12-01T23:39:48Z",
  "items": [
+  {
+   "id": "2026-12-01-the-close",
+   "time": "2026-12-01T23:39:48Z",
+   "tag": "MACRO",
+   "series": "the-close",
+   "title": "The Close: The ECB sets out the digital euro timeline while U.S. yields flatten and gasoline keeps falling",
+   "dek": "ECB Executive Board member Piero Cipollone laid out the digital euro pilot and launch dates, while the latest FRED readings show the 2-year yield rising, the 10-year little changed and pump prices lower.",
+   "key_points": [
+    "ECB: Piero Cipollone said a digital euro \"family and friends\" pilot starts in September 2027 with around 40,000 Eurosystem employees, and a 2029 launch needs legislation by the end of 2026.",
+    "FRED: the 2-year Treasury yield was 4.74% on Nov. 30 and the 10-year 4.93%, leaving the 10-year minus 2-year spread at 0.19 percentage point, from 0.25 on Nov. 27.",
+    "FRED: the high-yield bond spread narrowed to 3.60 percentage points on Nov. 30, from 3.68 on Nov. 27.",
+    "FRED: the average U.S. regular gasoline price was $3.505 a gallon on Nov. 30, down 13.7 cents from Nov. 23 and 30.0 cents from Nov. 16.",
+    "Federal Reserve reverse repo take-up was $0.570 billion on Dec. 1, from $0.242 billion on Nov. 30."
+   ],
+   "talking_points": [
+    "Are interest rates still high? Yes, on the latest readings. FRED shows the 2-year Treasury yield at 4.74% and the 10-year at 4.93% on Nov. 30, while the effective federal funds rate was 3.89%. For borrowers and savers, that means yields on new bonds and CDs remain well above the policy rate, so it is worth comparing what your cash earns.",
+    "Are gas prices coming down? Yes, for now. The weekly average price of regular gasoline was $3.505 a gallon on Nov. 30, down from $3.642 on Nov. 23 and $3.805 on Nov. 16, according to FRED. For household budgets, lower pump prices free up a little cash, though one trend of falling weekly prices is not a forecast.",
+    "Is the bond market flashing a warning? Not from this alone. The 10-year yield sat 0.19 percentage point above the 2-year on Nov. 30, so the curve was still upward sloping, though flatter than the 0.25 on Nov. 27. For long-term investors, a spread this narrow is a reason to check that your bond holdings match the time horizon you need."
+   ],
+   "body": [
+    "The day's official record in the material AlphaGen reviewed was led by a European Central Bank interview and by the latest daily U.S. market data on FRED. Tuesday's scheduled U.S. events, including October JOLTS and a House Financial Services hearing with Federal Reserve Vice Chair for Supervision Michelle Bowman, were listed on the morning calendars, but their outcomes were not in the official source material available for this recap.",
+    {
+     "h": "Euro area: the digital euro timeline"
+    },
+    "In an interview with The Banker published on Dec. 1, ECB Executive Board member Piero Cipollone said the digital euro preparations are on track but that legislation is key. If legislation is in place by the end of 2026, he said, the ECB will be ready to launch the digital euro in 2029; if not, the timeline will have to adjust. He said a \"family and friends\" pilot is planned for September 2027, open to around 40,000 Eurosystem employees and running for about a year. He also said Pontes recently facilitated a €1 billion digitally native bond issuance by the European Stability Mechanism, which he said shows that tokenised asset transactions can be settled in central bank money.",
+    {
+     "h": "U.S. rates and credit"
+    },
+    "FRED's constant-maturity series show the 2-year Treasury yield at 4.74% on Nov. 30, up from 4.69% on Nov. 27, while the 10-year was 4.93% and the 30-year 5.31%. The 10-year minus 2-year spread narrowed to 0.19 percentage point from 0.25. SOFR was 4.03%, and the ICE BofA high-yield option-adjusted spread, as published by FRED, narrowed to 3.60 percentage points from 3.68. At the Federal Reserve's overnight reverse repo facility, take-up was $0.570 billion on Dec. 1, up from $0.242 billion the day before.",
+    {
+     "h": "Energy prices at the pump"
+    },
+    "The Energy Information Administration's weekly average for regular gasoline, via FRED, was $3.505 a gallon on Nov. 30. That is down 13.7 cents from the week before and 30.0 cents from Nov. 16 (computed). The decline is one of the more visible official readings of energy costs for households heading into the November CPI report.",
+    {
+     "h": "What comes next"
+    },
+    "The Fed's calendar lists the FOMC decision for Dec. 9, BLS lists the November Employment Situation for Friday, Dec. 4 at 8:30 a.m. ET, and November CPI is due Dec. 10 at 8:30 a.m. ET. AlphaGen read: the jobs report is the first of the three scheduled readings, and it arrives five days before the policy decision."
+   ],
+   "sources": [
+    {
+     "name": "ECB, Piero Cipollone: Interview with The Banker",
+     "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html"
+    },
+    {
+     "name": "FRED, 2-year Treasury constant maturity",
+     "url": "https://fred.stlouisfed.org/series/DGS2"
+    },
+    {
+     "name": "FRED, 10-year Treasury constant maturity",
+     "url": "https://fred.stlouisfed.org/series/DGS10"
+    },
+    {
+     "name": "FRED, 10-year minus 2-year spread",
+     "url": "https://fred.stlouisfed.org/series/T10Y2Y"
+    },
+    {
+     "name": "FRED, ICE BofA US High Yield Index option-adjusted spread",
+     "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
+    },
+    {
+     "name": "FRED, U.S. regular gasoline price (EIA)",
+     "url": "https://fred.stlouisfed.org/series/GASREGW"
+    },
+    {
+     "name": "FRED, overnight reverse repurchase agreements",
+     "url": "https://fred.stlouisfed.org/series/RRPONTSYD"
+    }
+   ],
+   "checked": "2026-12-01T23:39:48Z"
+  },
   {
    "id": "2026-12-01-growth-and-inflation-diverge-before-dec-9-fomc",
    "time": "2026-12-01T16:40:06Z",

@@ -1,6 +1,46 @@
 {
-  "updated": "2026-12-01T22:38:44Z",
+  "updated": "2026-12-01T23:39:14Z",
   "items": [
+    {
+      "id": "2026-12-01-bea-q3-gdi-4p4-profits-up-206b-after-384b",
+      "time": "2026-12-01T23:43:14Z",
+      "tag": "MACRO",
+      "headline": "BEA: Q3 real GDI rose 4.4%; corporate profits up $206.0B after $384.0B in Q2",
+      "take": "BEA's second estimate, released Nov. 25, put real gross domestic income up 4.4% at an annual rate in the third quarter, from 2.3% (revised) in the second, and the average of real GDP and real GDI up 4.4%, from 2.2% (revised). Profits from current production increased $206.0 billion in the third quarter, compared with an increase of $384.0 billion in the second. AlphaGen read: the income-side measure matched the 4.3% real GDP growth rate, so both gauges show a third-quarter acceleration.",
+      "source_name": "U.S. Bureau of Economic Analysis",
+      "source_url": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026",
+      "checked": "2026-12-01T23:39:14Z"
+    },
+    {
+      "id": "2026-12-01-fred-brent-wti-spread-9p56-nov24-from-5p17-nov20-3p21-nov13",
+      "time": "2026-12-01T23:51:14Z",
+      "tag": "COMMODITIES",
+      "headline": "FRED: Brent traded $9.56 above WTI on Nov. 24, from $3.21 on Nov. 13",
+      "take": "FRED's EIA-sourced daily spot series show Brent at $91.80 and WTI at $82.24 a barrel on Nov. 24, a gap of $9.56, versus $5.17 on Nov. 20 and $3.21 on Nov. 13 (computed). The gap peaked at $9.78 on Nov. 23 within that window, when WTI was $81.42 and Brent $91.20. AlphaGen read: from Nov. 20 to Nov. 24 WTI fell $5.35 while Brent fell $0.96, so the wider gap came mostly from WTI.",
+      "source_name": "U.S. Energy Information Administration via FRED, Federal Reserve Bank of St. Louis (DCOILBRENTEU, DCOILWTICO)",
+      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "checked": "2026-12-01T23:39:14Z"
+    },
+    {
+      "id": "2026-12-01-fred-cpi-headline-3mo-5p7-annualized-vs-core-3p7-oct",
+      "time": "2026-12-01T23:59:14Z",
+      "tag": "MACRO",
+      "headline": "FRED: headline CPI ran 5.7% annualized over three months to October, core 3.7%",
+      "take": "FRED's seasonally adjusted CPI index shows all items up at a 5.7% annualized rate over the three months from July to October, versus 3.7% for the index excluding food and energy; over six months from April the rates were 3.1% and 2.7% (computed). BLS reported October all-items CPI up 0.4% and the index excluding food and energy up 0.3%, and its energy index rose 2.1% in August, 5.2% in September and 0.7% in October. AlphaGen read: the 2.0-point gap over three months lines up with the run of energy increases.",
+      "source_name": "U.S. Bureau of Labor Statistics via FRED, Federal Reserve Bank of St. Louis (CPIAUCSL, CPILFESL)",
+      "source_url": "https://fred.stlouisfed.org/series/CPIAUCSL",
+      "checked": "2026-12-01T23:39:14Z"
+    },
+    {
+      "id": "2026-12-01-fred-2y-yield-0p85-above-effective-fed-funds-nov30-from-0p73",
+      "time": "2026-12-02T00:07:14Z",
+      "tag": "RATES",
+      "headline": "FRED: 2-year Treasury yield sat 0.85 points above the effective fed funds rate",
+      "take": "The 2-year Treasury constant-maturity yield was 4.74% on Nov. 30 against an effective federal funds rate of 3.89%, a gap of 0.85 percentage point (computed), versus 0.73 on Nov. 25 when the yield was 4.61% and the effective rate 3.88%. AlphaGen read: the gap widened by 12 bp over three trading days as the 2-year yield rose 13 bp while the effective rate moved up 1 bp.",
+      "source_name": "FRED, Federal Reserve Bank of St. Louis (DGS2, DFF)",
+      "source_url": "https://fred.stlouisfed.org/series/DGS2",
+      "checked": "2026-12-01T23:39:14Z"
+    },
     {
       "id": "2026-12-01-fred-yields-nov30-2y-4p74-10y-4p93-30y-5p31",
       "time": "2026-12-01T22:39:44Z",
@@ -4999,47 +5039,6 @@
       "source_name": "Deere & Company (SEC Form 8-K, Exhibit 99.1)",
       "source_url": "https://www.sec.gov/Archives/edgar/data/315189/000110465926131741/de-ex99d1.htm",
       "ticker": "NYSE:DE",
-      "checked": "2026-11-25T16:44:48Z"
-    },
-    {
-      "id": "2026-11-25-bowman-fed-reorganizing-supervision-regional-leadership-accountability",
-      "time": "2026-11-25T17:02:00Z",
-      "tag": "FED",
-      "headline": "Bowman: Fed has begun reorganizing supervision to tie authority to accountability",
-      "take": "Fed Vice Chair for Supervision Michelle Bowman said the independent SVB review found a mismatch between decisionmaking authority and accountability in a structure spanning the Board, the 12 Reserve Banks and numerous committees. She said the Fed has begun reorganizing its supervisory function in a way that \"preserves the expertise and relationships of local examination teams while providing clearer lines of accountability through regional leadership,\" and is examining the role of committees and other internal processes. AlphaGen read: the speech frames supervisory reform as an organizational question about who can act, not only about rules for banks.",
-      "source_name": "Federal Reserve Board",
-      "source_url": "https://www.federalreserve.gov/newsevents/speech/bowman20261125a.htm",
-      "checked": "2026-11-25T16:44:48Z"
-    },
-    {
-      "id": "2026-11-25-bowman-supervisory-operating-principles-material-risks-busy-not-effective",
-      "time": "2026-11-25T17:10:00Z",
-      "tag": "FED",
-      "headline": "Bowman: Fed's supervisory principles refocus on material risks, not process volume",
-      "take": "Bowman said the Fed's Statement of Supervisory Operating Principles \"refocuses supervision on identifying material risks and taking prompt, proportionate action to address them,\" with risk-focused supervision tailored to each institution's size, complexity and risk profile. She said success should not be measured by the number of examinations, findings and reports, and that \"a supervisory organization can be extraordinarily busy without being effective.\" The remarks were to a banking supervisors' meeting hosted by Banco Central do Brasil, the Association of Supervisors of Banks of the Americas, the Basel Committee and the Financial Stability Institute. AlphaGen read: the emphasis is on outcomes of supervision rather than activity counts.",
-      "source_name": "Federal Reserve Board",
-      "source_url": "https://www.federalreserve.gov/newsevents/speech/bowman20261125a.htm",
-      "checked": "2026-11-25T16:44:48Z"
-    },
-    {
-      "id": "2026-11-25-nwsa-buyback-1b-program-357m-class-a-shares-goldman-broker",
-      "time": "2026-11-25T17:18:00Z",
-      "tag": "EQUITIES",
-      "headline": "News Corp files ASX buy-back notice under its $1B repurchase program",
-      "take": "News Corp's Nov. 25 Form 8-K attaches an ASX Appendix 3C daily buy-back notification for its Class A common stock. The notice describes a repurchase program of up to an aggregate US$1 billion of Class A and Class B common stock authorized as of July 15, 2025, lists Goldman Sachs & Co. LLC as broker, and shows 357,131,404 Class A shares on issue. It states no ASX-listed CDIs will be repurchased. AlphaGen read: the filing is a routine disclosure under ASX rules and, as read here, does not itself report the amount repurchased.",
-      "source_name": "SEC EDGAR, NWSA Form 8-K",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1564708/000156470826000269/0001564708-26-000269.txt",
-      "ticker": "NASDAQ:NWSA",
-      "checked": "2026-11-25T16:44:48Z"
-    },
-    {
-      "id": "2026-11-25-fred-sofr-nov24-394-from-392",
-      "time": "2026-11-25T17:26:00Z",
-      "tag": "RATES",
-      "headline": "SOFR 3.94% on Nov. 24, up 2 bp from 3.92% on Nov. 23",
-      "take": "FRED shows the Secured Overnight Financing Rate at 3.94% on Nov. 24, up from 3.92% on Nov. 20 and Nov. 23, and from 3.90% on Nov. 18. Over the observations FRED lists from Nov. 17 to Nov. 24, SOFR ranged from 3.90% to 3.94%. AlphaGen read: overnight secured funding has moved only a few basis points across the week.",
-      "source_name": "FRED, Federal Reserve Bank of St. Louis",
-      "source_url": "https://fred.stlouisfed.org/series/SOFR",
       "checked": "2026-11-25T16:44:48Z"
     }
   ]
