@@ -1,6 +1,39 @@
 {
- "updated": "2026-11-30T14:34:34Z",
+ "updated": "2026-12-01T05:02:44Z",
  "items": [
+  {
+   "id": "live-0001193125-26-482241-1.01",
+   "time": "2026-11-30T22:11:13Z",
+   "tag": "DEALS",
+   "live": true,
+   "headline": "Cheniere Energy discloses a material agreement",
+   "take": "Cheniere Energy reported entering a material definitive agreement in an SEC filing (Form 8-K, Item 1.01). Filed 5:11 PM ET, Nov 30.",
+   "source_name": "SEC EDGAR, LNG Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/3570/000119312526482241/0001193125-26-482241-index.htm",
+   "ticker": "NYSE:LNG"
+  },
+  {
+   "id": "live-0001679788-26-000125-5.02",
+   "time": "2026-11-30T21:46:33Z",
+   "tag": "EQUITIES",
+   "live": true,
+   "headline": "Coinbase Global reports an executive or board change",
+   "take": "Coinbase Global reported a change among its officers or directors in an SEC filing (Form 8-K, Item 5.02). Filed 4:46 PM ET, Nov 30.",
+   "source_name": "SEC EDGAR, COIN Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000125/0001679788-26-000125-index.htm",
+   "ticker": "NASDAQ:COIN"
+  },
+  {
+   "id": "live-0001628280-26-076247-5.02",
+   "time": "2026-11-30T21:31:57Z",
+   "tag": "EQUITIES",
+   "live": true,
+   "headline": "Northrop Grumman reports an executive or board change",
+   "take": "Northrop Grumman reported a change among its officers or directors in an SEC filing (Form 8-K, Item 5.02). Filed 4:31 PM ET, Nov 30.",
+   "source_name": "SEC EDGAR, NOC Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1133421/000162828026076247/0001628280-26-076247-index.htm",
+   "ticker": "NYSE:NOC"
+  },
   {
    "id": "live-0001418135-26-000069-5.02",
    "time": "2026-11-30T14:11:17Z",
@@ -3267,39 +3300,6 @@
    "source_name": "SEC EDGAR, FISV Form 8-K",
    "source_url": "https://www.sec.gov/Archives/edgar/data/798354/000119312526429481/0001193125-26-429481-index.htm",
    "ticker": "NASDAQ:FISV"
-  },
-  {
-   "id": "live-0001193125-26-429435-2.02",
-   "time": "2026-10-23T11:04:15Z",
-   "tag": "EARNINGS",
-   "live": true,
-   "headline": "SLB Limited releases financial results",
-   "take": "SLB Limited filed its results announcement with the SEC (Form 8-K, Item 2.02). Filed 7:04 AM ET, Oct 23. AlphaGen's breakdown follows on the Wire.",
-   "source_name": "SEC EDGAR, SLB Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/87347/000119312526429435/0001193125-26-429435-index.htm",
-   "ticker": "NYSE:SLB"
-  },
-  {
-   "id": "live-0000004962-26-000405-2.02",
-   "time": "2026-10-23T11:00:36Z",
-   "tag": "EARNINGS",
-   "live": true,
-   "headline": "American Express releases financial results",
-   "take": "American Express filed its results announcement with the SEC (Form 8-K, Item 2.02). Filed 7:00 AM ET, Oct 23. AlphaGen's breakdown follows on the Wire.",
-   "source_name": "SEC EDGAR, AXP Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/4962/000000496226000405/0000004962-26-000405-index.htm",
-   "ticker": "NYSE:AXP"
-  },
-  {
-   "id": "live-0001104659-26-118193-5.02",
-   "time": "2026-10-22T21:15:22Z",
-   "tag": "EQUITIES",
-   "live": true,
-   "headline": "Citigroup reports an executive or board change",
-   "take": "Citigroup reported a change among its officers or directors in an SEC filing (Form 8-K, Item 5.02). Filed 5:15 PM ET, Oct 22. AlphaGen's breakdown follows on the Wire.",
-   "source_name": "SEC EDGAR, C Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/831001/000110465926118193/0001104659-26-118193-index.htm",
-   "ticker": "NYSE:C"
   }
  ]
 }
