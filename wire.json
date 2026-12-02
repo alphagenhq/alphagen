@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-02T19:38:46Z",
+ "updated": "2026-12-02T20:39:37Z",
  "items": [
+  {
+   "id": "2026-12-02-fred-wti-dec1-86p72-up-3p95-highest-since-nov20",
+   "time": "2026-12-02T20:39:37Z",
+   "tag": "ENERGY",
+   "headline": "FRED: WTI crude rose $3.95 to $86.72 on Dec. 1, highest reading since Nov. 20",
+   "take": "WTI spot crude was $86.72 per barrel on Dec. 1, up $3.95 (4.8%, computed) from $82.77 on Nov. 30. It was last at or above that level on Nov. 20, when it was $87.59. AlphaGen read: the Dec. 1 reading reversed most of the Nov. 23 drop to $81.42.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis (DCOILWTICO, U.S. Energy Information Administration)",
+   "source_url": "https://fred.stlouisfed.org/series/DCOILWTICO",
+   "checked": "2026-12-02T20:39:37Z"
+  },
+  {
+   "id": "2026-12-02-fred-brent-wti-spread-11p56-dec1-from-16p36-nov30",
+   "time": "2026-12-02T20:55:37Z",
+   "tag": "COMMODITIES",
+   "headline": "FRED: Brent-WTI spread narrowed to $11.56 on Dec. 1 from $16.36 the day before",
+   "take": "Brent spot was $98.28 per barrel on Dec. 1, down $0.85 from $99.13 on Nov. 30, while WTI was $86.72, so the Brent-WTI gap (computed) was $11.56 versus $16.36 on Nov. 30. It was $5.17 on Nov. 20. AlphaGen read: the narrowing on Dec. 1 came from WTI rising while Brent edged lower.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis (DCOILBRENTEU, DCOILWTICO, U.S. Energy Information Administration)",
+   "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+   "checked": "2026-12-02T20:39:37Z"
+  },
+  {
+   "id": "2026-12-02-fred-sofr-4p02-dec1-above-4p00-range-top-13bp-over-effr",
+   "time": "2026-12-02T21:12:37Z",
+   "tag": "RATES",
+   "headline": "FRED: SOFR 4.02% on Dec. 1, 2 bp above the top of the Fed's 3.75%-4.00% range",
+   "take": "The Secured Overnight Financing Rate was 4.02% on Dec. 1, down from 4.03% on Nov. 30, with the Fed's federal funds target range at 3.75% to 4.00%. The effective federal funds rate was 3.89% on Nov. 30, 13 bp (computed) below SOFR on Dec. 1. AlphaGen read: the secured rate remains above the policy range ceiling.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis (SOFR, DFEDTARU, DFEDTARL, DFF, Federal Reserve Bank of New York and Board of Governors)",
+   "source_url": "https://fred.stlouisfed.org/series/SOFR",
+   "checked": "2026-12-02T20:39:37Z"
+  },
+  {
+   "id": "2026-12-02-fred-5y-breakeven-2p17-nov30-up-6bp-from-nov24-10y-2p15",
+   "time": "2026-12-02T21:29:37Z",
+   "tag": "RATES",
+   "headline": "FRED: 5-year breakeven inflation rate 2.17% on Nov. 30, up 6 bp from Nov. 24",
+   "take": "The 5-year breakeven inflation rate was 2.17% on Nov. 30, up from 2.11% on Nov. 24 (6 bp, computed), while the 10-year breakeven was 2.15%. AlphaGen read: the 5-year measure sits 2 bp above the 10-year, so the market-implied inflation gap between the two horizons is small.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis (T5YIE, T10YIE, Federal Reserve Bank of St. Louis)",
+   "source_url": "https://fred.stlouisfed.org/series/T5YIE",
+   "checked": "2026-12-02T20:39:37Z"
+  },
   {
    "id": "2026-12-02-bls-ppi-oct-unprocessed-energy-materials-down-7p7-crude-10p3",
    "time": "2026-12-02T19:43:00Z",
@@ -5003,46 +5043,6 @@
    "source_name": "European Central Bank",
    "source_url": "https://www.ecb.europa.eu//press/accounts/2026/html/ecb.mg261126~ccf28c8071.en.html",
    "checked": "2026-11-26T14:38:56Z"
-  },
-  {
-   "id": "2026-11-26-boe-fpc-nov-hyperscaler-bonds-over-305b-2026-8pct-of-ig",
-   "time": "2026-11-26T15:16:56Z",
-   "tag": "CREDIT",
-   "headline": "BoE FPC: hyperscaler bond issuance set to top $305B in 2026, about 8% of global IG",
-   "take": "The Bank of England's Financial Policy Committee record, published Nov. 26 for its Nov. 19 meeting, says hyperscaler bond issuance is set to exceed $305 billion in 2026, around 8% of global investment grade issuance. The FPC says AI-related financing is increasingly complex, circular and opaque, making it more likely that stress in one area propagates to another. AlphaGen read: the FPC is treating the financing structure of the AI buildout, not only its pace, as a stability question.",
-   "source_name": "Bank of England",
-   "source_url": "https://www.bankofengland.co.uk/financial-policy-committee-record/2026/november-2026",
-   "checked": "2026-11-26T14:38:56Z"
-  },
-  {
-   "id": "2026-11-26-boe-fpc-nov-gilt-yields-near-two-decade-highs-policy-rates-not-term-premia",
-   "time": "2026-11-26T15:25:56Z",
-   "tag": "RATES",
-   "headline": "BoE FPC: gilt yields rise reflects expected policy rates, not term premia",
-   "take": "The FPC record says government bond yields have reached near two-decade highs in several advanced economies. In the UK, it says the rise has mainly reflected higher expected policy rates, driven by higher energy prices and resilient growth, rather than higher term premia, while fiscal and political uncertainty weighed more in France. AlphaGen read: the FPC says gilt and gilt repo markets have functioned well, with hedge fund leverage still elevated by historical standards.",
-   "source_name": "Bank of England",
-   "source_url": "https://www.bankofengland.co.uk/financial-policy-committee-record/2026/november-2026",
-   "checked": "2026-11-26T14:38:56Z"
-  },
-  {
-   "id": "2026-11-26-bls-nov-cpi-dec10-after-oct-0p4-core-0p3",
-   "time": "2026-11-26T14:25:08Z",
-   "tag": "MACRO",
-   "headline": "BLS schedules November CPI for Dec. 10 at 8:30 a.m. ET",
-   "take": "BLS says the Consumer Price Index news release for November 2026 is scheduled to be published on Thursday, Dec. 10, 2026, at 8:30 a.m. ET. In October the CPI-U rose 0.4% seasonally adjusted after 0.6% in September, and the index excluding food and energy rose 0.3% for a third straight month. AlphaGen read: the November report will show whether the 0.3% core pace held.",
-   "source_name": "Bureau of Labor Statistics",
-   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-   "checked": "2026-11-26T13:40:08Z"
-  },
-  {
-   "id": "2026-11-26-bls-nov-jobs-report-dec4-after-oct-165k-unemployment-4p1",
-   "time": "2026-11-26T14:15:08Z",
-   "tag": "MACRO",
-   "headline": "BLS schedules November jobs report for Dec. 4 at 8:30 a.m. ET",
-   "take": "BLS says the Employment Situation for November 2026 is scheduled to be published on Friday, Dec. 4, 2026, at 8:30 a.m. ET. The October report showed total nonfarm payroll employment up 165,000 and an unemployment rate of 4.1%. AlphaGen read: the November figures are the next hard labor-market read after October's 165,000 gain.",
-   "source_name": "Bureau of Labor Statistics",
-   "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
-   "checked": "2026-11-26T13:40:08Z"
   }
  ]
 }
