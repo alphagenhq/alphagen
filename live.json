@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-01T23:44:08Z",
+ "updated": "2026-12-02T18:35:30Z",
  "items": [
+  {
+   "id": "live-0000045012-26-000077-5.02",
+   "time": "2026-12-02T11:14:00Z",
+   "tag": "EQUITIES",
+   "live": true,
+   "headline": "Halliburton reports an executive or board change",
+   "take": "Halliburton reported a change among its officers or directors in an SEC filing (Form 8-K, Item 5.02). Filed 6:14 AM ET, Dec 2.",
+   "source_name": "SEC EDGAR, HAL Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/45012/000004501226000077/0000045012-26-000077-index.htm",
+   "ticker": "NYSE:HAL"
+  },
   {
    "id": "live-0001193125-26-483761-1.01",
    "time": "2026-12-01T21:27:52Z",
@@ -3289,17 +3300,6 @@
    "source_name": "SEC EDGAR, VZ Form 8-K",
    "source_url": "https://www.sec.gov/Archives/edgar/data/732712/000073271226000049/0000732712-26-000049-index.htm",
    "ticker": "NYSE:VZ"
-  },
-  {
-   "id": "live-0001171843-26-006805-5.02",
-   "time": "2026-10-26T11:00:23Z",
-   "tag": "EQUITIES",
-   "live": true,
-   "headline": "Autozone reports an executive or board change",
-   "take": "Autozone reported a change among its officers or directors in an SEC filing (Form 8-K, Item 5.02). Filed 7:00 AM ET, Oct 26. AlphaGen's breakdown follows on the Wire.",
-   "source_name": "SEC EDGAR, AZO Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/866787/000117184326006805/0001171843-26-006805-index.htm",
-   "ticker": "NYSE:AZO"
   }
  ]
 }
