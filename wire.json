@@ -1,6 +1,50 @@
 {
-  "updated": "2026-12-01T23:39:14Z",
+  "updated": "2026-12-02T00:38:40Z",
   "items": [
+    {
+      "id": "2026-12-01-mrvl-8k-item-202-results",
+      "time": "2026-12-02T00:40:40Z",
+      "tag": "EARNINGS",
+      "headline": "Marvell Technology files 8-K Item 2.02 results announcement after the close",
+      "take": "Marvell Technology filed a Form 8-K under Item 2.02, results of operations, at 4:06 p.m. ET on Dec. 1. Item 2.02 is the item companies use to furnish their earnings announcements. AlphaGen read: the filing's results figures had not yet been read by the desk, so no revenue or earnings numbers are cited here.",
+      "source_name": "SEC EDGAR, MRVL Form 8-K",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133339/0001104659-26-133339-index.htm",
+      "ticker": "NASDAQ:MRVL",
+      "checked": "2026-12-02T00:38:40Z"
+    },
+    {
+      "id": "2026-12-01-mdb-8k-item-202-results",
+      "time": "2026-12-02T00:52:40Z",
+      "tag": "EARNINGS",
+      "headline": "MongoDB files 8-K Item 2.02 results announcement after the close",
+      "take": "MongoDB filed a Form 8-K under Item 2.02, results of operations, at 4:06 p.m. ET on Dec. 1. Item 2.02 is the item companies use to furnish their earnings announcements. AlphaGen read: the filing's results figures had not yet been read by the desk, so no revenue or earnings numbers are cited here.",
+      "source_name": "SEC EDGAR, MDB Form 8-K",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1441816/000162828026076462/0001628280-26-076462-index.htm",
+      "ticker": "NASDAQ:MDB",
+      "checked": "2026-12-02T00:38:40Z"
+    },
+    {
+      "id": "2026-12-01-lin-8k-item-101-material-agreement",
+      "time": "2026-12-02T01:04:40Z",
+      "tag": "DEALS",
+      "headline": "Linde files 8-K Item 1.01 disclosing entry into a material definitive agreement",
+      "take": "Linde filed a Form 8-K under Item 1.01, entry into a material definitive agreement, at 4:06 p.m. ET on Dec. 1. The filing alert does not state the agreement's counterparty or terms in the desk's data. AlphaGen read: Item 1.01 filings can cover financing, supply or transaction agreements, so the exhibit is the place to look for specifics.",
+      "source_name": "SEC EDGAR, LIN Form 8-K",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1707925/000119312526483696/0001193125-26-483696-index.htm",
+      "ticker": "NASDAQ:LIN",
+      "checked": "2026-12-02T00:38:40Z"
+    },
+    {
+      "id": "2026-12-01-rok-8k-item-101-material-agreement",
+      "time": "2026-12-02T01:16:40Z",
+      "tag": "DEALS",
+      "headline": "Rockwell Automation files 8-K Item 1.01 disclosing a material agreement",
+      "take": "Rockwell Automation filed a Form 8-K under Item 1.01, entry into a material definitive agreement, at 4:27 p.m. ET on Dec. 1. The filing alert does not state the agreement's counterparty or terms in the desk's data. AlphaGen read: Item 1.01 filings can cover financing, supply or transaction agreements, so the exhibit is the place to look for specifics.",
+      "source_name": "SEC EDGAR, ROK Form 8-K",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1024478/000119312526483761/0001193125-26-483761-index.htm",
+      "ticker": "NYSE:ROK",
+      "checked": "2026-12-02T00:38:40Z"
+    },
     {
       "id": "2026-12-01-bea-q3-gdi-4p4-profits-up-206b-after-384b",
       "time": "2026-12-01T23:43:14Z",
@@ -4997,49 +5041,6 @@
       "source_name": "U.S. Bureau of Economic Analysis",
       "source_url": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026",
       "checked": "2026-11-25T18:45:24Z"
-    },
-    {
-      "id": "2026-11-25-bea-news-releases-html-only-from-january-2027",
-      "time": "2026-11-25T19:10:24Z",
-      "tag": "MACRO",
-      "headline": "BEA to post news releases in HTML only starting January 2027, ending PDF versions",
-      "take": "BEA says in its Nov. 25 GDP release that, as part of efforts to modernize and streamline news release packages, it will no longer produce identical versions of its news releases in both PDF and HTML formats. Starting in January 2027, releases will be posted to its website in HTML only. The same release says the third estimate of Q3 GDP, with industries, corporate profits, state GDP and state personal income, is due Dec. 23 at 8:30 a.m. EST. AlphaGen read: anyone who archives BEA releases as PDFs will need a new workflow next year.",
-      "source_name": "U.S. Bureau of Economic Analysis",
-      "source_url": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026",
-      "checked": "2026-11-25T18:45:24Z"
-    },
-    {
-      "id": "2026-11-25-sec-5p02-filings-ko-dis-bmy-v-ed-nov23",
-      "time": "2026-11-25T19:30:24Z",
-      "tag": "EQUITIES",
-      "headline": "Visa, Con Edison, Bristol Myers, Disney and Coca-Cola each filed Item 5.02 8-Ks on Nov. 23",
-      "take": "SEC filing alerts show five large caps each filed a Form 8-K under Item 5.02, the item for officer or director changes, on Nov. 23 between 4:13 and 4:35 p.m. ET: Visa (4:13), Consolidated Edison (4:15), Bristol Myers Squibb (4:20), Walt Disney (4:22) and Coca-Cola (4:35). The alerts do not give the details of each change. AlphaGen read: the filing times are the only verified facts here; what each change is can only be confirmed in the filings themselves, and the link goes to Visa's.",
-      "source_name": "SEC EDGAR, Form 8-K filings (Visa)",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000143/0001403161-26-000143-index.htm",
-      "ticker": "NYSE:V",
-      "checked": "2026-11-25T18:45:24Z"
-    },
-    {
-      "id": "2026-11-25-de-fy27-industry-outlook-large-ag-us-canada-up-5-15",
-      "time": "2026-11-25T16:46:00Z",
-      "tag": "EARNINGS",
-      "headline": "Deere's FY27 outlook: U.S. and Canada large ag up 5% to 15%, Europe flat to down 5%",
-      "take": "Deere's Nov. 25 release gives fiscal 2027 industry outlooks of up 5% to 15% for U.S. and Canada large agriculture, roughly flat for U.S. and Canada small ag and turf, flat to down 5% for Europe, flat to up 5% for South American tractors and combines, and roughly flat for Asia. In construction and forestry, U.S. and Canada construction equipment and compact construction equipment are each seen flat to up 5%, and global forestry roughly flat. CEO John May said the company is seeing \"early signs of improvement in large agriculture, led by North America.\" AlphaGen read: the only double-digit range in the table is North American large ag, which is also the segment where Production & Precision Ag sales fell 15% in the fourth quarter.",
-      "source_name": "Deere & Company (SEC Form 8-K, Exhibit 99.1)",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/315189/000110465926131741/de-ex99d1.htm",
-      "ticker": "NYSE:DE",
-      "checked": "2026-11-25T16:44:48Z"
-    },
-    {
-      "id": "2026-11-25-de-fy26-net-income-4p860b-tariff-recoveries-383m-fin-services-231m",
-      "time": "2026-11-25T16:54:00Z",
-      "tag": "EARNINGS",
-      "headline": "Deere FY26 net income $4.860B; $383M of tariff recoveries recorded in 2026",
-      "take": "Deere reported fiscal 2026 net income of $4.860 billion, or $17.95 per share, versus $5.027 billion, or $18.50, in fiscal 2025, on net sales and revenues of $47.704 billion, up 4%. The release says the company recorded $383 million of tariff recoveries in 2026, primarily included in the production costs category for each segment. Fourth-quarter Financial Services net income was $231 million versus $293 million (-21%), which Deere attributed to unfavorable financing spreads, a lower average portfolio and a higher provision for credit losses. AlphaGen read: full-year revenue grew while net income slipped 3%, with tariff recoveries and a softer finance arm both visible in the release.",
-      "source_name": "Deere & Company (SEC Form 8-K, Exhibit 99.1)",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/315189/000110465926131741/de-ex99d1.htm",
-      "ticker": "NYSE:DE",
-      "checked": "2026-11-25T16:44:48Z"
     }
   ]
 }
