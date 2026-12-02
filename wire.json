@@ -1,6 +1,66 @@
 {
-  "updated": "2026-12-02T21:39:32Z",
+  "updated": "2026-12-02T22:39:33Z",
   "items": [
+    {
+      "id": "2026-12-02-fred-case-shiller-national-sep-335p754-up-2p1pct-yoy",
+      "time": "2026-12-02T23:17:14Z",
+      "tag": "HOUSING",
+      "headline": "FRED: Case-Shiller U.S. home price index 335.754 in September, up 2.1% on the year",
+      "take": "The S&P Case-Shiller U.S. National Home Price Index, as published by FRED, was 335.754 in September, down 0.3% from 336.779 in August and up 2.1% from 328.877 a year earlier (our calculations). AlphaGen read: the index was 337.204 in July, the 2026 high among the monthly readings shown.",
+      "source_name": "FRED, Federal Reserve Bank of St. Louis (S&P Case-Shiller U.S. National Home Price Index)",
+      "source_url": "https://fred.stlouisfed.org/series/CSUSHPINSA",
+      "checked": "2026-12-02T22:39:14Z"
+    },
+    {
+      "id": "2026-12-02-fred-reverse-repo-0p876b-dec2-up-from-0p570b",
+      "time": "2026-12-02T23:10:14Z",
+      "tag": "FED",
+      "headline": "FRED: Fed overnight reverse repo take-up $0.876 billion on Dec. 2, from $0.570 billion",
+      "take": "Take-up at the Federal Reserve's overnight reverse repo facility was $0.876 billion on Dec. 2, up from $0.570 billion on Dec. 1 and $0.242 billion on Nov. 30. AlphaGen read: it is the highest of the daily readings back to Nov. 16, when it was $0.182 billion.",
+      "source_name": "FRED, Federal Reserve Bank of St. Louis (overnight reverse repurchase agreements)",
+      "source_url": "https://fred.stlouisfed.org/series/RRPONTSYD",
+      "checked": "2026-12-02T22:39:14Z"
+    },
+    {
+      "id": "2026-12-02-fred-fed-range-3p75-4p00-ecb-dfr-2p50-dec2",
+      "time": "2026-12-02T23:03:14Z",
+      "tag": "GLOBAL",
+      "headline": "FRED: Fed target range 3.75%-4.00% and ECB deposit rate 2.50% on Dec. 2",
+      "take": "FRED shows the Federal Reserve's federal funds target range at 3.75% to 4.00% on Dec. 2, and the ECB deposit facility rate at 2.50%. AlphaGen read: the ECB's rate sits 1.25 to 1.50 points below the Fed's range, ahead of the FOMC decision on Dec. 9.",
+      "source_name": "FRED, Federal Reserve Bank of St. Louis (fed funds target range; ECB deposit facility rate)",
+      "source_url": "https://fred.stlouisfed.org/series/DFEDTARU",
+      "checked": "2026-12-02T22:39:14Z"
+    },
+    {
+      "id": "2026-12-02-fred-10y-real-yield-2p88-dec1-up-10bp",
+      "time": "2026-12-02T22:56:14Z",
+      "tag": "RATES",
+      "headline": "FRED: 10-year real yield 2.88% on Dec. 1, up 10 bp from Nov. 30",
+      "take": "The 10-year Treasury inflation-indexed yield was 2.88% on Dec. 1, up from 2.78% on Nov. 30, and its highest since Nov. 19 in the daily series. AlphaGen read: subtracting it from the 5.06% nominal 10-year gives an implied breakeven of 2.18%, versus the 2.15% FRED published for Nov. 30 (our calculation).",
+      "source_name": "FRED, Federal Reserve Bank of St. Louis (10-year TIPS constant maturity)",
+      "source_url": "https://fred.stlouisfed.org/series/DFII10",
+      "checked": "2026-12-02T22:39:14Z"
+    },
+    {
+      "id": "2026-12-02-fred-2y-4p84-dec1-95bp-above-effr-curve-0p22",
+      "time": "2026-12-02T22:49:14Z",
+      "tag": "RATES",
+      "headline": "FRED: 2-year yield 4.84% on Dec. 1, up 10 bp and 95 bp above the effective fed funds rate",
+      "take": "The 2-year Treasury yield rose to 4.84% on Dec. 1 from 4.74% on Nov. 30, against an effective federal funds rate of 3.89%, a 0.95-point gap. AlphaGen read: with the 10-year at 5.06%, the 10-year minus 2-year spread works out to 0.22 point, from 0.19 on Nov. 30 (our calculation).",
+      "source_name": "FRED, Federal Reserve Bank of St. Louis (2-year Treasury constant maturity)",
+      "source_url": "https://fred.stlouisfed.org/series/DGS2",
+      "checked": "2026-12-02T22:39:14Z"
+    },
+    {
+      "id": "2026-12-02-fred-10y-5p06-dec1-up-13bp-30y-5p41",
+      "time": "2026-12-02T22:42:14Z",
+      "tag": "RATES",
+      "headline": "FRED: 10-year Treasury yield 5.06% on Dec. 1, up 13 bp; 30-year 5.41%",
+      "take": "The 10-year Treasury constant-maturity yield was 5.06% on Dec. 1, up from 4.93% on Nov. 30, and the 30-year was 5.41%, up from 5.31%. AlphaGen read: the 10-year reading is its highest since Nov. 18, based on the daily series.",
+      "source_name": "FRED, Federal Reserve Bank of St. Louis (10-year Treasury constant maturity)",
+      "source_url": "https://fred.stlouisfed.org/series/DGS10",
+      "checked": "2026-12-02T22:39:14Z"
+    },
     {
       "id": "2026-12-02-crm-q3-fy27-revenue-11p6b-up-13pct-non-gaap-eps-4p14",
       "time": "2026-12-02T21:39:32Z",
@@ -4988,66 +5048,6 @@
       "source_name": "ECB",
       "source_url": "https://www.ecb.europa.eu//press/accounts/2026/html/ecb.mg261126~ccf28c8071.en.html",
       "checked": "2026-11-26T16:39:28Z"
-    },
-    {
-      "id": "2026-11-26-ecb-oct-account-ten-year-rise-real-term-premia-one-third-expected-rates",
-      "time": "2026-11-26T17:13:28Z",
-      "tag": "RATES",
-      "headline": "ECB account: higher real term premia drove most of the rise in euro-area 10-year rates",
-      "take": "The ECB's account says the rise in euro area ten-year rates relative to the 2024 average was driven primarily by higher real term premia, reflecting uncertainty about the long-run outlook and growing net supply of public and private debt. Higher expected short-term real rates and higher inflation expectations accounted for around one-third of the increase. AlphaGen read: the Council also noted that stock-bond correlations had turned positive, reducing the diversification benefit of holding bonds.",
-      "source_name": "ECB",
-      "source_url": "https://www.ecb.europa.eu//press/accounts/2026/html/ecb.mg261126~ccf28c8071.en.html",
-      "checked": "2026-11-26T16:39:28Z"
-    },
-    {
-      "id": "2026-11-26-boe-fpc-nov-us-ccc-spreads-widened-sharply-ai-borrowers",
-      "time": "2026-11-26T17:21:28Z",
-      "tag": "CREDIT",
-      "headline": "BoE FPC: spreads widened sharply for US CCC debt and weaker AI-related borrowers",
-      "take": "The Bank of England's Financial Policy Committee record for its Nov. 19 meeting says higher borrowing costs have increased refinancing pressures in corporate debt markets, particularly for weaker borrowers. It says spreads widened sharply for US CCC-rated debt and for some lower-quality AI-related borrowers, while widening across higher-rated corporate debt was more limited. AlphaGen read: the FPC also noted some signs of stress in parts of private credit, though it said vulnerabilities had not materially changed overall.",
-      "source_name": "Bank of England",
-      "source_url": "https://www.bankofengland.co.uk/financial-policy-committee-record/2026/november-2026",
-      "checked": "2026-11-26T16:39:28Z"
-    },
-    {
-      "id": "2026-11-26-boe-fpc-nov-ai-equities-fell-after-midterms-hedge-fund-deleveraging",
-      "time": "2026-11-26T17:29:28Z",
-      "tag": "EQUITIES",
-      "headline": "BoE FPC: AI-related equities fell sharply after US midterms as hedge funds deleveraged",
-      "take": "The Bank of England's FPC record says the value of AI-related equities fell sharply following the US midterm elections as investors reassessed the scale, pace and cost of AI-related investment, and that the moves were amplified by some hedge funds deleveraging. It says equity valuations remain stretched on some measures despite recent falls, and that leveraged funds and retail investors remain exposed to AI stocks. AlphaGen read: the FPC judged spillovers to other markets were limited in these episodes but said that in a more severe shock, losses on equity positions could lead globally active investors to deleverage in other markets.",
-      "source_name": "Bank of England",
-      "source_url": "https://www.bankofengland.co.uk/financial-policy-committee-record/2026/november-2026",
-      "checked": "2026-11-26T16:39:28Z"
-    },
-    {
-      "id": "2026-11-26-fred-copper-sep-14473-record-in-series-up-44p8pct-yoy",
-      "time": "2026-11-26T15:41:30Z",
-      "tag": "COMMODITIES",
-      "headline": "Global copper price averaged $14,473 a ton in September, a series high",
-      "take": "FRED's monthly global copper price averaged $14,473.06 per metric ton in September, up 1.0% from $14,331.26 in August and 44.8% from September 2025. It is the highest reading in the series, which begins in January 2000. A three-month climb from $13,542.82 in July is the kind of input-cost pressure manufacturers and electrical-equipment makers track.",
-      "source_name": "FRED, Federal Reserve Bank of St. Louis (global price of copper)",
-      "source_url": "https://fred.stlouisfed.org/series/PCOPPUSDM",
-      "checked": "2026-11-26T15:39:30Z"
-    },
-    {
-      "id": "2026-11-26-fred-wheat-sep-246p85-up-3p8pct-highest-since-jul-2023",
-      "time": "2026-11-26T15:53:30Z",
-      "tag": "COMMODITIES",
-      "headline": "Global wheat price rose to $246.85 a ton in September, up 3.8% on the month",
-      "take": "FRED's monthly global wheat price averaged $246.85 per metric ton in September, up 3.8% from $237.86 in August and 59.1% above September 2025. It is the highest monthly reading since July 2023 and the fourth straight rise from $199.65 in June. Grain costs feed into food prices with a lag, a point worth watching alongside the maize series, which also rose in September.",
-      "source_name": "FRED, Federal Reserve Bank of St. Louis (global price of wheat)",
-      "source_url": "https://fred.stlouisfed.org/series/PWHEAMTUSDM",
-      "checked": "2026-11-26T15:39:30Z"
-    },
-    {
-      "id": "2026-11-26-fred-fed-funds-vs-ecb-deposit-rate-nov24-gap-138bp",
-      "time": "2026-11-26T16:05:30Z",
-      "tag": "GLOBAL",
-      "headline": "Fed funds rate 3.88% sits 138 bp above the ECB deposit rate of 2.50%",
-      "take": "The effective federal funds rate was 3.88% on Nov. 24, while the ECB deposit facility rate stood at 2.50% on the same date, a gap of 1.38 percentage points. The ECB rate was raised from 2.25% to 2.50% in September and has been unchanged since, per FRED. The two central banks are at different points in their cycles, which keeps policy-rate differentials in view for currency and bond markets.",
-      "source_name": "FRED, Federal Reserve Bank of St. Louis (DFF and ECBDFR)",
-      "source_url": "https://fred.stlouisfed.org/series/ECBDFR",
-      "checked": "2026-11-26T15:39:30Z"
     }
   ]
 }
