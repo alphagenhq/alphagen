@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-02T15:40:07Z",
+ "updated": "2026-12-02T16:44:00Z",
  "items": [
+  {
+   "id": "2026-12-02-bls-import-export-prices-oct-each-up-1p1pct",
+   "time": "2026-12-02T16:48:00Z",
+   "tag": "MACRO",
+   "headline": "BLS: October import and export prices each rise 1.1%",
+   "take": "The Bureau of Labor Statistics release dated Nov. 17 reported U.S. import prices rose 1.1% in October on higher nonfuel prices, and export prices rose 1.1%. BLS's latest-numbers table lists both the import and export price indexes at +1.1% for Oct. 2026. AlphaGen read: this sits alongside the 0.3% October producer price rise as another price gauge that moved up last month.",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": "https://www.bls.gov/bls/",
+   "checked": "2026-12-02T16:44:00Z"
+  },
+  {
+   "id": "2026-12-02-bls-state-jobless-oct-down-3-states-up-1-payrolls-up-4",
+   "time": "2026-12-02T16:56:00Z",
+   "tag": "MACRO",
+   "headline": "BLS: October jobless rates down in 3 states, up in 1; payrolls up in 4",
+   "take": "BLS's state employment release of Nov. 20 reported that October unemployment rates were down in 3 states and up in 1, while payroll jobs were up in 4 states. The national unemployment rate for October is listed at 4.1% on the same BLS page. AlphaGen read: few states moved, which fits a national labor market that has held in a narrow range.",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": "https://www.bls.gov/bls/",
+   "checked": "2026-12-02T16:44:00Z"
+  },
+  {
+   "id": "2026-12-02-bls-tfp-7-of-19-industries-2025-injuries-2p4m-cases-down-3p0pct",
+   "time": "2026-12-02T17:04:00Z",
+   "tag": "MACRO",
+   "headline": "BLS: productivity rose in 7 of 19 major industries in 2025",
+   "take": "BLS reported on Nov. 20 that total factor productivity increased in 7 out of 19 major industries in 2025. A separate Nov. 18 release said employers reported 2.4 million workplace injury and illness cases in 2025, down 3.0% from 2024. AlphaGen read: the industry-level productivity gains were a minority of those measured, a useful counterpoint to the 3.6% third-quarter productivity gain in the aggregate data.",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": "https://www.bls.gov/bls/",
+   "checked": "2026-12-02T16:44:00Z"
+  },
+  {
+   "id": "2026-12-02-boc-governors-challenge-five-finalists-final-feb-5-2027",
+   "time": "2026-12-02T17:12:00Z",
+   "tag": "GLOBAL",
+   "headline": "Bank of Canada names five finalists in 12th Governor's Challenge",
+   "take": "The Bank of Canada said on Dec. 1 that five teams advanced in the 2026-27 Governor's Challenge, a competition in which university students simulate advising the Bank's Governing Council. More than 120 students from 31 Canadian universities took part in the Nov. 10 and 12 first round, and the final is Feb. 5, 2027. AlphaGen read: this is an educational outreach item, not a policy signal, unrelated to monetary policy decisions.",
+   "source_name": "Bank of Canada",
+   "source_url": "https://www.bankofcanada.ca/2026/12/bank-canada-announces-finalists-twelfth-annual-governors-challenge/",
+   "checked": "2026-12-02T16:44:00Z"
+  },
+  {
+   "id": "2026-12-02-boe-statistical-notice-2026-10-confidentiality-permissions-2027",
+   "time": "2026-12-02T17:20:00Z",
+   "tag": "GLOBAL",
+   "headline": "BoE seeks firms' confidentiality permissions for 2027 statistics",
+   "take": "Bank of England Statistical Notice 2026/10, published Dec. 1, asks reporting firms to confirm permission to publish aggregate data where they are one of fewer than three contributors. Permissions would cover reference periods from January 2027 to December 2027, with responses due by 5pm on Friday Dec. 18, 2026. AlphaGen read: routine data-governance housekeeping that supports the breadth of published UK banking statistics.",
+   "source_name": "Bank of England",
+   "source_url": "https://www.bankofengland.co.uk/statistics/notice/2026/statistical-notice-2026-10",
+   "checked": "2026-12-02T16:44:00Z"
+  },
   {
    "id": "2026-12-02-lagarde-gender-gap-20pts-financial-knowledge-women-live-longer",
    "time": "2026-12-02T15:41:07Z",
@@ -4993,56 +5043,6 @@
    "source_name": "Federal Reserve Bank of St. Louis (FRED)",
    "source_url": "https://fred.stlouisfed.org/series/DFII10",
    "checked": "2026-11-26T11:39:47Z"
-  },
-  {
-   "id": "2026-11-25-fred-hy-ig-gap-nov24-274-vs-251-nov17",
-   "time": "2026-11-26T03:52:00Z",
-   "tag": "CREDIT",
-   "headline": "High-yield spread 274 bp over investment grade on Nov. 24, from 251 bp on Nov. 17",
-   "take": "FRED shows the high-yield option-adjusted spread at 3.72 points on Nov. 24 and the investment-grade spread at 0.98, a 2.74-point gap. On Nov. 17 the readings were 3.43 and 0.92, a 2.51-point gap, so the difference widened 23 basis points. AlphaGen read: the gap, which isolates extra compensation for junk-rated risk, widened even as Treasury yields fell over the same stretch.",
-   "source_name": "Federal Reserve Bank of St. Louis (FRED)",
-   "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-   "checked": "2026-11-26T03:39:20Z"
-  },
-  {
-   "id": "2026-11-25-fred-initial-claims-4wk-avg-nov21-196k-from-197p5k",
-   "time": "2026-11-26T04:02:00Z",
-   "tag": "MACRO",
-   "headline": "Initial jobless claims 4-week average 196,000 for week ended Nov. 21, from 197,500",
-   "take": "FRED's weekly initial claims readings were 195,000 (Oct. 24), 191,000 (Oct. 31), 202,000 (Nov. 7), 202,000 (Nov. 14) and 189,000 (Nov. 21). AlphaGen's calculation puts the four-week average at 196,000 for the week ended Nov. 21, versus 197,500 for the four weeks ended Nov. 14. AlphaGen read: smoothing the weekly swings, claims show little change over the past month.",
-   "source_name": "Federal Reserve Bank of St. Louis (FRED)",
-   "source_url": "https://fred.stlouisfed.org/series/ICSA",
-   "checked": "2026-11-26T03:39:20Z"
-  },
-  {
-   "id": "2026-11-25-fred-30y-10y-spread-nov24-39bp-vs-36bp-nov17",
-   "time": "2026-11-26T04:12:00Z",
-   "tag": "RATES",
-   "headline": "30-year minus 10-year Treasury yield gap 39 bp on Nov. 24, from 36 bp on Nov. 17",
-   "take": "FRED shows the 30-year Treasury yield at 5.30% and the 10-year at 4.91% on Nov. 24, a 39-basis-point gap. On Nov. 17 the yields were 5.46% and 5.10%, a 36-basis-point gap. AlphaGen read: the long end fell slightly less than the 10-year over the week, widening the gap by 3 basis points.",
-   "source_name": "Federal Reserve Bank of St. Louis (FRED)",
-   "source_url": "https://fred.stlouisfed.org/series/DGS30",
-   "checked": "2026-11-26T03:39:20Z"
-  },
-  {
-   "id": "2026-11-25-eia-global-refinery-inputs-2q26-down-4p8m-bd-3q26-up-1p8m",
-   "time": "2026-11-26T04:22:00Z",
-   "tag": "ENERGY",
-   "headline": "EIA: global refinery inputs fell 4.8M b/d in 2Q26, then rose 1.8M b/d in 3Q26",
-   "take": "EIA, citing Kpler data, says global crude oil refinery inputs fell by 4.8 million barrels per day (6%) in the second quarter of 2026 after the start of conflict in the Middle East in late February. Throughput then increased by 1.8 million b/d in the third quarter, primarily as refiners in the region adjusted to new trade flows. AlphaGen read: the third-quarter rebound recovered part, not all, of the second-quarter drop.",
-   "source_name": "EIA, Today in Energy (Nov. 3, 2026)",
-   "source_url": "https://www.eia.gov/todayinenergy/",
-   "checked": "2026-11-26T03:39:20Z"
-  },
-  {
-   "id": "2026-11-25-eia-solar-battery-colocated-over-16pct-new-capacity-2026-vs-2pct-2017",
-   "time": "2026-11-26T04:32:00Z",
-   "tag": "ENERGY",
-   "headline": "EIA: over 16% of new 2026 utility-scale solar is co-located with batteries, vs 2% in 2017",
-   "take": "EIA reports that as of September 2026, over 16% of new utility-scale solar photovoltaic capacity added this year is co-located with operable battery storage, compared with 2% in 2017. The data come from EIA-860M operator reports. AlphaGen read: developers are increasingly pairing storage with new solar builds.",
-   "source_name": "EIA, Today in Energy (Oct. 30, 2026)",
-   "source_url": "https://www.eia.gov/todayinenergy/",
-   "checked": "2026-11-26T03:39:20Z"
   }
  ]
 }
