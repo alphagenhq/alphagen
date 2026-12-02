@@ -1,6 +1,46 @@
 {
-  "updated": "2026-12-02T00:38:40Z",
+  "updated": "2026-12-02T01:38:48Z",
   "items": [
+    {
+      "id": "2026-12-01-fred-gdpnow-q4-3p10-from-2p90-nov26",
+      "time": "2026-12-02T01:40:00Z",
+      "tag": "MACRO",
+      "headline": "FRED: GDPNow Q4 reading is 3.10%, up 0.20 point from AlphaGen's Nov. 26 item",
+      "take": "FRED's GDPNow series shows 3.1036% for the fourth quarter of 2026, versus the 2.9019% in AlphaGen's Nov. 26 item, a rise of 0.20 percentage point (computed). The series shows 3.2721% for the third quarter. AlphaGen read: GDPNow is the Atlanta Fed's model-based tracking estimate that changes with each data release, not an official GDP figure.",
+      "source_name": "FRED, Federal Reserve Bank of St. Louis (GDPNow)",
+      "source_url": "https://fred.stlouisfed.org/series/GDPNOW",
+      "checked": "2026-12-02T01:38:48Z"
+    },
+    {
+      "id": "2026-12-01-fred-reserve-balances-nov25-2p964t-down-16b-wk",
+      "time": "2026-12-02T01:52:00Z",
+      "tag": "FED",
+      "headline": "FRED: bank reserve balances were $2.964T on Nov. 25, down $16.0B on the week",
+      "take": "Reserve balances with Federal Reserve Banks stood at $2,963.7 billion on Nov. 25, down $16.0 billion from Nov. 18 and $69.9 billion above the Oct. 28 reading of $2,893.8 billion (computed from FRED's weekly series). AlphaGen read: reserves have recovered from the late-October reading but slipped in the latest week.",
+      "source_name": "FRED, Federal Reserve Bank of St. Louis (WRESBAL)",
+      "source_url": "https://fred.stlouisfed.org/series/WRESBAL",
+      "checked": "2026-12-02T01:38:48Z"
+    },
+    {
+      "id": "2026-12-01-fred-tga-nov25-902b-down-97p7b-from-oct28",
+      "time": "2026-12-02T02:04:00Z",
+      "tag": "DEBT",
+      "headline": "FRED: Treasury General Account was $902.0B on Nov. 25, $97.7B below its Oct. 28 level",
+      "take": "The Treasury's account at the Fed stood at $902.0 billion on Nov. 25, down $14.6 billion from Nov. 18 and $97.7 billion below the $999.7 billion reading on Oct. 28 (computed from FRED's weekly series). AlphaGen read: the account is a major counterpart to bank reserves on the Fed's balance sheet.",
+      "source_name": "FRED, Federal Reserve Bank of St. Louis (WTREGEN)",
+      "source_url": "https://fred.stlouisfed.org/series/WTREGEN",
+      "checked": "2026-12-02T01:38:48Z"
+    },
+    {
+      "id": "2026-12-01-fred-tga-down-97b-reserves-up-70b-since-oct28",
+      "time": "2026-12-02T02:16:00Z",
+      "tag": "RATES",
+      "headline": "FRED: since Oct. 28, reserves rose $69.9B while the Treasury's account fell $97.7B",
+      "take": "Between Oct. 28 and Nov. 25, FRED's weekly series show reserve balances rising from $2,893.8 billion to $2,963.7 billion and the Treasury General Account falling from $999.7 billion to $902.0 billion (computed changes: +$69.9 billion and -$97.7 billion). AlphaGen read: the two series moved in opposite directions over the four weeks, though reserves also slipped in the latest week.",
+      "source_name": "FRED, Federal Reserve Bank of St. Louis (WRESBAL, WTREGEN)",
+      "source_url": "https://fred.stlouisfed.org/series/WRESBAL",
+      "checked": "2026-12-02T01:38:48Z"
+    },
     {
       "id": "2026-12-01-mrvl-8k-item-202-results",
       "time": "2026-12-02T00:40:40Z",
@@ -5001,46 +5041,6 @@
       "source_name": "U.S. Department of Labor, Employment and Training Administration",
       "source_url": "https://www.dol.gov/ui/data.pdf",
       "checked": "2026-11-25T19:44:38Z"
-    },
-    {
-      "id": "2026-11-25-dol-nsa-initial-claims-nov14-197492-down-5p7pct-vs-218228-year-ago",
-      "time": "2026-11-25T19:58:38Z",
-      "tag": "MACRO",
-      "headline": "DOL: unadjusted initial claims 197,492 in week ended Nov. 14, down 5.7% on week",
-      "take": "The Labor Department reported advance unadjusted initial claims under state programs of 197,492 for the week ending Nov. 14, a decrease of 11,941 (5.7%) from the prior week. The comparable week a year earlier was 218,228, so the unadjusted figure was 9.5% lower year over year (computed). AlphaGen read: on both the seasonally adjusted and unadjusted series, layoff filings are not rising into late November.",
-      "source_name": "U.S. Department of Labor, Employment and Training Administration",
-      "source_url": "https://www.dol.gov/ui/data.pdf",
-      "checked": "2026-11-25T19:44:38Z"
-    },
-    {
-      "id": "2026-11-25-fred-2y30y-spread-nov23-66bp-vs-63bp-nov16",
-      "time": "2026-11-25T20:08:38Z",
-      "tag": "RATES",
-      "headline": "30-year minus 2-year Treasury spread 0.66 pt on Nov. 23 vs 0.63 pt on Nov. 16",
-      "take": "FRED shows the 30-year constant-maturity Treasury yield at 5.29% and the 2-year at 4.63% on Nov. 23, a 0.66 percentage-point gap (computed), versus 5.46% and 4.83% on Nov. 16, or 0.63 points. The 2-year fell 20 bp over the span and the 30-year 17 bp. AlphaGen read: the front end rallied slightly more than the long end, leaving the curve a little steeper.",
-      "source_name": "FRED, Federal Reserve Bank of St. Louis",
-      "source_url": "https://fred.stlouisfed.org/series/DGS30",
-      "checked": "2026-11-25T19:44:38Z"
-    },
-    {
-      "id": "2026-11-25-fred-mortgage30-nov19-728-2p24-above-10y-504",
-      "time": "2026-11-25T20:18:38Z",
-      "tag": "HOUSING",
-      "headline": "30-year mortgage rate 7.28% on Nov. 19, 2.24 points above the 10-year Treasury yield",
-      "take": "Freddie Mac's 30-year fixed mortgage rate on FRED was 7.28% in the week of Nov. 19, up from 7.11% on Nov. 12 and down from 7.40% on Oct. 15. The 10-year Treasury yield was 5.04% on Nov. 19, so the mortgage rate sat 2.24 percentage points above it (computed). AlphaGen read: the 10-year has since fallen to 4.92% as of Nov. 23, so the next weekly mortgage reading will show how much of that decline passes through.",
-      "source_name": "FRED, Federal Reserve Bank of St. Louis",
-      "source_url": "https://fred.stlouisfed.org/series/MORTGAGE30US",
-      "checked": "2026-11-25T19:44:38Z"
-    },
-    {
-      "id": "2026-11-25-bea-gdp-q3-contributors-investment-consumer-government-up-exports-down",
-      "time": "2026-11-25T18:50:24Z",
-      "tag": "MACRO",
-      "headline": "BEA: Q3 GDP growth led by investment, consumers, government; exports subtracted",
-      "take": "BEA's second estimate for the third quarter, released Nov. 25, says the 4.3% annual-rate rise in real GDP reflected increases in investment, consumer spending and government spending, partly offset by a decrease in exports; imports, which are a subtraction in GDP, increased. Real GDP grew 2.2% in the second quarter, and BEA attributes the acceleration mainly to investment and an upturn in government spending, partly offset by a downturn in exports, with imports rising more than in Q2. AlphaGen read: the swing from Q2 comes from domestic demand and public spending rather than trade.",
-      "source_name": "U.S. Bureau of Economic Analysis",
-      "source_url": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026",
-      "checked": "2026-11-25T18:45:24Z"
     }
   ]
 }
