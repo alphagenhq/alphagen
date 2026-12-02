@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-01T12:39:17Z",
+ "updated": "2026-12-02T14:45:44Z",
  "items": [
+  {
+   "id": "2026-12-02-initial-claims-nov21",
+   "time": "2026-12-02T14:45:44Z",
+   "title": "Initial jobless claims 189,000 in week ended Nov. 21, from 202,000 the week before",
+   "subtitle": "Seasonally adjusted initial claims via FRED, number of claims",
+   "series": [
+    {
+     "id": "ICSA",
+     "label": "Initial jobless claims",
+     "t": "lvl"
+    }
+   ],
+   "start": "2025-12-01",
+   "units": "Number of claims",
+   "take": "FRED shows seasonally adjusted initial jobless claims at 189,000 for the week ended Nov. 21, from 202,000 in each of the two prior weeks (Nov. 7 and Nov. 14) and 191,000 on Oct. 31. The latest reading is 13,000 below the prior week (our calculation). AlphaGen read: across the six weekly observations in the latest FRED data, claims ranged from 189,000 to 202,000, so layoff filings have stayed in a narrow band.",
+   "source": "FRED, Federal Reserve Bank of St. Louis (U.S. Department of Labor)",
+   "source_url": "https://fred.stlouisfed.org/series/ICSA",
+   "checked": "2026-12-02T14:48:44Z"
+  },
   {
    "id": "2026-12-01-10y-2y-spread-nov30",
    "time": "2026-12-01T12:39:17Z",

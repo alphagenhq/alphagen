@@ -1,6 +1,89 @@
 {
- "updated": "2026-12-01T23:39:48Z",
+ "updated": "2026-12-02T14:46:07Z",
  "items": [
+  {
+   "id": "2026-12-02-morning-brief",
+   "time": "2026-12-02T14:46:07Z",
+   "tag": "MACRO",
+   "series": "morning-brief",
+   "title": "Morning Brief: Jobs report Friday and the Fed Dec. 9, after a digital euro progress report",
+   "dek": "Factory orders are due Thursday, the November jobs report Friday at 8:30 a.m. ET and the FOMC decision Dec. 9; overnight the ECB published its digital euro progress report.",
+   "key_points": [
+    "Ahead: full factory orders report Dec. 3 at 10:00 a.m. ET, November jobs report Dec. 4 at 8:30 a.m. ET, FOMC decision Dec. 9, and November CPI Dec. 10 at 8:30 a.m. ET (official schedules).",
+    "BLS: October job openings were little changed at 7.7 million, with hires at 5.4 million and separations at 5.2 million; October payrolls were +165,000 (preliminary) and unemployment 4.1%.",
+    "BLS: October CPI rose 0.4%, and the index excluding food and energy rose 0.3%, as in September and August.",
+    "ECB: the digital euro progress report says the pilot is due to start in the second half of 2027.",
+    "FRED: on Nov. 30 the 2-year Treasury yield was 4.74% and the 10-year 4.93%, a 0.19-point spread, from 0.29 on Nov. 20."
+   ],
+   "talking_points": [
+    "Is inflation still a problem? Yes, by the latest official data. BLS reported that October CPI rose 0.4% on the month and the index excluding food and energy rose 0.3%, with November CPI due Dec. 10. For everyday savers, it is worth comparing what your cash earns with where inflation is running.",
+    "Will Friday's jobs report decide what the Fed does on Dec. 9? Not on its own. BLS reported 165,000 payrolls and 4.1% unemployment for October, openings of 7.7 million, and FRED shows weekly jobless claims of 189,000. If your income depends on the job market, steady readings are a good prompt to check your emergency savings.",
+    "Are borrowing rates coming down? Not in the latest readings. FRED shows the 10-year Treasury yield at 4.93% on Nov. 30, from 4.92% on Nov. 20, and the 30-year fixed mortgage rate at 7.21% for the week of Nov. 25. If you are planning a big purchase, it helps to budget around today's rates rather than waiting on a forecast."
+   ],
+   "body": [
+    "Official schedules list the full manufacturers' shipments, inventories and orders report for Thursday, Dec. 3 at 10:00 a.m. ET, the November Employment Situation for Friday, Dec. 4 at 8:30 a.m. ET, the FOMC rate decision on Dec. 9 and November CPI on Dec. 10 at 8:30 a.m. ET. Overnight, the ECB published its first progress report on the current phase of the digital euro project, saying the pilot is due to start in the second half of 2027, and Christine Lagarde gave a Dec. 2 keynote on financial literacy and household investment in Europe.",
+    {
+     "h": "Inflation"
+    },
+    "BLS reported October CPI up 0.4% on the month, after 0.6% in September, with the index for all items less food and energy up 0.3%, as it was in September and August. Energy rose 0.7% and the gasoline index 1.0% on a seasonally adjusted basis, while food rose 0.5%. The next CPI report, for November, is due Dec. 10.",
+    {
+     "h": "Labor market"
+    },
+    "BLS reported that job openings were little changed at 7.7 million in October, with hires at 5.4 million and total separations at 5.2 million. BLS's latest-numbers table lists October payroll employment of +165,000 (preliminary), unemployment at 4.1% and average hourly earnings up $0.14 (preliminary). FRED shows seasonally adjusted initial jobless claims at 189,000 for the week ended Nov. 21.",
+    {
+     "h": "Rates"
+    },
+    "FRED shows the 2-year Treasury yield at 4.74%, the 10-year at 4.93% and the 30-year at 5.31% on Nov. 30. The 10-year minus 2-year spread was 0.19 percentage point, from 0.29 on Nov. 20; over that stretch the 2-year yield rose 0.11 point, from 4.63%, while the 10-year rose 0.01 point, from 4.92% (our calculations). SOFR was 4.03% on Nov. 30, the 10-year breakeven inflation rate was 2.15%, and the 30-year fixed mortgage rate in FRED was 7.21% for the week of Nov. 25.",
+    {
+     "h": "Corporate filings"
+    },
+    "MongoDB reported Q3 FY2027 revenue of $781.7 million, up 24% from a year earlier, and Marvell reported net revenue of $3.155 billion, which it said grew 52%. Johnson & Johnson said it now expects 2026 adjusted EPS of $10.15 to $10.25, reflecting the stated effect of its pending Ollin Biosciences asset acquisition. Boston Scientific completed $3.0 billion and EUR 4.25 billion note offerings tied to its Penumbra acquisition, and Linde signed a $5.0 billion five-year revolving credit agreement. The Federal Reserve Board also finalized a rule allowing banks and credit unions to use intermediaries on the FedNow Service.",
+    "Taken together, the official data going into Friday's jobs report show October CPI at 0.4%, a labor market with little change in openings, hires and separations, and Treasury yields little changed at the long end since Nov. 20."
+   ],
+   "sources": [
+    {
+     "name": "BLS, Consumer Price Index, October 2026",
+     "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
+    },
+    {
+     "name": "BLS, Major Economic Indicators and JOLTS announcement",
+     "url": "https://www.bls.gov/bls/"
+    },
+    {
+     "name": "BLS, release schedule",
+     "url": "https://www.bls.gov/schedule/news_release/current_year.asp"
+    },
+    {
+     "name": "FRED, 2-year Treasury yield",
+     "url": "https://fred.stlouisfed.org/series/DGS2"
+    },
+    {
+     "name": "FRED, initial jobless claims",
+     "url": "https://fred.stlouisfed.org/series/ICSA"
+    },
+    {
+     "name": "FRED, 30-year fixed mortgage rate",
+     "url": "https://fred.stlouisfed.org/series/MORTGAGE30US"
+    },
+    {
+     "name": "ECB, digital euro progress report",
+     "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html"
+    },
+    {
+     "name": "ECB, Lagarde keynote, Dec. 2, 2026",
+     "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html"
+    },
+    {
+     "name": "Federal Reserve Board, FedNow final rule",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm"
+    },
+    {
+     "name": "SEC EDGAR, Johnson & Johnson Form 8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000201/0000200406-26-000201.txt"
+    }
+   ],
+   "checked": "2026-12-02T14:48:07Z"
+  },
   {
    "id": "2026-12-01-the-close",
    "time": "2026-12-01T23:39:48Z",
