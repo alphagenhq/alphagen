@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-02T03:39:35Z",
+  "updated": "2026-12-02T11:38:52Z",
   "items": [
+    {
+      "id": "2026-12-01-boston-scientific-penumbra-financing-notes",
+      "time": "2026-12-02T12:08:52Z",
+      "type": "Debt",
+      "headline": "Boston Scientific completes $3.0B and €4.25B senior notes offerings",
+      "parties": "Issuers: Boston Scientific Corporation; American Medical Systems Europe B.V.",
+      "value": null,
+      "value_text": "$3.0B plus €4.25B principal",
+      "status": "Completed",
+      "announced": "2026-12-01",
+      "sector": "Medical Devices",
+      "take": "Boston Scientific completed a $3.0 billion U.S. dollar senior notes offering and AMS Europe completed a €4.25 billion euro offering on Dec. 1, 2026. The company intends to use net proceeds, with short-term borrowings and/or credit agreement borrowings and cash on hand, to finance the cash consideration for its previously announced Penumbra acquisition.",
+      "source_name": "Boston Scientific (Form 8-K, Item 8.01)",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/885725/000088572526000079/0000885725-26-000079.txt",
+      "tickers": [
+        "NYSE:BSX"
+      ],
+      "checked": "2026-12-02T11:38:52Z"
+    },
     {
       "id": "2026-12-01-mongodb-firebolt",
       "time": "2026-12-02T04:15:35Z",
