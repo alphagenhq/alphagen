@@ -1,6 +1,38 @@
 {
-  "updated": "2026-12-02T03:39:35Z",
+  "updated": "2026-12-02T21:39:32Z",
   "items": [
+    {
+      "id": "2026-12-02-CRM-Q3FY27",
+      "time": "2026-12-02T21:39:32Z",
+      "ticker": "NYSE:CRM",
+      "name": "Salesforce",
+      "period": "Q3 FY2027",
+      "report_date": "2026-12-02",
+      "revenue": 11.63,
+      "revenue_yoy": 13.4,
+      "eps_yoy": 12.8,
+      "eps": 2.47,
+      "take": "Total revenue was $11.63 billion versus $10.26 billion a year earlier; GAAP diluted EPS was $2.47 versus $2.19 and non-GAAP diluted EPS was $4.14 versus $3.25. Q4 revenue is guided to $12.14 billion to $12.29 billion.",
+      "source_name": "Salesforce (Form 8-K, Exhibit 99.1 earnings release)",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-q3fy27xexhibit991.htm",
+      "checked": "2026-12-02T21:39:32Z"
+    },
+    {
+      "id": "2026-12-02-FIVE-Q3FY26",
+      "time": "2026-12-02T21:39:32Z",
+      "ticker": "NASDAQ:FIVE",
+      "name": "Five Below",
+      "period": "Q3 FY2026",
+      "report_date": "2026-12-02",
+      "revenue": 1.302,
+      "revenue_yoy": 25.4,
+      "eps_yoy": 134.8,
+      "eps": 1.55,
+      "take": "Net sales were $1.30 billion versus $1.04 billion a year earlier, with comparable sales up 15.9%; GAAP diluted EPS was $1.55 versus $0.66. Q4 net sales are guided to $1.91 billion to $1.95 billion.",
+      "source_name": "Five Below (Form 8-K, Exhibit 99.1 earnings release)",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/0001177609/000117760926000083/q32026fivebelowexhibit991.htm",
+      "checked": "2026-12-02T21:39:32Z"
+    },
     {
       "id": "2026-12-01-MDB-Q3FY27",
       "time": "2026-12-02T03:47:35Z",
