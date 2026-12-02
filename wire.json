@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-02T12:39:09Z",
+ "updated": "2026-12-02T13:46:00Z",
  "items": [
+  {
+   "id": "2026-12-02-lagarde-1p2t-annual-investment-need-2031-eu-households-10t-deposits",
+   "time": "2026-12-02T13:43:00Z",
+   "tag": "GLOBAL",
+   "headline": "Lagarde: Europe's extra investment needs could near €1.2T a year to 2031",
+   "take": "In her Dec. 2 EMERGE Europe keynote, ECB President Christine Lagarde said that, by one estimate, strategic financing needs for defence, AI, clean energy and electricity grids could approach an additional €1.2 trillion a year until 2031. She said EU households hold around €10 trillion in low-yield bank deposits. AlphaGen read: Lagarde framed household savings and the investment gap as two sides of one problem, which is the premise of the savings and investments union she cited.",
+   "source_name": "European Central Bank (Lagarde speech, Dec. 2, 2026)",
+   "source_url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html",
+   "checked": "2026-12-02T13:45:00Z"
+  },
+  {
+   "id": "2026-12-02-lagarde-germany-turbo-certificates-500k-investors-3p4b-losses",
+   "time": "2026-12-02T13:55:00Z",
+   "tag": "GLOBAL",
+   "headline": "Lagarde: almost three-quarters of German turbo-certificate traders lost money",
+   "take": "Lagarde said more than half a million retail investors in Germany traded turbo certificates, leveraged bets on short-term price movements, between 2019 and 2023. Almost three-quarters of them lost money, and net losses across all investors ran to more than €3.4 billion in total. AlphaGen read: the ECB president used the example to argue that access to investing without financial literacy exposes households to risk.",
+   "source_name": "European Central Bank (Lagarde speech, Dec. 2, 2026)",
+   "source_url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html",
+   "checked": "2026-12-02T13:45:00Z"
+  },
+  {
+   "id": "2026-12-02-lagarde-1pt-higher-return-pension-50pct-larger-dutch-half-funded",
+   "time": "2026-12-02T14:08:00Z",
+   "tag": "GLOBAL",
+   "headline": "Lagarde: one point more annual return would leave a 65-year-old's pot about 50% larger",
+   "take": "Lagarde gave an example of someone retiring today at 65 who invested a lump sum at 22: had it earned an annual return one percentage point higher, it would now be roughly 50% larger. She also said around half of the pensions built up in the Netherlands are already backed by savings invested in markets. AlphaGen read: the speech presents the return gap on long-horizon savings as a reason for financial education, not as a forecast of any particular return.",
+   "source_name": "European Central Bank (Lagarde speech, Dec. 2, 2026)",
+   "source_url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html",
+   "checked": "2026-12-02T13:45:00Z"
+  },
+  {
+   "id": "2026-12-02-ecb-digital-euro-trilogue-started-engagements-13-to-20-per-month",
+   "time": "2026-12-02T14:22:00Z",
+   "tag": "GLOBAL",
+   "headline": "ECB: digital euro legislation is in trilogue; stakeholder meetings up to ~20 a month",
+   "take": "The ECB's Dec. 2 digital euro progress report says the Council of the EU and the European Parliament have each adopted positions and started trilogue negotiations. The ECB said stakeholder engagements rose from around 13 per month in 2025 to around 20 per month in 2026, and it launched a new call for expressions of interest for innovation use cases. AlphaGen read: Cipollone said a timely end to the legislative process would give the legal certainty needed to finish preparations.",
+   "source_name": "European Central Bank (press release, Dec. 2, 2026)",
+   "source_url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
+   "checked": "2026-12-02T13:45:00Z"
+  },
   {
    "id": "2026-12-02-lin-5yr-revolver-5p0b-expires-dec-2031-no-financial-covenant",
    "time": "2026-12-02T12:41:09Z",
@@ -5004,46 +5044,6 @@
    "source_name": "American Express Company, Form 8-K (SEC EDGAR)",
    "source_url": "https://www.sec.gov/Archives/edgar/data/4962/000000496226000440/0000004962-26-000440.txt",
    "ticker": "NYSE:AXP",
-   "checked": "2026-11-26T00:39:01Z"
-  },
-  {
-   "id": "2026-11-25-fred-hy-oas-nov24-372-ig-098",
-   "time": "2026-11-26T01:13:00Z",
-   "tag": "CREDIT",
-   "headline": "High-yield spread 3.72 pts on Nov. 24 vs 3.63 a day earlier; IG 0.98",
-   "take": "FRED's ICE BofA US High Yield index option-adjusted spread was 3.72 percentage points on Nov. 24, up 9 basis points from 3.63 on Nov. 23 and below the 3.76 reading on Nov. 20. The investment-grade OAS was 0.98, up 1 basis point. AlphaGen read: the gap between the two was 2.74 points, so the high-yield move was not matched in investment grade.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis (ICE Data Indices)",
-   "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-   "checked": "2026-11-26T00:39:01Z"
-  },
-  {
-   "id": "2026-11-25-fred-wti-brent-nov24-8224-9180",
-   "time": "2026-11-26T01:05:00Z",
-   "tag": "ENERGY",
-   "headline": "WTI $82.24, Brent $91.80 per barrel on Nov. 24; WTI up $0.82 on day",
-   "take": "FRED's EIA-sourced daily series show WTI at $82.24 per barrel on Nov. 24, up $0.82 from $81.42 on Nov. 23, and Brent at $91.80 versus $91.20. The Brent-WTI gap was $9.56. AlphaGen read: WTI is $7.29 below its Nov. 17 level of $89.53 even after the small Nov. 24 rebound.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis (U.S. Energy Information Administration)",
-   "source_url": "https://fred.stlouisfed.org/series/DCOILWTICO",
-   "checked": "2026-11-26T00:39:01Z"
-  },
-  {
-   "id": "2026-11-25-fred-initial-claims-nov21-189k-from-202k",
-   "time": "2026-11-26T00:57:00Z",
-   "tag": "MACRO",
-   "headline": "Initial jobless claims 189,000 in week ended Nov. 21, down 13,000",
-   "take": "FRED shows seasonally adjusted initial claims at 189,000 for the week ending Nov. 21, versus 202,000 in each of the two prior weeks (Nov. 7 and Nov. 14). The Oct. 31 reading was 191,000. AlphaGen read: filings fell back to the low end of the range seen over the past six weeks, which ran from 189,000 to 202,000.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis (U.S. Department of Labor)",
-   "source_url": "https://fred.stlouisfed.org/series/ICSA",
-   "checked": "2026-11-26T00:39:01Z"
-  },
-  {
-   "id": "2026-11-25-fred-mortgage30-nov25-721-from-728",
-   "time": "2026-11-26T00:49:00Z",
-   "tag": "HOUSING",
-   "headline": "30-year mortgage rate 7.21% in Nov. 25 reading, down 7 bp from 7.28%",
-   "take": "FRED's Freddie Mac 30-year fixed mortgage rate series shows 7.21% for Nov. 25, versus 7.28% on Nov. 19 and 7.11% on Nov. 12. The 7 basis point decline reverses part of the prior week's 17 basis point rise. AlphaGen read: borrowing costs remain above 7%, a level that keeps pressure on housing affordability.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis (Freddie Mac PMMS)",
-   "source_url": "https://fred.stlouisfed.org/series/MORTGAGE30US",
    "checked": "2026-11-26T00:39:01Z"
   }
  ]
