@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-02T16:44:00Z",
+ "updated": "2026-12-02T17:39:43Z",
  "items": [
+  {
+   "id": "2026-12-02-bls-oct-workweek-34p4-production-33p8-down-0p1",
+   "time": "2026-12-02T17:44:00Z",
+   "tag": "MACRO",
+   "headline": "BLS: October private workweek held at 34.4 hours; production workers' fell 0.1",
+   "take": "The BLS Employment Situation for October reported the average workweek for all employees on private nonfarm payrolls stayed at 34.4 hours. For production and nonsupervisory employees it declined 0.1 hour to 33.8 hours, while their average hourly earnings rose 12 cents, or 0.4%, to $32.75. AlphaGen read: hours were flat even as payrolls rose 165,000, so the October pay gains came from rates rather than longer schedules.",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+   "checked": "2026-12-02T17:39:43Z"
+  },
+  {
+   "id": "2026-12-02-fred-fed-total-assets-6p732t-nov25-lowest-of-six-weeks-down-21p6b",
+   "time": "2026-12-02T17:54:00Z",
+   "tag": "FED",
+   "headline": "FRED: Fed total assets $6.732T on Nov. 25, down $21.6B since Oct. 21",
+   "take": "FRED's weekly series for Federal Reserve total assets shows 6,732,044 (millions of dollars) on Nov. 25, versus 6,753,604 on Oct. 21, a decline of about $21.6 billion. Nov. 25 is the lowest of the six weekly readings from Oct. 21 to Nov. 25. AlphaGen read: the balance sheet has edged lower over the period, with weekly changes in both directions.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis",
+   "source_url": "https://fred.stlouisfed.org/series/WALCL",
+   "checked": "2026-12-02T17:39:43Z"
+  },
+  {
+   "id": "2026-12-02-fred-10y-30y-spread-0p38-nov30-within-0p37-0p39-since-nov20",
+   "time": "2026-12-02T18:04:00Z",
+   "tag": "RATES",
+   "headline": "FRED: 10-year to 30-year Treasury spread 0.38 pt on Nov. 30, steady since Nov. 20",
+   "take": "FRED constant-maturity yields show the 30-year at 5.31% and the 10-year at 4.93% on Nov. 30, a gap of 0.38 percentage point. Across the six readings from Nov. 20 to Nov. 30 that gap ranged from 0.37 to 0.39 point. AlphaGen read: while the 2-year yield rose 11bp over the period, the long end of the curve moved in step, so the 10s-30s slope did not change.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis",
+   "source_url": "https://fred.stlouisfed.org/series/DGS30",
+   "checked": "2026-12-02T17:39:43Z"
+  },
+  {
+   "id": "2026-12-02-bls-oct-cpi-core-education-0p3-furnishings-0p2-new-vehicles-0p2",
+   "time": "2026-12-02T18:14:00Z",
+   "tag": "MACRO",
+   "headline": "BLS: October CPI education up 0.3%, household furnishings 0.2%, new vehicles 0.2%",
+   "take": "The BLS October CPI release says the education index increased 0.3%, the household furnishings and operations index rose 0.2% and new vehicles rose 0.2%. The personal care, airline fares and apparel indexes also increased, while used cars and trucks and communication declined. The all-items-less-food-and-energy index rose 0.3% for a third straight month. AlphaGen read: the gains were spread across many core categories rather than concentrated in one.",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+   "checked": "2026-12-02T17:39:43Z"
+  },
   {
    "id": "2026-12-02-bls-import-export-prices-oct-each-up-1p1pct",
    "time": "2026-12-02T16:48:00Z",
@@ -5002,46 +5042,6 @@
    "take": "FRED shows WTI at $81.42 per barrel on Nov. 23, down $6.17 from $87.59 on Nov. 20, while Brent eased $1.56 to $91.20. The Brent-WTI gap widened to $9.78, the widest of the six readings from Nov. 17 ($3.41) through Nov. 24 ($9.56). AlphaGen read: the move came almost entirely in the U.S. benchmark, so the gap says more about WTI than about a broad shift in global crude.",
    "source_name": "Federal Reserve Bank of St. Louis (FRED)",
    "source_url": "https://fred.stlouisfed.org/series/DCOILWTICO",
-   "checked": "2026-11-26T11:39:47Z"
-  },
-  {
-   "id": "2026-11-26-fred-brent-nov19-9517-to-nov24-9180-down-3p37",
-   "time": "2026-11-26T11:54:00Z",
-   "tag": "ENERGY",
-   "headline": "Brent at $91.80 on Nov. 24, $3.37 below its Nov. 19 reading of $95.17",
-   "take": "FRED shows Brent at $95.17 per barrel on Nov. 19, up $2.29 from $92.88 on Nov. 18 and the highest of the readings from Nov. 17 to Nov. 24. It was $91.80 on Nov. 24, a $3.37 decline, after $91.20 on Nov. 23. AlphaGen read: a spot series that moves a few dollars in either direction in a week is a reminder that fuel-cost swings can reverse quickly.",
-   "source_name": "Federal Reserve Bank of St. Louis (FRED)",
-   "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
-   "checked": "2026-11-26T11:39:47Z"
-  },
-  {
-   "id": "2026-11-26-fred-mortgage30-nov25-721-vs-oct22-732-nov12-711",
-   "time": "2026-11-26T12:04:00Z",
-   "tag": "HOUSING",
-   "headline": "30-year mortgage rate 7.21%, 11 bp below Oct. 22 but 10 bp above the Nov. 12 low",
-   "take": "FRED's 30-year mortgage rate series reads 7.21% for Nov. 25, versus 7.32% on Oct. 22 and 7.11% on Nov. 12, the lowest of the six readings since Oct. 22. The rate is 11 basis points lower than on Oct. 22 and 10 basis points higher than on Nov. 12. AlphaGen read: borrowing costs have eased over five weeks but have not kept falling since the mid-November low.",
-   "source_name": "Federal Reserve Bank of St. Louis (FRED)",
-   "source_url": "https://fred.stlouisfed.org/series/MORTGAGE30US",
-   "checked": "2026-11-26T11:39:47Z"
-  },
-  {
-   "id": "2026-11-26-fred-2y-sofr-gap-nov24-69bp-vs-88bp-nov17",
-   "time": "2026-11-26T12:14:00Z",
-   "tag": "RATES",
-   "headline": "2-year Treasury yield 69 bp above SOFR on Nov. 24, from 88 bp on Nov. 17",
-   "take": "FRED shows the 2-year Treasury yield at 4.63% and SOFR at 3.94% on Nov. 24, a 69 basis point gap. On Nov. 17 the readings were 4.80% and 3.92%, an 88 basis point gap. AlphaGen read: the gap narrowed by 19 basis points because the 2-year yield fell while the overnight rate stayed within 2 basis points, so markets are pricing less distance between overnight and two-year borrowing.",
-   "source_name": "Federal Reserve Bank of St. Louis (FRED)",
-   "source_url": "https://fred.stlouisfed.org/series/DGS2",
-   "checked": "2026-11-26T11:39:47Z"
-  },
-  {
-   "id": "2026-11-26-fred-nov20-10y-drop-12bp-real-11bp-breakeven-1bp",
-   "time": "2026-11-26T12:24:00Z",
-   "tag": "RATES",
-   "headline": "10-year yield fell 12 bp on Nov. 20; real yield accounted for 11 bp, breakeven 1 bp",
-   "take": "FRED shows the 10-year Treasury yield at 4.92% on Nov. 20, down 12 basis points from 5.04% on Nov. 19. The 10-year real yield fell 11 basis points to 2.77% from 2.88%, and the 10-year breakeven inflation rate eased 1 basis point to 2.15% from 2.16%. AlphaGen read: nearly all of the one-day drop reflected the real component rather than inflation expectations.",
-   "source_name": "Federal Reserve Bank of St. Louis (FRED)",
-   "source_url": "https://fred.stlouisfed.org/series/DFII10",
    "checked": "2026-11-26T11:39:47Z"
   }
  ]
