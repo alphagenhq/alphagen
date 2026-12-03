@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-03T00:39:10Z",
+ "updated": "2026-12-03T01:39:43Z",
  "items": [
+  {
+   "id": "2026-12-02-fred-30y-5p41-dec1-up-17bp-from-nov25-matches-nov18",
+   "time": "2026-12-03T02:25:43Z",
+   "tag": "RATES",
+   "headline": "FRED: 30-year Treasury yield 5.41% on Dec. 1, up 17 bp from Nov. 25",
+   "take": "The 30-year Treasury constant-maturity yield was 5.41% on Dec. 1, up from 5.24% on Nov. 25 and 5.31% on Nov. 30. That matches the Nov. 18 reading, with Nov. 16 and 17 higher at 5.46%. AlphaGen read: the long end has retraced most of its late-November dip.",
+   "source_name": "Federal Reserve Bank of St. Louis (FRED, DGS30)",
+   "source_url": "https://fred.stlouisfed.org/series/DGS30",
+   "checked": "2026-12-03T01:39:43Z"
+  },
+  {
+   "id": "2026-12-02-fred-2y-3m-spread-0p52-dec1-from-0p27-nov25-widest-since-nov13",
+   "time": "2026-12-03T02:14:43Z",
+   "tag": "RATES",
+   "headline": "FRED: 2-year yield now 52 bp above 3-month bill, from 27 bp on Nov. 25",
+   "take": "The 2-year Treasury yield was 4.84% on Dec. 1 against 4.32% for the 3-month bill, a 0.52-point gap, up from 0.27 points on Nov. 25 (4.61% vs. 4.34%). The gap was last wider on Nov. 13 at 0.56 points. AlphaGen read: the 2-year's 23 bp climb, with the bill nearly flat, drove the widening.",
+   "source_name": "Federal Reserve Bank of St. Louis (FRED, DGS2 and DGS3MO)",
+   "source_url": "https://fred.stlouisfed.org/series/DGS2",
+   "checked": "2026-12-03T01:39:43Z"
+  },
+  {
+   "id": "2026-12-02-bls-unemployment-4p1-oct-range-4p1-4p3-since-march-7p1m-unemployed",
+   "time": "2026-12-03T02:03:43Z",
+   "tag": "MACRO",
+   "headline": "BLS: Unemployment rate 4.1% in October, in a 4.1%-4.3% range since March; 7.1M unemployed",
+   "take": "BLS reported the unemployment rate at 4.1% and the number of unemployed people at 7.1 million in October, both little changed. The rate has stayed in a narrow range of 4.1% to 4.3% since March. AlphaGen read: the labor market has been steady on this measure even as payroll growth has moved around month to month.",
+   "source_name": "U.S. Bureau of Labor Statistics, Employment Situation",
+   "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+   "checked": "2026-12-03T01:39:43Z"
+  },
+  {
+   "id": "2026-12-02-bls-nov-employment-situation-due-fri-dec-4-830-et-oct-165k-unemp-4p1",
+   "time": "2026-12-03T01:52:43Z",
+   "tag": "MACRO",
+   "headline": "BLS: November Employment Situation due Friday, Dec. 4, 8:30 a.m. ET; October was +165,000",
+   "take": "BLS scheduled the November 2026 Employment Situation for Friday, Dec. 4, 2026, at 8:30 a.m. ET. October payrolls rose 165,000 versus an average monthly gain of 48,000 over the prior 12 months, and the unemployment rate was 4.1%. AlphaGen read: that October print is the baseline the new report will be measured against.",
+   "source_name": "U.S. Bureau of Labor Statistics, Employment Situation",
+   "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+   "checked": "2026-12-03T01:39:43Z"
+  },
+  {
+   "id": "2026-12-02-bls-oct-payrolls-aug-revised-186k-sep-60k-combined-84k-higher",
+   "time": "2026-12-03T01:41:43Z",
+   "tag": "MACRO",
+   "headline": "BLS: Aug. and Sept. payroll gains revised up by a combined 84,000 to +186,000 and +60,000",
+   "take": "BLS revised the August nonfarm payroll gain up 53,000, from +133,000 to +186,000, and September up 31,000, from +29,000 to +60,000. Together the two months are 84,000 higher than previously reported, alongside October's reported gain of 165,000. AlphaGen read: the revisions lift the recent run of payroll growth ahead of the November report.",
+   "source_name": "U.S. Bureau of Labor Statistics, Employment Situation",
+   "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+   "checked": "2026-12-03T01:39:43Z"
+  },
   {
    "id": "2026-12-02-fred-10y-5p06-split-real-2p88-breakeven-2p18-dec1",
    "time": "2026-12-03T01:16:10Z",
@@ -5000,56 +5050,6 @@
    "source_name": "European Central Bank",
    "source_url": "https://www.ecb.europa.eu//press/accounts/2026/html/ecb.mg261126~ccf28c8071.en.html",
    "checked": "2026-11-26T18:38:54Z"
-  },
-  {
-   "id": "2026-11-26-ecb-oct-account-euro-down-4p0-vs-dollar-since-sept-conditions-tightened",
-   "time": "2026-11-26T18:48:00Z",
-   "tag": "FX",
-   "headline": "ECB account: euro down 4.0% vs dollar since September as conditions tightened",
-   "take": "The ECB's October meeting account says the euro had depreciated by 4.0% against the US dollar since the September meeting, and by 2.2% in nominal effective terms. It says financial conditions had tightened recently, mainly owing to a correction in risk assets and higher sovereign yields, partly offset by the weaker exchange rate. AlphaGen read: the currency decline eased some of the tightening that rising yields and weaker risk assets would otherwise have delivered.",
-   "source_name": "European Central Bank",
-   "source_url": "https://www.ecb.europa.eu//press/accounts/2026/html/ecb.mg261126~ccf28c8071.en.html",
-   "checked": "2026-11-26T18:38:54Z"
-  },
-  {
-   "id": "2026-11-26-ecb-oct-account-market-implied-inflation-3p1-2026-3p3-2027-2p1-2028",
-   "time": "2026-11-26T18:41:00Z",
-   "tag": "GLOBAL",
-   "headline": "ECB account: market-implied inflation 3.1% for 2026, 3.3% for 2027, 2.1% for 2028",
-   "take": "The ECB's account of its 28-29 October meeting says market-implied inflation expectations, adjusted for risk premia, averaged 3.1% for 2026, 3.3% for 2027 and 2.1% for 2028. It adds that most measures of longer-term inflation expectations stood at around 2%. AlphaGen read: the gap between the 3.3% reading for 2027 and 2.1% for 2028 shows markets treating the energy-driven inflation bulge as temporary.",
-   "source_name": "European Central Bank",
-   "source_url": "https://www.ecb.europa.eu//press/accounts/2026/html/ecb.mg261126~ccf28c8071.en.html",
-   "checked": "2026-11-26T18:38:54Z"
-  },
-  {
-   "id": "2026-11-26-fred-sloos-ci-large-mid-net-tightening-oct-1p7-from-0p0-jul",
-   "time": "2026-11-26T18:30:00Z",
-   "tag": "CREDIT",
-   "headline": "FRED: net banks tightening C&I standards for larger firms 1.7 in Oct, from 0.0",
-   "take": "FRED's series DRTSCILM, the net percentage of domestic banks tightening standards on commercial and industrial loans to large and middle-market firms, shows 1.7 for the observation dated Oct. 1, 2026, from 0.0 in July and 8.1 in April. A year earlier, the October 2025 reading was 6.5. AlphaGen read: the net tightening reading is 4.8 points below a year ago and 1.7 points above the July reading.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis",
-   "source_url": "https://fred.stlouisfed.org/series/DRTSCILM",
-   "checked": "2026-11-26T17:39:14Z"
-  },
-  {
-   "id": "2026-11-26-boe-fpc-nov-uk-household-headroom-eroded-banks-well-capitalised",
-   "time": "2026-11-26T18:22:00Z",
-   "tag": "GLOBAL",
-   "headline": "BoE FPC: UK borrowers' headroom eroding; banks well capitalised, impairments low",
-   "take": "The Bank of England's FPC says UK household and corporate balance sheets remain strong in aggregate, but financial headroom is being eroded across borrowers, with pressures greatest for small and medium-sized enterprises, energy-intensive firms and highly leveraged corporates. It says the UK banking system remains well capitalised with high liquidity and low impairments. AlphaGen read: the committee separated a resilient aggregate picture from uneven strain among weaker borrowers.",
-   "source_name": "Bank of England",
-   "source_url": "https://www.bankofengland.co.uk/financial-policy-committee-record/2026/november-2026",
-   "checked": "2026-11-26T17:39:14Z"
-  },
-  {
-   "id": "2026-11-26-boe-fpc-nov-cyber-consultation-nov19-cloud-microsoft-outages",
-   "time": "2026-11-26T18:14:00Z",
-   "tag": "GLOBAL",
-   "headline": "BoE FPC: Google Cloud, Microsoft outages show single-provider risk to many firms",
-   "take": "The Bank of England's FPC record says recent Google Cloud and Microsoft outages illustrated how disruption at a single provider can affect many firms at once, and underlines the importance of operationalising the UK's critical third party regime. It points firms to a joint consultation paper published Nov. 19 by the Bank, the PRA and the FCA on Cyber Risk and Resilience Management. AlphaGen read: the committee ties AI adoption to deeper dependence on common technology providers.",
-   "source_name": "Bank of England",
-   "source_url": "https://www.bankofengland.co.uk/financial-policy-committee-record/2026/november-2026",
-   "checked": "2026-11-26T17:39:14Z"
   }
  ]
 }
