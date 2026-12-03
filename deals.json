@@ -1,6 +1,44 @@
 {
- "updated": "2026-12-02T12:39:09Z",
+ "updated": "2026-12-03T13:44:00Z",
  "items": [
+  {
+   "id": "2026-11-30-hershey-built-brands",
+   "time": "2026-12-03T13:45:00Z",
+   "type": "M&A",
+   "headline": "Hershey agrees to acquire Built Brands at $2.8B enterprise value",
+   "parties": "Acquirer: The Hershey Company; Target: Built Brands, LLC",
+   "value": 2.8,
+   "value_text": "$2.8 billion enterprise value, plus up to $400 million contingent earnout",
+   "status": "Pending",
+   "announced": "2026-11-30",
+   "sector": "Consumer Staples",
+   "take": "Hershey signed a merger agreement on Nov. 30 under which Built's equityholders receive cash based on an enterprise value of $2.8 billion, plus up to $400 million in contingent earnout payments. The deal is expected to close in the first quarter of 2027, subject to HSR clearance, with no financing condition.",
+   "source_name": "The Hershey Company (Form 8-K, Item 1.01)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/47111/000162828026076897/0001628280-26-076897-index.htm",
+   "tickers": [
+    "NYSE:HSY"
+   ],
+   "checked": "2026-12-03T13:44:00Z"
+  },
+  {
+   "id": "2026-11-30-mckesson-3b-delayed-draw-term-loan",
+   "time": "2026-12-03T14:15:00Z",
+   "type": "Debt",
+   "headline": "McKesson signs $3.0B senior unsecured delayed-draw term loan",
+   "parties": "Borrower: McKesson Corporation; Administrative agent: Bank of America, N.A.",
+   "value": 3.0,
+   "value_text": "$3.0 billion facility",
+   "status": "Completed",
+   "announced": "2026-11-30",
+   "sector": "Healthcare Distribution",
+   "take": "McKesson entered a Credit Agreement on Nov. 30 for a $3.0 billion delayed draw term loan maturing Nov. 30, 2028, drawable in up to three drawings through June 30, 2027. Proceeds may fund acquisitions and the repayment of senior notes or other indebtedness.",
+   "source_name": "McKesson Corporation (Form 8-K, Item 1.01)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/927653/000092765326000295/0000927653-26-000295-index.htm",
+   "tickers": [
+    "NYSE:MCK"
+   ],
+   "checked": "2026-12-03T13:44:00Z"
+  },
   {
    "id": "2026-12-01-rockwell-automation-holdings-eur500m-notes-2033",
    "time": "2026-12-02T12:42:09Z",
