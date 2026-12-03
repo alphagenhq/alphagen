@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-03T20:39:00Z",
+ "updated": "2026-12-03T21:45:00Z",
  "items": [
+  {
+   "id": "2026-12-03-fred-30y-2y-gap-57bp-dec1-from-63bp-nov25",
+   "time": "2026-12-03T21:50:00Z",
+   "tag": "RATES",
+   "headline": "FRED: 30-year yield 57 bp above 2-year on Dec. 1, from 63 bp on Nov. 25",
+   "take": "Treasury constant-maturity yields on FRED show the 30-year at 5.41% and the 2-year at 4.84% on Dec. 1, a 57 basis-point gap, against 5.24% and 4.61% (63 bp) on Nov. 25. The 2-year rose 23 bp over the period and the 30-year 17 bp. AlphaGen read: the front end moved more than the long end, so the long-over-short gap narrowed even as both yields climbed.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis",
+   "source_url": "https://fred.stlouisfed.org/series/DGS30",
+   "checked": "2026-12-03T21:45:00Z"
+  },
+  {
+   "id": "2026-12-03-fred-hy-ig-gap-2p56-dec1-from-2p78-nov25",
+   "time": "2026-12-03T22:00:00Z",
+   "tag": "CREDIT",
+   "headline": "FRED: high-yield premium over investment grade 2.56 pts on Dec. 1, from 2.78 on Nov. 25",
+   "take": "ICE BofA option-adjusted spreads on FRED show high yield at 3.51 points and investment grade at 0.95 on Dec. 1, versus 3.77 and 0.99 on Nov. 25. The gap between them, calculated by AlphaGen, narrowed 22 bp to 2.56 points. AlphaGen read: the extra compensation for holding lower-rated debt shrank over the period, with high yield accounting for most of the move.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis (ICE BofA)",
+   "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
+   "checked": "2026-12-03T21:45:00Z"
+  },
+  {
+   "id": "2026-12-03-fred-brent-98p28-dec1-6p48-above-nov24-1p63-below-nov27",
+   "time": "2026-12-03T22:10:00Z",
+   "tag": "COMMODITIES",
+   "headline": "FRED: Brent $98.28 on Dec. 1, $6.48 above Nov. 24 and $1.63 below the Nov. 27 reading",
+   "take": "Brent crude was $98.28 a barrel on Dec. 1 in FRED's EIA-sourced series, up from $91.80 on Nov. 24 and below the $99.91 recorded on Nov. 27, the highest of the six readings from Nov. 24 to Dec. 1. AlphaGen read: Brent rose in each of the three sessions to Nov. 27 and has since stayed within $2 of that reading.",
+   "source_name": "U.S. Energy Information Administration via FRED",
+   "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+   "checked": "2026-12-03T21:45:00Z"
+  },
+  {
+   "id": "2026-12-03-fred-wti-86p72-dec1-5p30-above-nov23",
+   "time": "2026-12-03T22:20:00Z",
+   "tag": "ENERGY",
+   "headline": "FRED: WTI $86.72 on Dec. 1, $5.30 above Nov. 23 and highest of the seven readings since",
+   "take": "West Texas Intermediate was $86.72 a barrel on Dec. 1 in FRED's EIA-sourced series, compared with $81.42 on Nov. 23 and $82.77 on Nov. 30. It is the highest of the seven daily readings from Nov. 23 to Dec. 1. AlphaGen read: most of the gain came in the final session of the window, a $3.95 rise from Nov. 30.",
+   "source_name": "U.S. Energy Information Administration via FRED",
+   "source_url": "https://fred.stlouisfed.org/series/DCOILWTICO",
+   "checked": "2026-12-03T21:45:00Z"
+  },
   {
    "id": "2026-12-03-mortgage-7p21-dec3",
    "time": "2026-12-03T20:40:00Z",
@@ -5031,46 +5071,6 @@
    "id": "2026-11-27-boe-statistical-notice-2026-09-non-resident-counterparties-swf",
    "time": "2026-11-27T15:02:10Z",
    "checked": "2026-11-27T14:39:10Z"
-  },
-  {
-   "tag": "MACRO",
-   "headline": "BLS: 1.6 million people were marginally attached to the labor force in October",
-   "take": "BLS said the number of people not in the labor force who currently want a job changed little at 6.0 million in October, and those marginally attached to the labor force changed little at 1.6 million. Marginally attached people wanted and were available for work and had looked in the prior 12 months but not in the 4 weeks before the survey. AlphaGen read: this is a stable margin of potential workers alongside an unemployment rate of 4.1%.",
-   "source_name": "Bureau of Labor Statistics",
-   "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
-   "id": "2026-11-27-bls-oct-marginally-attached-1p6m-want-job-6p0m",
-   "time": "2026-11-27T15:11:10Z",
-   "checked": "2026-11-27T14:39:10Z"
-  },
-  {
-   "tag": "MACRO",
-   "headline": "BLS: services prices for intermediate demand up 6.8% in 12 months to October",
-   "take": "BLS said the PPI index for services for intermediate demand rose 0.6% in October after 1.0% in September, and 6.8% over the 12 months ended in October, the largest 12-month advance since 6.9% in November 2022. Over half of the October rise came from a 1.6% increase in trade-services margins. AlphaGen read: the cost pressure is now visible in business-to-business service prices, not just goods.",
-   "source_name": "Bureau of Labor Statistics",
-   "source_url": "https://www.bls.gov/news.release/ppi.nr0.htm",
-   "id": "2026-11-27-ppi-oct-intermediate-services-6p8-12mo-largest-since-nov-2022",
-   "time": "2026-11-27T13:41:08Z",
-   "checked": "2026-11-27T13:39:08Z"
-  },
-  {
-   "tag": "MACRO",
-   "headline": "BLS: metals wholesaling margins jumped 9.2% in October PPI, property fees fell 5.9%",
-   "take": "In BLS's October PPI, 30% of the increase in services for intermediate demand traced to a 9.2% jump in margins for metals, minerals and ores wholesaling. Nonresidential property management fees decreased 5.9%, and indexes for securities brokerage, dealing and investment advice also declined. AlphaGen read: one volatile margin line explains a large share of the monthly gain.",
-   "source_name": "Bureau of Labor Statistics",
-   "source_url": "https://www.bls.gov/news.release/ppi.nr0.htm",
-   "id": "2026-11-27-ppi-oct-intermediate-services-metals-wholesaling-9p2-property-mgmt-minus-5p9",
-   "time": "2026-11-27T13:50:08Z",
-   "checked": "2026-11-27T13:39:08Z"
-  },
-  {
-   "tag": "MACRO",
-   "headline": "BLS: PPI final demand goods up 10.2% in 12 months, largest since October 2022",
-   "take": "BLS reported the index for final demand goods rose 0.5% in October and 10.2% for the 12 months ended in October, the largest 12-month rise since 10.5% in October 2022. Final demand foods rose 1.3% in the month while final demand energy edged down 0.1%. AlphaGen read: goods inflation at the producer level remains in double digits even as energy softened in October.",
-   "source_name": "Bureau of Labor Statistics",
-   "source_url": "https://www.bls.gov/news.release/ppi.nr0.htm",
-   "id": "2026-11-27-ppi-oct-final-demand-goods-10p2-12mo-largest-since-oct-2022",
-   "time": "2026-11-27T13:59:08Z",
-   "checked": "2026-11-27T13:39:08Z"
   }
  ]
 }
