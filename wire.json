@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-03T19:44:41Z",
+ "updated": "2026-12-03T20:39:00Z",
  "items": [
+  {
+   "id": "2026-12-03-mortgage-7p21-dec3",
+   "time": "2026-12-03T20:40:00Z",
+   "tag": "HOUSING",
+   "headline": "FRED: 30-year mortgage rate 7.21% on Dec. 3, unchanged on week, 102 bp above year ago",
+   "take": "Freddie Mac's 30-year fixed mortgage rate, as published on FRED, was 7.21% on Dec. 3, the same as on Nov. 25. It compares with 6.19% on Dec. 4, 2025, a gap of 102 basis points, and sits 19 bp below the 2026 high of 7.40%, recorded on Oct. 8 and Oct. 15. AlphaGen read: the last five weekly readings have stayed between 7.11% and 7.28%, even as the 10-year Treasury yield reached 5.06% on Dec. 1.",
+   "source_name": "Freddie Mac via FRED",
+   "source_url": "https://fred.stlouisfed.org/series/MORTGAGE30US",
+   "checked": "2026-12-03T20:39:00Z"
+  },
+  {
+   "id": "2026-12-03-rrp-0p940-dec3",
+   "time": "2026-12-03T20:50:00Z",
+   "tag": "FED",
+   "headline": "FRED: overnight reverse repo take-up $0.940B on Dec. 3, third straight daily rise",
+   "take": "Take-up at the Fed's overnight reverse repo facility was $0.940 billion on Dec. 3, up from $0.876 billion on Dec. 2, $0.570 billion on Dec. 1 and $0.242 billion on Nov. 30, according to the New York Fed series on FRED. That is a third consecutive daily increase. AlphaGen read: the balance is still below $1 billion.",
+   "source_name": "Federal Reserve Bank of New York via FRED",
+   "source_url": "https://fred.stlouisfed.org/series/RRPONTSYD",
+   "checked": "2026-12-03T20:39:00Z"
+  },
+  {
+   "id": "2026-12-03-gasoline-yoy-nov30",
+   "time": "2026-12-03T21:00:00Z",
+   "tag": "ENERGY",
+   "headline": "EIA via FRED: regular gasoline $3.505 on Nov. 30, 52 cents above a year earlier",
+   "take": "The U.S. regular gasoline retail average was $3.505 a gallon in the week of Nov. 30, against $2.985 in the week of Dec. 1, 2025, a difference of 52.0 cents, according to EIA data on FRED. The price is down from $3.642 a week earlier. AlphaGen read: the weekly pullback has not yet closed the gap with last year's level.",
+   "source_name": "EIA via FRED",
+   "source_url": "https://fred.stlouisfed.org/series/GASREGW",
+   "checked": "2026-12-03T20:39:00Z"
+  },
+  {
+   "id": "2026-12-03-brent-98p28-vs-year-ago",
+   "time": "2026-12-03T21:10:00Z",
+   "tag": "COMMODITIES",
+   "headline": "FRED: Brent crude $98.28 on Dec. 1, $34.06 a barrel above a year earlier",
+   "take": "Brent crude was $98.28 a barrel on Dec. 1, compared with $64.22 on Dec. 1, 2025, a difference of $34.06 a barrel, according to EIA's daily series on FRED. Brent was $99.13 on Nov. 30. AlphaGen read: the year-over-year gap in crude lines up with the year-over-year gap in the weekly gasoline average.",
+   "source_name": "EIA via FRED",
+   "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+   "checked": "2026-12-03T20:39:00Z"
+  },
+  {
+   "id": "2026-12-03-icsa-181k-vs-216k-year-ago",
+   "time": "2026-12-03T21:20:00Z",
+   "tag": "MACRO",
+   "headline": "FRED: jobless claims 181,000 in week ended Nov. 28, 35,000 below year-earlier week",
+   "take": "Initial jobless claims were 181,000 in the week ended Nov. 28, against 216,000 in the week ended Nov. 29, 2025, a difference of 35,000, according to Department of Labor data on FRED. The latest reading is also below the 189,000 recorded in the week ended Nov. 21. AlphaGen read: layoff filings are running below a year ago ahead of Friday's 8:30 a.m. ET November jobs report.",
+   "source_name": "U.S. Department of Labor via FRED",
+   "source_url": "https://fred.stlouisfed.org/series/ICSA",
+   "checked": "2026-12-03T20:39:00Z"
+  },
+  {
+   "id": "2026-12-03-curve-10y-3m-0p74-dec1",
+   "time": "2026-12-03T21:30:00Z",
+   "tag": "RATES",
+   "headline": "FRED: 10-year yield 74 bp above 3-month bill on Dec. 1, from 51 bp on Nov. 25",
+   "take": "The 10-year Treasury constant-maturity yield was 5.06% on Dec. 1 and the 3-month yield was 4.32%, a spread of 0.74 percentage point, per FRED. On Nov. 25 the readings were 4.85% and 4.34%, a spread of 0.51 point, so the gap widened by 23 basis points. AlphaGen read: the 10-year rose 21 bp over the period while the 3-month yield slipped 2 bp.",
+   "source_name": "Federal Reserve H.15 via FRED",
+   "source_url": "https://fred.stlouisfed.org/series/DGS10",
+   "checked": "2026-12-03T20:39:00Z"
+  },
   {
    "id": "2026-12-03-bea-q3-gdp-current-dollar-6p2-gross-domestic-purchases-prices-2p7",
    "time": "2026-12-03T19:46:41Z",
@@ -5011,66 +5071,6 @@
    "id": "2026-11-27-ppi-oct-final-demand-goods-10p2-12mo-largest-since-oct-2022",
    "time": "2026-11-27T13:59:08Z",
    "checked": "2026-11-27T13:39:08Z"
-  },
-  {
-   "tag": "COMMODITIES",
-   "headline": "BLS: raw milk prices up 8.2% in October while corn and wheat PPIs fell",
-   "take": "Within BLS's October PPI for unprocessed goods for intermediate demand, raw milk prices advanced 8.2%, while indexes for corn, slaughter hogs, wheat, aluminum base scrap and hay and hayseeds moved down. The unprocessed foodstuffs and feedstuffs index fell 0.2% in the month. AlphaGen read: farm-input prices were mixed, with dairy the notable exception.",
-   "source_name": "Bureau of Labor Statistics",
-   "source_url": "https://www.bls.gov/news.release/ppi.nr0.htm",
-   "id": "2026-11-27-ppi-oct-raw-milk-8p2-corn-wheat-down-unprocessed-foods-minus-0p2",
-   "time": "2026-11-27T14:08:08Z",
-   "checked": "2026-11-27T13:39:08Z"
-  },
-  {
-   "tag": "MACRO",
-   "headline": "FRED: payroll gains averaged 137,000 a month over August-October",
-   "take": "FRED's total nonfarm payrolls series (PAYEMS) was 159,068 thousand in August, 159,128 in September and 159,293 in October, from 158,882 in July. AlphaGen's calculation: monthly gains of 186,000, 60,000 and 165,000, a three-month average of 137,000. AlphaGen read: the September gain was the soft spot in an otherwise steady quarter.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis",
-   "source_url": "https://fred.stlouisfed.org/series/PAYEMS",
-   "id": "2026-11-27-fred-payrolls-3mo-avg-137k-aug-186k-sep-60k-oct-165k",
-   "time": "2026-11-27T14:17:08Z",
-   "checked": "2026-11-27T13:39:08Z"
-  },
-  {
-   "tag": "HOUSING",
-   "headline": "FRED: Case-Shiller index rose 3.2% from January low to July peak, sits 0.4% below it",
-   "take": "FRED's S&P Cotality Case-Shiller U.S. National Home Price Index (not seasonally adjusted) was 326.789 in January, 337.204 in July and 335.754 in September. AlphaGen's calculation: that is a 3.2% gain from January to July and a 0.4% decline from July to September. AlphaGen read: the spring-summer rise has partly faded, though the index is still above its January level.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis",
-   "source_url": "https://fred.stlouisfed.org/series/CSUSHPINSA",
-   "id": "2026-11-27-fred-case-shiller-jan-low-326p8-jul-peak-337p2-sep-0p4-below",
-   "time": "2026-11-27T14:26:08Z",
-   "checked": "2026-11-27T13:39:08Z"
-  },
-  {
-   "tag": "FED",
-   "headline": "FOMC minutes: 10-2 vote held rate at 3.75%-4.00%, Cook and Hammack wanted a hike",
-   "take": "The minutes of the Oct. 27-28 FOMC meeting, released Nov. 18, show 10 members agreed to maintain the target range at 3-3/4 to 4 percent. Two members, Lisa D. Cook and Beth M. Hammack, voted against, preferring a 25-basis-point increase. The next meeting is Dec. 8-9. AlphaGen read: the dissents were both toward tighter policy, not looser.",
-   "source_name": "Federal Reserve Board",
-   "source_url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261028.htm",
-   "id": "2026-11-27-fed-minutes-oct-hold-3p75-4p00-10-2-cook-hammack-favored-hike",
-   "time": "2026-11-27T12:42:30Z",
-   "checked": "2026-11-27T12:40:30Z"
-  },
-  {
-   "tag": "FED",
-   "headline": "FOMC minutes: almost all participants saw a further rate rise as likely appropriate",
-   "take": "The Oct. 27-28 minutes say almost all participants judged that further action to raise the target range for the federal funds rate would likely be appropriate. A couple of participants noted that an increase of more than 25 basis points could warrant consideration at the next meeting if incoming inflation data were unfavorable. AlphaGen read: the minutes frame the Dec. 8-9 meeting around whether to raise rates again and by how much.",
-   "source_name": "Federal Reserve Board",
-   "source_url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261028.htm",
-   "id": "2026-11-27-fed-minutes-oct-almost-all-participants-further-hike-likely-appropriate",
-   "time": "2026-11-27T12:50:30Z",
-   "checked": "2026-11-27T12:40:30Z"
-  },
-  {
-   "tag": "MACRO",
-   "headline": "FOMC minutes: staff put September PCE inflation at 3.6%, core at 3.1%",
-   "take": "The minutes' staff review estimated total PCE price inflation rose to 3.6 percent in September, boosted by a rapid increase in consumer energy prices, and core PCE inflation edged up to 3.1 percent. The unemployment rate edged up to 4.2 percent in September, and nonfarm payroll gains averaged about 50,000 per month over the three months ending in September. AlphaGen read: these are the staff's meeting-time estimates, not BEA or BLS releases.",
-   "source_name": "Federal Reserve Board",
-   "source_url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261028.htm",
-   "id": "2026-11-27-fed-minutes-oct-staff-pce-3p6-core-3p1-unemployment-4p2-payrolls-50k",
-   "time": "2026-11-27T12:58:30Z",
-   "checked": "2026-11-27T12:40:30Z"
   }
  ]
 }
