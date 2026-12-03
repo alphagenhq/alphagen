@@ -1,6 +1,85 @@
 {
-  "updated": "2026-12-02T22:39:33Z",
+  "updated": "2026-12-03T12:40:47Z",
   "items": [
+    {
+      "id": "2026-12-03-morning-brief",
+      "time": "2026-12-03T12:40:47Z",
+      "tag": "MACRO",
+      "series": "morning-brief",
+      "title": "Morning Brief: Factory orders at 10 a.m., jobs report Friday and a Beige Book showing uneven growth",
+      "dek": "Census publishes the full factory orders report at 10:00 a.m. ET, with the November jobs report Friday and the FOMC decision Dec. 9; the Fed's Beige Book describes eight Districts with slight to moderate growth and four with none.",
+      "key_points": [
+        "Today: Census full report on manufacturers' shipments, inventories and orders at 10:00 a.m. ET; then the November jobs report Dec. 4 at 8:30 a.m. ET, the FOMC decision Dec. 9 and November CPI Dec. 10 at 8:30 a.m. ET (official schedules).",
+        "Federal Reserve Beige Book (November 2026): eight of twelve Districts reported slight to moderate growth, four no change; employment rose slightly and prices increased moderately.",
+        "BLS: October payrolls rose 165,000 and unemployment was 4.1%, in a 4.1% to 4.3% range since March; October CPI rose 0.4%, with the index excluding food and energy up 0.3%.",
+        "FRED: on Dec. 1 the 2-year Treasury yield was 4.84%, the 10-year 5.06% and the 30-year 5.41%; the 10-year minus 2-year spread was 0.21 point on Dec. 2.",
+        "FRED: Brent crude was $98.28 a barrel on Dec. 1; the 5-year breakeven inflation rate was 2.19% on Dec. 2."
+      ],
+      "talking_points": [
+        "Is inflation still a problem? Yes, by the latest official data. BLS reported that October CPI rose 0.4% and the index excluding food and energy rose 0.3%, and the Fed's Beige Book says prices increased moderately with contacts expecting costs to keep rising. For everyday savers, it is worth comparing what your cash earns with where inflation is running.",
+        "Is the economy slowing down? The Fed describes it as uneven. The Beige Book says eight of twelve Districts reported slight to moderate growth and four reported no change, with consumer spending little changed. If your budget is tight, it helps to keep an emergency cushion while the picture is mixed.",
+        "Are borrowing rates coming down? Not in the latest readings. FRED shows the 10-year Treasury yield at 5.06% on Dec. 1, from 4.93% on Nov. 30, and the 30-year fixed mortgage rate at 7.21% for the week of Nov. 25. If you are planning a big purchase, it helps to budget around today's rates rather than waiting for a change."
+      ],
+      "body": [
+        "Official schedules list the Census Bureau's full report on manufacturers' shipments, inventories and orders for 10:00 a.m. ET today, the November Employment Situation for Friday, Dec. 4 at 8:30 a.m. ET, the FOMC rate decision on Dec. 9 and November CPI on Dec. 10 at 8:30 a.m. ET.",
+        {
+          "h": "What the Fed's contacts are saying"
+        },
+        "The Federal Reserve's November 2026 Beige Book says eight of the twelve Districts reported growth in the slight to moderate range, while four reported no change. Consumer spending was little changed as households remained price sensitive, construction activity declined amid higher borrowing costs and elevated construction costs, and manufacturing grew modestly. Employment rose slightly on balance, with hiring primarily to replace attrition. Prices increased moderately overall, and wages and benefits rose moderately, an uptick from modest increases in the previous report.",
+        {
+          "h": "Inflation and jobs"
+        },
+        "BLS reported October CPI up 0.4% on a seasonally adjusted basis after 0.6% in September, with the index for all items less food and energy up 0.3%, as it was in September and August. For October, BLS reported payroll employment up 165,000 and an unemployment rate of 4.1%, which it said has stayed in a range of 4.1% to 4.3% since March. FRED shows seasonally adjusted initial jobless claims at 189,000 for the week ended Nov. 21.",
+        {
+          "h": "Rates and energy"
+        },
+        "FRED shows the 2-year Treasury yield at 4.84%, the 10-year at 5.06% and the 30-year at 5.41% on Dec. 1, up from 4.74%, 4.93% and 5.31% on Nov. 30 (our comparison). The 10-year minus 2-year spread was 0.21 percentage point on Dec. 2. The effective federal funds rate was 3.89% on Dec. 1 within a 3.75% to 4.00% target range, and the 5-year breakeven inflation rate was 2.19% on Dec. 2. Brent crude was $98.28 a barrel on Dec. 1.",
+        "Taken together, today's official reading is of growth that the Fed's contacts describe as uneven, inflation indicators that remain elevated, and Treasury yields higher than a day earlier going into Friday's jobs report."
+      ],
+      "sources": [
+        {
+          "name": "Federal Reserve Board, Beige Book (November 2026)",
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/BeigeBook_20261125.pdf"
+        },
+        {
+          "name": "BLS, Consumer Price Index, October 2026",
+          "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
+        },
+        {
+          "name": "BLS, Employment Situation, October 2026",
+          "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
+        },
+        {
+          "name": "BLS, release schedule",
+          "url": "https://www.bls.gov/schedule/news_release/current_year.asp"
+        },
+        {
+          "name": "Census Bureau, economic indicators calendar",
+          "url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html"
+        },
+        {
+          "name": "Federal Reserve Board, FOMC calendar",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+        },
+        {
+          "name": "FRED, 10-year Treasury yield",
+          "url": "https://fred.stlouisfed.org/series/DGS10"
+        },
+        {
+          "name": "FRED, 2-year Treasury yield",
+          "url": "https://fred.stlouisfed.org/series/DGS2"
+        },
+        {
+          "name": "FRED, initial jobless claims",
+          "url": "https://fred.stlouisfed.org/series/ICSA"
+        },
+        {
+          "name": "FRED, 30-year fixed mortgage rate",
+          "url": "https://fred.stlouisfed.org/series/MORTGAGE30US"
+        }
+      ],
+      "checked": "2026-12-03T12:48:47Z"
+    },
     {
       "id": "2026-12-02-the-close",
       "time": "2026-12-02T22:39:33Z",
