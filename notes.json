@@ -1,6 +1,70 @@
 {
-  "updated": "2026-12-03T12:40:47Z",
+  "updated": "2026-12-03T17:40:07Z",
   "items": [
+    {
+      "id": "2026-12-03-credit-tightens-as-treasury-yields-rise",
+      "time": "2026-12-03T17:40:07Z",
+      "tag": "CREDIT",
+      "title": "Credit spreads tighten even as Treasury yields climb into the Dec. 9 FOMC",
+      "dek": "The high-yield spread fell to 3.48 points on Dec. 2 from 3.77 a week earlier, while the 10-year yield rose to 5.06% on Dec. 1.",
+      "key_points": [
+        "FRED: the high-yield spread was 3.48 points on Dec. 2, down 29 bp from 3.77 on Nov. 25; the investment-grade spread was 0.94, down 5 bp.",
+        "FRED: the CCC spread fell 71 bp to 13.46 and the BB spread fell 24 bp to 2.04 over the same period.",
+        "FRED: the 10-year Treasury yield was 5.06% on Dec. 1, up from 4.85% on Nov. 25; the 2-year was 4.84%, up from 4.61%.",
+        "FRED: initial jobless claims were 181,000 in the week ended Nov. 28, the lowest reading of 2026; the November jobs report is due Dec. 4."
+      ],
+      "body": [
+        "Treasury yields and corporate credit spreads moved in opposite directions this week. FRED's Treasury series show the 10-year yield at 5.06% on Dec. 1, up from 4.85% on Nov. 25, and the 2-year at 4.84%, up from 4.61%. Over the same stretch the ICE BofA US High Yield option-adjusted spread narrowed to 3.48 percentage points on Dec. 2 from 3.77 on Nov. 25, which was the 2026 high in the series. The investment-grade spread eased to 0.94 from 0.99.",
+        {
+          "h": "Where the tightening has been largest"
+        },
+        "The move was not uniform across ratings. The BBB spread fell 6 basis points to 1.18, the BB spread fell 24 basis points to 2.04, and the CCC & lower spread fell 71 basis points to 13.46. Spreads are still wider than earlier this year: the high-yield measure is 88 basis points above its 2026 low of 2.60 on Aug. 28, the investment-grade measure is 21 basis points above its Jan. 22 low of 0.73, and CCC remains 508 basis points above its Jan. 28 low of 8.38. By our calculation, the high-yield spread has retraced about a quarter of its climb from the August low to the November high.",
+        {
+          "h": "What the labor data adds"
+        },
+        "FRED's series for initial jobless claims, compiled from the Department of Labor, shows 181,000 for the week ended Nov. 28, down from a revised 191,000 and the lowest of the 48 weekly readings in 2026. The same week a year earlier was 216,000. The four-week average, which we calculate from the FRED figures, fell to 194,000 from 196,500. These are layoff measures, not hiring measures. The November Employment Situation report is due Friday, Dec. 4, at 8:30 a.m. ET, and it will show whether payroll growth, which BLS put at 165,000 for October, held up.",
+        {
+          "h": "The policy backdrop"
+        },
+        "The Federal Reserve's target range is 3.75% to 4.00%, according to FRED, and the next FOMC decision is on Dec. 9. The 10-year yield of 5.06% on Dec. 1 breaks down in FRED's data into a 2.88% real yield and a 2.18% breakeven inflation rate. The 10-year minus 2-year spread was 0.21 percentage point on Dec. 2, so the curve has stayed positively sloped even as both ends rose.",
+        "None of these series establishes why spreads narrowed or yields rose, and daily readings can reverse. What the data does show is that credit markets, as measured by these official-source spread series, were not pricing a deterioration in corporate borrowers while Treasury yields climbed. For an everyday investor, the practical point is that bond-fund returns depend on both moves at once: higher Treasury yields pull prices down, while narrower spreads offset part of that in corporate bonds. This note is general education, not a recommendation."
+      ],
+      "sources": [
+        {
+          "name": "FRED, ICE BofA US High Yield Index Option-Adjusted Spread",
+          "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
+        },
+        {
+          "name": "FRED, ICE BofA CCC & Lower US High Yield Index Option-Adjusted Spread",
+          "url": "https://fred.stlouisfed.org/series/BAMLH0A3HYC"
+        },
+        {
+          "name": "FRED, ICE BofA BB US High Yield Index Option-Adjusted Spread",
+          "url": "https://fred.stlouisfed.org/series/BAMLH0A1HYBB"
+        },
+        {
+          "name": "FRED, ICE BofA US Corporate Index Option-Adjusted Spread",
+          "url": "https://fred.stlouisfed.org/series/BAMLC0A0CM"
+        },
+        {
+          "name": "FRED, ICE BofA BBB US Corporate Index Option-Adjusted Spread",
+          "url": "https://fred.stlouisfed.org/series/BAMLC0A4CBBB"
+        },
+        {
+          "name": "FRED, Market Yield on U.S. Treasury Securities at 10-Year Constant Maturity",
+          "url": "https://fred.stlouisfed.org/series/DGS10"
+        },
+        {
+          "name": "FRED, Market Yield on U.S. Treasury Securities at 2-Year Constant Maturity",
+          "url": "https://fred.stlouisfed.org/series/DGS2"
+        },
+        {
+          "name": "FRED, Initial Claims",
+          "url": "https://fred.stlouisfed.org/series/ICSA"
+        }
+      ],
+      "checked": "2026-12-03T17:40:07Z"
+    },
     {
       "id": "2026-12-03-morning-brief",
       "time": "2026-12-03T12:40:47Z",

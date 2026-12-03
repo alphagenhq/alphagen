@@ -1,6 +1,66 @@
 {
-  "updated": "2026-12-03T16:44:43Z",
+  "updated": "2026-12-03T17:39:49Z",
   "items": [
+    {
+      "id": "2026-12-03-fred-icsa-181k",
+      "time": "2026-12-03T17:42:49Z",
+      "tag": "MACRO",
+      "headline": "FRED: initial jobless claims 181,000 in week ended Nov. 28, lowest reading of 2026",
+      "take": "Initial claims were 181,000 in the week ended Nov. 28, down 10,000 from a revised 191,000 the week before, according to FRED's ICSA series. The reading is below every other weekly figure in the series for 2026 (48 weeks) and compares with 216,000 in the week ended Nov. 29, 2025, a 16.2% decline. AlphaGen read: layoffs stayed scarce going into Friday's November jobs report.",
+      "source_name": "FRED, Federal Reserve Bank of St. Louis (U.S. Department of Labor, ICSA)",
+      "source_url": "https://fred.stlouisfed.org/series/ICSA",
+      "checked": "2026-12-03T17:39:49Z"
+    },
+    {
+      "id": "2026-12-03-fred-existing-home-sales-oct",
+      "time": "2026-12-03T17:52:19Z",
+      "tag": "HOUSING",
+      "headline": "NAR via FRED: October existing-home sales 3.75M annual rate, down 5.5% on the month",
+      "take": "Existing-home sales ran at a seasonally adjusted annual rate of 3.75 million in October, down from 3.97 million in September (-5.5%) and from 4.11 million in October 2025 (-8.8%). It is the lowest of the 13 monthly readings in the FRED series from October 2025. AlphaGen read: the drop came while the 30-year mortgage rate was 7.21% on Nov. 25, per Freddie Mac data on FRED.",
+      "source_name": "FRED, Federal Reserve Bank of St. Louis (National Association of Realtors, existing-home sales)",
+      "source_url": "https://fred.stlouisfed.org/series/EXHOSLUSM495S",
+      "checked": "2026-12-03T17:39:49Z"
+    },
+    {
+      "id": "2026-12-03-fred-hy-spread-348",
+      "time": "2026-12-03T18:01:49Z",
+      "tag": "CREDIT",
+      "headline": "FRED: high-yield spread 3.48 pts on Dec. 2, down 29 bp from the Nov. 25 peak",
+      "take": "The ICE BofA US High Yield option-adjusted spread was 3.48 percentage points on Dec. 2, from 3.51 on Dec. 1 and 3.77 on Nov. 25, which is the 2026 high in the series. It remains 88 bp above the 2026 low of 2.60 set on Aug. 28. AlphaGen read: spreads have retraced about a quarter of the move from the August low to the November high.",
+      "source_name": "FRED, Federal Reserve Bank of St. Louis (ICE Data Indices, BAMLH0A0HYM2)",
+      "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
+      "checked": "2026-12-03T17:39:49Z"
+    },
+    {
+      "id": "2026-12-03-fred-bb-ccc-spreads-dec2",
+      "time": "2026-12-03T18:11:19Z",
+      "tag": "CREDIT",
+      "headline": "FRED: CCC spread 13.46 pts and BB 2.04 on Dec. 2, down 71 bp and 24 bp since Nov. 25",
+      "take": "The ICE BofA CCC & lower spread was 13.46 percentage points on Dec. 2, down 71 bp from 14.17 on Nov. 25, and the BB spread was 2.04, down 24 bp from 2.28. The CCC reading is still 508 bp above its 2026 low of 8.38 on Jan. 28. AlphaGen read: the tightening this week has been larger in basis points at the weakest end of high yield.",
+      "source_name": "FRED, Federal Reserve Bank of St. Louis (ICE Data Indices, BAMLH0A3HYC)",
+      "source_url": "https://fred.stlouisfed.org/series/BAMLH0A3HYC",
+      "checked": "2026-12-03T17:39:49Z"
+    },
+    {
+      "id": "2026-12-03-fred-ig-spread-094",
+      "time": "2026-12-03T18:20:49Z",
+      "tag": "DEBT",
+      "headline": "FRED: investment-grade spread 0.94 pts on Dec. 2; BBB 1.18, down 6 bp since Nov. 25",
+      "take": "The ICE BofA US Corporate Index option-adjusted spread was 0.94 percentage point on Dec. 2, down from 0.99 on Nov. 25, and the BBB spread was 1.18, down from 1.24. The investment-grade spread is 21 bp above its 2026 low of 0.73 on Jan. 22. AlphaGen read: investment-grade spreads moved less than high yield over the same stretch.",
+      "source_name": "FRED, Federal Reserve Bank of St. Louis (ICE Data Indices, BAMLC0A0CM)",
+      "source_url": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
+      "checked": "2026-12-03T17:39:49Z"
+    },
+    {
+      "id": "2026-12-03-fred-icsa-4wk-avg",
+      "time": "2026-12-03T18:30:19Z",
+      "tag": "MACRO",
+      "headline": "Claims four-week average falls to 194,000 from 196,500, by AlphaGen calculation",
+      "take": "Averaging the last four weekly readings in FRED's ICSA series (202,000, 202,000, 191,000 and 181,000 for the weeks ended Nov. 7 through Nov. 28) gives 194,000, down from 196,500 for the four weeks ended Nov. 21. The weekly figure of 181,000 is the lowest of 2026. AlphaGen read: the Dec. 4 employment report will show whether hiring is keeping pace with this low level of layoffs.",
+      "source_name": "FRED, Federal Reserve Bank of St. Louis (U.S. Department of Labor, ICSA; averages by AlphaGen)",
+      "source_url": "https://fred.stlouisfed.org/series/ICSA",
+      "checked": "2026-12-03T17:39:49Z"
+    },
     {
       "id": "2026-12-03-bbw-q3-revenue-eps",
       "time": "2026-12-03T16:44:43Z",
@@ -5011,66 +5071,6 @@
       "id": "2026-11-27-fred-indpro-oct-102p24-down-0p4-up-1p7-yoy",
       "time": "2026-11-27T03:42:00Z",
       "checked": "2026-11-27T03:38:52Z"
-    },
-    {
-      "tag": "FED",
-      "headline": "Fed: reserve balances rose to $2.98T in week of Nov. 18, Treasury cash $917B",
-      "take": "Federal Reserve data on FRED show weekly-average reserve balances at $2,979,656 million for the week of Nov. 18, up $19.1 billion from $2,960,603 million the prior week. The Treasury General Account averaged $916,613 million, up $2.2 billion. AlphaGen read: reserves remain below the $3,029,659 million reached in the week of Oct. 7 in the same data.",
-      "source_name": "Federal Reserve Board via FRED",
-      "source_url": "https://fred.stlouisfed.org/series/WRESBAL",
-      "id": "2026-11-27-fred-reserve-balances-nov18-2p980t-tga-917b",
-      "time": "2026-11-27T03:55:00Z",
-      "checked": "2026-11-27T03:38:52Z"
-    },
-    {
-      "tag": "COMMODITIES",
-      "headline": "IMF/FRED: aluminum averaged $3,283 a tonne in September, up 23.7% on the year",
-      "take": "The IMF global aluminum price series on FRED averaged $3,283.05 per metric ton in September, up 1.0% from $3,250.12 in August and 23.7% above $2,654.48 in September 2025. AlphaGen read: the September level remains 10.3% below the series' 2026 high of $3,658.22 in May.",
-      "source_name": "International Monetary Fund via FRED",
-      "source_url": "https://fred.stlouisfed.org/series/PALUMUSDM",
-      "id": "2026-11-27-fred-aluminum-sep-3283-up-23p7pct-yoy-below-may-peak",
-      "time": "2026-11-27T04:08:00Z",
-      "checked": "2026-11-27T03:38:52Z"
-    },
-    {
-      "tag": "RATES",
-      "headline": "FRED: 5-year breakeven inflation 2.13% on Nov. 25, 1bp above the 10-year",
-      "take": "FRED shows the 5-year breakeven inflation rate at 2.13% on Nov. 25, down from 2.23% on Nov. 18, while the 10-year breakeven was 2.12%, down from 2.19%. AlphaGen read: the 5-year has fallen 10 basis points over the week against 7 for the 10-year, leaving the market-implied inflation curve roughly flat.",
-      "source_name": "Federal Reserve Bank of St. Louis (FRED)",
-      "source_url": "https://fred.stlouisfed.org/series/T5YIE",
-      "id": "2026-11-27-fred-5y-breakeven-nov25-2p13-10y-2p12",
-      "time": "2026-11-27T04:21:00Z",
-      "checked": "2026-11-27T03:38:52Z"
-    },
-    {
-      "tag": "MACRO",
-      "headline": "BLS: teen unemployment rate was 13.9% in October, little changed",
-      "take": "BLS reported that unemployment rates for adult men (3.9%), adult women (3.6%) and teenagers (13.9%) showed little or no change in October, with the overall rate at 4.1%. AlphaGen read: teenagers had the highest rate among the worker groups BLS listed, which also included White (3.7%), Black (6.6%), Asian (2.8%) and Hispanic (4.7%) workers.",
-      "source_name": "U.S. Bureau of Labor Statistics",
-      "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
-      "id": "2026-11-27-bls-oct-teen-unemployment-13p9",
-      "time": "2026-11-27T02:43:00Z",
-      "checked": "2026-11-27T02:40:20Z"
-    },
-    {
-      "tag": "MACRO",
-      "headline": "BLS: real weekly pay for production workers fell 0.3% in October on shorter hours",
-      "take": "BLS said real average weekly earnings of production and nonsupervisory employees decreased 0.3% in October, reflecting a 0.1% rise in real hourly earnings and a 0.3% decrease in the average workweek. For all employees, real weekly earnings were unchanged, with no change in the workweek. AlphaGen read: hours, not the hourly pay rate, drove the weekly pay dip for that group.",
-      "source_name": "U.S. Bureau of Labor Statistics",
-      "source_url": "https://www.bls.gov/news.release/realer.nr0.htm",
-      "id": "2026-11-27-bls-realearn-oct-production-weekly-minus-0p3-workweek",
-      "time": "2026-11-27T02:55:00Z",
-      "checked": "2026-11-27T02:40:20Z"
-    },
-    {
-      "tag": "MACRO",
-      "headline": "BLS: three CPI series titles change with January 2027 data on Feb. 11",
-      "take": "BLS said that with the publication of January 2027 CPI data on February 11, 2027, several index titles will change: \"wireless telephone services\" becomes \"wireless telephone service\" and \"physicians' services\" becomes \"physician services\". \"Music instruments and accessories\" becomes \"music instruments and accessories including instrument rentals.\" AlphaGen read: these are labeling changes announced in the release; BLS did not describe any change to the index calculations.",
-      "source_name": "U.S. Bureau of Labor Statistics",
-      "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-      "id": "2026-11-27-bls-cpi-series-title-changes-jan-2027-data",
-      "time": "2026-11-27T03:07:00Z",
-      "checked": "2026-11-27T02:40:20Z"
     }
   ]
 }
