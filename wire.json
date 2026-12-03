@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-03T14:39:45Z",
+ "updated": "2026-12-03T15:45:21Z",
  "items": [
+  {
+   "id": "2026-12-03-safran-theon-70p1pct-eur47-block-then-tender-offer",
+   "time": "2026-12-03T15:46:21Z",
+   "tag": "DEALS",
+   "headline": "Safran to buy 70.1% of THEON at EUR 47.00 a share, then launch tender offer",
+   "take": "Safran and THEON said Dec. 3 that Safran will acquire a 70.1% stake from Venetus Limited and CHRE Investments Ltd, both controlled by founder and CEO Christian Hadjiminas, for total base consideration of about EUR 2.59B at EUR 47.00 per share (cum dividend). A mandatory cash tender offer for the remaining shares would follow at the same price once the block acquisition completes. AlphaGen read: this is a European defense-optronics consolidation priced on a multiple of forward EBITDA, not on current earnings.",
+   "source_name": "Safran and THEON (joint press release, GlobeNewswire)",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/03/3414447/0/en/safran-to-acquire-70-1-stake-in-theon-with-intention-to-acquire-full-ownership.html",
+   "ticker": "AMS:THEON",
+   "checked": "2026-12-03T15:45:21Z"
+  },
+  {
+   "id": "2026-12-03-safran-theon-eur3p92b-ev-18p3x-2027e-ebitda-completion-h2-2027",
+   "time": "2026-12-03T15:53:21Z",
+   "tag": "DEALS",
+   "headline": "Safran-THEON deal implies EUR 3.92B enterprise value, 18.3x 2027E EBITDA",
+   "take": "The release puts THEON's equity value at EUR 3.65B and implied enterprise value at about EUR 3.92B, roughly 18.3x its 2027E adjusted EBITDA, and a 62% premium to the 3-month volume-weighted average share price of EUR 29.01 on Dec. 1. Completion of the block acquisition is expected in H2 2027, subject to employee consultation, merger-control and foreign-investment approvals. AlphaGen read: the long timetable puts regulatory review, not financing, at the center of the deal, since Safran said it will use available cash.",
+   "source_name": "Safran and THEON (joint press release, GlobeNewswire)",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/03/3414447/0/en/safran-to-acquire-70-1-stake-in-theon-with-intention-to-acquire-full-ownership.html",
+   "ticker": "AMS:THEON",
+   "checked": "2026-12-03T15:45:21Z"
+  },
+  {
+   "id": "2026-12-03-vsco-q3-sales-1p637b-up-11pct-net-loss-0p06-vs-0p46",
+   "time": "2026-12-03T16:00:21Z",
+   "tag": "EARNINGS",
+   "headline": "Victoria's Secret Q3: net sales up 11% to $1.637B; net loss $0.06 a share vs $0.46",
+   "take": "Victoria's Secret & Co. reported third-quarter 2026 net sales of $1.637B versus $1.472B a year earlier, and a net loss of $5M, or $0.06 per diluted share, versus a $37M loss, or $0.46, in the prior-year quarter. Operating income was $12M versus an operating loss of $19M, and total comparable sales rose 10%. AlphaGen read: sales beat the company's own prior guidance range of $1.570B-$1.600B, and the operating line swung to a profit.",
+   "source_name": "Victoria's Secret & Co. (earnings release, GlobeNewswire)",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/03/3414619/0/en/victoria-s-secret-co-reports-third-quarter-2026-results.html",
+   "ticker": "NYSE:VSCO",
+   "checked": "2026-12-03T15:45:21Z"
+  },
+  {
+   "id": "2026-12-03-vsco-raises-fy26-net-sales-guide-7p197b-7p237b",
+   "time": "2026-12-03T16:07:21Z",
+   "tag": "EARNINGS",
+   "headline": "Victoria's Secret raises FY2026 net sales guide to $7.197B-$7.237B",
+   "take": "The company raised full-year 2026 net sales guidance to $7.197B-$7.237B from $7.100B-$7.180B, against $6.553B in fiscal 2025, and set adjusted operating income guidance at $566M-$587M versus a prior $560M-$590M. For the fourth quarter it guided net sales to $2.390B-$2.430B versus $2.270B a year earlier. AlphaGen read: the new range implies full-year growth of about 9.8% to 10.4%, by our calculation.",
+   "source_name": "Victoria's Secret & Co. (earnings release, GlobeNewswire)",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/03/3414619/0/en/victoria-s-secret-co-reports-third-quarter-2026-results.html",
+   "ticker": "NYSE:VSCO",
+   "checked": "2026-12-03T15:45:21Z"
+  },
+  {
+   "id": "2026-12-03-vsco-adore-me-wind-down-substantially-complete-mid-fy27",
+   "time": "2026-12-03T16:14:21Z",
+   "tag": "EQUITIES",
+   "headline": "Victoria's Secret to wind down Adore Me, expected substantially complete by mid-fiscal 2027",
+   "take": "Alongside its third-quarter results, Victoria's Secret & Co. announced a wind-down of the Adore Me business, which it expects to be substantially complete by mid-fiscal 2027. The quarter ended Oct. 31, 2026. AlphaGen read: the release reports adjusted operating income of $18M for the quarter against GAAP operating income of $12M, so the gap between the two measures is worth watching.",
+   "source_name": "Victoria's Secret & Co. (earnings release, GlobeNewswire)",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/03/3414619/0/en/victoria-s-secret-co-reports-third-quarter-2026-results.html",
+   "ticker": "NYSE:VSCO",
+   "checked": "2026-12-03T15:45:21Z"
+  },
   {
    "id": "2026-12-03-ecb-lane-zeit-inflation-peak-early-2027-mid-2s-in-a-year",
    "time": "2026-12-03T14:47:45Z",
@@ -5012,56 +5067,6 @@
    "id": "2026-11-27-cpi-energy-aug-oct-8p2-cumulative-sep-5p2-oct-0p7",
    "time": "2026-11-27T02:11:00Z",
    "checked": "2026-11-27T01:39:03Z"
-  },
-  {
-   "tag": "MACRO",
-   "headline": "BLS: PPI final demand goods rose about 4.2% over Aug-Oct, led by Sept.",
-   "take": "BLS reported the PPI index for final demand goods rose 0.5% in October after 2.5% in September; the August change shown in its table is 1.1%. Compounded, August through October is about 4.2% (AlphaGen calculation from rounded monthly figures). AlphaGen read: most of the three-month gain came in September, so October's 0.5% marks a slower pace while the 12-month goods rise was 10.2%.",
-   "source_name": "U.S. Bureau of Labor Statistics",
-   "source_url": "https://www.bls.gov/news.release/ppi.nr0.htm",
-   "id": "2026-11-27-ppi-final-demand-goods-aug-oct-4p2-cumulative",
-   "time": "2026-11-27T02:21:00Z",
-   "checked": "2026-11-27T01:39:03Z"
-  },
-  {
-   "tag": "GLOBAL",
-   "headline": "BoE FPC flags risk that multiple vulnerabilities crystallise at once",
-   "take": "The Bank of England's Financial Policy Committee, in its record of the Nov. 19 meeting published Nov. 26, said the Middle East conflict, intensified sovereign debt concerns and repeated swings in AI earnings expectations have raised expected policy rates, bond yields and volatility. It judged the UK financial system resilient but said these developments \"heighten the risk that multiple vulnerabilities crystallise simultaneously.\" AlphaGen read: the warning is about overlapping channels (energy, sovereign debt, AI financing), not a single trigger.",
-   "source_name": "Bank of England",
-   "source_url": "https://www.bankofengland.co.uk/financial-policy-committee-record/2026/november-2026",
-   "id": "2026-11-26-boe-fpc-nov-multiple-vulnerabilities-crystallise-simultaneously",
-   "time": "2026-11-27T00:46:52Z",
-   "checked": "2026-11-27T00:43:52Z"
-  },
-  {
-   "tag": "MACRO",
-   "headline": "BoE FPC: Middle East conflict is a protracted supply shock; AI capex may lift real rates",
-   "take": "The FPC described the continued Middle East conflict as a protracted negative supply shock to the global economy, with higher energy prices adding to inflation pressures and interest rates. It added that AI-related investment, which has supported resilient global growth, increases the demand for capital and may be contributing to upward pressure on global real interest rates. AlphaGen read: the committee ties energy and AI investment to the same rate pressure.",
-   "source_name": "Bank of England",
-   "source_url": "https://www.bankofengland.co.uk/financial-policy-committee-record/2026/november-2026",
-   "id": "2026-11-26-boe-fpc-nov-middle-east-supply-shock-ai-capital-demand-real-rates",
-   "time": "2026-11-27T01:00:52Z",
-   "checked": "2026-11-27T00:43:52Z"
-  },
-  {
-   "tag": "GLOBAL",
-   "headline": "BoE, PRA, FCA issued Nov. 19 cyber risk and resilience consultation, FPC notes",
-   "take": "The FPC record said the Bank, the Prudential Regulation Authority and the Financial Conduct Authority published a joint consultation paper on Cyber Risk and Resilience Management on Nov. 19, proposing principles-based, outcomes-focused expectations for regulated firms and financial market infrastructures. The committee also stressed continuing to operationalise the UK's critical third party regime after recent Google Cloud and Microsoft outages. AlphaGen read: the focus is on shared providers that many firms depend on at once.",
-   "source_name": "Bank of England",
-   "source_url": "https://www.bankofengland.co.uk/financial-policy-committee-record/2026/november-2026",
-   "id": "2026-11-26-boe-fpc-nov-cyber-consultation-nov19-critical-third-parties",
-   "time": "2026-11-27T01:14:52Z",
-   "checked": "2026-11-27T00:43:52Z"
-  },
-  {
-   "tag": "GLOBAL",
-   "headline": "BoE FPC: UK banks well capitalised with high liquidity, impairments low",
-   "take": "The FPC said the UK banking system remains well capitalised with high levels of liquidity and low impairments, giving it capacity to support households and businesses even if conditions were substantially worse than expected. It noted pressures are greatest for small and medium-sized enterprises, energy-intensive firms and highly leveraged corporates. AlphaGen read: the resilience finding sits alongside a warning that borrower headroom is eroding unevenly.",
-   "source_name": "Bank of England",
-   "source_url": "https://www.bankofengland.co.uk/financial-policy-committee-record/2026/november-2026",
-   "id": "2026-11-26-boe-fpc-nov-uk-banks-well-capitalised-high-liquidity-impairments-low",
-   "time": "2026-11-27T01:28:52Z",
-   "checked": "2026-11-27T00:43:52Z"
   }
  ]
 }

@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-03T13:44:00Z",
+ "updated": "2026-12-03T15:45:21Z",
  "items": [
+  {
+   "id": "2026-12-03-safran-theon",
+   "time": "2026-12-03T15:46:21Z",
+   "type": "M&A",
+   "headline": "Safran to acquire 70.1% of THEON at EUR 47.00 a share, with tender offer for the rest",
+   "parties": "Acquirer: Safran; Target: THEON (sellers: Venetus Limited and CHRE Investments Ltd)",
+   "value": null,
+   "value_text": "About EUR 2.59B base consideration for 70.1%; EUR 3.92B implied enterprise value",
+   "status": "Announced",
+   "announced": "2026-12-03",
+   "sector": "Aerospace & Defense",
+   "take": "Safran signed an MoU to buy a 70.1% stake in THEON, a defense optronics group, for about EUR 2.59B in cash resources at EUR 47.00 per share (cum dividend), followed by a mandatory tender offer at the same price. Completion of the block acquisition is expected in H2 2027, subject to employee consultation, merger-control and foreign-investment approvals.",
+   "source_name": "Safran and THEON (joint press release, GlobeNewswire)",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/03/3414447/0/en/safran-to-acquire-70-1-stake-in-theon-with-intention-to-acquire-full-ownership.html",
+   "tickers": [
+    "AMS:THEON"
+   ],
+   "checked": "2026-12-03T15:45:21Z"
+  },
   {
    "id": "2026-11-30-hershey-built-brands",
    "time": "2026-12-03T13:45:00Z",
