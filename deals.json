@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-03T15:45:21Z",
+ "updated": "2026-12-03T22:39:11Z",
  "items": [
+  {
+   "id": "2026-12-01-linde-credit-agreements-6p5b",
+   "time": "2026-12-03T22:45:00Z",
+   "type": "Debt",
+   "headline": "Linde signs $5.0B five-year and $1.5B 364-day revolving credit agreements",
+   "parties": "Borrowers: Linde plc, Linde Inc., Linde GmbH, Linde Finance B.V.; Administrative agent: Bank of America, N.A.",
+   "value": 6.5,
+   "value_text": "$5.0B five-year revolver (expandable to $6.5B) plus $1.5B 364-day revolver",
+   "status": "Completed",
+   "announced": "2026-12-01",
+   "sector": "Industrial Gases",
+   "take": "Linde entered an amended and restated unsecured five-year revolving credit agreement with $5.0 billion of commitments expiring Dec. 1, 2031, and a $1.5 billion unsecured 364-day revolver that replaces its December 2025 facility. The company reports no usage outstanding under the five-year agreement, which is for general corporate purposes and has no financial maintenance covenant.",
+   "source_name": "Linde plc (Form 8-K, Item 1.01)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1707925/000119312526483696/0001193125-26-483696-index.htm",
+   "tickers": [
+    "NASDAQ:LIN"
+   ],
+   "checked": "2026-12-03T22:39:11Z"
+  },
   {
    "id": "2026-12-03-safran-theon",
    "time": "2026-12-03T15:46:21Z",

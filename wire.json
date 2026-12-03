@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-03T21:45:00Z",
+ "updated": "2026-12-03T22:39:11Z",
  "items": [
+  {
+   "id": "2026-12-03-fred-housing-starts-oct-1309k-permits-1297k",
+   "time": "2026-12-03T22:41:00Z",
+   "tag": "HOUSING",
+   "headline": "FRED: October housing starts 1.309M, up from 1.191M; permits fall to 1.297M",
+   "take": "Census Bureau data on FRED show housing starts at a 1,309 thousand annual rate in October, up 118 thousand (9.9%) from 1,191 thousand in September. Building permits were 1,297 thousand, down 101 thousand (7.2%) from 1,398 thousand. AlphaGen read: starts rebounded while permits, which lead starts, fell to the lowest of the six months from May to October.",
+   "source_name": "U.S. Census Bureau and HUD via FRED",
+   "source_url": "https://fred.stlouisfed.org/series/HOUST",
+   "checked": "2026-12-03T22:38:58Z"
+  },
+  {
+   "id": "2026-12-03-fred-yields-dec2-10y-5p07-2y-4p86-30y-5p42",
+   "time": "2026-12-03T22:51:00Z",
+   "tag": "RATES",
+   "headline": "FRED: 10-year yield 5.07% on Dec. 2; 2-year 4.86%, 30-year 5.42%",
+   "take": "Treasury constant-maturity yields on FRED were 4.86% at 2 years, 5.07% at 10 years and 5.42% at 30 years on Dec. 2, each up 1 to 2 basis points from Dec. 1. Since Nov. 25 the 2-year is up 25 bp, the 10-year 22 bp and the 30-year 18 bp. AlphaGen read: the move has been largest at the short end of the curve.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis",
+   "source_url": "https://fred.stlouisfed.org/series/DGS10",
+   "checked": "2026-12-03T22:38:58Z"
+  },
+  {
+   "id": "2026-12-03-fred-10y-real-yield-2p91-dec2-from-2p73-nov25",
+   "time": "2026-12-03T23:01:00Z",
+   "tag": "RATES",
+   "headline": "FRED: 10-year real yield 2.91% on Dec. 2, up 18 bp from Nov. 25",
+   "take": "The 10-year Treasury inflation-indexed yield on FRED was 2.91% on Dec. 2 versus 2.73% on Nov. 25, while the 10-year nominal yield rose from 4.85% to 5.07%. The 10-year breakeven rate, the gap between the two, went from 2.12% to 2.16%. AlphaGen read: 18 of the 22 basis points of the rise in the 10-year yield came from the real component.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis",
+   "source_url": "https://fred.stlouisfed.org/series/DFII10",
+   "checked": "2026-12-03T22:38:58Z"
+  },
+  {
+   "id": "2026-12-03-fred-fed-total-assets-6p738t-dec2-up-5p7b",
+   "time": "2026-12-03T23:11:00Z",
+   "tag": "FED",
+   "headline": "FRED: Fed total assets $6.738T on Dec. 2, up $5.7B on the week",
+   "take": "The Federal Reserve's weekly total assets on FRED were $6,737.8 billion on Dec. 2, up $5.7 billion from $6,732.0 billion on Nov. 25. That is still $21.1 billion below the Nov. 11 level of $6,758.9 billion. AlphaGen read: the first weekly increase since the week of Nov. 11 still leaves total assets below the Nov. 11 level.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis",
+   "source_url": "https://fred.stlouisfed.org/series/WALCL",
+   "checked": "2026-12-03T22:38:58Z"
+  },
+  {
+   "id": "2026-12-03-fred-2y-yield-97bp-above-effective-funds-dec2",
+   "time": "2026-12-03T23:21:00Z",
+   "tag": "FED",
+   "headline": "FRED: 2-year yield 97 bp above effective fed funds rate on Dec. 2; target range unchanged",
+   "take": "FRED shows the effective federal funds rate at 3.89% on Dec. 2 and the Fed's target range at 3.75% to 4.00% as of Dec. 3. The 2-year Treasury yield of 4.86% sits 97 bp above the effective rate and the 10-year yield of 5.07% sits 118 bp above it. AlphaGen read: Treasury yields at both maturities are well above where the Fed's policy rate is set.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis",
+   "source_url": "https://fred.stlouisfed.org/series/DFF",
+   "checked": "2026-12-03T22:38:58Z"
+  },
   {
    "id": "2026-12-03-fred-30y-2y-gap-57bp-dec1-from-63bp-nov25",
    "time": "2026-12-03T21:50:00Z",
@@ -5021,56 +5071,6 @@
    "id": "2026-11-27-ecb-ces-oct-home-prices-3p3-mortgage-rates-4p9",
    "time": "2026-11-27T16:08:19Z",
    "checked": "2026-11-27T15:38:19Z"
-  },
-  {
-   "tag": "FED",
-   "headline": "Fed and CFPB set 2027 Regulation Z and M threshold at $76,300",
-   "take": "The Federal Reserve Board and the Consumer Financial Protection Bureau said Regulation Z and Regulation M will generally apply to consumer credit transactions and consumer leases of $76,300 or less in 2027. The adjustment follows the 3.9 percent annual increase in the CPI-W as of June 1, 2026. Private education loans and loans secured by real property, such as mortgages, are covered regardless of amount. AlphaGen read: this is an annual inflation-indexing step, not a policy change.",
-   "source_name": "Federal Reserve Board",
-   "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
-   "id": "2026-11-27-fed-cfpb-regz-regm-2027-threshold-76300",
-   "time": "2026-11-27T16:17:19Z",
-   "checked": "2026-11-27T15:38:19Z"
-  },
-  {
-   "tag": "FED",
-   "headline": "Fed: balance sheet total was $6.741T on Nov. 18, down $17.4B in the week",
-   "take": "FRED's weekly series for Federal Reserve total assets (WALCL) showed $6,741,452 million on Nov. 18, down from $6,758,867 million on Nov. 11, a decline of about $17.4 billion. The Nov. 4 reading was $6,748,145 million. AlphaGen read: the balance sheet has held in a narrow range of roughly $6.74 to $6.76 trillion over the last six weekly readings.",
-   "source_name": "Federal Reserve Bank of St. Louis (FRED)",
-   "source_url": "https://fred.stlouisfed.org/series/WALCL",
-   "id": "2026-11-27-fred-walcl-nov18-6741b-down-17b",
-   "time": "2026-11-27T16:26:19Z",
-   "checked": "2026-11-27T15:38:19Z"
-  },
-  {
-   "tag": "MACRO",
-   "headline": "BLS: professional and business services added 70,000 jobs in October",
-   "take": "BLS said professional and business services employment rose by 70,000 in October, well above the average monthly gain of 15,000 over the prior 12 months, with gains in professional, scientific, and technical services (+33,000), administrative and support services (+28,000), and management of companies (+9,000). The sector has added 269,000 jobs since a recent low in October 2025. AlphaGen read: the October payroll gain of 165,000 leaned on this sector, which had been adding jobs slowly.",
-   "source_name": "Bureau of Labor Statistics",
-   "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
-   "id": "2026-11-27-bls-oct-professional-business-services-70k-vs-15k-avg-269k-since-low",
-   "time": "2026-11-27T14:44:10Z",
-   "checked": "2026-11-27T14:39:10Z"
-  },
-  {
-   "tag": "MACRO",
-   "headline": "BLS: real hourly pay was unchanged in October as wages and CPI both rose 0.4%",
-   "take": "BLS said real average hourly earnings for all employees were unchanged from September to October, seasonally adjusted, as a 0.4% rise in average hourly earnings matched a 0.4% rise in the CPI-U. Real average weekly earnings were also unchanged, with no change in the average workweek. BLS could not publish over-the-year real earnings comparisons because CPI data for October 2025 were not collected during a lapse in appropriations. AlphaGen read: workers' purchasing power held flat on the month, but the release offers no annual comparison.",
-   "source_name": "Bureau of Labor Statistics",
-   "source_url": "https://www.bls.gov/news.release/realer.nr0.htm",
-   "id": "2026-11-27-bls-realearn-oct-all-employees-unchanged-wages-cpi-0p4",
-   "time": "2026-11-27T14:53:10Z",
-   "checked": "2026-11-27T14:39:10Z"
-  },
-  {
-   "tag": "GLOBAL",
-   "headline": "Bank of England clarifies statistical reporting guidance for non-resident counterparties",
-   "take": "The Bank of England's Statistical Notice 2026/09, published Nov. 26, updates its Classification of Accounts Guide: the look-through approach does not apply to non-resident counterparties as it does to UK-resident ones, and sovereign wealth funds are added as examples of non-resident other financial corporations. The Bank said the changes introduce no new reporting requirements and apply from Nov. 26 on November 2026 data. AlphaGen read: this is a housekeeping change for bank statistical returns, not a policy move.",
-   "source_name": "Bank of England",
-   "source_url": "https://www.bankofengland.co.uk/statistics/notice/2026/statistical-notice-2026-09",
-   "id": "2026-11-27-boe-statistical-notice-2026-09-non-resident-counterparties-swf",
-   "time": "2026-11-27T15:02:10Z",
-   "checked": "2026-11-27T14:39:10Z"
   }
  ]
 }
