@@ -1,6 +1,83 @@
 {
- "updated": "2026-12-02T18:35:30Z",
+ "updated": "2026-12-03T19:58:22Z",
  "items": [
+  {
+   "id": "live-0000004962-26-000443-5.02",
+   "time": "2026-12-03T13:32:49Z",
+   "tag": "EQUITIES",
+   "live": true,
+   "headline": "American Express reports an executive or board change",
+   "take": "American Express reported a change among its officers or directors in an SEC filing (Form 8-K, Item 5.02). Filed 8:32 AM ET, Dec 3.",
+   "source_name": "SEC EDGAR, AXP Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/4962/000000496226000443/0000004962-26-000443-index.htm",
+   "ticker": "NYSE:AXP"
+  },
+  {
+   "id": "live-0000927653-26-000295-1.01",
+   "time": "2026-12-03T13:04:21Z",
+   "tag": "DEALS",
+   "live": true,
+   "headline": "McKesson discloses a material agreement",
+   "take": "McKesson reported entering a material definitive agreement in an SEC filing (Form 8-K, Item 1.01). Filed 8:04 AM ET, Dec 3.",
+   "source_name": "SEC EDGAR, MCK Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/927653/000092765326000295/0000927653-26-000295-index.htm",
+   "ticker": "NYSE:MCK"
+  },
+  {
+   "id": "live-0001628280-26-076897-1.01",
+   "time": "2026-12-03T12:07:30Z",
+   "tag": "DEALS",
+   "live": true,
+   "headline": "Hershey discloses a material agreement",
+   "take": "Hershey reported entering a material definitive agreement in an SEC filing (Form 8-K, Item 1.01). Filed 7:07 AM ET, Dec 3.",
+   "source_name": "SEC EDGAR, HSY Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/47111/000162828026076897/0001628280-26-076897-index.htm",
+   "ticker": "NYSE:HSY"
+  },
+  {
+   "id": "live-0001104659-26-134087-2.02",
+   "time": "2026-12-03T12:04:21Z",
+   "tag": "EARNINGS",
+   "live": true,
+   "headline": "Kroger releases financial results",
+   "take": "Kroger filed its results announcement with the SEC (Form 8-K, Item 2.02). Filed 7:04 AM ET, Dec 3.",
+   "source_name": "SEC EDGAR, KR Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/0001104659-26-134087-index.htm",
+   "ticker": "NYSE:KR"
+  },
+  {
+   "id": "live-0001104659-26-134075-2.02",
+   "time": "2026-12-03T11:54:49Z",
+   "tag": "EARNINGS",
+   "live": true,
+   "headline": "Dollar General releases financial results",
+   "take": "Dollar General filed its results announcement with the SEC (Form 8-K, Item 2.02). Filed 6:54 AM ET, Dec 3.",
+   "source_name": "SEC EDGAR, DG Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/29534/000110465926134075/0001104659-26-134075-index.htm",
+   "ticker": "NYSE:DG"
+  },
+  {
+   "id": "live-0001104659-26-134075-5.02",
+   "time": "2026-12-03T11:54:49Z",
+   "tag": "EQUITIES",
+   "live": true,
+   "headline": "Dollar General reports an executive or board change",
+   "take": "Dollar General reported a change among its officers or directors in an SEC filing (Form 8-K, Item 5.02). Filed 6:54 AM ET, Dec 3.",
+   "source_name": "SEC EDGAR, DG Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/29534/000110465926134075/0001104659-26-134075-index.htm",
+   "ticker": "NYSE:DG"
+  },
+  {
+   "id": "live-0000764065-26-000119-5.02",
+   "time": "2026-12-02T22:22:31Z",
+   "tag": "EQUITIES",
+   "live": true,
+   "headline": "Cleveland-Cliffs reports an executive or board change",
+   "take": "Cleveland-Cliffs reported a change among its officers or directors in an SEC filing (Form 8-K, Item 5.02). Filed 5:22 PM ET, Dec 2.",
+   "source_name": "SEC EDGAR, CLF Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/764065/000076406526000119/0000764065-26-000119-index.htm",
+   "ticker": "NYSE:CLF"
+  },
   {
    "id": "live-0000045012-26-000077-5.02",
    "time": "2026-12-02T11:14:00Z",
@@ -3223,83 +3300,6 @@
    "source_name": "SEC EDGAR, NUE Form 8-K",
    "source_url": "https://www.sec.gov/Archives/edgar/data/73309/000119312526432117/0001193125-26-432117-index.htm",
    "ticker": "NYSE:NUE"
-  },
-  {
-   "id": "live-0000766704-26-000043-2.02",
-   "time": "2026-10-26T20:33:01Z",
-   "tag": "EARNINGS",
-   "live": true,
-   "headline": "Welltower releases financial results",
-   "take": "Welltower filed its results announcement with the SEC (Form 8-K, Item 2.02). Filed 4:33 PM ET, Oct 26. AlphaGen's breakdown follows on the Wire.",
-   "source_name": "SEC EDGAR, WELL Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/766704/000076670426000043/0000766704-26-000043-index.htm",
-   "ticker": "NYSE:WELL"
-  },
-  {
-   "id": "live-0001193125-26-431976-5.02",
-   "time": "2026-10-26T20:20:29Z",
-   "tag": "EQUITIES",
-   "live": true,
-   "headline": "Nasdaq reports an executive or board change",
-   "take": "Nasdaq reported a change among its officers or directors in an SEC filing (Form 8-K, Item 5.02). Filed 4:20 PM ET, Oct 26. AlphaGen's breakdown follows on the Wire.",
-   "source_name": "SEC EDGAR, NDAQ Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1120193/000119312526431976/0001193125-26-431976-index.htm",
-   "ticker": "NASDAQ:NDAQ"
-  },
-  {
-   "id": "live-0001628280-26-067283-2.02",
-   "time": "2026-10-26T20:11:58Z",
-   "tag": "EARNINGS",
-   "live": true,
-   "headline": "Public Storage releases financial results",
-   "take": "Public Storage filed its results announcement with the SEC (Form 8-K, Item 2.02). Filed 4:11 PM ET, Oct 26. AlphaGen's breakdown follows on the Wire.",
-   "source_name": "SEC EDGAR, PSA Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1393311/000162828026067283/0001628280-26-067283-index.htm",
-   "ticker": "NYSE:PSA"
-  },
-  {
-   "id": "live-0000874766-26-000079-2.02",
-   "time": "2026-10-26T20:07:35Z",
-   "tag": "EARNINGS",
-   "live": true,
-   "headline": "Hartford Insurance Group releases financial results",
-   "take": "Hartford Insurance Group filed its results announcement with the SEC (Form 8-K, Item 2.02). Filed 4:07 PM ET, Oct 26. AlphaGen's breakdown follows on the Wire.",
-   "source_name": "SEC EDGAR, HIG Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/874766/000087476626000079/0000874766-26-000079-index.htm",
-   "ticker": "NYSE:HIG"
-  },
-  {
-   "id": "live-0000813672-26-000116-2.02",
-   "time": "2026-10-26T20:03:09Z",
-   "tag": "EARNINGS",
-   "live": true,
-   "headline": "Cadence Design Systems releases financial results",
-   "take": "Cadence Design Systems filed its results announcement with the SEC (Form 8-K, Item 2.02). Filed 4:03 PM ET, Oct 26. AlphaGen's breakdown follows on the Wire.",
-   "source_name": "SEC EDGAR, CDNS Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000116/0000813672-26-000116-index.htm",
-   "ticker": "NASDAQ:CDNS"
-  },
-  {
-   "id": "live-0001104659-26-118604-5.02",
-   "time": "2026-10-26T11:15:26Z",
-   "tag": "EQUITIES",
-   "live": true,
-   "headline": "FedEx reports an executive or board change",
-   "take": "FedEx reported a change among its officers or directors in an SEC filing (Form 8-K, Item 5.02). Filed 7:15 AM ET, Oct 26. AlphaGen's breakdown follows on the Wire.",
-   "source_name": "SEC EDGAR, FDX Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1048911/000110465926118604/0001104659-26-118604-index.htm",
-   "ticker": "NYSE:FDX"
-  },
-  {
-   "id": "live-0000732712-26-000049-2.02",
-   "time": "2026-10-26T11:00:28Z",
-   "tag": "EARNINGS",
-   "live": true,
-   "headline": "Verizon Communications releases financial results",
-   "take": "Verizon Communications filed its results announcement with the SEC (Form 8-K, Item 2.02). Filed 7:00 AM ET, Oct 26. AlphaGen's breakdown follows on the Wire.",
-   "source_name": "SEC EDGAR, VZ Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/732712/000073271226000049/0000732712-26-000049-index.htm",
-   "ticker": "NYSE:VZ"
   }
  ]
 }
