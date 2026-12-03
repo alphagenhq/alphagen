@@ -1,6 +1,46 @@
 {
-  "updated": "2026-12-03T17:39:49Z",
+  "updated": "2026-12-03T18:44:27Z",
   "items": [
+    {
+      "id": "2026-12-03-fred-euro-1p0894-nov23-lowest-since-apr-2025",
+      "time": "2026-12-03T18:47:27Z",
+      "tag": "FX",
+      "headline": "FRED: dollar-per-euro rate 1.0894 on Nov. 23, lowest since April 2, 2025",
+      "take": "The euro bought $1.0894 on Nov. 23, down from $1.1217 on Nov. 4 (2.9% lower) and $1.1506 on Nov. 21, 2025 (5.3% lower), according to the Federal Reserve's H.10 rate carried on FRED series DEXUSEU. It is the lowest reading since $1.0868 on April 2, 2025. AlphaGen read: the rate was lower at each of the Nov. 4, 12, 16 and 23 readings (1.1217, 1.1056, 1.1004, 1.0894).",
+      "source_name": "FRED, Federal Reserve Bank of St. Louis (Board of Governors H.10, DEXUSEU)",
+      "source_url": "https://fred.stlouisfed.org/series/DEXUSEU",
+      "checked": "2026-12-03T18:44:27Z"
+    },
+    {
+      "id": "2026-12-03-fred-new-home-months-supply-oct-8p0-sep-9p3",
+      "time": "2026-12-03T18:58:27Z",
+      "tag": "HOUSING",
+      "headline": "FRED: new-home months' supply 8.0 in October, down from 9.3 in September",
+      "take": "The monthly supply of new houses was 8.0 in October, down from 9.3 in September and 8.5 in August, according to FRED series MSACSR (U.S. Census Bureau and HUD). A year earlier, October 2025 was 9.0. AlphaGen read: the series swings by a full month or more from one report to the next, so one reading is not a trend.",
+      "source_name": "FRED, Federal Reserve Bank of St. Louis (Census Bureau/HUD, MSACSR)",
+      "source_url": "https://fred.stlouisfed.org/series/MSACSR",
+      "checked": "2026-12-03T18:44:27Z"
+    },
+    {
+      "id": "2026-12-03-ecb-lagarde-1pt-higher-return-pension-50pct-larger-life-expectancy-12-years",
+      "time": "2026-12-03T19:09:27Z",
+      "tag": "GLOBAL",
+      "headline": "ECB's Lagarde: 1-point higher return would leave a 65-year-old's pension pot about 50% larger",
+      "take": "In a Dec. 2 speech at EMERGE Europe in Amsterdam, ECB President Christine Lagarde said someone retiring today at 65 who invested a lump sum at 22 would have a pot roughly 50% larger had it earned an annual return one percentage point higher. She noted a child born in the EU today has a life expectancy more than 12 years longer than one born in 1960, and that EU households hold around EUR 10 trillion in low-yield bank deposits. AlphaGen read: small return gaps compound over decades, which is why fees and cash drag matter to long-term savers.",
+      "source_name": "European Central Bank",
+      "source_url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html",
+      "checked": "2026-12-03T18:44:27Z"
+    },
+    {
+      "id": "2026-12-03-bea-q3-gdp-second-estimate-4p3-up-from-3p4-final-sales-5p8",
+      "time": "2026-12-03T19:22:27Z",
+      "tag": "MACRO",
+      "headline": "BEA (Nov. 25 release): Q3 real GDP revised to 4.3% from 3.4%; private final sales 5.8%",
+      "take": "BEA's second estimate, released Nov. 25, put third-quarter real GDP growth at an annual rate of 4.3%, up 0.9 percentage point from the 3.4% advance estimate and from 2.2% in the second quarter. Real final sales to private domestic purchasers rose 5.8%, and the Q3 PCE price index rose 2.1% (2.5% excluding food and energy), unchanged from the prior estimate. AlphaGen read: BEA attributes the upward revision to investment and consumer spending.",
+      "source_name": "U.S. Bureau of Economic Analysis",
+      "source_url": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026",
+      "checked": "2026-12-03T18:44:27Z"
+    },
     {
       "id": "2026-12-03-fred-icsa-181k",
       "time": "2026-12-03T17:42:49Z",
@@ -5031,46 +5071,6 @@
       "id": "2026-11-27-bls-ppi-oct-truck-freight-3p9-over-80pct-services",
       "time": "2026-11-27T11:42:00Z",
       "checked": "2026-11-27T11:37:31Z"
-    },
-    {
-      "tag": "MACRO",
-      "headline": "BLS: transport and warehousing services up 2.0% in PPI, three-fourths of services rise",
-      "take": "BLS said three-fourths of the October rise in final demand services came from a 2.0% increase in prices for final demand transportation and warehousing services. The index for final demand services less trade, transportation and warehousing advanced 0.2%. AlphaGen read: outside transportation and warehousing, the services price pickup was modest.",
-      "source_name": "U.S. Bureau of Labor Statistics",
-      "source_url": "https://www.bls.gov/news.release/ppi.nr0.htm",
-      "id": "2026-11-27-bls-ppi-oct-transport-warehousing-2p0-three-fourths",
-      "time": "2026-11-27T11:55:00Z",
-      "checked": "2026-11-27T11:37:31Z"
-    },
-    {
-      "tag": "ENERGY",
-      "headline": "BLS: diesel fuel PPI fell 7.9% in October as jet fuel prices moved higher",
-      "take": "In BLS's October Producer Price Index detail, diesel fuel prices fell 7.9%, while the indexes for gas fuels and jet fuel moved higher within final demand goods. Final demand energy edged down 0.1% on the month. AlphaGen read: the diesel decline sits alongside a 2.0% rise in transportation and warehousing prices in the same release, so freight costs and fuel prices moved in different directions.",
-      "source_name": "U.S. Bureau of Labor Statistics",
-      "source_url": "https://www.bls.gov/news.release/ppi.nr0.htm",
-      "id": "2026-11-27-bls-ppi-oct-diesel-minus-7p9-jet-fuel-higher",
-      "time": "2026-11-27T12:08:00Z",
-      "checked": "2026-11-27T11:37:31Z"
-    },
-    {
-      "tag": "ENERGY",
-      "headline": "EIA: nearly 60% of primary energy used for U.S. electricity was lost in 2025",
-      "take": "EIA said the United States consumed 34 quadrillion Btu of primary energy in 2025 to deliver 14 quadrillion Btu of electricity sales to end users, with nearly 60% lost. About 95% of the losses came from converting primary energy into electricity, mostly lost heat from burning coal and natural gas, and the remaining 5% from delivering power across the grid. AlphaGen read: on EIA's figures, about 41% of the primary energy input reached customers as electricity (14 of 34 quads).",
-      "source_name": "U.S. Energy Information Administration",
-      "source_url": "https://www.eia.gov/todayinenergy/",
-      "id": "2026-11-27-eia-electricity-conversion-losses-nearly-60pct-2025",
-      "time": "2026-11-27T12:21:00Z",
-      "checked": "2026-11-27T11:37:31Z"
-    },
-    {
-      "tag": "MACRO",
-      "headline": "Fed: October industrial production index fell 0.4% to 102.24",
-      "take": "The Federal Reserve's industrial production index (2017=100), as published on FRED, was 102.2421 in October, down 0.43% from 102.6785 in September and up 1.66% from 100.5732 in October 2025. AlphaGen read: the monthly decline followed a September reading that was the highest in the 14-month window of FRED data reviewed (Sept. 2025 to Oct. 2026).",
-      "source_name": "Federal Reserve Board via FRED",
-      "source_url": "https://fred.stlouisfed.org/series/INDPRO",
-      "id": "2026-11-27-fred-indpro-oct-102p24-down-0p4-up-1p7-yoy",
-      "time": "2026-11-27T03:42:00Z",
-      "checked": "2026-11-27T03:38:52Z"
     }
   ]
 }
