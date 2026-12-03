@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-03T22:39:11Z",
+ "updated": "2026-12-03T23:38:57Z",
  "items": [
+  {
+   "id": "2026-12-03-fred-reserves-tga-dec2",
+   "time": "2026-12-03T23:43:00Z",
+   "tag": "FED",
+   "headline": "FRED: bank reserves fall $58.2B to $2.905T as Treasury General Account rises to $962.7B",
+   "take": "Fed H.4.1 data on FRED show reserve balances at $2,905.4 billion on Dec. 2, down $58.2 billion from $2,963.7 billion on Nov. 25. The Treasury General Account rose $60.7 billion to $962.7 billion over the same week. AlphaGen read: the two moves are nearly equal and opposite, which is what a build in the Treasury's cash balance looks like in the Fed's weekly balance sheet.",
+   "source_name": "Board of Governors of the Federal Reserve System via FRED",
+   "source_url": "https://fred.stlouisfed.org/series/WRESBAL",
+   "checked": "2026-12-03T23:38:57Z"
+  },
+  {
+   "id": "2026-12-03-fred-breakevens-dec3",
+   "time": "2026-12-03T23:53:00Z",
+   "tag": "RATES",
+   "headline": "FRED: 10-year breakeven inflation 2.13% on Dec. 3, 5-year 2.15%, both lower on the day",
+   "take": "FRED shows the 10-year breakeven inflation rate at 2.13% on Dec. 3, down from 2.16% on Dec. 2 and 2.18% on Dec. 1. The 5-year breakeven was 2.15%, down from 2.19% on Dec. 2 and 2.20% on Dec. 1. AlphaGen read: the 5-year sits 2 bp above the 10-year, so near-term inflation compensation in Treasuries is still slightly greater than the longer-run rate.",
+   "source_name": "Federal Reserve Bank of St. Louis (FRED)",
+   "source_url": "https://fred.stlouisfed.org/series/T10YIE",
+   "checked": "2026-12-03T23:38:57Z"
+  },
+  {
+   "id": "2026-12-03-fred-sterling-nov23",
+   "time": "2026-12-04T00:03:00Z",
+   "tag": "FX",
+   "headline": "FRED: dollar-per-pound rate 1.3023 on Nov. 23, lowest reading since April 2025",
+   "take": "The Federal Reserve's H.10 series on FRED shows 1.3023 U.S. dollars per British pound on Nov. 23, down from 1.3104 on Nov. 20 and from 1.3644 on Aug. 21. The last earlier reading at or below 1.3023 was April 10, 2025. AlphaGen read: the pound has lost about 6 cents against the dollar since August on this series, though H.10 data arrive with a lag.",
+   "source_name": "Board of Governors of the Federal Reserve System (H.10) via FRED",
+   "source_url": "https://fred.stlouisfed.org/series/DEXUSUK",
+   "checked": "2026-12-03T23:38:57Z"
+  },
+  {
+   "id": "2026-12-03-fred-yen-nov23",
+   "time": "2026-12-04T00:13:00Z",
+   "tag": "FX",
+   "headline": "FRED: yen at 159.28 per dollar on Nov. 23, up from 153.50 on Sept. 9",
+   "take": "The Federal Reserve's H.10 series on FRED shows 159.28 Japanese yen per U.S. dollar on Nov. 23, up from 158.76 on Nov. 20 and 153.50 on Sept. 9. It remains below the 163.86 reading on July 29. AlphaGen read: a higher number means a weaker yen, and the series has recovered only part of the move from the July reading.",
+   "source_name": "Board of Governors of the Federal Reserve System (H.10) via FRED",
+   "source_url": "https://fred.stlouisfed.org/series/DEXJPUS",
+   "checked": "2026-12-03T23:38:57Z"
+  },
+  {
+   "id": "2026-12-03-fred-10s2s-dec3",
+   "time": "2026-12-04T00:23:00Z",
+   "tag": "RATES",
+   "headline": "FRED: 10-year/2-year Treasury spread 22 bp on Dec. 3, from 28 bp on Nov. 24",
+   "take": "FRED's 10-year minus 2-year constant-maturity spread was 0.22 percentage points on Dec. 3, up from 0.21 on Dec. 2 and down from 0.28 on Nov. 24. The Nov. 30 reading was 0.19. AlphaGen read: the curve has stayed positive but narrower than at the Nov. 24 start of this window, with the Dec. 9 FOMC meeting still ahead.",
+   "source_name": "Federal Reserve Bank of St. Louis (FRED)",
+   "source_url": "https://fred.stlouisfed.org/series/T10Y2Y",
+   "checked": "2026-12-03T23:38:57Z"
+  },
   {
    "id": "2026-12-03-fred-housing-starts-oct-1309k-permits-1297k",
    "time": "2026-12-03T22:41:00Z",
@@ -5021,56 +5071,6 @@
    "id": "2026-11-27-ecb-opinion-con-2026-36-bulgaria-excess-profits-tax-credit-institutions",
    "time": "2026-11-27T17:16:38Z",
    "checked": "2026-11-27T16:38:38Z"
-  },
-  {
-   "tag": "GLOBAL",
-   "headline": "Eurosystem to join Phase II of BIS Project Agorá, running until December 2027",
-   "take": "On Nov. 18 the Governing Council approved Eurosystem participation, represented by the Banque de France, in Phase II of the BIS Innovation Hub's Project Agorá, due to run until December 2027. The ECB says this is without prejudice to any future decision on providing central bank money on external or shared DLT platforms. AlphaGen read: the step keeps tokenised-settlement experiments moving without committing the Eurosystem to a policy.",
-   "source_name": "European Central Bank",
-   "source_url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html",
-   "id": "2026-11-27-ecb-eurosystem-project-agora-phase-ii-until-dec-2027",
-   "time": "2026-11-27T17:26:38Z",
-   "checked": "2026-11-27T16:38:38Z"
-  },
-  {
-   "tag": "GLOBAL",
-   "headline": "ECB survey: consumers' perceived inflation rose to 4.1% in October, highest since 2024",
-   "take": "The ECB's Consumer Expectations Survey showed median perceived inflation over the past 12 months at 4.1% in October, up from 3.6% in September and the highest since July 2024. Median expectations for inflation over the next 12 months rose to 3.5% from 3.1%, still below the 4.0% reached at the start of the Middle East conflict in March 2026. AlphaGen read: perceived inflation now sits well above the 12-month-ahead expectation.",
-   "source_name": "European Central Bank",
-   "source_url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html",
-   "id": "2026-11-27-ecb-ces-oct-perceived-inflation-4p1-next-12m-3p5",
-   "time": "2026-11-27T15:41:19Z",
-   "checked": "2026-11-27T15:38:19Z"
-  },
-  {
-   "tag": "GLOBAL",
-   "headline": "ECB survey: five-year inflation expectations steady at 2.5%, three-year up to 3.0%",
-   "take": "In the ECB's October Consumer Expectations Survey, median expectations for inflation three years ahead rose to 3.0% from 2.9%, returning to the March 2026 level, while five-year expectations were unchanged at 2.5% for a third straight month, the highest since the series began in August 2022. Uncertainty about 12-month-ahead inflation increased for a second consecutive month. AlphaGen read: the longer-horizon readings moved far less than the near-term ones.",
-   "source_name": "European Central Bank",
-   "source_url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html",
-   "id": "2026-11-27-ecb-ces-oct-3y-3p0-5y-2p5-series-high",
-   "time": "2026-11-27T15:50:19Z",
-   "checked": "2026-11-27T15:38:19Z"
-  },
-  {
-   "tag": "GLOBAL",
-   "headline": "ECB survey: euro-area consumers expect income growth of 0.6% and unemployment of 11.0%",
-   "take": "The ECB survey found expected nominal income growth over the next 12 months fell to 0.6% in October from 1.1% in September, while expected spending growth was unchanged at 3.7%. Expected economic growth was -1.3%, up from -1.5%, and the expected unemployment rate in 12 months fell to 11.0% from 11.3%. AlphaGen read: households expect spending to outrun income, a gap that matters for euro-area consumption.",
-   "source_name": "European Central Bank",
-   "source_url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html",
-   "id": "2026-11-27-ecb-ces-oct-income-0p6-growth-minus-1p3-unemployment-11p0",
-   "time": "2026-11-27T15:59:19Z",
-   "checked": "2026-11-27T15:38:19Z"
-  },
-  {
-   "tag": "HOUSING",
-   "headline": "ECB survey: euro-area households expect home prices up 3.3% and mortgage rates at 4.9%",
-   "take": "In the ECB's October Consumer Expectations Survey, households expected their home's price to rise 3.3% over the next 12 months, lower than the 3.5% in September. Expected mortgage interest rates in 12 months' time were unchanged from July at 4.9%, with the top income quintile expecting 4.6% and the bottom quintile 5.4%. AlphaGen read: borrowing-cost expectations are sitting well above home-price growth expectations.",
-   "source_name": "European Central Bank",
-   "source_url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html",
-   "id": "2026-11-27-ecb-ces-oct-home-prices-3p3-mortgage-rates-4p9",
-   "time": "2026-11-27T16:08:19Z",
-   "checked": "2026-11-27T15:38:19Z"
   }
  ]
 }
