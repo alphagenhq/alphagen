@@ -1,6 +1,87 @@
 {
- "updated": "2026-12-03T13:44:00Z",
+ "updated": "2026-12-03T14:39:45Z",
  "items": [
+  {
+   "id": "2026-12-03-ecb-lane-zeit-inflation-peak-early-2027-mid-2s-in-a-year",
+   "time": "2026-12-03T14:47:45Z",
+   "tag": "GLOBAL",
+   "headline": "ECB's Lane: euro-area inflation to peak early 2027, mid-2s in a year",
+   "take": "In a Die Zeit interview published Dec. 2 (conducted Nov. 26), ECB Executive Board member Philip Lane said euro-area inflation is nearly 4%, driven by energy prices that were up 21% in October from a year earlier. His baseline is a peak in early 2027, inflation in the mid-2s in a year and further progress toward the 2% target in 2028. AlphaGen read: he said non-energy components will go up next year as second-round effects of energy prices work through.",
+   "source_name": "European Central Bank (Interview with Philip R. Lane, Die Zeit)",
+   "source_url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html",
+   "checked": "2026-12-03T14:39:45Z"
+  },
+  {
+   "id": "2026-12-03-ecb-lane-zeit-25bp-hike-prudent-next-meeting-data-dependent",
+   "time": "2026-12-03T14:53:45Z",
+   "tag": "GLOBAL",
+   "headline": "ECB's Lane: 25 bp hike at next meeting would be prudent barring surprises",
+   "take": "Asked about a December move, Philip Lane said the energy shock is medium-sized and calls for the standard 25 basis point change rather than a larger one, and that unless there are surprising changes it would be prudent to hike at the next meeting. He added that the actual decision will depend on the data received between now and then. AlphaGen read: this is one Executive Board member's view; decisions rest with the Governing Council.",
+   "source_name": "European Central Bank (Interview with Philip R. Lane, Die Zeit)",
+   "source_url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html",
+   "checked": "2026-12-03T14:39:45Z"
+  },
+  {
+   "id": "2026-12-03-cleveland-cliffs-ceo-succession-celso-goncalves-jan1-2027-finan-cfo",
+   "time": "2026-12-03T14:59:45Z",
+   "tag": "EQUITIES",
+   "headline": "Cleveland-Cliffs names Celso Goncalves CEO effective Jan. 1, 2027",
+   "take": "Cleveland-Cliffs' board approved a transition program on Dec. 2 under which Lourenco Goncalves moves from Chairman and CEO to Executive Chairman, and Celso Goncalves, now President and CFO, becomes President and CEO, both effective Jan. 1, 2027. Paul Finan becomes CFO on that date, and COO Clifford Smith plans to retire Dec. 31, 2026, with his duties dispersed among several executives. AlphaGen read: the filing states that Celso Goncalves is the son of Lourenco Goncalves.",
+   "source_name": "Cleveland-Cliffs Inc. (Form 8-K, Item 5.02)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/764065/000076406526000119/0000764065-26-000119.txt",
+   "ticker": "NYSE:CLF",
+   "checked": "2026-12-03T14:39:45Z"
+  },
+  {
+   "id": "2026-12-03-bea-county-gdp-2025-2131-counties-up-947-down-37-unchanged",
+   "time": "2026-12-03T15:05:45Z",
+   "tag": "MACRO",
+   "headline": "BEA: real GDP rose in 2,131 U.S. counties in 2025, fell in 947",
+   "take": "BEA's county release of Dec. 2 shows real GDP increased in 2,131 counties, decreased in 947 and was unchanged in 37 in 2025. Changes ranged from a 127.2% increase in Esmeralda County, NV to a 32.4% decline in Haskell County, KS, and New York County, NY had the largest level at $873.6 billion in 2017 chained dollars. AlphaGen read: the update also revised annual county GDP estimates for 2013 through 2024.",
+   "source_name": "U.S. Bureau of Economic Analysis",
+   "source_url": "https://www.bea.gov/news/2026/gdp-county-and-personal-income-county-2025",
+   "checked": "2026-12-03T14:39:45Z"
+  },
+  {
+   "id": "2026-12-03-bea-county-personal-income-2025-3087-counties-up-28-down-la-853p2b",
+   "time": "2026-12-03T15:11:45Z",
+   "tag": "MACRO",
+   "headline": "BEA: personal income rose in 3,087 counties in 2025; Los Angeles largest",
+   "take": "Personal income in current dollars increased in 3,087 counties and decreased in 28 in 2025, BEA said Dec. 2. Changes ranged from a 49.5% increase in Cochran County, TX to a 16.9% decline in Haskell County, KS, and Los Angeles County, CA had the highest level at $853.2 billion. AlphaGen read: county personal income estimates from 2009 to 2024 were revised in the same annual update.",
+   "source_name": "U.S. Bureau of Economic Analysis",
+   "source_url": "https://www.bea.gov/news/2026/gdp-county-and-personal-income-county-2025",
+   "checked": "2026-12-03T14:39:45Z"
+  },
+  {
+   "id": "2026-12-03-ecb-vujcic-keep-releasable-buffers-top-up-powers-never-used-ai-repricing-risk",
+   "time": "2026-12-03T15:17:45Z",
+   "tag": "GLOBAL",
+   "headline": "ECB's Vujčić: keep releasable bank buffers; top-up powers never used",
+   "take": "In a Dec. 2 Frankfurt speech, ECB Vice-President Boris Vujčić said euro area banks are safer, more profitable and more resilient than a decade ago, while financial stability risks remain elevated, citing stretched valuations and the risk of sudden repricing of AI-related assets, growing fiscal vulnerabilities and geopolitical uncertainty. He said the ECB has never used its macroprudential top-up powers, and cited research that for every one percentage point cut in buffer requirements, capital-constrained banks raised credit growth by about five percentage points. AlphaGen read: he said a financial-cycle downturn does not automatically call for releasing buffers, a strategy of keeping powder dry.",
+   "source_name": "European Central Bank (Speech by Boris Vujčić)",
+   "source_url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html",
+   "checked": "2026-12-03T14:39:45Z"
+  },
+  {
+   "id": "2026-12-03-ecb-lane-zeit-wages-lag-inflation-2026-living-standards-not-regained-2027",
+   "time": "2026-12-03T15:23:45Z",
+   "tag": "MACRO",
+   "headline": "ECB's Lane: euro-area wages lag inflation in 2026; living standards recover by 2028",
+   "take": "Lane said wages this year will not rise as strongly as inflation, so the typical worker sees lower living standards, but next year inflation should be lower than average euro-area wage increases. He does not expect pre-shock living standards to be fully regained by 2027, but hopes for that in the course of 2028. AlphaGen read: he attributed the squeeze to the shock in the Middle East.",
+   "source_name": "European Central Bank (Interview with Philip R. Lane, Die Zeit)",
+   "source_url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html",
+   "checked": "2026-12-03T14:39:45Z"
+  },
+  {
+   "id": "2026-12-03-eia-nevada-only-refinery-2000-bcd-asphalt-fuels-piped-from-california",
+   "time": "2026-12-03T15:29:45Z",
+   "tag": "ENERGY",
+   "headline": "EIA: Nevada's only refinery makes asphalt; transport fuels come by pipeline",
+   "take": "EIA said Nevada's only operating refinery has a capacity of 2,000 barrels per calendar day and primarily produces asphalt and small volumes of heavy fuel oil. Most transportation fuels arrive by pipeline from California, with some supplied from Salt Lake City, Utah, via the UNEV pipeline. AlphaGen read: EIA notes the reliance on California can leave Nevada susceptible to supply disruptions and price spikes as California refinery capacity has decreased.",
+   "source_name": "U.S. Energy Information Administration (Today in Energy)",
+   "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68546",
+   "checked": "2026-12-03T14:39:45Z"
+  },
   {
    "id": "2026-12-03-hsy-built-brands-2p8b-ev-merger-400m-earnout-close-q1-2027",
    "time": "2026-12-03T13:45:00Z",
@@ -4981,86 +5062,6 @@
    "id": "2026-11-26-boe-fpc-nov-uk-banks-well-capitalised-high-liquidity-impairments-low",
    "time": "2026-11-27T01:28:52Z",
    "checked": "2026-11-27T00:43:52Z"
-  },
-  {
-   "tag": "GLOBAL",
-   "headline": "ECB survey: cards at 45% of shop payments, passing cash at 44% for first time",
-   "take": "The ECB's SPACE study, published Nov. 25, finds physical cards accounted for 45% of euro-area transactions at physical locations in 2026 against 44% for cash, the first time cards led since comparable data began in 2016. Mobile payments rose to 9% from 6% in 2024. AlphaGen read: the shift is in usage, while stated preferences held steady, with 22% preferring cash in shops.",
-   "source_name": "ECB",
-   "source_url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261125~26d1ade228.en.html",
-   "id": "2026-11-26-ecb-space-cards-45-cash-44-first-time",
-   "time": "2026-11-26T23:38:02Z",
-   "checked": "2026-11-26T23:38:02Z"
-  },
-  {
-   "tag": "GLOBAL",
-   "headline": "ECB survey: 82% of euro-area consumers say the option to pay digitally matters",
-   "take": "The ECB's SPACE study (51,551 respondents) shows 82% of euro-area consumers consider the option to pay digitally important and 62% value the option to pay with cash; only 3% reported never using cash. Among those who tried an ATM withdrawal in the prior year, 19% had difficulties, and the share finding cash easy to access declined to 85% from 87% in 2024. AlphaGen read: the data point to demand for payment choice rather than a one-way move away from cash.",
-   "source_name": "ECB",
-   "source_url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261125~26d1ade228.en.html",
-   "id": "2026-11-26-ecb-space-82pct-digital-62pct-cash-atm-19pct",
-   "time": "2026-11-26T23:47:02Z",
-   "checked": "2026-11-26T23:38:02Z"
-  },
-  {
-   "tag": "FED",
-   "headline": "Fed, CFPB: Reg Z and Reg M apply to credit and leases of $76,300 or less in 2027",
-   "take": "The Federal Reserve Board and CFPB announced on Nov. 25 that, based on a 3.9 percent annual increase in the CPI-W as of June 1, 2026, Regulation Z and Regulation M generally will apply to consumer credit transactions and consumer leases of $76,300 or less in 2027. Private education loans and loans secured by real property, such as mortgages, are covered regardless of amount. AlphaGen read: this is the annual CPI-W indexation of thresholds, not a rule change.",
-   "source_name": "Federal Reserve",
-   "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
-   "id": "2026-11-26-fed-cfpb-reg-z-m-threshold-76300-2027",
-   "time": "2026-11-26T23:56:02Z",
-   "checked": "2026-11-26T23:38:02Z"
-  },
-  {
-   "tag": "GLOBAL",
-   "headline": "BoE, PRA, FCA, PSR: payments MoU review finds no changes needed",
-   "take": "The Bank of England, PRA, FCA and PSR said on Nov. 26 they completed their annual review of the payments Memorandum of Understanding and concluded no changes to the MoU are needed at this time. The review found cooperation and coordination remain effective, citing work on the future regime for dual regulated stablecoin issuers. AlphaGen read: the notice also points to the government's decision to consolidate the PSR into the FCA.",
-   "source_name": "Bank of England",
-   "source_url": "https://www.bankofengland.co.uk/news/2024/march/payment-systems-memorandum-of-understanding",
-   "id": "2026-11-26-boe-payments-mou-review-no-changes",
-   "time": "2026-11-27T00:05:02Z",
-   "checked": "2026-11-26T23:38:02Z"
-  },
-  {
-   "tag": "GLOBAL",
-   "headline": "BoE Statistical Notice 2026/09 clarifies non-resident counterparty classification",
-   "take": "The Bank of England published Statistical Notice 2026/09 on Nov. 26, updating its Classification of Accounts Guide; sovereign wealth funds are added to the examples of counterparties classified as non-resident other financial corporations. The Bank says the changes introduce no new reporting requirements and apply from Nov. 26, 2026 on November-2026 data. AlphaGen read: this is a guidance clarification for reporting institutions.",
-   "source_name": "Bank of England",
-   "source_url": "https://www.bankofengland.co.uk/statistics/notice/2026/statistical-notice-2026-09",
-   "id": "2026-11-26-boe-stat-notice-2026-09-sovereign-wealth-funds",
-   "time": "2026-11-27T00:14:02Z",
-   "checked": "2026-11-26T23:38:02Z"
-  },
-  {
-   "tag": "MACRO",
-   "headline": "BEA: U.S. multinationals' 2024 worldwide value added up 8.0% to $7.4 trillion",
-   "take": "BEA's Activities of U.S. Multinational Enterprises release shows worldwide current-dollar value added rose 8.0 percent to $7.4 trillion in 2024. U.S. parents' value added rose 8.5 percent to $5.7 trillion, or 21.8 percent of U.S. private-industry value added, up from 21.2 percent in 2023; foreign affiliates' rose 6.5 percent to $1.8 trillion. AlphaGen read: the parent share rose, so the gain was concentrated in U.S. operations.",
-   "source_name": "BEA",
-   "source_url": "https://www.bea.gov/news/2026/activities-us-multinational-enterprises-2024",
-   "id": "2026-11-26-bea-mne-2024-value-added-7p4t-up-8p0",
-   "time": "2026-11-27T00:23:02Z",
-   "checked": "2026-11-26T23:38:02Z"
-  },
-  {
-   "tag": "MACRO",
-   "headline": "BLS: October CPI recreation index rose 0.8%, after 0.5% in September",
-   "take": "BLS's October CPI release (Nov. 10) shows the recreation index increased 0.8 percent over the month after rising 0.5 percent in September. It was among the indexes that rose within core CPI, which increased 0.3 percent in October, as it did in September and August. AlphaGen read: recreation's two-month climb is one of the core detail lines to check when the November CPI is published on Dec. 10.",
-   "source_name": "BLS",
-   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-   "id": "2026-11-26-cpi-oct-recreation-0p8-after-0p5",
-   "time": "2026-11-26T22:42:20Z",
-   "checked": "2026-11-26T22:39:20Z"
-  },
-  {
-   "tag": "MACRO",
-   "headline": "BLS: motor vehicle insurance CPI rose 0.7% in October while used cars fell 1.2%",
-   "take": "The motor vehicle insurance index rose 0.7 percent in October, BLS said in its CPI release of Nov. 10, alongside gains of 0.2 percent in household furnishings and operations and 0.3 percent in education. Used cars and trucks fell 1.2 percent and communication fell 0.1 percent. AlphaGen read: services less energy services rose 0.3 percent in October versus 0.2 percent for commodities less food and energy commodities, so services carried more of the core increase.",
-   "source_name": "BLS",
-   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-   "id": "2026-11-26-cpi-oct-motor-vehicle-insurance-0p7-used-cars-minus-1p2",
-   "time": "2026-11-26T22:51:20Z",
-   "checked": "2026-11-26T22:39:20Z"
   }
  ]
 }
