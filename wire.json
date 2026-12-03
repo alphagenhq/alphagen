@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-02T23:39:30Z",
+ "updated": "2026-12-03T00:39:10Z",
  "items": [
+  {
+   "id": "2026-12-02-fred-10y-5p06-split-real-2p88-breakeven-2p18-dec1",
+   "time": "2026-12-03T01:16:10Z",
+   "tag": "RATES",
+   "headline": "FRED: 10-year yield 5.06% on Dec. 1 splits into 2.88% real and 2.18% breakeven",
+   "take": "The 10-year Treasury yield was 5.06% on Dec. 1, made up of a 2.88% inflation-indexed (real) yield and a 2.18% breakeven inflation rate. From Nov. 30, the nominal yield rose 13 basis points: the real yield accounted for 10 bp (from 2.78%) and breakeven inflation for 3 bp (from 2.15%). AlphaGen read: the move was mostly about real rates, not higher inflation expectations.",
+   "source_name": "Federal Reserve Bank of St. Louis (FRED, DGS10, DFII10, T10YIE)",
+   "source_url": "https://fred.stlouisfed.org/series/DFII10",
+   "checked": "2026-12-03T00:39:10Z"
+  },
+  {
+   "id": "2026-12-02-fred-10y2y-spread-0p21-dec2-vs-0p19-nov30-0p30-nov17",
+   "time": "2026-12-03T01:04:10Z",
+   "tag": "RATES",
+   "headline": "FRED: 10-year/2-year Treasury spread 0.21 pts on Dec. 2, from 0.19 on Nov. 30",
+   "take": "The 10-year minus 2-year Treasury constant-maturity spread was 0.21 percentage points on Dec. 2, after 0.22 on Dec. 1 and 0.19 on Nov. 30. That is 9 basis points below the 0.30 reading on Nov. 17. AlphaGen read: the curve has stayed positive but flatter than in mid-November, in line with the 2-year yield rising faster than the 10-year.",
+   "source_name": "Federal Reserve Bank of St. Louis (FRED, T10Y2Y)",
+   "source_url": "https://fred.stlouisfed.org/series/T10Y2Y",
+   "checked": "2026-12-03T00:39:10Z"
+  },
+  {
+   "id": "2026-12-02-fred-henry-hub-3p14-dec1-from-3p10-nov30-15c-below-nov27",
+   "time": "2026-12-03T00:52:10Z",
+   "tag": "ENERGY",
+   "headline": "FRED: Henry Hub gas $3.14 on Dec. 1, up 4 cents but 15 cents below Nov. 27",
+   "take": "Henry Hub natural gas spot was $3.14 per million Btu on Dec. 1, up $0.04 from $3.10 on Nov. 30. The Nov. 30 reading was a $0.19 drop from $3.29 on Nov. 27, and Dec. 1 remained $0.15 below that level. AlphaGen read: the late-November step down has been only partly retraced.",
+   "source_name": "Federal Reserve Bank of St. Louis (FRED, DHHNGSP)",
+   "source_url": "https://fred.stlouisfed.org/series/DHHNGSP",
+   "checked": "2026-12-03T00:39:10Z"
+  },
+  {
+   "id": "2026-12-02-fred-brent-98p28-dec1-down-85c-7p08-above-nov23",
+   "time": "2026-12-03T00:40:10Z",
+   "tag": "COMMODITIES",
+   "headline": "FRED: Brent crude $98.28 on Dec. 1, down 85 cents from Nov. 30, $7.08 above Nov. 23",
+   "take": "Brent crude was $98.28 a barrel on Dec. 1, down $0.85 from $99.13 on Nov. 30 and $1.63 below the $99.91 reading on Nov. 27. It was still $7.08 above the $91.20 recorded on Nov. 23. AlphaGen read: the first pullback after a run from $91.20 to $99.91 over four sessions is small relative to that climb.",
+   "source_name": "Federal Reserve Bank of St. Louis (FRED, DCOILBRENTEU)",
+   "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+   "checked": "2026-12-03T00:39:10Z"
+  },
   {
    "id": "2026-12-02-mrvl-data-center-growth-75pct-q3-fy27-q4-more-than-doubling",
    "time": "2026-12-03T00:29:30Z",
@@ -5009,46 +5049,6 @@
    "take": "The Bank of England's FPC record says recent Google Cloud and Microsoft outages illustrated how disruption at a single provider can affect many firms at once, and underlines the importance of operationalising the UK's critical third party regime. It points firms to a joint consultation paper published Nov. 19 by the Bank, the PRA and the FCA on Cyber Risk and Resilience Management. AlphaGen read: the committee ties AI adoption to deeper dependence on common technology providers.",
    "source_name": "Bank of England",
    "source_url": "https://www.bankofengland.co.uk/financial-policy-committee-record/2026/november-2026",
-   "checked": "2026-11-26T17:39:14Z"
-  },
-  {
-   "id": "2026-11-26-boe-fpc-nov-french-yields-hedge-fund-deleveraging-spillovers-limited",
-   "time": "2026-11-26T18:06:00Z",
-   "tag": "RATES",
-   "headline": "BoE FPC: hedge-fund deleveraging added to French yields; gilt spillovers limited",
-   "take": "The Bank of England's Financial Policy Committee record says fiscal and political uncertainty contributed more materially to higher government bond yields in some other countries than the UK, particularly France. It says market intelligence suggests deleveraging by hedge funds contributed to the rise in French sovereign yields, and that spillovers from French bonds to other markets, including gilts, have been limited. AlphaGen read: the FPC separated country-specific fiscal pressure from leverage-driven amplification.",
-   "source_name": "Bank of England",
-   "source_url": "https://www.bankofengland.co.uk/financial-policy-committee-record/2026/november-2026",
-   "checked": "2026-11-26T17:39:14Z"
-  },
-  {
-   "id": "2026-11-26-ecb-oct-account-hyperscaler-debt-absorbed-euro-bonds-higher-cost",
-   "time": "2026-11-26T17:58:00Z",
-   "tag": "CREDIT",
-   "headline": "ECB account: hyperscaler debt absorbed in euro bonds, at higher cost to issuers",
-   "take": "The ECB's account of its October meeting says the substantial increase in debt issuance by hyperscalers to finance AI investment had so far been smoothly absorbed in euro area corporate bond markets, but at a higher cost for issuers. It links growing concerns about debt-financed AI build-out to a sharp correction in tech stocks and significant volatility. AlphaGen read: the Council framed AI financing as a market-functioning and funding-cost question, not a stress event.",
-   "source_name": "ECB",
-   "source_url": "https://www.ecb.europa.eu//press/accounts/2026/html/ecb.mg261126~ccf28c8071.en.html",
-   "checked": "2026-11-26T17:39:14Z"
-  },
-  {
-   "id": "2026-11-26-ecb-oct-account-forecasters-2027-revised-up-2028-unrevised-2p0",
-   "time": "2026-11-26T17:50:00Z",
-   "tag": "RATES",
-   "headline": "ECB account: forecasters raised 2027 inflation view, left 2028 at 2.0%",
-   "take": "The ECB's account says professional forecasters revised up their headline inflation expectations for 2027 but left 2028 unrevised at 2.0%. It adds that most measures of longer-term inflation expectations stood at around 2%, and that medium- to longer-term expectations of consumers and of firms were broadly stable. AlphaGen read: the near-term upward revisions sit beside long-run anchors that the Council described as intact.",
-   "source_name": "ECB",
-   "source_url": "https://www.ecb.europa.eu//press/accounts/2026/html/ecb.mg261126~ccf28c8071.en.html",
-   "checked": "2026-11-26T17:39:14Z"
-  },
-  {
-   "id": "2026-11-26-ecb-oct-account-global-composite-pmi-54p5-finished-goods-hoarding",
-   "time": "2026-11-26T17:42:00Z",
-   "tag": "GLOBAL",
-   "headline": "ECB account: global composite PMI 54.5 in September, finished-goods stocks high",
-   "take": "The ECB's account of its Oct. 28-29 meeting says the global composite output PMI excluding the euro area rose to 54.5 in September, with expansion in both manufacturing and services. Stocks of finished goods had increased to well above their long-term averages, which the account says suggested some hoarding of finished goods. AlphaGen read: the Council was weighing resilient global activity alongside an energy shock.",
-   "source_name": "ECB",
-   "source_url": "https://www.ecb.europa.eu//press/accounts/2026/html/ecb.mg261126~ccf28c8071.en.html",
    "checked": "2026-11-26T17:39:14Z"
   }
  ]
