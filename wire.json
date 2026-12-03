@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-03T01:39:43Z",
+ "updated": "2026-12-03T03:38:36Z",
  "items": [
+  {
+   "id": "2026-12-02-mdb-fcf-169p2m-vs-140p1m-op-cash-173p7m",
+   "time": "2026-12-03T03:38:36Z",
+   "tag": "EARNINGS",
+   "headline": "MongoDB: Q3 FY27 free cash flow $169.2M vs $140.1M a year earlier",
+   "take": "MongoDB generated $173.7 million of cash from operations in the quarter ended Oct. 31, 2026, versus $143.5 million a year earlier. After $3.4 million of capital expenditures and $1.1 million of finance-lease principal payments, free cash flow was $169.2 million, versus $140.1 million. AlphaGen read: free cash flow rose about 21% on the year, roughly in line with the 24% revenue growth.",
+   "source_name": "SEC EDGAR, MongoDB Form 8-K Exhibit 99.1",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1441816/000162828026076462/mdb-103126xex991xrelease.htm",
+   "ticker": "NASDAQ:MDB",
+   "checked": "2026-12-03T03:38:36Z"
+  },
+  {
+   "id": "2026-12-02-mdb-non-gaap-eps-1p68-vs-1p32-op-income-161m",
+   "time": "2026-12-03T03:50:36Z",
+   "tag": "EARNINGS",
+   "headline": "MongoDB: Q3 FY27 non-GAAP EPS $1.68 vs $1.32; non-GAAP operating income $161.0M",
+   "take": "MongoDB reported non-GAAP net income of $143.7 million, or $1.68 per share on 85.5 million fully diluted shares, versus $114.5 million, or $1.32 per share, a year earlier. Non-GAAP income from operations was $161.0 million versus $123.1 million. AlphaGen read: non-GAAP operating income grew about 31% on the year, faster than the 24% revenue growth.",
+   "source_name": "SEC EDGAR, MongoDB Form 8-K Exhibit 99.1",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1441816/000162828026076462/mdb-103126xex991xrelease.htm",
+   "ticker": "NASDAQ:MDB",
+   "checked": "2026-12-03T03:38:36Z"
+  },
+  {
+   "id": "2026-12-02-mdb-rpo-1p539b-up-55pct-crpo-831p4m-up-52pct",
+   "time": "2026-12-03T04:02:36Z",
+   "tag": "EARNINGS",
+   "headline": "MongoDB: RPO $1,539.4M, up 55% on the year; current RPO $831.4M, up 52%",
+   "take": "MongoDB said remaining performance obligations were $1,539.4 million at Oct. 31, 2026, an increase of 55% year over year, and current remaining performance obligations were $831.4 million, up 52%. Total revenue for the quarter was $781.7 million, up 24%. AlphaGen read: contracted backlog is growing at more than twice the pace of reported revenue.",
+   "source_name": "SEC EDGAR, MongoDB Form 8-K Exhibit 99.1",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1441816/000162828026076462/mdb-103126xex991xrelease.htm",
+   "ticker": "NASDAQ:MDB",
+   "checked": "2026-12-03T03:38:36Z"
+  },
+  {
+   "id": "2026-12-02-mdb-buyback-125m-q3-1p27b-remaining-of-2p0b-auth",
+   "time": "2026-12-03T04:14:36Z",
+   "tag": "EARNINGS",
+   "headline": "MongoDB: $125.0M of Q3 buybacks; about $1.27B left on $2.0B authorization",
+   "take": "MongoDB used $125.0 million of cash for share repurchases and $54.2 million to settle taxes on net settlement of employee RSUs in the quarter. The board authorized an additional $1.0 billion in September 2026, bringing the aggregate authorization to $2.0 billion, with about $1.27 billion remaining at Oct. 31, 2026. Cash, cash equivalents, short-term investments and restricted cash were $2.4 billion.",
+   "source_name": "SEC EDGAR, MongoDB Form 8-K Exhibit 99.1",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1441816/000162828026076462/mdb-103126xex991xrelease.htm",
+   "ticker": "NASDAQ:MDB",
+   "checked": "2026-12-03T03:38:36Z"
+  },
+  {
+   "id": "2026-12-02-mrvl-q3-fy27-non-gaap-ni-1p025b-1p11-op-cash-775p5m-record",
+   "time": "2026-12-03T04:26:36Z",
+   "tag": "EARNINGS",
+   "headline": "Marvell: Q3 FY27 non-GAAP EPS $1.11; operating cash flow $775.5M, a record",
+   "take": "Marvell reported GAAP net income of $693.1 million, or $0.75 per diluted share, and non-GAAP net income of $1.025 billion, or $1.11 per diluted share, for the third quarter of fiscal 2027 on net revenue of $3.155 billion. Cash flow from operations was $775.5 million, which the company described as a record high. AlphaGen read: non-GAAP net income was about 32.5% of revenue.",
+   "source_name": "SEC EDGAR, Marvell Form 8-K Exhibit 99.1",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133339/tm2630963d1_ex99-1.htm",
+   "ticker": "NASDAQ:MRVL",
+   "checked": "2026-12-03T03:38:36Z"
+  },
   {
    "id": "2026-12-02-fred-30y-5p41-dec1-up-17bp-from-nov25-matches-nov18",
    "time": "2026-12-03T02:25:43Z",
@@ -5000,56 +5055,6 @@
    "source_name": "European Central Bank",
    "source_url": "https://www.ecb.europa.eu//press/accounts/2026/html/ecb.mg261126~ccf28c8071.en.html",
    "checked": "2026-11-26T19:44:13Z"
-  },
-  {
-   "id": "2026-11-26-boe-fpc-nov-gilt-repo-functioned-well-hedge-fund-leverage-elevated",
-   "time": "2026-11-26T19:23:00Z",
-   "tag": "RATES",
-   "headline": "BoE FPC: gilt repo functioned well; hedge fund leverage elevated, repo use down",
-   "take": "The Bank of England's Financial Policy Committee record says gilt and gilt repo markets have functioned well, with gilt bid-offer spreads within historical norms. It says hedge fund leverage remains elevated by historical standards, although net repo borrowing has declined somewhat since July. AlphaGen read: the committee sees current market functioning as sound while still pointing to leveraged deleveraging as the main stress channel.",
-   "source_name": "Bank of England",
-   "source_url": "https://www.bankofengland.co.uk/financial-policy-committee-record/2026/november-2026",
-   "checked": "2026-11-26T18:38:54Z"
-  },
-  {
-   "id": "2026-11-26-boe-fpc-nov-ai-financing-circular-opaque-some-ai-firms-finance-others",
-   "time": "2026-11-26T19:16:00Z",
-   "tag": "DEBT",
-   "headline": "BoE FPC: some AI firms finance others in deals tied to future revenue commitments",
-   "take": "The Bank of England's Financial Policy Committee record says AI-related financing now spans equity markets, public bond markets, private credit and more complex structures, and that some AI-related companies provide finance to others in arrangements linked to future revenue commitments. It says more complex and circular structures make it harder to identify concentrations of risk and where exposures sit. AlphaGen read: the committee's concern is traceability of exposure across the financing chain.",
-   "source_name": "Bank of England",
-   "source_url": "https://www.bankofengland.co.uk/financial-policy-committee-record/2026/november-2026",
-   "checked": "2026-11-26T18:38:54Z"
-  },
-  {
-   "id": "2026-11-26-boe-fpc-nov-private-credit-signs-of-stress-uk-borrowers-contained",
-   "time": "2026-11-26T19:09:00Z",
-   "tag": "CREDIT",
-   "headline": "BoE FPC: some signs of stress in private credit, more contained for UK borrowers",
-   "take": "The Bank of England's Financial Policy Committee record says there are some signs of increasing stress in parts of private credit, though vulnerabilities have not materially changed overall and stress remains more contained among UK borrowers. It says a further tightening in risky credit markets could increase financing costs for UK businesses. AlphaGen read: the committee sees private-credit strain as a watch item with a transmission path to UK corporate borrowing costs.",
-   "source_name": "Bank of England",
-   "source_url": "https://www.bankofengland.co.uk/financial-policy-committee-record/2026/november-2026",
-   "checked": "2026-11-26T18:38:54Z"
-  },
-  {
-   "id": "2026-11-26-boe-fpc-nov-leveraged-etf-rebalancing-korea-amplified-equity-falls",
-   "time": "2026-11-26T19:02:00Z",
-   "tag": "EQUITIES",
-   "headline": "BoE FPC: leveraged ETF rebalancing in South Korea amplified equity falls",
-   "take": "The Bank of England's Financial Policy Committee record says recent volatility in South Korean equity markets provided evidence that procyclical rebalancing by leveraged exchange-traded funds can amplify falls in equity prices. It adds that spillovers to other markets were limited across the recent episodes. AlphaGen read: the committee is flagging product structure, not only fundamentals, as a source of equity-market amplification.",
-   "source_name": "Bank of England",
-   "source_url": "https://www.bankofengland.co.uk/financial-policy-committee-record/2026/november-2026",
-   "checked": "2026-11-26T18:38:54Z"
-  },
-  {
-   "id": "2026-11-26-ecb-oct-account-sovereign-spreads-widened-below-peaks-stress-contained",
-   "time": "2026-11-26T18:55:00Z",
-   "tag": "RATES",
-   "headline": "ECB account: sovereign spreads widened for some but stayed well below earlier peaks",
-   "take": "The ECB's account of its October meeting says sovereign bond spreads had increased notably for some countries since September but had generally remained well below earlier peaks and broadly in line with fundamentals. It says systemic stress indicators remained contained, below levels of previous episodes of market strain. AlphaGen read: the Governing Council described the widening as a fiscal-sensitivity story rather than a stress event.",
-   "source_name": "European Central Bank",
-   "source_url": "https://www.ecb.europa.eu//press/accounts/2026/html/ecb.mg261126~ccf28c8071.en.html",
-   "checked": "2026-11-26T18:38:54Z"
   }
  ]
 }
