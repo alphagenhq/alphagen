@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-03T03:38:36Z",
+ "updated": "2026-12-03T11:40:07Z",
  "items": [
+  {
+   "id": "2026-12-03-fed-h15-5y-4p89-dec1-up-13bp-day-24bp-from-nov25",
+   "time": "2026-12-03T11:42:07Z",
+   "tag": "RATES",
+   "headline": "Fed H.15: 5-year Treasury yield 4.89% on Dec. 1, up 13 bp on the day",
+   "take": "The Federal Reserve's H.15 release shows the 5-year Treasury constant-maturity yield at 4.89% on Dec. 1, up from 4.76% on Nov. 30 and 4.65% on Nov. 25, a rise of 13 bp on the day and 24 bp since Nov. 25. The 10-year rose by the same 13 bp on Dec. 1, to 5.06%. AlphaGen read: the move was broad across the belly of the curve, not confined to the long end.",
+   "source_name": "Federal Reserve Board, H.15 Selected Interest Rates (released Dec. 2, 2026)",
+   "source_url": "https://www.federalreserve.gov/releases/h15/",
+   "checked": "2026-12-03T11:40:07Z"
+  },
+  {
+   "id": "2026-12-03-fed-h15-1y-4p69-dec1-80bp-above-effr-3p89",
+   "time": "2026-12-03T11:54:07Z",
+   "tag": "RATES",
+   "headline": "Fed H.15: 1-year Treasury yield 4.69% on Dec. 1, 80 bp above the effective funds rate",
+   "take": "The 1-year Treasury constant-maturity yield was 4.69% on Dec. 1, up 5 bp from 4.64% on Nov. 30 and 13 bp from 4.56% on Nov. 25, according to the Federal Reserve's H.15 release. The effective federal funds rate was 3.89% on the same day, so the 1-year yield sat 80 bp above it. AlphaGen read: the front of the Treasury curve is yielding well above the current effective policy rate.",
+   "source_name": "Federal Reserve Board, H.15 Selected Interest Rates (released Dec. 2, 2026)",
+   "source_url": "https://www.federalreserve.gov/releases/h15/",
+   "checked": "2026-12-03T11:40:07Z"
+  },
+  {
+   "id": "2026-12-03-fed-h15-bill-curve-dec1-1m-4p30-3m-4p32-6m-4p52-effr-3p89",
+   "time": "2026-12-03T12:06:07Z",
+   "tag": "FED",
+   "headline": "Fed H.15: bill yields 41 to 63 bp above effective funds rate at 1 to 6 months, Dec. 1",
+   "take": "On Dec. 1 the Treasury constant-maturity yield was 4.30% at 1 month, 4.32% at 3 months and 4.52% at 6 months, versus an effective federal funds rate of 3.89%, per the Federal Reserve's H.15 release. That puts the three maturities 41, 43 and 63 bp above the effective rate. AlphaGen read: the gap widens with maturity, with most of the step coming between 3 and 6 months.",
+   "source_name": "Federal Reserve Board, H.15 Selected Interest Rates (released Dec. 2, 2026)",
+   "source_url": "https://www.federalreserve.gov/releases/h15/",
+   "checked": "2026-12-03T11:40:07Z"
+  },
+  {
+   "id": "2026-12-03-fed-h15-6m-3m-bill-gap-20bp-dec1-from-10bp-nov25",
+   "time": "2026-12-03T12:18:07Z",
+   "tag": "RATES",
+   "headline": "Fed H.15: 6-month bill 20 bp above 3-month on Dec. 1, from 10 bp on Nov. 25",
+   "take": "The 6-month Treasury constant-maturity yield was 4.52% on Dec. 1 against 4.32% for the 3-month bill, a 20 bp gap, according to the Federal Reserve's H.15 release. On Nov. 25 the 6-month was 4.44% and the 3-month 4.34%, a 10 bp gap. AlphaGen read: the 6-month yield rose 8 bp over the window while the 3-month fell 2 bp.",
+   "source_name": "Federal Reserve Board, H.15 Selected Interest Rates (released Dec. 2, 2026)",
+   "source_url": "https://www.federalreserve.gov/releases/h15/",
+   "checked": "2026-12-03T11:40:07Z"
+  },
+  {
+   "id": "2026-12-03-fed-h15-curve-dec1-5s2s-5bp-10s5s-17bp-30s10s-35bp",
+   "time": "2026-12-03T12:30:07Z",
+   "tag": "RATES",
+   "headline": "Fed H.15: Dec. 1 yields 2-year 4.84%, 5-year 4.89%, 10-year 5.06%, 30-year 5.41%",
+   "take": "Federal Reserve H.15 data show constant-maturity yields of 4.84% at 2 years, 4.89% at 5 years, 5.06% at 10 years and 5.41% at 30 years on Dec. 1. The 5-year was 5 bp above the 2-year, the 10-year 17 bp above the 5-year and the 30-year 35 bp above the 10-year; on Nov. 25 those gaps were 4 bp, 20 bp and 39 bp. AlphaGen read: yields rose at every maturity shown, with the 10-year-to-30-year gap narrowing slightly.",
+   "source_name": "Federal Reserve Board, H.15 Selected Interest Rates (released Dec. 2, 2026)",
+   "source_url": "https://www.federalreserve.gov/releases/h15/",
+   "checked": "2026-12-03T11:40:07Z"
+  },
   {
    "id": "2026-12-02-mdb-fcf-169p2m-vs-140p1m-op-cash-173p7m",
    "time": "2026-12-03T03:38:36Z",
@@ -5005,56 +5055,6 @@
    "source_name": "European Central Bank",
    "source_url": "https://www.ecb.europa.eu//press/accounts/2026/html/ecb.mg261126~ccf28c8071.en.html",
    "checked": "2026-11-26T20:39:00Z"
-  },
-  {
-   "id": "2026-11-26-ecb-oct-account-euro-stocks-underperformed-tech-correction-ai-debt-concerns",
-   "time": "2026-11-26T21:21:00Z",
-   "tag": "EQUITIES",
-   "headline": "ECB account: euro-area stocks underperformed as tech correction hit global equities",
-   "take": "The ECB's account says concerns about inflation, financial conditions and fiscal policy extended to broader equity markets, with euro area stocks underperforming. It cites a sharp correction in tech stocks, driven by concerns about increased debt financing of the AI build-out and its returns, as a further factor weighing on global equities. AlphaGen read: the ECB ties equity weakness to the same debt-financing worry it flags in euro bond markets.",
-   "source_name": "European Central Bank",
-   "source_url": "https://www.ecb.europa.eu//press/accounts/2026/html/ecb.mg261126~ccf28c8071.en.html",
-   "checked": "2026-11-26T20:39:00Z"
-  },
-  {
-   "id": "2026-11-26-boe-fpc-nov-quantum-resistant-cryptography-priority",
-   "time": "2026-11-26T20:22:13Z",
-   "tag": "GLOBAL",
-   "headline": "BoE FPC: orderly move to quantum-resistant cryptography is a priority",
-   "take": "The Bank of England's Financial Policy Committee record says quantum computing could compromise widely used cryptography and hence cyber security. It says an orderly transition to quantum-resistant cryptography is a priority and has implications for actions and decisions firms have to take now. AlphaGen read: the committee is asking firms to plan for the transition now, alongside its call for sustained investment in operational resilience.",
-   "source_name": "Bank of England",
-   "source_url": "https://www.bankofengland.co.uk/financial-policy-committee-record/2026/november-2026",
-   "checked": "2026-11-26T19:44:13Z"
-  },
-  {
-   "id": "2026-11-26-boe-fpc-nov-ai-agents-open-weight-models-cyber-risk",
-   "time": "2026-11-26T20:10:13Z",
-   "tag": "GLOBAL",
-   "headline": "BoE FPC: open-weight AI models could be run more cheaply, safeguards removed more easily",
-   "take": "The Bank of England's Financial Policy Committee record says frontier AI capabilities have continued to grow since the July FSR, notably in AI agents and open-weight models. It says open-weight models that could be run more cheaply than proprietary ones, with safeguards more easily disabled or removed, can make advanced AI more readily available and useful to malicious actors. AlphaGen read: the record places AI capability within its operational-risk assessment for the financial system.",
-   "source_name": "Bank of England",
-   "source_url": "https://www.bankofengland.co.uk/financial-policy-committee-record/2026/november-2026",
-   "checked": "2026-11-26T19:44:13Z"
-  },
-  {
-   "id": "2026-11-26-ecb-oct-account-banks-cut-domestic-govt-bond-exposure-equities-positive-ytd",
-   "time": "2026-11-26T19:58:13Z",
-   "tag": "GLOBAL",
-   "headline": "ECB account: euro-area banks reduced domestic government bond exposures",
-   "take": "The ECB's account says euro area banks had continued to reduce their domestic exposures in total government bond holdings, suggesting less exposure to domestic shocks as portfolios became more diversified. It said bank equities had remained resilient and, despite a recent correction, continued to trade in positive territory year to date. AlphaGen read: the account points to diversified bank portfolios as a sign of lower exposure to domestic shocks.",
-   "source_name": "European Central Bank",
-   "source_url": "https://www.ecb.europa.eu//press/accounts/2026/html/ecb.mg261126~ccf28c8071.en.html",
-   "checked": "2026-11-26T19:44:13Z"
-  },
-  {
-   "id": "2026-11-26-ecb-oct-account-euro-rates-stabilised-us-rates-rose-higher-real-rates",
-   "time": "2026-11-26T19:46:13Z",
-   "tag": "RATES",
-   "headline": "ECB account: euro-area rates stabilised while US rates rose on higher real rates",
-   "take": "The ECB's account of its 28-29 October meeting says euro area risk-free rates had stabilised since the September meeting and, at longer tenors, had even declined, while US rates had risen across maturities on the back of higher real rates. It said the divergence in real yields was consistent with investors' perceptions of a more dynamic US economy. AlphaGen read: the account ties the transatlantic real-yield gap to investor views on relative growth.",
-   "source_name": "European Central Bank",
-   "source_url": "https://www.ecb.europa.eu//press/accounts/2026/html/ecb.mg261126~ccf28c8071.en.html",
-   "checked": "2026-11-26T19:44:13Z"
   }
  ]
 }
