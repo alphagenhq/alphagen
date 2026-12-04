@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-03T23:38:57Z",
+ "updated": "2026-12-04T00:38:55Z",
  "items": [
+  {
+   "id": "2026-12-03-hsy-built-outside-date-may-31-2027-aug-31-no-financing-condition",
+   "time": "2026-12-04T00:40:00Z",
+   "tag": "DEALS",
+   "headline": "Hershey-Built Brands deal: outside date May 31, 2027, no financing condition",
+   "take": "Hershey's Nov. 30 merger agreement with Built Brands, LLC lets either side terminate if the deal has not closed by May 31, 2027, a date that extends automatically to Aug. 31, 2027 if only HSR Act clearance is outstanding. Hershey's obligation to close is not subject to a financing condition, and its recovery for breaches of Built's representations after closing is limited to a buyer-side representations and warranties insurance policy, except in the case of fraud. AlphaGen read: the filing expects a first-quarter 2027 close, so the extended outside date is a backstop for antitrust review rather than the base case.",
+   "source_name": "SEC EDGAR, HSY Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/47111/000162828026076897/0001628280-26-076897.txt",
+   "ticker": "NYSE:HSY",
+   "checked": "2026-12-04T00:38:55Z"
+  },
+  {
+   "id": "2026-12-03-dg-q3-repurchased-300m-2p3m-shares-1p1b-remaining-100-new-stores",
+   "time": "2026-12-04T00:47:00Z",
+   "tag": "EARNINGS",
+   "headline": "Dollar General Q3: $300M buyback, 100 new U.S. stores, $1.1B authorization left",
+   "take": "Dollar General said it repurchased approximately $300 million of its common stock, or 2.3 million shares, in the third quarter of fiscal 2026, leaving $1.1 billion of remaining authorization. It opened 100 new stores in the United States and one in Mexico, remodeled 641 stores through Project Renovate and 667 through Project Elevate, and relocated 5. AlphaGen read: the release now guides fiscal 2026 share repurchases of up to $700 million and net sales growth of about 4.1% to 4.3%, versus 4.0% to 4.3% before.",
+   "source_name": "Dollar General Corporation (SEC 8-K Exhibit 99)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/29534/000110465926134075/tm2630604d1_ex99.htm",
+   "ticker": "NYSE:DG",
+   "checked": "2026-12-04T00:38:55Z"
+  },
+  {
+   "id": "2026-12-03-kr-q3-adj-fifo-op-profit-1p121b-vs-1p089b-ecommerce-16pct-retail-media-27pct",
+   "time": "2026-12-04T00:54:00Z",
+   "tag": "EARNINGS",
+   "headline": "Kroger Q3: adjusted FIFO operating profit $1.121B vs $1.089B; retail media +27%",
+   "take": "Kroger reported third-quarter adjusted FIFO operating profit of $1,121 million versus $1,089 million a year earlier, up 2.9%, and GAAP operating profit of $996 million versus a loss of $1,541 million. Adjusted eCommerce sales grew 16% and Retail Media revenue grew 27%. AlphaGen read: net total debt to adjusted EBITDA rose to 2.06 from 1.73 a year ago, per the release's Table 5.",
+   "source_name": "The Kroger Co. (SEC 8-K Exhibit 99.1)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/tm2630942d1_ex99-1.htm",
+   "ticker": "NYSE:KR",
+   "checked": "2026-12-04T00:38:55Z"
+  },
+  {
+   "id": "2026-12-03-jnj-ollin-guide-adj-pretax-margin-down-280bps-reported-sales-101p0-101p4b",
+   "time": "2026-12-04T01:01:00Z",
+   "tag": "EQUITIES",
+   "headline": "J&J: Ollin deal cuts 2026 adj. pre-tax margin outlook by 220 bps to ~280 bps decline",
+   "take": "Johnson & Johnson's Dec. 1 8-K says its pending acquisition of Ollin Biosciences, accounted for as an asset acquisition, lowers its adjusted pre-tax operating margin outlook to a decrease of about 280 bps versus the prior year, from about 60 bps in the Oct. 13 guidance. Estimated reported 2026 sales are $101.0 billion to $101.4 billion, up 7.2% to 7.6%, and adjusted operational sales growth of 6.4% to 6.8% is maintained. AlphaGen read: the filing attributes the $0.90 cut to the asset acquisition, so the sales outlook is little changed while adjusted operational EPS and adjusted EPS midpoints fall to $10.10 and $10.20.",
+   "source_name": "SEC EDGAR, JNJ Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000201/0000200406-26-000201.txt",
+   "ticker": "NYSE:JNJ",
+   "checked": "2026-12-04T00:38:55Z"
+  },
   {
    "id": "2026-12-03-fred-reserves-tga-dec2",
    "time": "2026-12-03T23:43:00Z",
@@ -5031,46 +5075,6 @@
    "source_name": "Federal Reserve Board",
    "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261113a.htm",
    "checked": "2026-11-27T17:39:00Z"
-  },
-  {
-   "tag": "GLOBAL",
-   "headline": "ECB publishes SREP 2026 results: euro-area banking sector still resilient",
-   "take": "The ECB's Governing Council did not object on Nov. 9 to publishing the aggregated results of the 2026 Supervisory Review and Evaluation Process. The ECB says the results show the euro area banking sector has continued to be resilient amid heightened economic and geopolitical uncertainty. AlphaGen read: supervisors' own read on bank health sits alongside the ECB's separate Financial Stability Review features on AI and equity issuance.",
-   "source_name": "European Central Bank",
-   "source_url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html",
-   "id": "2026-11-27-ecb-srep-2026-aggregated-results-banking-sector-resilient",
-   "time": "2026-11-27T16:40:38Z",
-   "checked": "2026-11-27T16:38:38Z"
-  },
-  {
-   "tag": "GLOBAL",
-   "headline": "ECB sets supervisory priorities for 2027-29 after risks and priorities exercise",
-   "take": "On Nov. 12 the Governing Council did not object to publishing the outcome of the ECB's 2026 risks and priorities exercise, which lists supervisory priorities for the next three years (2027-29). On Nov. 16 it also did not object to the 2027 Supervisory Examination Programme for on-site inspections and internal model investigations at significant institutions, which is based on those priorities. AlphaGen read: the three-year priority list frames where euro-area bank examiners will focus next year.",
-   "source_name": "European Central Bank",
-   "source_url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html",
-   "id": "2026-11-27-ecb-supervisory-priorities-2027-29-risks-priorities-exercise",
-   "time": "2026-11-27T16:52:38Z",
-   "checked": "2026-11-27T16:38:38Z"
-  },
-  {
-   "tag": "GLOBAL",
-   "headline": "ECB Financial Stability Review adds special features on AI, cyber and large IPOs",
-   "take": "The Governing Council held an exchange of views on the November 2026 Financial Stability Review on Nov. 12; it was published on Nov. 18. The edition has three special features: financial stability implications of AI adoption in the real economy and financial industry, the interplay between AI and cybersecurity, and the implications of large IPOs and equity issuance, including their interaction with passive investing. AlphaGen read: AI and big equity supply are both flagged as stability themes in the same edition.",
-   "source_name": "European Central Bank",
-   "source_url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html",
-   "id": "2026-11-27-ecb-fsr-nov-2026-ai-cyber-large-ipos-passive-investing",
-   "time": "2026-11-27T17:04:38Z",
-   "checked": "2026-11-27T16:38:38Z"
-  },
-  {
-   "tag": "GLOBAL",
-   "headline": "ECB adopts opinion on Bulgarian tax on excess profits of credit institutions",
-   "take": "On Nov. 25 the Governing Council adopted Opinion CON/2026/36 on a tax on excess profits of credit institutions and other specified companies, at the request of Bulgaria's Deputy Prime Minister and Minister for Finance. The ECB's decisions page lists the opinion but, in the text read here, does not summarise its content. AlphaGen read: the ECB is formally weighing in on a bank-profits levy in an EU member state.",
-   "source_name": "European Central Bank",
-   "source_url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html",
-   "id": "2026-11-27-ecb-opinion-con-2026-36-bulgaria-excess-profits-tax-credit-institutions",
-   "time": "2026-11-27T17:16:38Z",
-   "checked": "2026-11-27T16:38:38Z"
   }
  ]
 }
