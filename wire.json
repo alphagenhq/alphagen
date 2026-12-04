@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-04T17:38:59Z",
+ "updated": "2026-12-04T18:38:25Z",
  "items": [
+  {
+   "id": "2026-12-04-bls-nov-unemployment-by-group-teens-13p5-black-6p4-white-3p5",
+   "time": "2026-12-04T18:38:25Z",
+   "tag": "MACRO",
+   "headline": "BLS: November jobless rates — White 3.5%, Black 6.4%, Asian 3.5%, teens 13.5%",
+   "take": "BLS reported November unemployment rates of 3.5% for White workers (edged down), 6.4% for Black, 3.5% for Asian and 4.5% for Hispanic workers, 3.7% for adult men, 3.6% for adult women and 13.5% for teenagers; all but White showed little or no change on the month. The overall rate was 4.0%. AlphaGen read: the gap between the highest and lowest group rates remains wide even with the headline rate steady.",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+   "checked": "2026-12-04T18:38:25Z"
+  },
+  {
+   "id": "2026-12-04-bls-nov-short-term-unemployed-down-253k-long-term-28p0pct",
+   "time": "2026-12-04T18:48:25Z",
+   "tag": "MACRO",
+   "headline": "BLS: unemployed under 5 weeks fell 253K to 1.9M in November; long-term 28.0% of jobless",
+   "take": "The number of people jobless less than 5 weeks declined by 253,000 to 1.9 million in November and is down 623,000 over the year, BLS reported. Long-term unemployed (27 weeks or more) were little changed at 1.9 million and made up 28.0% of all unemployed people. AlphaGen read: the drop came in the shortest-duration group while the long-term share stayed high.",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+   "checked": "2026-12-04T18:38:25Z"
+  },
+  {
+   "id": "2026-12-04-bls-nov-part-time-economic-reasons-4p5m-down-384k-discouraged-328k",
+   "time": "2026-12-04T18:58:25Z",
+   "tag": "MACRO",
+   "headline": "BLS: part time for economic reasons fell 384K to 4.5M; discouraged workers 328K",
+   "take": "BLS said the number of people working part time for economic reasons decreased by 384,000 to 4.5 million in November, more than offsetting an increase in October. People outside the labor force who want a job fell 547,000 to 5.5 million, and discouraged workers fell 120,000 to 328,000; the marginally attached were little changed at 1.5 million. AlphaGen read: the household-survey slack measures improved in November even as payrolls slipped.",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+   "checked": "2026-12-04T18:38:25Z"
+  },
+  {
+   "id": "2026-12-04-bls-nov-payrolls-6000-vs-67000-avg-health-care-30000-avg",
+   "time": "2026-12-04T19:08:25Z",
+   "tag": "MACRO",
+   "headline": "BLS: November payrolls -6,000 vs 67,000 monthly average over prior 12 months",
+   "take": "Total nonfarm payrolls were essentially unchanged in November (-6,000), following an average monthly gain of 67,000 over the prior 12 months, BLS reported. Health care added 17,000 against a 12-month average gain of 30,000, and manufacturing added 13,000, up 117,000 since a December 2025 low. AlphaGen read: the November print fell well short of the recent trend, with declines in several other sectors.",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+   "checked": "2026-12-04T18:38:25Z"
+  },
+  {
+   "id": "2026-12-04-bls-nov-financial-activities-minus-5000-down-129000-since-may-2025",
+   "time": "2026-12-04T19:18:25Z",
+   "tag": "MACRO",
+   "headline": "BLS: financial activities -5,000 in November, down 129,000 since May 2025 peak",
+   "take": "Employment in financial activities changed little in November (-5,000), with credit intermediation and related activities losing 6,000 jobs, BLS reported. Financial activities employment is down 129,000 since its May 2025 peak. Transportation and warehousing was little changed (-13,000), as couriers and messengers lost 22,000 jobs after an 18,000 October gain. AlphaGen read: the finance and logistics declines offset part of the gains in health care and manufacturing.",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+   "checked": "2026-12-04T18:38:25Z"
+  },
+  {
+   "id": "2026-12-04-bls-nov-workweek-34p4-manufacturing-40p5-overtime-3p2-production-aHE-32p86",
+   "time": "2026-12-04T19:28:25Z",
+   "tag": "MACRO",
+   "headline": "BLS: November workweek steady at 34.4 hours; manufacturing overtime up 0.1 to 3.2",
+   "take": "The average workweek for all private nonfarm employees stayed at 34.4 hours in November, BLS reported; in manufacturing it was unchanged at 40.5 hours while overtime edged up 0.1 hour to 3.2 hours. For production and nonsupervisory employees the workweek was unchanged at 33.8 hours and average hourly earnings rose 8 cents, or 0.2%, to $32.86. AlphaGen read: hours were flat, so the 0.2% earnings gain reflects hourly pay rather than extra time worked.",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+   "checked": "2026-12-04T18:38:25Z"
+  },
   {
    "id": "2026-12-04-cftc-final-rule-event-contracts-reg-40-11-appendix-f",
    "time": "2026-12-04T17:46:59Z",
@@ -5024,66 +5084,6 @@
    "source_name": "Bureau of Labor Statistics",
    "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
    "checked": "2026-11-28T11:40:08Z"
-  },
-  {
-   "id": "2026-11-28-cpi-oct-food-away-full-service-0p7-limited-0p4",
-   "time": "2026-11-28T12:04:08Z",
-   "tag": "MACRO",
-   "headline": "CPI: full-service meals up 0.7% in October, limited-service meals 0.4%",
-   "take": "BLS's October CPI shows food away from home up 0.5%, with full-service meals rising 0.7% and limited-service meals 0.4%. Food at home rose 0.4% over the month. AlphaGen read: restaurant prices rose faster than grocery prices in the month, with full-service meals the faster of the two restaurant types.",
-   "source_name": "Bureau of Labor Statistics",
-   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-   "checked": "2026-11-28T11:40:08Z"
-  },
-  {
-   "id": "2026-11-28-eia-china-generation-1p4t-2000-10p7t-2025-9pct-annual",
-   "time": "2026-11-28T12:16:08Z",
-   "tag": "ENERGY",
-   "headline": "EIA: China's power output grew 9% a year to 10.7T kWh in 2025, over a third of world total",
-   "take": "EIA says China's electricity generation rose at an average annual rate of 9% between 2000 and 2025, from 1.4 trillion kWh to 10.7 trillion kWh, and accounted for more than one-third of the world's total on preliminary estimates. More than half of China's 2025 generation came from coal and more than one-third from renewables. AlphaGen read: against the 31.8 trillion kWh world total EIA reports, China's 10.7 trillion kWh works out to about 33.6%.",
-   "source_name": "U.S. Energy Information Administration",
-   "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68525",
-   "checked": "2026-11-28T11:40:08Z"
-  },
-  {
-   "id": "2026-11-28-eia-india-2p1t-kwh-2025-70pct-coal-tripled-since-2000",
-   "time": "2026-11-28T12:28:08Z",
-   "tag": "ENERGY",
-   "headline": "EIA: India generated 2.1T kWh in 2025, 70% from coal",
-   "take": "EIA says India generated 2.1 trillion kWh of electricity in 2025, with 70% coming from coal, and that its generation more than tripled from 2000 to 2025 at an average growth rate of 5% per year. EIA notes India's population grew from 1.1 billion to 1.5 billion over the period. AlphaGen read: coal's weight in India's mix contrasts with the global picture EIA describes, where renewables passed coal in 2025.",
-   "source_name": "U.S. Energy Information Administration",
-   "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68525",
-   "checked": "2026-11-28T11:40:08Z"
-  },
-  {
-   "id": "2026-11-27-fed-sr2610-bsa-reporting-relief",
-   "time": "2026-11-28T03:40:56Z",
-   "tag": "FED",
-   "headline": "Fed SR 26-10: agencies won't act on late BSA filings caused by service disruption",
-   "take": "The Federal Reserve's SR 26-10, dated Nov. 25, 2026, applies to all Fed-supervised institutions subject to the Bank Secrecy Act and responds to a service disruption hindering BSA reporting, including suspicious activity reports. It attaches a joint statement from Fed, FDIC, OCC and NCUA staffs saying they will not take supervisory action over late filings caused by the disruption when firms use FinCEN's Secure Data Transfer Mode, following FinCEN's Nov. 24 exceptive relief. For banks, the practical message is that the disruption itself is not expected to trigger supervisory penalties.",
-   "source_name": "Federal Reserve Board",
-   "source_url": "https://federalreserve.gov/supervisionreg/srletters/SR2610.htm",
-   "checked": "2026-11-28T03:38:56Z"
-  },
-  {
-   "id": "2026-11-27-fred-hy-ig-gap-2p78-nov26-vs-2p58-nov19",
-   "time": "2026-11-28T03:52:56Z",
-   "tag": "CREDIT",
-   "headline": "FRED: gap between high-yield and investment-grade spreads 2.78 points on Nov. 26, from 2.58",
-   "take": "ICE BofA's high-yield option-adjusted spread was 3.77 points on Nov. 26 and the investment-grade spread 0.99, a gap of 2.78 points versus 2.58 on Nov. 19 (3.52 minus 0.94). The widening came almost entirely from high yield, which rose 25bp while investment grade rose 5bp. Weaker credits are being repriced faster than higher-rated ones.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis (ICE Data Indices)",
-   "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-   "checked": "2026-11-28T03:38:56Z"
-  },
-  {
-   "id": "2026-11-27-fred-sofr-3p95-vs-effr-3p88-nov25",
-   "time": "2026-11-28T04:04:56Z",
-   "tag": "RATES",
-   "headline": "SOFR 3.95% on Nov. 25 sat 7bp above the 3.88% effective fed funds rate",
-   "take": "FRED shows SOFR at 3.95% on Nov. 25, while the Fed's H.15 release lists the effective federal funds rate at 3.88% for the same day, a 7bp gap. SOFR was 3.90% on Nov. 18, so the secured rate has drifted up 5bp in a week while the policy rate stayed at 3.88%. Repo funding is costing slightly more relative to unsecured overnight borrowing.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis; Federal Reserve Board H.15",
-   "source_url": "https://fred.stlouisfed.org/series/SOFR",
-   "checked": "2026-11-28T03:38:56Z"
   }
  ]
 }
