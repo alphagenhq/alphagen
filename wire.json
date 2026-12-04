@@ -1,6 +1,70 @@
 {
- "updated": "2026-12-04T11:38:49Z",
+ "updated": "2026-12-04T12:39:07Z",
  "items": [
+  {
+   "id": "2026-12-04-hal-buyback-3p7b-5b-available",
+   "time": "2026-12-04T12:41:07Z",
+   "tag": "EQUITIES",
+   "headline": "Halliburton adds $3.7B to buyback authorization; about $5B now available",
+   "take": "Halliburton said in an 8-K that its board authorized an additional $3.7 billion of share repurchases under its existing program on Dec. 2. After the expansion, approximately $5 billion is available for repurchase. The filing says shares may be bought in the open market or in privately negotiated transactions, and that the program may be modified, suspended or discontinued at any time. AlphaGen read: the filing sets capacity, not a pace or a commitment to buy.",
+   "source_name": "SEC EDGAR, HAL Form 8-K (Item 8.01)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/45012/000004501226000080/0000045012-26-000080.txt",
+   "ticker": "NYSE:HAL",
+   "checked": "2026-12-04T12:47:07Z"
+  },
+  {
+   "id": "2026-12-04-idxx-buyback-5m-more-shares-2p23m-remaining",
+   "time": "2026-12-04T12:49:07Z",
+   "tag": "EQUITIES",
+   "headline": "IDEXX board adds 5M shares to buyback; about 2.23M remained as of Dec. 1",
+   "take": "IDEXX Laboratories said its board authorized repurchases of up to 5 million additional shares, on top of approximately 2.23 million shares remaining under its program as of Dec. 1, 2026. Purchases may be made in the open market, including through Rule 10b5-1 plans, or in negotiated transactions, and the program has no specified expiration date. AlphaGen read: the two figures together imply capacity of roughly 7.2 million shares, by our addition.",
+   "source_name": "IDEXX Laboratories press release, Dec. 3, 2026 (SEC Form 8-K Exhibit 99.1)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/874716/000087471626000154/ex991-2026idxxsharerepurch.htm",
+   "ticker": "NASDAQ:IDXX",
+   "checked": "2026-12-04T12:47:07Z"
+  },
+  {
+   "id": "2026-12-04-dis-mcmillon-board-feb-2-2027",
+   "time": "2026-12-04T12:57:07Z",
+   "tag": "EQUITIES",
+   "headline": "Disney appoints former Walmart CEO Doug McMillon to its board, effective Feb. 2, 2027",
+   "take": "The Walt Disney Company said its board appointed Doug McMillon, who led Walmart as President and CEO from February 2014 through his retirement on Jan. 31, 2026, as a new director effective Feb. 2, 2027. Chairman James Gorman said McMillon's judgment and experience will be invaluable as Disney continues to innovate and grow. AlphaGen read: the appointment takes effect about two months out, so the board's composition does not change until February.",
+   "source_name": "Walt Disney Co. press release, Dec. 3, 2026 (SEC Form 8-K Exhibit 99.1)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000073/fy2027_q1x8kxbodxdmxex991.htm",
+   "ticker": "NYSE:DIS",
+   "checked": "2026-12-04T12:47:07Z"
+  },
+  {
+   "id": "2026-12-04-bro-hearn-agreement-base-salary-990k-1p089m",
+   "time": "2026-12-04T13:05:07Z",
+   "tag": "EQUITIES",
+   "headline": "Brown & Brown COO Hearn signs new agreement; base salary rises to $1.089M from $990,000",
+   "take": "Brown & Brown disclosed that Stephen P. Hearn, Executive Vice President, Chief Operating Officer and President of its Retail Segment, entered into a new employment agreement on Dec. 1. His annual base salary rises from $990,000 to $1,089,000 in connection with his relocation from the United Kingdom to the United States, and his pension allowance ceases. AlphaGen read: the increase is 10.0% by our calculation and is tied to the relocation.",
+   "source_name": "SEC EDGAR, BRO Form 8-K (Item 5.02)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/79282/000119312526487151/0001193125-26-487151.txt",
+   "ticker": "NYSE:BRO",
+   "checked": "2026-12-04T12:47:07Z"
+  },
+  {
+   "id": "2026-12-04-cftc-retail-protection-nprm-60-day-comment",
+   "time": "2026-12-04T13:13:07Z",
+   "tag": "COMMODITIES",
+   "headline": "CFTC proposes retail-protection rules for clearing, marketing; 60-day comment period",
+   "take": "The CFTC published a notice of proposed rulemaking on Dec. 3 that would add requirements for derivatives clearing organizations that clear directly for market participants that are not futures commission merchants. It also proposes marketing regulations and standards for incentive programs at designated contract markets, clearing organizations and swap execution facilities. Comments are due within 60 days of Federal Register publication. AlphaGen read: the agency ties the proposal to growth in retail participation through smaller-denominated contracts.",
+   "source_name": "CFTC, Release 9333-26",
+   "source_url": "https://www.cftc.gov/PressRoom/PressReleases/9333-26",
+   "checked": "2026-12-04T12:47:07Z"
+  },
+  {
+   "id": "2026-12-04-bls-nov-jobs-report-830-et-oct-165k-4p1",
+   "time": "2026-12-04T13:21:07Z",
+   "tag": "MACRO",
+   "headline": "Jobs report due 8:30 a.m. ET today; October payrolls rose 165,000, unemployment 4.1%",
+   "take": "The official BLS and AlphaGen calendars list the November Employment Situation for 8:30 a.m. ET today, Dec. 4. For October, BLS reported total nonfarm payroll employment up 165,000 and an unemployment rate of 4.1%, with gains in professional and business services, health care, and transportation and warehousing. AlphaGen read: today's report is the last major labor reading before the Fed's Dec. 9 decision.",
+   "source_name": "BLS, Employment Situation (October 2026) and release schedule",
+   "source_url": "https://www.bls.gov/schedule/news_release/current_year.asp",
+   "checked": "2026-12-04T12:47:07Z"
+  },
   {
    "id": "2026-12-04-ulta-q3-sales-3p08b-up-7p8pct-comps-5p8-eps-5p90",
    "time": "2026-12-04T11:43:00Z",
@@ -5018,67 +5082,6 @@
    "source_name": "FRED, Federal Reserve Bank of St. Louis (DGS30)",
    "source_url": "https://fred.stlouisfed.org/series/DGS30",
    "checked": "2026-11-27T22:38:51Z"
-  },
-  {
-   "id": "2026-11-27-fred-dollar-per-euro-1p0981-nov20-vs-1p1034-nov13",
-   "time": "2026-11-27T23:14:00Z",
-   "tag": "FX",
-   "headline": "FRED: Fed H.10 shows $1.0981 per euro on Nov. 20 vs $1.1034 on Nov. 13",
-   "take": "FRED's Federal Reserve H.10 series shows the dollar-euro rate at $1.1034 per euro on Nov. 13, $1.1004 on Nov. 16, $1.1016 on Nov. 17, $1.0968 on Nov. 18, and $1.0981 on both Nov. 19 and Nov. 20. By AlphaGen's calculation the euro was $0.0053 lower over the week to Nov. 20, with the low of the window on Nov. 18. AlphaGen read: the rate stayed inside a range of less than one cent per euro for the week.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis (DEXUSEU)",
-   "source_url": "https://fred.stlouisfed.org/series/DEXUSEU",
-   "checked": "2026-11-27T22:38:51Z"
-  },
-  {
-   "id": "2026-11-27-fred-yen-per-dollar-158p76-nov20-vs-159p93-nov13",
-   "time": "2026-11-27T23:26:00Z",
-   "tag": "FX",
-   "headline": "FRED: Fed H.10 shows 158.76 yen per dollar on Nov. 20 vs 159.93 on Nov. 13",
-   "take": "FRED's Federal Reserve H.10 series shows 159.93 yen per dollar on Nov. 13, then 159.65 on Nov. 16, 159.27 on Nov. 17, 159.25 on Nov. 18, 159.76 on Nov. 19 and 158.76 on Nov. 20. By AlphaGen's calculation that is 1.17 yen lower over the week, and the Nov. 20 reading is the low of the six observations. AlphaGen read: the rate has held in a narrow band just under 160 yen per dollar.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis (DEXJPUS)",
-   "source_url": "https://fred.stlouisfed.org/series/DEXJPUS",
-   "checked": "2026-11-27T22:38:51Z"
-  },
-  {
-   "id": "2026-11-27-axp-director-angelakis-resigns-board-dec2",
-   "time": "2026-11-27T21:46:34Z",
-   "tag": "EQUITIES",
-   "headline": "American Express director Angelakis to resign from board Dec. 2",
-   "take": "In an 8-K dated November 25, 2026, American Express said Michael J. Angelakis notified the company that day of his decision to resign from its Board of Directors, effective December 2, 2026, in order to devote more time to his other business activities. The filing gives no other detail. AlphaGen read: a single director departure disclosed under Item 5.02, with the effective date a few days out.",
-   "source_name": "SEC EDGAR (American Express Co, Form 8-K)",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/4962/000000496226000440/0000004962-26-000440.txt",
-   "ticker": "NYSE:AXP",
-   "checked": "2026-11-27T21:38:34Z"
-  },
-  {
-   "id": "2026-11-27-census-new-home-sales-sample-redesign-jan-2027",
-   "time": "2026-11-27T21:56:34Z",
-   "tag": "HOUSING",
-   "headline": "Census: new home sales survey gets sample redesign from January 2027 data",
-   "take": "The Census Bureau posted a notice on 11/25/26 that, with the January 2027 New Residential Sales release on February 24, 2027, the Survey of Construction will complete a scheduled sample redesign. Beginning in January 2027, estimates will include housing units selected from the redesigned sample. AlphaGen read: users of the new-home-sales series should expect the redesign to matter when the January 2027 data arrive.",
-   "source_name": "U.S. Census Bureau",
-   "source_url": "https://www.census.gov/construction/nrs/",
-   "checked": "2026-11-27T21:38:34Z"
-  },
-  {
-   "id": "2026-11-27-fred-sofr-nov25-3p95-from-3p90-nov18",
-   "time": "2026-11-27T22:06:34Z",
-   "tag": "RATES",
-   "headline": "FRED: SOFR 3.95% on Nov. 25, up 5bp from Nov. 18",
-   "take": "FRED shows the Secured Overnight Financing Rate at 3.95% on November 25, 2026, versus 3.90% on November 18, with prints of 3.91%, 3.92%, 3.92% and 3.94% on Nov. 19, 20, 23 and 24. That is a rise of 5 basis points over the week. AlphaGen read: overnight funding rates edged higher through the week even as longer Treasury yields eased.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis",
-   "source_url": "https://fred.stlouisfed.org/series/SOFR",
-   "checked": "2026-11-27T21:38:34Z"
-  },
-  {
-   "id": "2026-11-27-fred-10y-4p91-real-2p79-week-nov17-24",
-   "time": "2026-11-27T22:16:34Z",
-   "tag": "RATES",
-   "headline": "FRED: 10-year yield down 19bp in week to Nov. 24; real yield down 10bp",
-   "take": "FRED shows the 10-year Treasury constant-maturity yield at 4.91% on November 24, 2026, versus 5.10% on November 17, a fall of 19 basis points. The 10-year TIPS real yield went from 2.89% to 2.79%, down 10 basis points. AlphaGen read: the gap between the two yields, 2.12 percentage points on November 24 versus 2.21 on November 17, implies 9 basis points of the fall came from lower inflation compensation.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis",
-   "source_url": "https://fred.stlouisfed.org/series/DGS10",
-   "checked": "2026-11-27T21:38:34Z"
   }
  ]
 }
