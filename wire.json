@@ -1,6 +1,56 @@
 {
-  "updated": "2026-12-04T22:39:53Z",
+  "updated": "2026-12-04T23:38:39Z",
   "items": [
+    {
+      "id": "2026-12-04-bls-oct-cpi-medical-physicians-0p4-rx-0p3-airfares-apparel-up",
+      "time": "2026-12-05T00:25:39Z",
+      "tag": "MACRO",
+      "headline": "BLS: October CPI physicians' services +0.4%, prescription drugs +0.3%; airfares, apparel up",
+      "take": "Within a medical care index that rose 0.3% in October after 0.1% in September, BLS reported physicians' services up 0.4% and prescription drugs up 0.3%, alongside hospital services up 0.8%. The personal care, airline fares and apparel indexes also increased over the month. AlphaGen read: the medical care gain was spread across hospitals, doctors and drugs.",
+      "source_name": "U.S. Bureau of Labor Statistics",
+      "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+      "checked": "2026-12-04T23:38:39Z"
+    },
+    {
+      "id": "2026-12-04-bls-oct-cpi-food-away-from-home-0p5-full-service-0p7",
+      "time": "2026-12-05T00:14:39Z",
+      "tag": "MACRO",
+      "headline": "BLS: October CPI food away from home +0.5%; full service meals +0.7%, limited service +0.4%",
+      "take": "BLS said the food away from home index rose 0.5% in October, with full service meals up 0.7% and limited service meals up 0.4%. Nonalcoholic beverages fell 0.3% after rising 0.9% in September, and cereals and bakery products were unchanged. AlphaGen read: restaurant prices rose faster than the 0.4% increase in food at home.",
+      "source_name": "U.S. Bureau of Labor Statistics",
+      "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+      "checked": "2026-12-04T23:38:39Z"
+    },
+    {
+      "id": "2026-12-04-bls-oct-cpi-nsa-index-337p511-cpiw-331p147",
+      "time": "2026-12-05T00:03:39Z",
+      "tag": "MACRO",
+      "headline": "BLS: October CPI-U index 337.511, up 0.2% before seasonal adjustment; CPI-W +0.1%",
+      "take": "BLS reported the CPI-U at 337.511 (1982-84=100) in October, up 0.2% for the month before seasonal adjustment. The CPI-W rose to 331.147, up 0.1% before seasonal adjustment, and the chained CPI-U rose 0.2% on the same basis. AlphaGen read: the not seasonally adjusted gains were smaller than the seasonally adjusted headline gain of 0.4%, which was the figure BLS used in the real earnings release.",
+      "source_name": "U.S. Bureau of Labor Statistics",
+      "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+      "checked": "2026-12-04T23:38:39Z"
+    },
+    {
+      "id": "2026-12-04-bls-real-earnings-no-yoy-oct-shutdown-data-gap",
+      "time": "2026-12-04T23:52:39Z",
+      "tag": "MACRO",
+      "headline": "BLS: no over-the-year real earnings comparison for October because of 2025 shutdown",
+      "take": "BLS said it could not collect the relevant CPI data for the October 2025 reference period because of a lapse in appropriations in late 2025, so over-the-year comparisons from October 2025 to October 2026 are not available in the real earnings release. The November release is scheduled for Dec. 10 at 8:30 a.m. ET. AlphaGen read: year-over-year real-wage readings are missing for October, leaving month-to-month changes as the available measure.",
+      "source_name": "U.S. Bureau of Labor Statistics",
+      "source_url": "https://www.bls.gov/news.release/realer.nr0.htm",
+      "checked": "2026-12-04T23:38:39Z"
+    },
+    {
+      "id": "2026-12-04-bls-real-earnings-oct-production-workers-hourly-0p1-weekly-minus-0p3",
+      "time": "2026-12-04T23:41:39Z",
+      "tag": "MACRO",
+      "headline": "BLS: October real hourly pay for production workers +0.1%, weekly -0.3%",
+      "take": "For production and nonsupervisory employees, BLS reported real average hourly earnings up 0.1% from September to October, seasonally adjusted, as a 0.4% rise in average hourly earnings outpaced a 0.3% rise in CPI-W. Real average weekly earnings fell 0.3% because the average workweek decreased 0.3%. AlphaGen read: for this group, a shorter workweek rather than prices drove the weekly decline.",
+      "source_name": "U.S. Bureau of Labor Statistics",
+      "source_url": "https://www.bls.gov/news.release/realer.nr0.htm",
+      "checked": "2026-12-04T23:38:39Z"
+    },
     {
       "id": "2026-12-04-fred-hy-ig-gap-2p55-dec3-from-2p78-nov26",
       "time": "2026-12-04T22:44:53Z",
@@ -5035,56 +5085,6 @@
       "source_name": "FRED, Federal Reserve Bank of St. Louis (BAMLC0A4CBBB, BAMLH0A1HYBB, BAMLH0A3HYC)",
       "source_url": "https://fred.stlouisfed.org/series/BAMLH0A3HYC",
       "checked": "2026-11-28T16:39:47Z"
-    },
-    {
-      "id": "2026-11-28-fred-dollar-per-pound-nov20-1p3104-lowest-since-nov-2025",
-      "time": "2026-11-28T17:01:00Z",
-      "tag": "FX",
-      "headline": "Dollar per pound 1.3104 on Nov. 20, lowest in FRED's series since Nov. 24, 2025",
-      "take": "FRED, carrying the Federal Reserve's H.10 rates, shows 1.3104 U.S. dollars per pound on Nov. 20, down from 1.3212 on Nov. 13 and 1.3114 on Nov. 19. The last reading at or below that level was 1.3096 on Nov. 24, 2025. AlphaGen read: the pound fell on each of the last three observations in the series, from 1.3217 on Nov. 17.",
-      "source_name": "FRED, Federal Reserve Bank of St. Louis (DEXUSUK, Fed H.10)",
-      "source_url": "https://fred.stlouisfed.org/series/DEXUSUK",
-      "checked": "2026-11-28T16:39:47Z"
-    },
-    {
-      "id": "2026-11-28-ecb-vujcic-germany-exports-ai-adoption-advanced-productivity",
-      "time": "2026-11-28T17:11:00Z",
-      "tag": "GLOBAL",
-      "headline": "ECB's Vujčić: AI use in European firms already advanced, a driver of productivity",
-      "take": "Asked why Europe has no comparable AI companies, ECB Vice-President Vujčić said the European economy is broadly diversified, citing German exports that he said have recently been higher than at any other point in history. He said AI adoption at European companies is already at an advanced stage and that Europe is not at the forefront of large language model development, but AI use will be a significant driver of productivity growth. OeNB Governor Kocher said much of U.S. growth momentum currently comes from AI investment and that Europe too rarely turns inventions into internationally successful businesses.",
-      "source_name": "ECB (interview with Vice-President Boris Vujčić and OeNB Governor Martin Kocher, Kurier)",
-      "source_url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html",
-      "checked": "2026-11-28T16:39:47Z"
-    },
-    {
-      "id": "2026-11-28-ecb-vujcic-croatia-swap-line-2020-euro-shield-in-crises",
-      "time": "2026-11-28T17:21:00Z",
-      "tag": "GLOBAL",
-      "headline": "ECB's Vujčić: Croatia's 2020 swap line with the ECB calmed currency-market upheaval",
-      "take": "Asked about the value of the euro in uncertain times, Vice-President Vujčić said euro-area membership matters most in a crisis and recalled that in spring 2020, just before Croatia joined the exchange rate mechanism, currency-market pressure made it hard to keep the exchange rate stable. He said Croatia then entered a swap agreement with the ECB and that, once it was in place, the upheaval calmed, calling access to a swap line a shield. Kocher added that the single currency removes exchange rate risk within the euro area for an export-oriented economy like Austria.",
-      "source_name": "ECB (interview with Vice-President Boris Vujčić and OeNB Governor Martin Kocher, Kurier)",
-      "source_url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html",
-      "checked": "2026-11-28T16:39:47Z"
-    },
-    {
-      "id": "2026-11-28-fred-reserves-nov25-2p964t-down-16b-tga-902b",
-      "time": "2026-11-28T15:42:00Z",
-      "tag": "RATES",
-      "headline": "Fed reserve balances $2.964T on Nov. 25, down $16.0B on the week",
-      "take": "Reserve balances with Federal Reserve Banks were $2,963.7 billion on Wednesday, Nov. 25, versus $2,979.7 billion on Nov. 18, a $16.0B decline, per FRED. They are up $69.9B from $2,893.8B on Oct. 28. AlphaGen read: reserves were 44.0% of the $6.732T Fed balance sheet that day, from 44.2% a week earlier.",
-      "source_name": "FRED, Federal Reserve Bank of St. Louis (Fed H.4.1)",
-      "source_url": "https://fred.stlouisfed.org/series/WRESBAL",
-      "checked": "2026-11-28T15:39:11Z"
-    },
-    {
-      "id": "2026-11-28-fred-tga-nov25-902b-down-98b-from-oct28",
-      "time": "2026-11-28T15:56:00Z",
-      "tag": "DEBT",
-      "headline": "Treasury General Account $902.0B on Nov. 25, down $97.7B from Oct. 28",
-      "take": "The U.S. Treasury's general account at the Fed stood at $902.0 billion on Wednesday, Nov. 25, versus $916.6B on Nov. 18 and $999.7B on Oct. 28, per FRED. That is a $14.6B decline on the week and $97.7B over four weeks. AlphaGen read: over the same four weeks reserve balances rose $69.9B, so the lower Treasury balance coincided with higher reserves.",
-      "source_name": "FRED, Federal Reserve Bank of St. Louis (Fed H.4.1)",
-      "source_url": "https://fred.stlouisfed.org/series/WTREGEN",
-      "checked": "2026-11-28T15:39:11Z"
     }
   ]
 }
