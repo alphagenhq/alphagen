@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-04T14:44:17Z",
+ "updated": "2026-12-04T15:44:47Z",
  "items": [
+  {
+   "id": "2026-12-04-bls-nov-payrolls-minus-6000-unemployment-4p0",
+   "time": "2026-12-04T15:46:47Z",
+   "tag": "MACRO",
+   "headline": "BLS: November payrolls -6,000; unemployment rate 4.0%",
+   "take": "BLS reported total nonfarm payroll employment was essentially unchanged in November (-6,000), against a 12-month average gain of 67,000, and the unemployment rate changed little at 4.0%. BLS said employment in all major industries showed little or no change. AlphaGen read: a flat month after the 165,000 first reported for October, though revisions in the same release lower that figure.",
+   "source_name": "BLS (Employment Situation, November 2026)",
+   "source_url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+   "checked": "2026-12-04T15:44:47Z"
+  },
+  {
+   "id": "2026-12-04-bls-nov-jobs-revisions-sep-3000-oct-144000",
+   "time": "2026-12-04T15:55:47Z",
+   "tag": "MACRO",
+   "headline": "BLS revises Sept. payrolls to +3,000 and Oct. to +144,000, a combined 78,000 lower",
+   "take": "September's payroll change was revised down by 57,000, from +60,000 to +3,000, and October's down by 21,000, from +165,000 to +144,000, BLS said in its November report. Together the two months are 78,000 lower than previously reported. AlphaGen read: the revisions leave the recent trend weaker than the October release showed.",
+   "source_name": "BLS (Employment Situation, November 2026)",
+   "source_url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+   "checked": "2026-12-04T15:44:47Z"
+  },
+  {
+   "id": "2026-12-04-bls-nov-average-hourly-earnings-3p0pct",
+   "time": "2026-12-04T16:04:47Z",
+   "tag": "MACRO",
+   "headline": "BLS: November average hourly earnings up 8 cents to $38.10, 3.0% on the year",
+   "take": "Average hourly earnings for all private nonfarm employees rose 8 cents, or 0.2%, to $38.10 in November and were up 3.0% over the past 12 months, BLS reported. For production and nonsupervisory employees the average rose 8 cents, or 0.2%, to $32.86, and the average private workweek was unchanged at 34.4 hours. AlphaGen read: wage growth held near 3% while hiring stalled.",
+   "source_name": "BLS (Employment Situation, November 2026)",
+   "source_url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+   "checked": "2026-12-04T15:44:47Z"
+  },
+  {
+   "id": "2026-12-04-bls-nov-health-care-17000-manufacturing-13000",
+   "time": "2026-12-04T16:13:47Z",
+   "tag": "MACRO",
+   "headline": "BLS: November health care +17,000, manufacturing +13,000; retail -6,000",
+   "take": "Health care added 17,000 jobs in November versus a prior 12-month average of 30,000, and manufacturing added 13,000, leaving it up 117,000 since a December 2025 low, according to BLS. Transportation and warehousing fell 13,000, retail trade 6,000 and financial activities 5,000. AlphaGen read: the gains were confined to a few sectors, with small losses elsewhere offsetting them.",
+   "source_name": "BLS (Employment Situation, November 2026)",
+   "source_url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+   "checked": "2026-12-04T15:44:47Z"
+  },
+  {
+   "id": "2026-12-04-bls-nov-participation-61p8-unemployed-6p9m",
+   "time": "2026-12-04T16:22:47Z",
+   "tag": "MACRO",
+   "headline": "BLS: unemployed 6.9M in November vs 7.8M a year ago; participation 61.8%",
+   "take": "The number of unemployed people was 6.9 million in November, BLS said, down from 7.8 million a year earlier, when the unemployment rate was 4.5%. The labor force participation rate was 61.8% and the employment-population ratio 59.3%. AlphaGen read: the unemployment rate has fallen even with payroll growth near zero.",
+   "source_name": "BLS (Employment Situation, November 2026)",
+   "source_url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+   "checked": "2026-12-04T15:44:47Z"
+  },
+  {
+   "id": "2026-12-04-fred-sofr-3p93-dec3-down-6bp",
+   "time": "2026-12-04T16:31:47Z",
+   "tag": "RATES",
+   "headline": "FRED: SOFR 3.93% on Dec. 3, down 6 bp on the day, inside the 3.75%-4.00% range",
+   "take": "The secured overnight financing rate was 3.93% on Dec. 3, down from 3.99% on Dec. 2 and 4.03% on Nov. 30, according to FRED. The Fed's target range is 3.75% to 4.00%. AlphaGen read: the rate has moved back from the top of the range after touching 4.03% at month-end.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis (SOFR)",
+   "source_url": "https://fred.stlouisfed.org/series/SOFR",
+   "checked": "2026-12-04T15:44:47Z"
+  },
   {
    "id": "2026-12-04-ecb-vujcic-top-up-powers-raise-only-inaction-bias",
    "time": "2026-12-04T14:46:17Z",
@@ -5021,66 +5081,6 @@
    "source_name": "U.S. Energy Information Administration",
    "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68525",
    "checked": "2026-11-28T00:39:08Z"
-  },
-  {
-   "id": "2026-11-27-eia-us-china-india-17p3t-kwh-us-gas-40pct-growth-2pct-since-2020",
-   "time": "2026-11-28T00:55:00Z",
-   "tag": "ENERGY",
-   "headline": "EIA: China, U.S., India generated 17.3T kWh in 2025; U.S. growth now ~2% a year",
-   "take": "EIA says China, the United States and India together generated 17.3 trillion kWh in 2025, more than the rest of the world combined. The U.S. produced 4.5 trillion kWh, with natural gas at 40%, renewables 26% and nuclear 17%; U.S. growth averaged under 1% a year from 2000 to 2020 but 2% from 2020 to 2025, which EIA attributes largely to commercial-sector demand including data centers. AlphaGen read: EIA points to commercial-sector demand as a main driver of the faster U.S. growth since 2020.",
-   "source_name": "U.S. Energy Information Administration",
-   "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68525",
-   "checked": "2026-11-28T00:39:08Z"
-  },
-  {
-   "id": "2026-11-27-fred-walcl-nov25-6732b-down-9b-from-nov18",
-   "time": "2026-11-28T01:03:00Z",
-   "tag": "FED",
-   "headline": "Fed: balance sheet $6.732T on Nov. 25, down $9.4B from a week earlier",
-   "take": "FRED's weekly series for total Federal Reserve assets (WALCL) shows $6,732.0 billion on Nov. 25, down from $6,741.5 billion on Nov. 18, a $9.4 billion decline. The Nov. 11 reading was $6,758.9 billion and the Oct. 21 reading $6,753.6 billion. AlphaGen read: the balance sheet has drifted lower for two straight weeks, the declines were small relative to the $6.7 trillion total.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis",
-   "source_url": "https://fred.stlouisfed.org/series/WALCL",
-   "checked": "2026-11-28T00:39:08Z"
-  },
-  {
-   "id": "2026-11-27-fred-yields-nov25-10y-4p85-2y-4p61-30y-5p24",
-   "time": "2026-11-28T01:11:00Z",
-   "tag": "RATES",
-   "headline": "FRED: 10-year Treasury yield 4.85% on Nov. 25, down 6bp on the day",
-   "take": "FRED shows the 10-year Treasury constant-maturity yield at 4.85% on Nov. 25, down 6bp from 4.91% on Nov. 24; the 30-year slipped 6bp to 5.24% and the 2-year 2bp to 4.61%. The 10-year inflation-indexed yield fell to 2.73% from 2.79%. AlphaGen read: the drop was concentrated in the long end, so the 2-year-to-10-year gap narrowed to 0.24 points.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis",
-   "source_url": "https://fred.stlouisfed.org/series/DGS10",
-   "checked": "2026-11-28T00:39:08Z"
-  },
-  {
-   "id": "2026-11-27-fred-ig-oas-nov26-0p99-vs-0p94-nov19",
-   "time": "2026-11-28T01:19:00Z",
-   "tag": "CREDIT",
-   "headline": "FRED: investment-grade bond spread 0.99 points on Nov. 26, up 5bp in a week",
-   "take": "The ICE BofA US Corporate Index option-adjusted spread on FRED was 0.99 percentage points on Nov. 26, up from 0.94 on Nov. 19 and unchanged from Nov. 25. It stood at 0.98 on Nov. 24. AlphaGen read: the investment-grade widening was small next to the move in high-yield spreads over the same week.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis",
-   "source_url": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
-   "checked": "2026-11-28T00:39:08Z"
-  },
-  {
-   "id": "2026-11-27-fred-on-rrp-nov27-0p35b-from-0p30b-nov25",
-   "time": "2026-11-28T01:27:00Z",
-   "tag": "RATES",
-   "headline": "FRED: overnight reverse repo take-up $0.35B on Nov. 27, vs $0.40B on Nov. 20",
-   "take": "Fed overnight reverse repurchase agreement take-up (RRPONTSYD on FRED) was $0.350 billion on Nov. 27, up from $0.300 billion on Nov. 25 and down from $0.401 billion on Nov. 20. The low point in the window was $0.300 billion on Nov. 25. AlphaGen read: take-up stayed below $0.5 billion throughout the window.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis",
-   "source_url": "https://fred.stlouisfed.org/series/RRPONTSYD",
-   "checked": "2026-11-28T00:39:08Z"
-  },
-  {
-   "id": "2026-11-27-ecb-ces-oct-inflation-perceived-4p1-next-12m-3p5",
-   "time": "2026-11-27T23:48:00Z",
-   "tag": "GLOBAL",
-   "headline": "ECB survey: euro-area consumers' 12-month inflation expectations rise to 3.5%",
-   "take": "The ECB's October Consumer Expectations Survey shows median perceived inflation over the past 12 months at 4.1%, up from 3.6% in September and the highest since July 2024. Median expectations for inflation 12 months ahead rose to 3.5% from 3.1%, three-year-ahead expectations to 3.0% from 2.9%, and five-year-ahead expectations were unchanged at 2.5% for a third month. AlphaGen read: the longer horizons moved far less than the near-term reading, which is the part central bankers watch most closely.",
-   "source_name": "European Central Bank",
-   "source_url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html",
-   "checked": "2026-11-27T23:43:39Z"
   }
  ]
 }
