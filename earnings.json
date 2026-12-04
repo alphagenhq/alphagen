@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-03T13:44:00Z",
+ "updated": "2026-12-04T11:38:49Z",
  "items": [
+  {
+   "id": "2026-12-03-ULTA-Q3FY26",
+   "time": "2026-12-03T21:07:00Z",
+   "ticker": "NASDAQ:ULTA",
+   "name": "Ulta Beauty",
+   "period": "Q3 fiscal 2026 (ended Oct. 31, 2026)",
+   "report_date": "2026-12-03",
+   "revenue": 3.08,
+   "revenue_yoy": 7.8,
+   "eps_yoy": 14.8,
+   "eps": 5.9,
+   "take": "Net sales were $3,081.5 million versus $2,857.6 million a year earlier; comparable sales rose 5.8% and diluted EPS was $5.90 versus $5.14. Fiscal 2026 EPS outlook was raised to $29.05-$29.25 from $28.70-$29.00.",
+   "source_name": "Ulta Beauty (Form 8-K, Exhibit 99.1 earnings release)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1403568/000110465926134325/ulta-ex99d1.htm",
+   "checked": "2026-12-04T11:38:49Z"
+  },
   {
    "id": "2026-12-03-KR-Q3FY26",
    "time": "2026-12-03T12:04:00Z",
