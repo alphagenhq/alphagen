@@ -1,6 +1,76 @@
 {
- "updated": "2026-12-04T15:44:47Z",
+ "updated": "2026-12-04T16:38:50Z",
  "items": [
+  {
+   "id": "2026-12-04-fred-hy-spread-dec3-flat",
+   "time": "2026-12-04T16:41:50Z",
+   "tag": "CREDIT",
+   "headline": "FRED: high-yield spread 3.48 pts on Dec. 3, unchanged; investment grade 0.93",
+   "take": "The ICE BofA US High Yield option-adjusted spread was 3.48 percentage points on Dec. 3, unchanged from Dec. 2 and down 29 bp from 3.77 on Nov. 25. The investment-grade index spread was 0.93 points, from 0.94 a day earlier and 0.99 on Nov. 25. AlphaGen read: the gap between the two was 2.55 points, and the day's pause follows four straight daily declines in the high-yield spread from Nov. 27 to Dec. 2.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis (ICE Data Indices, BAMLH0A0HYM2)",
+   "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
+   "checked": "2026-12-04T16:38:50Z"
+  },
+  {
+   "id": "2026-12-04-fred-ccc-bb-spreads-dec3",
+   "time": "2026-12-04T16:49:50Z",
+   "tag": "CREDIT",
+   "headline": "FRED: CCC spread 13.50 pts on Dec. 3, up 4 bp on the day; BB unchanged at 2.04",
+   "take": "The ICE BofA CCC & lower spread was 13.50 percentage points on Dec. 3, up from 13.46 on Dec. 2 but 67 bp below 14.17 on Nov. 25. The BB spread was 2.04 points for a second day, 24 bp below 2.28 on Nov. 25. AlphaGen read: the CCC spread edged up on the day but stays well below its late-November level.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis (ICE Data Indices, BAMLH0A3HYC)",
+   "source_url": "https://fred.stlouisfed.org/series/BAMLH0A3HYC",
+   "checked": "2026-12-04T16:38:50Z"
+  },
+  {
+   "id": "2026-12-04-fred-bbb-spread-dec3",
+   "time": "2026-12-04T16:57:50Z",
+   "tag": "DEBT",
+   "headline": "FRED: BBB spread 1.17 pts on Dec. 3, 7 bp below its Nov. 25 level",
+   "take": "The ICE BofA BBB US Corporate option-adjusted spread was 1.17 percentage points on Dec. 3, from 1.18 on Dec. 2 and 1.24 on Nov. 25. The broader investment-grade index was 0.93 points. AlphaGen read: BBB is the lowest investment-grade rung, so its spread is the one most watched for signs of stress in higher-quality credit.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis (ICE Data Indices, BAMLC0A4CBBB)",
+   "source_url": "https://fred.stlouisfed.org/series/BAMLC0A4CBBB",
+   "checked": "2026-12-04T16:38:50Z"
+  },
+  {
+   "id": "2026-12-04-ecb-lane-tpi-disorderly-markets",
+   "time": "2026-12-04T17:05:50Z",
+   "tag": "GLOBAL",
+   "headline": "ECB's Lane: TPI is for disorderly markets, not for helping a country financially",
+   "take": "Asked whether France could be a case for the Transmission Protection Instrument, Philip Lane said a central bank should be prepared to intervene against market developments it calls unwarranted and disorderly, but that this is not about helping a country financially. He said price stability, underpinned by financial stability, is the ECB's concern, and that a country's fundamental fiscal problem has to be solved by that country. AlphaGen read: this is one Executive Board member's view in a Nov. 26 interview published Dec. 2.",
+   "source_name": "European Central Bank (Interview with Philip R. Lane, Die Zeit)",
+   "source_url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html",
+   "checked": "2026-12-04T16:38:50Z"
+  },
+  {
+   "id": "2026-12-04-ecb-lane-hike-lowers-10y-rate",
+   "time": "2026-12-04T17:13:50Z",
+   "tag": "RATES",
+   "headline": "ECB's Lane: raising short rate should leave 10-year rates lower than if ECB did not act",
+   "take": "Philip Lane said the 10-year rate is what matters most for government debt, and that it has risen globally. He argued that if the ECB did not raise rates during high inflation, investors would demand a higher 10-year rate to protect against inflation risk, so acting on the short rate should leave the 10-year rate lower than otherwise. AlphaGen read: the argument answers the worry that a hike raises borrowing costs for indebted governments such as France.",
+   "source_name": "European Central Bank (Interview with Philip R. Lane, Die Zeit)",
+   "source_url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html",
+   "checked": "2026-12-04T16:38:50Z"
+  },
+  {
+   "id": "2026-12-04-ecb-lane-not-a-euro-crisis",
+   "time": "2026-12-04T17:21:50Z",
+   "tag": "GLOBAL",
+   "headline": "ECB's Lane: 'euro crisis' label doesn't fit; growth steady, banks in good shape",
+   "take": "Philip Lane said countries with deficits of 4 or even 5 per cent of GDP, France among them, need a plan to bring deficits down, but that the phrase euro crisis recalls a time 15 years ago. He said the European economy has been growing steadily for a long time, the banking system is in good shape, and countries under fiscal pressure do not also face property-market problems as they did then. AlphaGen read: the comparison matters for how the ECB frames risk to sovereign bond markets as it weighs a December hike.",
+   "source_name": "European Central Bank (Interview with Philip R. Lane, Die Zeit)",
+   "source_url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html",
+   "checked": "2026-12-04T16:38:50Z"
+  },
+  {
+   "id": "2026-12-04-ecb-lane-energy-21pct-spillover-hormuz",
+   "time": "2026-12-04T17:29:50Z",
+   "tag": "GLOBAL",
+   "headline": "ECB's Lane: energy prices up 21% in October; spillover to other prices still limited",
+   "take": "Philip Lane said energy prices were up 21% in October from a year earlier and that so far inflation has been mostly energy, with not too much spillover to food, goods or services inflation. He said non-energy components will go up next year, that oil has started to flow again through the Strait of Hormuz, and that gas storage levels are not particularly high, including in Germany. AlphaGen read: his baseline, stated in the interview, is that euro-area inflation peaks in early 2027.",
+   "source_name": "European Central Bank (Interview with Philip R. Lane, Die Zeit)",
+   "source_url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html",
+   "checked": "2026-12-04T16:38:50Z"
+  },
   {
    "id": "2026-12-04-bls-nov-payrolls-minus-6000-unemployment-4p0",
    "time": "2026-12-04T15:46:47Z",
@@ -5011,76 +5081,6 @@
    "source_name": "Freddie Mac via FRED, Federal Reserve Bank of St. Louis",
    "source_url": "https://fred.stlouisfed.org/series/MORTGAGE30US",
    "checked": "2026-11-28T02:38:50Z"
-  },
-  {
-   "id": "2026-11-27-fred-icsa-nov21-189k-from-202k-lowest-since-oct",
-   "time": "2026-11-28T03:16:50Z",
-   "tag": "MACRO",
-   "headline": "FRED: initial jobless claims 189,000 in week ended Nov. 21, down 13,000",
-   "take": "Initial claims for unemployment insurance were 189,000 for the week ended Nov. 21 vs 202,000 the prior week, per Department of Labor data on FRED. That is the lowest of the six weekly readings from Oct. 17 (195,000) through Nov. 21. Claims are one narrow gauge of layoffs.",
-   "source_name": "U.S. Department of Labor via FRED, Federal Reserve Bank of St. Louis",
-   "source_url": "https://fred.stlouisfed.org/series/ICSA",
-   "checked": "2026-11-28T02:38:50Z"
-  },
-  {
-   "id": "2026-11-28-jefferson-ai-buildout-upward-pressure-demand-inflation",
-   "time": "2026-11-28T01:44:00Z",
-   "tag": "FED",
-   "headline": "Jefferson: AI buildout is adding upward pressure on demand and inflation now",
-   "take": "In a Nov. 19 speech in Brasília, Fed Vice Chair Philip Jefferson called rapid AI adoption a shock that hits both sides of the economy. He said the AI buildout \"is exerting upward pressure on demand and inflation\" now, with possible downward pressure on inflation later from productivity gains. AlphaGen read: the timing split matters, because it implies the near-term inflation effect arrives before any productivity payoff.",
-   "source_name": "Federal Reserve Board (Vice Chair Jefferson)",
-   "source_url": "https://www.federalreserve.gov/newsevents/speech/files/jefferson20261119a.pdf",
-   "checked": "2026-11-28T01:39:00Z"
-  },
-  {
-   "id": "2026-11-28-jefferson-energy-shock-hit-with-inflation-above-2pct-target",
-   "time": "2026-11-28T01:55:00Z",
-   "tag": "FED",
-   "headline": "Jefferson: energy shock hit with inflation already above the Fed's 2% target",
-   "take": "Jefferson said that \"when the recent energy price shock occurred, inflation in the U.S. was already above our 2 percent target,\" and that a stronger policy response is warranted if inflation expectations risk becoming unanchored. He said energy, trade and AI shocks are all unfolding at once, and put his goal as restoring price stability while maintaining a solid labor market. AlphaGen read: the speech frames the Fed's choice as a weighing of simultaneous supply shocks, not a single-cause inflation story.",
-   "source_name": "Federal Reserve Board (Vice Chair Jefferson)",
-   "source_url": "https://www.federalreserve.gov/newsevents/speech/files/jefferson20261119a.pdf",
-   "checked": "2026-11-28T01:39:00Z"
-  },
-  {
-   "id": "2026-11-28-bowman-holds-3-3-4-to-4-core-pce-3p3-october",
-   "time": "2026-11-28T02:06:00Z",
-   "tag": "FED",
-   "headline": "Bowman backed holding rates at 3-3/4 to 4%; sees October core PCE at 3.3%",
-   "take": "Fed Vice Chair for Supervision Michelle Bowman said she supported holding the federal funds target range at \"3-3/4 to 4 percent\" at the last FOMC meeting, and that 12-month core PCE inflation \"likely moved up further to 3.3 percent in October.\" She said tariffs, energy and AI-related pressures each accounted for roughly one-fourth of above-target core PCE over the 12 months ending September. AlphaGen read: the 3.3% estimate matches the figure BEA has since published for October.",
-   "source_name": "BIS central bankers' speeches (Fed Vice Chair for Supervision Bowman)",
-   "source_url": "https://www.bis.org/speeches/20261112-us-economy-and-considerations-monetary-policy",
-   "checked": "2026-11-28T01:39:00Z"
-  },
-  {
-   "id": "2026-11-28-bowman-ai-related-debt-on-track-to-exceed-800b-this-year",
-   "time": "2026-11-28T02:17:00Z",
-   "tag": "CREDIT",
-   "headline": "Bowman: AI-related debt on track to exceed $800B this year",
-   "take": "Bowman said AI-related debt is \"on track to exceed $800 billion this year,\" and that potential off-balance-sheet payments are more than three times the amount of debt. She also said roughly 25% of businesses and about 10% of workers use AI every day, and flagged a possible \"large correction in equity valuations\" as a risk. AlphaGen read: a Fed official putting a dollar figure on AI borrowing signals that financing has moved into the central bank's risk discussion.",
-   "source_name": "BIS central bankers' speeches (Fed Vice Chair for Supervision Bowman)",
-   "source_url": "https://www.bis.org/speeches/20261112-us-economy-and-considerations-monetary-policy",
-   "checked": "2026-11-28T01:39:00Z"
-  },
-  {
-   "id": "2026-11-28-bowman-spr-less-than-50-days-imports-lowest-since-early-1980s",
-   "time": "2026-11-28T02:28:00Z",
-   "tag": "ENERGY",
-   "headline": "Bowman: SPR covers a bit under 50 days of crude imports, lowest since early 1980s",
-   "take": "Bowman said the Strategic Petroleum Reserve stands at \"a bit less than 50 days of crude oil imports, the lowest level since the early 1980s.\" She said Brent moved to and above $110 per barrel in the second half of October, and that the Strait of Hormuz accounted for about 20% of global oil supply before the conflict. AlphaGen read: a thinner reserve buffer raises the stakes of any further disruption to Gulf oil flows.",
-   "source_name": "BIS central bankers' speeches (Fed Vice Chair for Supervision Bowman)",
-   "source_url": "https://www.bis.org/speeches/20261112-us-economy-and-considerations-monetary-policy",
-   "checked": "2026-11-28T01:39:00Z"
-  },
-  {
-   "id": "2026-11-27-eia-global-electricity-31p8t-kwh-2025-renewables-34pct-pass-coal",
-   "time": "2026-11-28T00:47:00Z",
-   "tag": "GLOBAL",
-   "headline": "EIA: global power output hit 31.8T kWh in 2025, with renewables passing coal",
-   "take": "EIA says the world generated 31.8 trillion kWh of electricity in 2025, more than double the 15.1 trillion kWh in 2000. Renewables rose from 2.9 trillion to 10.6 trillion kWh, lifting their share of the mix from 19% to 34% and surpassing coal, whose share fell from a 41% peak in 2007 to 33% in 2025. AlphaGen read: the crossover is in EIA's updated International Energy Statistics, and it frames how fast the power fuel mix has shifted in one generation.",
-   "source_name": "U.S. Energy Information Administration",
-   "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68525",
-   "checked": "2026-11-28T00:39:08Z"
   }
  ]
 }
