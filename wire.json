@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-04T13:46:00Z",
+ "updated": "2026-12-04T14:44:17Z",
  "items": [
+  {
+   "id": "2026-12-04-ecb-vujcic-top-up-powers-raise-only-inaction-bias",
+   "time": "2026-12-04T14:46:17Z",
+   "tag": "GLOBAL",
+   "headline": "ECB's Vujčić: top-up powers can only tighten, to counter national inaction bias",
+   "take": "In a Dec. 2 Frankfurt speech, ECB Vice-President Boris Vujčić said the ECB can impose stricter macroprudential requirements than national authorities but cannot lower them, an asymmetry meant to counter any possible inaction bias at the national level. He said the ECB works through regular dialogue with national authorities and that if they act as a result, \"that is the best possible outcome\"; the ECB has never used its top-up powers and he expects that to remain the case. AlphaGen read: he framed the powers as a backstop whose mere existence prompts national action.",
+   "source_name": "ECB (speech by Boris Vujčić, Dec. 2, 2026)",
+   "source_url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html",
+   "checked": "2026-12-04T14:44:17Z"
+  },
+  {
+   "id": "2026-12-04-ecb-vujcic-credit-gap-benign-risk-indicator-sharp-rise-pandemic",
+   "time": "2026-12-04T15:01:17Z",
+   "tag": "GLOBAL",
+   "headline": "ECB's Vujčić: pandemic credit-to-GDP gap looked benign as ECB risk gauge jumped",
+   "take": "Vujčić said different measures of excessive credit growth can send different signals: during the pandemic the Basel credit-to-GDP gap suggested relatively benign conditions, while the ECB's systemic risk indicator signalled a sharp increase in systemic risk. He said the pandemic, Russia's invasion of Ukraine and recent geopolitical tensions have shown how quickly systemic risks can change or intensify. AlphaGen read: this was the first of three capital-buffer lessons he drew, the case that risk is hard to measure precisely.",
+   "source_name": "ECB (speech by Boris Vujčić, Dec. 2, 2026)",
+   "source_url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html",
+   "checked": "2026-12-04T14:44:17Z"
+  },
+  {
+   "id": "2026-12-04-ecb-vujcic-banks-reluctant-below-fixed-buffers-backs-releasable-buffer",
+   "time": "2026-12-04T15:16:17Z",
+   "tag": "CREDIT",
+   "headline": "ECB's Vujčić: banks resist dipping below fixed buffers, so he backs releasable ones",
+   "take": "Vujčić cited research that banks can be reluctant to let capital ratios fall below non-releasable buffer requirements when facing large losses, owing to stigma effects and payout restrictions, and that banks with limited headroom curtail lending more sharply than better-capitalised peers. He said the ECB supports early, gradual build-up of releasable buffers by national authorities, and that the upcoming revision of the EU bank framework is a chance to enshrine early activation in legislation. AlphaGen read: the ECB is pushing for a single releasable buffer with common calibration methods.",
+   "source_name": "ECB (speech by Boris Vujčić, Dec. 2, 2026)",
+   "source_url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html",
+   "checked": "2026-12-04T14:44:17Z"
+  },
+  {
+   "id": "2026-12-04-ecb-vujcic-release-buffers-on-likely-losses-recalibrate-on-persistent-change",
+   "time": "2026-12-04T15:31:17Z",
+   "tag": "GLOBAL",
+   "headline": "ECB's Vujčić: release buffers if losses loom; recalibrate only on persistent change",
+   "take": "Vujčić set out release principles: buffer requirements should be released promptly when widespread losses are highly likely or credit supply starts to contract owing to binding capital requirements, and authorities should recalibrate measures only with clear evidence of a persistent change in systemic risks. He added that a financial-cycle downturn does not automatically call for a release. AlphaGen read: the bar for releasing is credit-supply stress or likely losses, not a downturn alone.",
+   "source_name": "ECB (speech by Boris Vujčić, Dec. 2, 2026)",
+   "source_url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html",
+   "checked": "2026-12-04T14:44:17Z"
+  },
   {
    "id": "2026-12-04-fred-10y-rise-22bp-real-18bp-breakeven-4bp-nov25-dec2",
    "time": "2026-12-04T13:52:00Z",
@@ -5040,48 +5080,6 @@
    "take": "The ECB's October Consumer Expectations Survey shows median perceived inflation over the past 12 months at 4.1%, up from 3.6% in September and the highest since July 2024. Median expectations for inflation 12 months ahead rose to 3.5% from 3.1%, three-year-ahead expectations to 3.0% from 2.9%, and five-year-ahead expectations were unchanged at 2.5% for a third month. AlphaGen read: the longer horizons moved far less than the near-term reading, which is the part central bankers watch most closely.",
    "source_name": "European Central Bank",
    "source_url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html",
-   "checked": "2026-11-27T23:43:39Z"
-  },
-  {
-   "id": "2026-11-27-xyz-block-agrees-442p5m-securities-class-action-settlement",
-   "time": "2026-11-27T23:58:00Z",
-   "tag": "EQUITIES",
-   "headline": "Block reaches agreement in principle to settle securities class action for ~$442.5M",
-   "take": "In an 8-K filed Nov. 27, Block, Inc. said that on Nov. 17, 2026 the parties reached an agreement in principle to settle the federal securities class action for approximately $442.5 million. The suit was filed Jan. 17, 2025 in the Northern District of California and covers purchasers of Class A stock between Feb. 26, 2020 and Aug. 1, 2024. The proposed settlement remains subject to preliminary and final court approval.",
-   "source_name": "SEC EDGAR, Block, Inc. Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1512673/000119312526480257/0001193125-26-480257.txt",
-   "ticker": "NYSE:XYZ",
-   "checked": "2026-11-27T23:43:39Z"
-  },
-  {
-   "id": "2026-11-27-ccl-ceo-weinstein-special-psu-amended-vest-dec21",
-   "time": "2026-11-28T00:08:00Z",
-   "tag": "EQUITIES",
-   "headline": "Carnival amends CEO Weinstein's 2022 special stock grant: vests Dec. 21, cap cut to 180%",
-   "take": "Carnival's 8-K says its Compensation Committee approved on Nov. 24 an amendment to CEO Josh Weinstein's 2022 special performance-based restricted stock unit grant of 500,000 units at target. The performance period now ends Nov. 30, 2026 rather than Nov. 30, 2027, the grant vests Dec. 21, 2026, maximum payout falls from 200% to 180% of target (900,000 shares), and a two-year post-vesting holding requirement and an additional clawback were added. AlphaGen read: the filing says the grant was projected to pay out at the 200% maximum under its original terms.",
-   "source_name": "SEC EDGAR, Carnival Corporation Ltd. Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/815097/000081509726000117/0000815097-26-000117.txt",
-   "ticker": "NYSE:CCL",
-   "checked": "2026-11-27T23:43:39Z"
-  },
-  {
-   "id": "2026-11-27-fred-hy-oas-nov26-3p77-vs-3p52-nov19",
-   "time": "2026-11-28T00:18:00Z",
-   "tag": "CREDIT",
-   "headline": "FRED: high-yield bond spread 3.77 points on Nov. 26, up 25bp from Nov. 19",
-   "take": "FRED's ICE BofA US High Yield Index option-adjusted spread (BAMLH0A0HYM2) stood at 3.77 percentage points on Nov. 26, unchanged from Nov. 25 and up from 3.52 on Nov. 19, a rise of 25 basis points by AlphaGen's calculation. The series was 3.76 on Nov. 20 and 3.63 on Nov. 23. AlphaGen read: the widening came mostly in one session on Nov. 20 and has since held in a narrow band.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis (BAMLH0A0HYM2)",
-   "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-   "checked": "2026-11-27T23:43:39Z"
-  },
-  {
-   "id": "2026-11-27-fred-10y-2y-spread-nov27-0p25-breakeven-2p15",
-   "time": "2026-11-28T00:28:00Z",
-   "tag": "RATES",
-   "headline": "FRED: 10y-2y Treasury spread 0.25 points on Nov. 27; 10-year breakeven 2.15%",
-   "take": "FRED shows the 10-year minus 2-year Treasury spread (T10Y2Y) at 0.25 percentage points on Nov. 27, up from 0.24 on Nov. 25 and 0.28 on Nov. 19. The 10-year breakeven inflation rate (T10YIE) was 2.15% on Nov. 27, versus 2.12% on Nov. 25 and 2.16% on Nov. 19. AlphaGen read: both measures finished the window close to where they began, so the week's rate moves were mostly in levels rather than in curve shape or inflation compensation.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis (T10Y2Y, T10YIE)",
-   "source_url": "https://fred.stlouisfed.org/series/T10Y2Y",
    "checked": "2026-11-27T23:43:39Z"
   }
  ]

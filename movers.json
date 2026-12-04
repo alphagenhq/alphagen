@@ -1,101 +1,89 @@
 {
-  "updated": "2026-12-03T17:39:49Z",
-  "items": [
-    {
-      "id": "2026-12-03-KR",
-      "time": "2026-12-03T14:39:45Z",
-      "ticker": "KR",
-      "name": "Kroger",
-      "headline": "Raises FY26 adjusted EPS guidance and adds $2B buyback",
-      "catalyst": "Dec. 3 8-K with Q3 2026 earnings release.",
-      "thesis": "Kroger lifted full-year 2026 adjusted EPS guidance to $5.20 to $5.35 from $5.10 to $5.30 and approved a new $2 billion repurchase authorization. It reaffirmed identical sales without fuel guidance of 0.2% to 0.8%.",
-      "source_name": "The Kroger Co. (Form 8-K, Exhibit 99.1)",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/tm2630942d1_ex99-1.htm",
-      "checked": "2026-12-03T14:39:45Z"
-    },
-    {
-      "id": "2026-12-03-DG",
-      "time": "2026-12-03T14:39:45Z",
-      "ticker": "DG",
-      "name": "Dollar General",
-      "headline": "Narrows FY26 EPS guidance to $7.90-$8.00 after Q3",
-      "catalyst": "Dec. 3 8-K with Q3 fiscal 2026 earnings release.",
-      "thesis": "Dollar General reported Q3 net sales up 4.5% to $11.1 billion and diluted EPS of $1.49 versus $1.28. It now expects fiscal 2026 diluted EPS of about $7.90 to $8.00, versus $7.80 to $8.00 before.",
-      "source_name": "Dollar General Corporation (Form 8-K, Exhibit 99)",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/29534/000110465926134075/tm2630604d1_ex99.htm",
-      "checked": "2026-12-03T14:39:45Z"
-    },
-    {
-      "id": "2026-12-03-VSCO",
-      "time": "2026-12-03T17:39:49Z",
-      "ticker": "VSCO",
-      "name": "Victoria's Secret",
-      "headline": "Raises FY26 net sales outlook and plans Adore Me wind-down",
-      "catalyst": "Dec. 3 third-quarter 2026 earnings release.",
-      "thesis": "Victoria's Secret raised full-year 2026 net sales guidance to $7.197B-$7.237B from $7.100B-$7.180B and reported third-quarter net sales of $1.637B versus $1.472B a year earlier. It also announced a wind-down of the Adore Me business, expected to be substantially complete by mid-fiscal 2027.",
-      "source_name": "Victoria's Secret & Co. (GlobeNewswire release)",
-      "source_url": "https://www.globenewswire.com/news-release/2026/12/03/3414619/0/en/victoria-s-secret-co-reports-third-quarter-2026-results.html",
-      "checked": "2026-12-03T17:39:49Z"
-    },
-    {
-      "id": "2026-12-03-CRM",
-      "time": "2026-12-03T17:39:49Z",
-      "ticker": "CRM",
-      "name": "Salesforce",
-      "headline": "Q3 FY27 revenue up 13%; Q4 and FY27 guidance issued",
-      "catalyst": "Dec. 2 8-K with Q3 FY27 earnings release.",
-      "thesis": "Salesforce reported Q3 FY27 revenue of $11.6 billion, up 13% year over year, with non-GAAP diluted EPS of $4.14 versus $3.25. It guided Q4 revenue to $12.14 billion to $12.29 billion and full-year FY27 revenue to $46.25 billion to $46.40 billion.",
-      "source_name": "Salesforce (Form 8-K, Exhibit 99.1)",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-q3fy27xexhibit991.htm",
-      "checked": "2026-12-03T17:39:49Z"
-    },
-    {
-      "id": "2026-12-03-FIVE",
-      "time": "2026-12-03T17:39:49Z",
-      "ticker": "FIVE",
-      "name": "Five Below",
-      "headline": "Raises fiscal 2026 net sales outlook after Q3 sales up 25.4%",
-      "catalyst": "Dec. 2 8-K with Q3 fiscal 2026 earnings release.",
-      "thesis": "Five Below reported Q3 net sales of $1.30 billion, up 25.4%, with comparable sales up 15.9%. It raised its fiscal 2026 net sales outlook to $5.76 billion to $5.80 billion from $5.63 billion to $5.71 billion.",
-      "source_name": "Five Below (Form 8-K, Exhibit 99.1)",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/0001177609/000117760926000083/q32026fivebelowexhibit991.htm",
-      "checked": "2026-12-03T17:39:49Z"
-    },
-    {
-      "id": "2026-12-03-HSY",
-      "time": "2026-12-03T14:39:45Z",
-      "ticker": "HSY",
-      "name": "Hershey",
-      "headline": "Agrees to buy Built Brands at $2.8B enterprise value",
-      "catalyst": "Dec. 3 8-K (Item 1.01) on Nov. 30 merger agreement.",
-      "thesis": "The merger agreement sets a cash closing payment based on a $2.8 billion enterprise value, plus contingent earnout payments of up to $400 million. Hershey expects the close in the first quarter of 2027, subject to HSR clearance.",
-      "source_name": "The Hershey Company (Form 8-K, Item 1.01)",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/47111/000162828026076897/0001628280-26-076897-index.htm",
-      "checked": "2026-12-03T14:39:45Z"
-    },
-    {
-      "id": "2026-12-03-MDB",
-      "time": "2026-12-03T14:39:45Z",
-      "ticker": "MDB",
-      "name": "MongoDB",
-      "headline": "Raises full-year revenue guidance after Q3 results",
-      "catalyst": "Dec. 1 8-K with Q3 FY2027 earnings release.",
-      "thesis": "MongoDB reported Q3 revenue of $781.7 million versus $628.3 million a year earlier. It guided Q4 revenue to $814 million to $819 million and full-year revenue to $3.055 billion to $3.060 billion.",
-      "source_name": "MongoDB (Form 8-K, Exhibit 99.1 earnings release)",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/0001441816/000162828026076462/mdb-103126xex991xrelease.htm",
-      "checked": "2026-12-03T14:39:45Z"
-    },
-    {
-      "id": "2026-12-03-MRVL",
-      "time": "2026-12-03T14:39:45Z",
-      "ticker": "MRVL",
-      "name": "Marvell Technology",
-      "headline": "Reports record Q3 net revenue and guides Q4",
-      "catalyst": "Dec. 1 earnings release.",
-      "thesis": "Marvell reported net revenue of $3.155 billion, which it said grew 52% year over year, with GAAP diluted EPS of $0.75. It expects Q4 net revenue of $3.900 billion plus or minus 5%.",
-      "source_name": "Marvell Technology (company earnings release)",
-      "source_url": "https://investor.marvell.com/news-events/press-releases/detail/1045/marvell-technology-inc-reports-third-quarter-of-fiscal-year-2027-financial-results-and-provides-update-on-lumentum-transaction",
-      "checked": "2026-12-03T14:39:45Z"
-    }
-  ]
+ "updated": "2026-12-04T14:44:26Z",
+ "items": [
+  {
+   "id": "2026-12-04-ULTA",
+   "time": "2026-12-04T14:44:26Z",
+   "ticker": "ULTA",
+   "name": "Ulta Beauty",
+   "headline": "Raises FY26 outlook after Q3 net sales up 7.8%",
+   "catalyst": "Dec. 3 8-K with Q3 fiscal 2026 earnings release.",
+   "thesis": "Ulta reported third-quarter net sales of $3,081.5 million versus $2,857.6 million, a 7.8% increase, and diluted EPS of $5.90 versus $5.14. It raised fiscal 2026 diluted EPS guidance to $29.05-$29.25 from $28.70-$29.00.",
+   "source_name": "Ulta Beauty, Inc. (Form 8-K, Exhibit 99.1)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1403568/000110465926134325/ulta-ex99d1.htm",
+   "checked": "2026-12-04T14:44:26Z"
+  },
+  {
+   "id": "2026-12-04-HAL",
+   "time": "2026-12-04T14:44:26Z",
+   "ticker": "HAL",
+   "name": "Halliburton",
+   "headline": "Adds $3.7B to share repurchase authorization",
+   "catalyst": "Dec. 3 8-K (Item 8.01).",
+   "thesis": "Halliburton's board authorized an additional $3.7 billion of share repurchases on Dec. 2, leaving approximately $5 billion available. The filing says the program may be modified, suspended or discontinued at any time.",
+   "source_name": "Halliburton Co. (Form 8-K)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/45012/000004501226000080/0000045012-26-000080.txt",
+   "checked": "2026-12-04T14:44:26Z"
+  },
+  {
+   "id": "2026-12-04-DIS",
+   "time": "2026-12-04T14:44:26Z",
+   "ticker": "DIS",
+   "name": "Walt Disney",
+   "headline": "Appoints Doug McMillon to board effective Feb. 2, 2027",
+   "catalyst": "Dec. 3 8-K (Items 5.02, 8.01).",
+   "thesis": "Disney's board appointed former Walmart President and CEO Doug McMillon as a director effective Feb. 2, 2027. The board's composition does not change until then.",
+   "source_name": "Walt Disney Co. (Form 8-K, Exhibit 99.1)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000073/fy2027_q1x8kxbodxdmxex991.htm",
+   "checked": "2026-12-04T14:44:26Z"
+  },
+  {
+   "id": "2026-12-04-IDXX",
+   "time": "2026-12-04T14:44:26Z",
+   "ticker": "IDXX",
+   "name": "IDEXX Laboratories",
+   "headline": "Board adds 5 million shares to repurchase program",
+   "catalyst": "Dec. 3 8-K (Item 8.01).",
+   "thesis": "IDEXX's board authorized repurchases of up to 5 million additional shares, on top of approximately 2.23 million shares remaining as of Dec. 1, 2026. The program has no specified expiration date.",
+   "source_name": "IDEXX Laboratories (Form 8-K, Exhibit 99.1)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/874716/000087471626000154/ex991-2026idxxsharerepurch.htm",
+   "checked": "2026-12-04T14:44:26Z"
+  },
+  {
+   "id": "2026-12-03-KR",
+   "time": "2026-12-03T14:39:45Z",
+   "ticker": "KR",
+   "name": "Kroger",
+   "headline": "Raises FY26 adjusted EPS guidance and adds $2B buyback",
+   "catalyst": "Dec. 3 8-K with Q3 2026 earnings release.",
+   "thesis": "Kroger lifted full-year 2026 adjusted EPS guidance to $5.20 to $5.35 from $5.10 to $5.30 and approved a new $2 billion repurchase authorization. It reaffirmed identical sales without fuel guidance of 0.2% to 0.8%.",
+   "source_name": "The Kroger Co. (Form 8-K, Exhibit 99.1)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/tm2630942d1_ex99-1.htm",
+   "checked": "2026-12-03T14:39:45Z"
+  },
+  {
+   "id": "2026-12-03-DG",
+   "time": "2026-12-03T14:39:45Z",
+   "ticker": "DG",
+   "name": "Dollar General",
+   "headline": "Narrows FY26 EPS guidance to $7.90-$8.00 after Q3",
+   "catalyst": "Dec. 3 8-K with Q3 fiscal 2026 earnings release.",
+   "thesis": "Dollar General reported Q3 net sales up 4.5% to $11.1 billion and diluted EPS of $1.49 versus $1.28. It now expects fiscal 2026 diluted EPS of about $7.90 to $8.00, versus $7.80 to $8.00 before.",
+   "source_name": "Dollar General Corporation (Form 8-K, Exhibit 99)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/29534/000110465926134075/tm2630604d1_ex99.htm",
+   "checked": "2026-12-03T14:39:45Z"
+  },
+  {
+   "id": "2026-12-03-VSCO",
+   "time": "2026-12-03T17:39:49Z",
+   "ticker": "VSCO",
+   "name": "Victoria's Secret",
+   "headline": "Raises FY26 net sales outlook and plans Adore Me wind-down",
+   "catalyst": "Dec. 3 third-quarter 2026 earnings release.",
+   "thesis": "Victoria's Secret raised full-year 2026 net sales guidance to $7.197B-$7.237B from $7.100B-$7.180B and reported third-quarter net sales of $1.637B versus $1.472B a year earlier. It also announced a wind-down of the Adore Me business, expected to be substantially complete by mid-fiscal 2027.",
+   "source_name": "Victoria's Secret & Co. (GlobeNewswire release)",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/03/3414619/0/en/victoria-s-secret-co-reports-third-quarter-2026-results.html",
+   "checked": "2026-12-03T17:39:49Z"
+  }
+ ]
 }
