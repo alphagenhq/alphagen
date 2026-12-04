@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-04T12:39:07Z",
+ "updated": "2026-12-04T13:46:00Z",
  "items": [
+  {
+   "id": "2026-12-04-fred-10y-rise-22bp-real-18bp-breakeven-4bp-nov25-dec2",
+   "time": "2026-12-04T13:52:00Z",
+   "tag": "RATES",
+   "headline": "FRED: 10-year yield up 22 bp since Nov. 25, 18 bp of it real yield",
+   "take": "The 10-year Treasury yield was 5.07% on Dec. 2 versus 4.85% on Nov. 25, a 22 bp rise, according to FRED. The 10-year real yield rose 18 bp over the same dates, to 2.91% from 2.73%, and the 10-year breakeven inflation rate rose 4 bp, to 2.16% from 2.12%. AlphaGen read: most of the move came from the real component rather than from inflation compensation.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis (DGS10, DFII10, T10YIE)",
+   "source_url": "https://fred.stlouisfed.org/series/DGS10",
+   "checked": "2026-12-04T13:46:00Z"
+  },
+  {
+   "id": "2026-12-04-nwsa-8k-asx-buyback-notices-1b-program-class-a-b",
+   "time": "2026-12-04T14:20:00Z",
+   "tag": "EQUITIES",
+   "headline": "News Corp files 8-K with ASX buy-back notices under its $1B program",
+   "take": "News Corp filed a Form 8-K (Item 8.01) on Dec. 3 attaching two notices given to the Australian Securities Exchange as Exhibits 99.1 and 99.2. The filing says the company is authorized to acquire up to $1 billion of Class A and Class B common stock, and that ASX rules require daily disclosure of any transactions under the program. The attached ASX form states no minimum number of securities is required to be bought back and that no ASX-listed CDIs will be repurchased. AlphaGen read: this is a disclosure filing and the text we read does not state amounts purchased.",
+   "source_name": "SEC EDGAR, NWSA Form 8-K (Item 8.01)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1564708/000156470826000274/0001564708-26-000274-index.htm",
+   "ticker": "NASDAQ:NWSA",
+   "checked": "2026-12-04T13:46:00Z"
+  },
   {
    "id": "2026-12-04-hal-buyback-3p7b-5b-available",
    "time": "2026-12-04T12:41:07Z",
@@ -5062,26 +5083,6 @@
    "source_name": "FRED, Federal Reserve Bank of St. Louis (T10Y2Y, T10YIE)",
    "source_url": "https://fred.stlouisfed.org/series/T10Y2Y",
    "checked": "2026-11-27T23:43:39Z"
-  },
-  {
-   "id": "2026-11-27-fred-2y-nov20-drop-13bp-to-4p63-flat-through-nov24",
-   "time": "2026-11-27T22:50:00Z",
-   "tag": "RATES",
-   "headline": "FRED: 2-year Treasury yield fell 13bp on Nov. 20 to 4.63%, flat through Nov. 24",
-   "take": "FRED shows the 2-year Treasury constant-maturity yield at 4.76% on Nov. 19 and 4.63% on Nov. 20, a drop of 13 basis points in one session, then unchanged at 4.63% on Nov. 23 and Nov. 24. It stood at 4.80% on Nov. 17 and Nov. 18, so the net decline over the window is 17 basis points by AlphaGen's calculation. AlphaGen read: nearly all of the move in the policy-sensitive part of the curve came in a single day.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis (DGS2)",
-   "source_url": "https://fred.stlouisfed.org/series/DGS2",
-   "checked": "2026-11-27T22:38:51Z"
-  },
-  {
-   "id": "2026-11-27-fred-30y-nov17-5p46-to-nov24-5p30-down-16bp",
-   "time": "2026-11-27T23:02:00Z",
-   "tag": "DEBT",
-   "headline": "FRED: 30-year Treasury yield 5.30% on Nov. 24, down 16bp from Nov. 17",
-   "take": "FRED shows the 30-year Treasury constant-maturity yield at 5.46% on Nov. 17, 5.41% on Nov. 18, 5.40% on Nov. 19, 5.31% on Nov. 20, 5.29% on Nov. 23 and 5.30% on Nov. 24. That is a 16 basis point decline over the window by AlphaGen's calculation, with 9 basis points of it on Nov. 20 alone. AlphaGen read: long-end yields have eased from the 5.4% area but remain above 5.2% across the whole window.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis (DGS30)",
-   "source_url": "https://fred.stlouisfed.org/series/DGS30",
-   "checked": "2026-11-27T22:38:51Z"
   }
  ]
 }
