@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-04T18:38:25Z",
+ "updated": "2026-12-04T19:38:46Z",
  "items": [
+  {
+   "id": "2026-12-04-bls-oct-cpi-food-0p5-beef-0p9-snacks-1p0",
+   "time": "2026-12-04T19:40:46Z",
+   "tag": "MACRO",
+   "headline": "BLS: October CPI food up 0.5%; beef +0.9%, snacks +1.0%, produce +0.6%",
+   "take": "BLS reported the October food index rose 0.5% after being unchanged in September, with food at home up 0.4% and food away from home up 0.5%. Within groceries, other food at home rose 0.7% as snacks gained 1.0%; meats, poultry, fish and eggs rose 0.5% as beef rose 0.9%; fruits and vegetables and dairy each rose 0.6%; nonalcoholic beverages fell 0.3%. AlphaGen read: the food gain was broad across most grocery categories and restaurant prices.",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+   "checked": "2026-12-04T19:38:46Z"
+  },
+  {
+   "id": "2026-12-04-bls-oct-cpi-energy-0p7-gasoline-1p0-sa-unadjusted-minus-0p7",
+   "time": "2026-12-04T19:50:46Z",
+   "tag": "ENERGY",
+   "headline": "BLS: October CPI energy +0.7%; gasoline +1.0% seasonally adjusted, -0.7% before",
+   "take": "BLS reported the October CPI energy index rose 0.7% after a 5.2% increase in September. The gasoline index rose 1.0% seasonally adjusted after a 9.1% gain the prior month; before seasonal adjustment, gasoline prices decreased 0.7%. The electricity index rose 0.9% and the natural gas index fell 0.8%. AlphaGen read: seasonal adjustment turned a small unadjusted gasoline decline into a monthly gain, so the basis matters when reading the energy figure.",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+   "checked": "2026-12-04T19:38:46Z"
+  },
+  {
+   "id": "2026-12-04-bls-nov-manufacturing-semis-3000-metals-2000-furniture-minus-3000",
+   "time": "2026-12-04T20:00:46Z",
+   "tag": "MACRO",
+   "headline": "BLS: November manufacturing +13,000; semiconductors +3,000, furniture -3,000",
+   "take": "BLS reported manufacturing employment rose 13,000 in November and has increased by 117,000 since a recent low in December 2025. Semiconductor and other electronic component manufacturing added 3,000 jobs, primary metal manufacturing 2,000 and machinery manufacturing 2,000, while furniture and related product manufacturing lost 3,000. AlphaGen read: the monthly gain was led by electronics, metals and machinery, against a headline payroll change of -6,000.",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+   "checked": "2026-12-04T19:38:46Z"
+  },
+  {
+   "id": "2026-12-04-bls-nov-retail-sporting-goods-minus-17000-couriers-minus-22000",
+   "time": "2026-12-04T20:10:46Z",
+   "tag": "MACRO",
+   "headline": "BLS: November retail -6,000 with sporting goods/books -17,000; couriers -22,000",
+   "take": "BLS reported retail trade employment changed little in November (-6,000): a 17,000 job loss in sporting goods, hobby, musical instrument, book and miscellaneous retailers was mostly offset by gains of 10,000 in general merchandise retailers and 5,000 in electronics and appliance retailers. Transportation and warehousing changed little (-13,000), with couriers and messengers losing 22,000 jobs after an 18,000 increase in October. AlphaGen read: the largest swings sat in single industries rather than across all of retail and logistics.",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+   "checked": "2026-12-04T19:38:46Z"
+  },
+  {
+   "id": "2026-12-04-bls-dec-jobs-report-jan-8-2027-annual-household-revisions",
+   "time": "2026-12-04T20:20:46Z",
+   "tag": "MACRO",
+   "headline": "BLS: December jobs report due Jan. 8, 2027, with annual household-survey revisions",
+   "take": "BLS said the Employment Situation for December 2026 is scheduled for Friday, January 8, 2027, at 8:30 a.m. ET. That release will incorporate annual revisions to seasonally adjusted household survey data, and seasonally adjusted data for the most recent 5 years are subject to revision. AlphaGen read: the November household figures, including the 4.0% unemployment rate, are among the series that fall inside that revision window.",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+   "checked": "2026-12-04T19:38:46Z"
+  },
   {
    "id": "2026-12-04-bls-nov-unemployment-by-group-teens-13p5-black-6p4-white-3p5",
    "time": "2026-12-04T18:38:25Z",
@@ -5034,56 +5084,6 @@
    "source_name": "Bureau of Economic Analysis",
    "source_url": "https://www.bea.gov/news/2026/activities-us-multinational-enterprises-2024",
    "checked": "2026-11-28T12:38:58Z"
-  },
-  {
-   "id": "2026-11-28-bea-mne-2024-worldwide-rd-622p7b-up-10p1",
-   "time": "2026-11-28T12:58:58Z",
-   "tag": "MACRO",
-   "headline": "BEA: U.S. multinationals' worldwide R&D rose 10.1% to $622.7B in 2024",
-   "take": "BEA reports worldwide research and development spending by U.S. multinational enterprises increased 10.1 percent to $622.7 billion in 2024, in its Nov. 20 release. U.S. parents spent $536.5 billion, or 69.6 percent of business R&D performed in the United States, and foreign affiliates spent $86.2 billion. AlphaGen read: the two components sum to the worldwide total, with affiliates about 14 percent of it (AlphaGen calculation).",
-   "source_name": "Bureau of Economic Analysis",
-   "source_url": "https://www.bea.gov/news/2026/activities-us-multinational-enterprises-2024",
-   "checked": "2026-11-28T12:38:58Z"
-  },
-  {
-   "id": "2026-11-28-bea-mne-2024-parents-capex-968p7b-36p5pct-private-capex",
-   "time": "2026-11-28T13:16:58Z",
-   "tag": "MACRO",
-   "headline": "BEA: U.S. parents' 2024 capex $968.7B, 36.5% of private business capex",
-   "take": "BEA says worldwide expenditures for property, plant, and equipment of U.S. multinationals rose 7.1 percent to $1.2 trillion in 2024 (Nov. 20 release). U.S. parents accounted for $968.7 billion, 36.5 percent of all U.S. private-business capital expenditures. AlphaGen read: the balance of the worldwide total is foreign affiliates' $216.2 billion.",
-   "source_name": "Bureau of Economic Analysis",
-   "source_url": "https://www.bea.gov/news/2026/activities-us-multinational-enterprises-2024",
-   "checked": "2026-11-28T12:38:58Z"
-  },
-  {
-   "id": "2026-11-28-bea-mne-2024-foreign-affiliates-capex-216p2b-rd-86p2b",
-   "time": "2026-11-28T13:28:58Z",
-   "tag": "MACRO",
-   "headline": "BEA: foreign affiliates of U.S. firms spent $216.2B on capex, $86.2B on R&D",
-   "take": "In BEA's Nov. 20 release on 2024 multinational activity, expenditures by foreign affiliates for property, plant, and equipment were $216.2 billion and R&D expenditures were $86.2 billion. Affiliate employment abroad rose 2.7 percent to 14.3 million. AlphaGen read: BEA's 2023 revisions left affiliate capex at $214.0 billion and R&D at $84.1 billion, so the 2024 levels sit modestly above the revised base.",
-   "source_name": "Bureau of Economic Analysis",
-   "source_url": "https://www.bea.gov/news/2026/activities-us-multinational-enterprises-2024",
-   "checked": "2026-11-28T12:38:58Z"
-  },
-  {
-   "id": "2026-11-28-cpi-oct-transportation-services-0p8-after-0p6",
-   "time": "2026-11-28T11:40:08Z",
-   "tag": "MACRO",
-   "headline": "CPI: transportation services rose 0.8% in October, up each month since June",
-   "take": "BLS's October CPI release (published Nov. 10) shows the transportation services index up 0.8% in October, after 0.6% in September and 0.5% in August; it was down 0.6% in May and 0.3% in June. October's gain is the largest monthly change in the April–October table. AlphaGen read: the run of increases sits alongside the separate producer-price reading, where final demand transportation and warehousing services rose 2.0% in October.",
-   "source_name": "Bureau of Labor Statistics",
-   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-   "checked": "2026-11-28T11:40:08Z"
-  },
-  {
-   "id": "2026-11-28-cpi-oct-index-levels-cpiu-337p511-cpiw-331p147",
-   "time": "2026-11-28T11:52:08Z",
-   "tag": "MACRO",
-   "headline": "CPI: October index level 337.511 for CPI-U and 331.147 for CPI-W",
-   "take": "BLS reported the October CPI-U at 337.511 (1982-84=100), up 0.2% before seasonal adjustment, and the CPI-W at 331.147, up 0.1% unadjusted; the chained C-CPI-U rose 0.2% unadjusted. BLS notes the past 10 to 12 months of C-CPI-U indexes are subject to revision. AlphaGen read: the November CPI, due Dec. 10 at 8:30 a.m. ET, will be the next update to these index levels.",
-   "source_name": "Bureau of Labor Statistics",
-   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-   "checked": "2026-11-28T11:40:08Z"
   }
  ]
 }
