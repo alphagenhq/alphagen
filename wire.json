@@ -1,6 +1,46 @@
 {
-  "updated": "2026-12-04T02:39:27Z",
+  "updated": "2026-12-04T03:39:06Z",
   "items": [
+    {
+      "id": "2026-12-03-bls-ppi-intermediate-services-12mo-6p8-largest-since-nov-2022",
+      "time": "2026-12-04T03:50:00Z",
+      "tag": "MACRO",
+      "headline": "BLS PPI: intermediate services up 6.8% over 12 months, largest since Nov. 2022",
+      "take": "BLS reports prices for services for intermediate demand rose 6.8 percent for the 12 months ended in October, the largest 12-month advance since 6.9 percent in November 2022; the index rose 0.6 percent in October after 1.0 percent in September. The release's table shows the 12-month rate was 6.5 percent in September and 2.2 percent in October 2025. AlphaGen read: the 12-month rate is 4.6 points above its year-earlier level.",
+      "source_name": "BLS, Producer Price Index - October 2026",
+      "source_url": "https://www.bls.gov/news.release/ppi.nr0.htm",
+      "checked": "2026-12-04T03:39:06Z"
+    },
+    {
+      "id": "2026-12-03-bls-ppi-metals-wholesaling-margins-9p2-drive-intermediate-services",
+      "time": "2026-12-04T04:00:00Z",
+      "tag": "MACRO",
+      "headline": "BLS PPI: metals wholesaling margins up 9.2%, 30% of intermediate services rise",
+      "take": "BLS says thirty percent of the October increase in the index for services for intermediate demand can be traced to a 9.2-percent jump in margins for metals, minerals, and ores wholesaling. Over half of the broad-based advance can be attributed to margins for trade services for intermediate demand, which moved up 1.6 percent. AlphaGen read: trade margins were the largest single contributor to the October intermediate services gain, ahead of transportation and warehousing (+1.2 percent).",
+      "source_name": "BLS, Producer Price Index - October 2026",
+      "source_url": "https://www.bls.gov/news.release/ppi.nr0.htm",
+      "checked": "2026-12-04T03:39:06Z"
+    },
+    {
+      "id": "2026-12-03-bls-ppi-intermediate-transport-warehousing-services-plus-1p2-oct",
+      "time": "2026-12-04T04:10:00Z",
+      "tag": "MACRO",
+      "headline": "BLS PPI: intermediate transportation and warehousing services up 1.2% in October",
+      "take": "BLS's Table C shows transportation and warehousing services for intermediate demand rose 1.2 percent in October, after 1.8 percent in September; services less trade, transportation, and warehousing rose 0.2 percent. BLS lists truck transportation of freight and courier, messenger, and U.S. postal services among the indexes that rose. AlphaGen read: the October increase was smaller than September's but still positive.",
+      "source_name": "BLS, Producer Price Index - October 2026",
+      "source_url": "https://www.bls.gov/news.release/ppi.nr0.htm",
+      "checked": "2026-12-04T03:39:06Z"
+    },
+    {
+      "id": "2026-12-03-bls-ppi-nonresidential-property-mgmt-fees-down-5p9-brokerage-air-services-decline",
+      "time": "2026-12-04T04:20:00Z",
+      "tag": "MACRO",
+      "headline": "BLS PPI: nonresidential property management fees fell 5.9% in October",
+      "take": "Among the October decliners in the PPI for services for intermediate demand, BLS reports prices for nonresidential property management fees decreased 5.9 percent, and the indexes for securities brokerage, dealing, and investment advice and for services related to air transportation also declined. The overall services-for-intermediate-demand index still rose 0.6 percent in the month. AlphaGen read: the October gain came from increases such as the 9.2 percent jump in metals wholesaling margins, even as these services fell.",
+      "source_name": "BLS, Producer Price Index - October 2026",
+      "source_url": "https://www.bls.gov/news.release/ppi.nr0.htm",
+      "checked": "2026-12-04T03:39:06Z"
+    },
     {
       "id": "2026-12-03-bls-oct-prof-business-services-plus-70k-avg-15k-269k-since-oct-2025-low",
       "time": "2026-12-04T02:45:00Z",
@@ -5036,46 +5076,6 @@
       "source_name": "U.S. Bureau of Labor Statistics",
       "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
       "checked": "2026-11-27T19:39:09Z"
-    },
-    {
-      "id": "2026-11-27-cpi-oct-grocery-fruit-veg-dairy-0p6-cereals-unchanged",
-      "time": "2026-11-27T20:03:09Z",
-      "tag": "MACRO",
-      "headline": "BLS: October CPI grocery prices: fruits, vegetables and dairy each up 0.6%",
-      "take": "BLS said four of the six major grocery store food group indexes increased in October and one decreased: fruits and vegetables and dairy and related products each rose 0.6 percent, meats, poultry, fish and eggs rose 0.5 percent, and cereals and bakery products were unchanged. The overall food at home index rose 0.4 percent. Gains were broad across grocery categories rather than confined to one group.",
-      "source_name": "U.S. Bureau of Labor Statistics",
-      "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-      "checked": "2026-11-27T19:39:09Z"
-    },
-    {
-      "id": "2026-11-27-cpi-oct-physicians-0p4-rx-0p3-medical-care-0p3",
-      "time": "2026-11-27T20:14:09Z",
-      "tag": "MACRO",
-      "headline": "BLS: October CPI physicians' services up 0.4%, prescription drugs up 0.3%",
-      "take": "BLS reported the medical care index rose 0.3 percent in October after 0.1 percent in September, with physicians' services up 0.4 percent and the prescription drugs index up 0.3 percent; hospital services rose 0.8 percent. Each of the three components rose at least 0.3 percent. Health-related prices therefore added to core CPI, which also rose 0.3 percent.",
-      "source_name": "U.S. Bureau of Labor Statistics",
-      "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-      "checked": "2026-11-27T19:39:09Z"
-    },
-    {
-      "id": "2026-11-27-cpi-oct-food-index-0p5-after-unchanged-sep",
-      "time": "2026-11-27T20:25:09Z",
-      "tag": "MACRO",
-      "headline": "BLS: October CPI food index rose 0.5% after being unchanged in September",
-      "take": "BLS said the food index rose 0.5 percent in October after being unchanged in September, with food at home up 0.4 percent and food away from home up 0.5 percent. The October gain followed a flat September reading in the seasonally adjusted series. Food away from home has risen every month from April to October in Table A.",
-      "source_name": "U.S. Bureau of Labor Statistics",
-      "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-      "checked": "2026-11-27T19:39:09Z"
-    },
-    {
-      "id": "2026-11-27-eia-winter-heating-oil-bills-21pct-higher-gas-9pct-lower",
-      "time": "2026-11-27T18:41:20Z",
-      "tag": "ENERGY",
-      "headline": "EIA: heating oil bills seen 21% higher this winter, natural gas 9% lower",
-      "take": "EIA's 2026-27 winter fuels outlook forecasts average heating oil expenditures of $2,115 for November-March, up 21% from last winter, on a heating oil price of $5.26 a gallon (up 34%) and consumption down 9%. Natural gas households are forecast to spend $640, down 9%. AlphaGen read: the split matters because only about 3% of U.S. households heat with oil, per EIA, while about half use natural gas or propane.",
-      "source_name": "EIA – Winter Fuels Outlook",
-      "source_url": "https://www.eia.gov/outlooks/steo/report/perspectives/2026/10-winterfuels/article.php",
-      "checked": "2026-11-27T18:39:20Z"
     }
   ]
 }
