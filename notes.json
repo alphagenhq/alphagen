@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-04T12:39:07Z",
+ "updated": "2026-12-04T17:38:59Z",
  "items": [
+  {
+   "id": "2026-12-04-november-jobs-payrolls-fall-6000-revisions-lower",
+   "time": "2026-12-04T17:38:59Z",
+   "tag": "MACRO",
+   "title": "November jobs: payrolls slip 6,000 and earlier months are revised lower, while unemployment holds at 4.0%",
+   "dek": "BLS reported payrolls essentially unchanged in November, with September and October revised down by 78,000 combined, even as the unemployment rate stood at 4.0% versus 4.5% a year earlier.",
+   "key_points": [
+    "BLS: November nonfarm payrolls -6,000, versus an average monthly gain of 67,000 over the prior 12 months; unemployment rate 4.0%.",
+    "BLS: September revised to +3,000 and October to +144,000, together 78,000 lower than previously reported.",
+    "BLS: average hourly earnings up 8 cents to $38.10, +3.0% over 12 months; health care +17,000, manufacturing +13,000.",
+    "Next: the Fed decision Dec. 9 and November CPI Dec. 10 at 8:30 a.m. ET (official schedules)."
+   ],
+   "body": [
+    "The Bureau of Labor Statistics said total nonfarm payroll employment was essentially unchanged in November, at -6,000, following an average monthly gain of 67,000 over the prior 12 months. BLS said employment in all major industries showed little or no change over the month, and that the unemployment rate changed little at 4.0 percent.",
+    {
+     "h": "Revisions took the earlier months lower"
+    },
+    "The same release revised September's payroll change down by 57,000, from +60,000 to +3,000, and October's down by 21,000, from +165,000 to +144,000. With those revisions, employment in September and October combined is 78,000 lower than previously reported. For a household, that means the trend in hiring looks weaker than it did a month ago, even though October's revised figure remains positive.",
+    {
+     "h": "The household survey tells a different story"
+    },
+    "The two BLS surveys point in somewhat different directions. In the household survey, the unemployment rate was 4.0 percent and the number of unemployed people 6.9 million, against a rate of 4.5 percent and 7.8 million a year earlier. The labor force participation rate was 61.8 percent and the employment-population ratio 59.3 percent, and BLS said both have shown little net change since January. In other words, fewer people are counted as unemployed, but the share of the population working has not risen.",
+    {
+     "h": "Where jobs were and were not added"
+    },
+    "Health care employment rose 17,000, slower than its 12-month average gain of 30,000. Manufacturing rose 13,000 and has increased by 117,000 since a recent low in December 2025. Transportation and warehousing fell 13,000, retail trade 6,000 and financial activities 5,000. Average hourly earnings for private nonfarm employees rose 8 cents, or 0.2 percent, to $38.10, and are up 3.0 percent over the past 12 months.",
+    {
+     "h": "What the calendar adds"
+    },
+    "The Fed's decision is due Dec. 9, and November CPI is scheduled for Dec. 10 at 8:30 a.m. ET, according to official schedules. FRED shows the 10-year Treasury yield at 5.07% and the 2-year at 4.86% on Dec. 2, so borrowing costs entered the report at elevated levels. This note is general information, not a forecast of what the Fed will do.",
+    "For everyday investors, the practical takeaway is that one month of payroll data is noisy and subject to revision, as this release itself shows. Wage growth of 3.0 percent over the year can be compared with the inflation figures due next week to see whether paychecks are keeping pace with prices. Keeping an emergency fund and not relying on a single data point for decisions remains sound general practice."
+   ],
+   "sources": [
+    {
+     "name": "BLS, Employment Situation, November 2026",
+     "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
+    },
+    {
+     "name": "FRED, 10-Year Treasury Constant Maturity Rate",
+     "url": "https://fred.stlouisfed.org/series/DGS10"
+    },
+    {
+     "name": "FRED, 2-Year Treasury Constant Maturity Rate",
+     "url": "https://fred.stlouisfed.org/series/DGS2"
+    }
+   ],
+   "checked": "2026-12-04T17:41:59Z"
+  },
   {
    "id": "2026-12-04-morning-brief",
    "time": "2026-12-04T12:39:07Z",
