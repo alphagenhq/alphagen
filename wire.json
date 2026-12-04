@@ -1,6 +1,47 @@
 {
- "updated": "2026-12-04T19:38:46Z",
+ "updated": "2026-12-04T20:44:22Z",
  "items": [
+  {
+   "id": "2026-12-04-bls-nov-not-in-labor-force-want-job-down-547k-5p5m",
+   "time": "2026-12-04T20:49:22Z",
+   "tag": "MACRO",
+   "headline": "BLS: people outside labor force who want a job fell 547K to 5.5M in November",
+   "take": "BLS reported the number of people not in the labor force who currently want a job decreased by 547,000 to 5.5 million in November; they were not counted as unemployed because they were not actively looking in the prior 4 weeks or were unavailable to take a job. The marginally attached changed little at 1.5 million, and discouraged workers fell by 120,000 to 328,000. AlphaGen read: this drop sits outside the headline unemployment rate, which BLS said changed little at 4.0%.",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+   "checked": "2026-12-04T20:44:22Z"
+  },
+  {
+   "id": "2026-12-04-fred-on-rrp-0p504b-dec4-from-0p940b",
+   "time": "2026-12-04T21:01:22Z",
+   "tag": "RATES",
+   "headline": "FRED: overnight reverse repo take-up $0.504B on Dec. 4, from $0.940B on Dec. 3",
+   "take": "FRED shows overnight reverse repurchase agreement take-up at the Fed of $0.504 billion on Dec. 4, down $0.436 billion from $0.940 billion on Dec. 3 and $0.876 billion on Dec. 2. It was $0.242 billion on Nov. 30. AlphaGen read: take-up has stayed under $1 billion on each of the last six daily observations.",
+   "source_name": "Federal Reserve Bank of St. Louis (FRED)",
+   "source_url": "https://fred.stlouisfed.org/series/RRPONTSYD",
+   "checked": "2026-12-04T20:44:22Z"
+  },
+  {
+   "id": "2026-12-04-fred-payrolls-nov-159p209m-up-760k-from-nov-2025",
+   "time": "2026-12-04T21:13:22Z",
+   "tag": "MACRO",
+   "headline": "FRED: payroll level 159.209M in Nov., up 760K (0.5%) from Nov. 2025",
+   "take": "FRED's nonfarm payroll series stands at 159,209 thousand for November 2026, 760,000 (0.5%) above November 2025's 158,449 thousand and 617,000 above January 2026's 158,592 thousand. Versus October's 159,215 thousand the level is 6,000 lower, matching the BLS November change of -6,000. AlphaGen read: the 12-month gain works out to about 63,000 jobs a month.",
+   "source_name": "Federal Reserve Bank of St. Louis (FRED)",
+   "source_url": "https://fred.stlouisfed.org/series/PAYEMS",
+   "checked": "2026-12-04T20:44:22Z"
+  },
+  {
+   "id": "2026-12-04-clf-celso-goncalves-ceo-lourenco-exec-chairman-jan-1-2027",
+   "time": "2026-12-04T21:25:22Z",
+   "tag": "EQUITIES",
+   "headline": "Cleveland-Cliffs names Celso Goncalves CEO, Lourenco Goncalves Executive Chairman Jan. 1",
+   "take": "In a Form 8-K filed Dec. 2, Cleveland-Cliffs said its board adopted a leadership succession program under which Lourenco Goncalves moves from Chairman and CEO to Executive Chairman, and Celso Goncalves, currently President and CFO, becomes President and CEO, both effective Jan. 1, 2027. Paul Finan, now EVP, Strategic Development, becomes EVP and CFO on the same date. AlphaGen read: the filing says Lourenco Goncalves is expected to remain a significant leader after the transition and to sign a formal transition agreement.",
+   "source_name": "SEC EDGAR, CLF Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/764065/000076406526000119/0000764065-26-000119-index.htm",
+   "ticker": "NYSE:CLF",
+   "checked": "2026-12-04T20:44:22Z"
+  },
   {
    "id": "2026-12-04-bls-oct-cpi-food-0p5-beef-0p9-snacks-1p0",
    "time": "2026-12-04T19:40:46Z",
@@ -5044,46 +5085,6 @@
    "source_name": "ECB (interview with Vice-President Boris Vujčić and OeNB Governor Martin Kocher, Kurier)",
    "source_url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html",
    "checked": "2026-11-28T14:38:54Z"
-  },
-  {
-   "id": "2026-11-28-ecb-vujcic-croatia-euro-changeover-added-0p2-0p4pp-inflation",
-   "time": "2026-11-28T15:14:00Z",
-   "tag": "GLOBAL",
-   "headline": "ECB's Vujčić: Croatia's euro changeover added 0.2 to 0.4 points to inflation",
-   "take": "Vice-President Vujčić said three studies by the ECB, the Croatian National Bank and Eurostat found that introducing the euro contributed to higher inflation in Croatia, but by between 0.2 and 0.4 percentage points. He added that Croatia's inflation was lower than in Hungary, the Czech Republic, Poland, Bulgaria and Romania, EU member states that are not in the euro area.",
-   "source_name": "ECB (interview with Vice-President Boris Vujčić and OeNB Governor Martin Kocher, Kurier)",
-   "source_url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html",
-   "checked": "2026-11-28T14:38:54Z"
-  },
-  {
-   "id": "2026-11-28-ecb-vujcic-digital-euro-digital-cash-strategic-autonomy-visa-mastercard",
-   "time": "2026-11-28T15:22:00Z",
-   "tag": "GLOBAL",
-   "headline": "ECB's Vujčić: digital euro framed as digital cash and strategic autonomy",
-   "take": "Vice-President Vujčić described the digital euro as essentially a digital version of cash and part of what the ECB calls strategic autonomy. He said the only digital payment options usable practically anywhere in Europe today are Mastercard and Visa. Kocher said citizens would keep complete freedom to choose how they pay.",
-   "source_name": "ECB (interview with Vice-President Boris Vujčić and OeNB Governor Martin Kocher, Kurier)",
-   "source_url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html",
-   "checked": "2026-11-28T14:38:54Z"
-  },
-  {
-   "id": "2026-11-28-fred-mortgage-10y-gap-2p36-nov25-vs-2p24-nov19",
-   "time": "2026-11-28T13:54:31Z",
-   "tag": "HOUSING",
-   "headline": "Freddie Mac mortgage rate sat 2.36 points above 10-year yield on Nov. 25, from 2.24",
-   "take": "FRED shows Freddie Mac's 30-year fixed mortgage rate at 7.21% on Nov. 25 against a 4.85% 10-year Treasury yield, a gap of 2.36 percentage points. The Nov. 19 reading was 7.28% against 5.04%, or 2.24 points. AlphaGen read: the mortgage rate fell 7bp while the 10-year fell 19bp, so most of the Treasury rally did not reach mortgage borrowers.",
-   "source_name": "Federal Reserve Bank of St. Louis (FRED), Freddie Mac PMMS and Treasury constant-maturity series",
-   "source_url": "https://fred.stlouisfed.org/series/MORTGAGE30US",
-   "checked": "2026-11-28T13:44:31Z"
-  },
-  {
-   "id": "2026-11-28-bea-mne-2024-worldwide-employment-44p2m-up-0p9",
-   "time": "2026-11-28T12:40:58Z",
-   "tag": "MACRO",
-   "headline": "BEA: U.S. multinationals employed 44.2M worldwide in 2024, up 0.9%",
-   "take": "BEA's Nov. 20 release on 2024 activities of U.S. multinational enterprises (preliminary) shows worldwide employment rose 0.9 percent to 44.2 million from 43.8 million in 2023 (revised). U.S. parents accounted for 67.6 percent, down from 68.1 percent in 2023, and foreign affiliates for 32.4 percent. AlphaGen read: the overseas share of the workforce edged up as affiliate hiring (+2.7%) outpaced parents' (+0.1%).",
-   "source_name": "Bureau of Economic Analysis",
-   "source_url": "https://www.bea.gov/news/2026/activities-us-multinational-enterprises-2024",
-   "checked": "2026-11-28T12:38:58Z"
   }
  ]
 }
