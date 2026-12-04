@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-03T19:58:22Z",
+ "updated": "2026-12-04T10:12:26Z",
  "items": [
+  {
+   "id": "live-0001193125-26-487151-5.02",
+   "time": "2026-12-03T22:00:17Z",
+   "tag": "EQUITIES",
+   "live": true,
+   "headline": "Brown & Brown reports an executive or board change",
+   "take": "Brown & Brown reported a change among its officers or directors in an SEC filing (Form 8-K, Item 5.02). Filed 5:00 PM ET, Dec 3.",
+   "source_name": "SEC EDGAR, BRO Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/79282/000119312526487151/0001193125-26-487151-index.htm",
+   "ticker": "NYSE:BRO"
+  },
+  {
+   "id": "live-0001744489-26-000073-5.02",
+   "time": "2026-12-03T21:18:27Z",
+   "tag": "EQUITIES",
+   "live": true,
+   "headline": "Walt Disney reports an executive or board change",
+   "take": "Walt Disney reported a change among its officers or directors in an SEC filing (Form 8-K, Item 5.02). Filed 4:18 PM ET, Dec 3.",
+   "source_name": "SEC EDGAR, DIS Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000073/0001744489-26-000073-index.htm",
+   "ticker": "NYSE:DIS"
+  },
+  {
+   "id": "live-0001104659-26-134325-2.02",
+   "time": "2026-12-03T21:07:20Z",
+   "tag": "EARNINGS",
+   "live": true,
+   "headline": "Ulta Beauty releases financial results",
+   "take": "Ulta Beauty filed its results announcement with the SEC (Form 8-K, Item 2.02). Filed 4:07 PM ET, Dec 3.",
+   "source_name": "SEC EDGAR, ULTA Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1403568/000110465926134325/0001104659-26-134325-index.htm",
+   "ticker": "NASDAQ:ULTA"
+  },
   {
    "id": "live-0000004962-26-000443-5.02",
    "time": "2026-12-03T13:32:49Z",
@@ -3267,39 +3300,6 @@
    "source_name": "SEC EDGAR, CNC Form 8-K",
    "source_url": "https://www.sec.gov/Archives/edgar/data/1071739/000107173926000194/0001071739-26-000194-index.htm",
    "ticker": "NYSE:CNC"
-  },
-  {
-   "id": "live-0000318154-26-000144-5.02",
-   "time": "2026-10-26T21:58:26Z",
-   "tag": "EQUITIES",
-   "live": true,
-   "headline": "Amgen reports an executive or board change",
-   "take": "Amgen reported a change among its officers or directors in an SEC filing (Form 8-K, Item 5.02). Filed 5:58 PM ET, Oct 26. AlphaGen's breakdown follows on the Wire.",
-   "source_name": "SEC EDGAR, AMGN Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000144/0000318154-26-000144-index.htm",
-   "ticker": "NASDAQ:AMGN"
-  },
-  {
-   "id": "live-0001193125-26-432142-2.02",
-   "time": "2026-10-26T21:03:30Z",
-   "tag": "EARNINGS",
-   "live": true,
-   "headline": "Brown & Brown releases financial results",
-   "take": "Brown & Brown filed its results announcement with the SEC (Form 8-K, Item 2.02). Filed 5:03 PM ET, Oct 26. AlphaGen's breakdown follows on the Wire.",
-   "source_name": "SEC EDGAR, BRO Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/79282/000119312526432142/0001193125-26-432142-index.htm",
-   "ticker": "NYSE:BRO"
-  },
-  {
-   "id": "live-0001193125-26-432117-2.02",
-   "time": "2026-10-26T20:54:01Z",
-   "tag": "EARNINGS",
-   "live": true,
-   "headline": "Nucor releases financial results",
-   "take": "Nucor filed its results announcement with the SEC (Form 8-K, Item 2.02). Filed 4:54 PM ET, Oct 26. AlphaGen's breakdown follows on the Wire.",
-   "source_name": "SEC EDGAR, NUE Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/73309/000119312526432117/0001193125-26-432117-index.htm",
-   "ticker": "NYSE:NUE"
   }
  ]
 }
