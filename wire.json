@@ -1,6 +1,47 @@
 {
- "updated": "2026-12-04T00:38:55Z",
+ "updated": "2026-12-04T01:45:10Z",
  "items": [
+  {
+   "id": "2026-12-03-bea-q3-gdp-revision-software-goods-health-care",
+   "time": "2026-12-04T01:55:00Z",
+   "tag": "MACRO",
+   "headline": "BEA: Q3 GDP revision led by software investment and goods; health care revised down",
+   "take": "BEA's Nov. 25 second estimate raised Q3 real GDP growth to 4.3% from 3.4%, a 0.9-point upward revision that it attributes primarily to investment and consumer spending. The investment revision was led by intellectual property products, notably software, based primarily on revisions to BLS's Producer Price Index for system and application software publishing. Within consumer spending, goods were revised up while services were revised down, with health care the largest downward contributor. AlphaGen read: part of the investment upgrade traces to a price-index input, so the third estimate due Dec. 23 is worth watching.",
+   "source_name": "BEA, GDP (Second Estimate) and Corporate Profits, 3rd Quarter 2026",
+   "source_url": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026",
+   "checked": "2026-12-04T01:45:10Z"
+  },
+  {
+   "id": "2026-12-03-bea-q3-pce-prices-2p1-core-2p5-third-estimate-dec-23",
+   "time": "2026-12-04T02:05:00Z",
+   "tag": "MACRO",
+   "headline": "BEA: Q3 PCE price index unrevised at 2.1%, core 2.5%; third GDP estimate Dec. 23",
+   "take": "BEA's second estimate leaves the third-quarter PCE price index up 2.1% at an annual rate and the index excluding food and energy up 2.5%, both unchanged from the advance estimate. The price index for gross domestic purchases was revised down 0.3 point to 2.7%. BEA's next GDP release, the third estimate with industries, corporate profits and state GDP, is scheduled for Dec. 23 at 8:30 a.m. EST. AlphaGen read: these are quarterly annualized rates, a different measure from the 12-month October PCE rates of 3.8% and 3.3%.",
+   "source_name": "BEA, GDP (Second Estimate) and Corporate Profits, 3rd Quarter 2026",
+   "source_url": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026",
+   "checked": "2026-12-04T01:45:10Z"
+  },
+  {
+   "id": "2026-12-03-bls-oct-real-earnings-production-workers-weekly-down-0p3",
+   "time": "2026-12-04T02:15:00Z",
+   "tag": "MACRO",
+   "headline": "BLS: October real weekly earnings for production workers fell 0.3% on a shorter workweek",
+   "take": "In BLS's real earnings release of Nov. 10, real average hourly earnings for production and nonsupervisory employees rose 0.1% from September to October, seasonally adjusted, on a 0.4% gain in hourly earnings and a 0.3% rise in CPI-W. Real average weekly earnings for that group decreased 0.3%, with the average workweek down 0.3%. For all employees, real hourly and weekly earnings were unchanged. AlphaGen read: the shorter workweek, not hourly pay, accounts for the weekly drop; the November release is due Dec. 10 at 8:30 a.m. ET.",
+   "source_name": "BLS, Real Earnings Summary, October 2026",
+   "source_url": "https://www.bls.gov/news.release/realer.nr0.htm",
+   "checked": "2026-12-04T01:45:10Z"
+  },
+  {
+   "id": "2026-12-03-mck-delayed-draw-loan-ticking-fee-prepayment-terms",
+   "time": "2026-12-04T02:25:00Z",
+   "tag": "CREDIT",
+   "headline": "McKesson's $3.0B term loan: 0.07% ticking fee, bond proceeds must cut commitments",
+   "take": "McKesson's Nov. 30 credit agreement for a $3.0 billion senior unsecured delayed draw term loan carries a ticking fee of 0.07% per annum on undrawn commitments, accruing from 120 days after closing. Under the agreement, 100% of net proceeds from any bond or note issuance, other than up to $1.2 billion of senior notes, must first reduce undrawn commitments and then prepay borrowings. AlphaGen read: a later bond deal beyond that $1.2 billion carve-out would shrink or repay the loan, so the facility is tied to the company's capital-markets activity.",
+   "source_name": "SEC EDGAR, MCK Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/927653/000092765326000295/0000927653-26-000295.txt",
+   "ticker": "NYSE:MCK",
+   "checked": "2026-12-04T01:45:10Z"
+  },
   {
    "id": "2026-12-03-hsy-built-outside-date-may-31-2027-aug-31-no-financing-condition",
    "time": "2026-12-04T00:40:00Z",
@@ -5035,46 +5076,6 @@
    "source_name": "EIA – Short-Term Energy Outlook, Nov. 2026",
    "source_url": "https://www.eia.gov/outlooks/steo/pdf/steo_full.pdf",
    "checked": "2026-11-27T18:39:20Z"
-  },
-  {
-   "id": "2026-11-27-boc-macklem-framework-renewed-2031",
-   "time": "2026-11-27T17:42:00Z",
-   "tag": "GLOBAL",
-   "headline": "Bank of Canada's Macklem: inflation framework renewed until 2031, 2% target stays",
-   "take": "In a Nov. 24 speech to the Economic Club of Canada, Governor Tiff Macklem said inflation averaged 1.9% from 1995 to the end of 2019 and that the Government of Canada and the Bank recently renewed the framework until 2031. The Bank's focus remains total CPI inflation, which it will keep near 2%. AlphaGen read: the renewal means no change to the target regime that guided the Bank's recent rate decisions.",
-   "source_name": "Bank of Canada",
-   "source_url": "https://www.bankofcanada.ca/2026/11/keeping-inflation-low-and-stable-in-an-uncertain-world/",
-   "checked": "2026-11-27T17:39:00Z"
-  },
-  {
-   "id": "2026-11-27-fed-sfos-reserve-management-survey",
-   "time": "2026-11-27T17:54:00Z",
-   "tag": "FED",
-   "headline": "Fed releases survey of bank officers on reserve balance management",
-   "take": "The Federal Reserve Board released results of its Senior Financial Officer Survey on Nov. 20, conducted with the New York Fed between Sept. 18 and Sept. 28, 2026. Responses came from banks that held around three-fourths of total banking system reserve balances at the time. AlphaGen read: the survey is the Board's channel for learning how banks manage reserves, a topic that sits alongside the weekly balance-sheet data.",
-   "source_name": "Federal Reserve Board",
-   "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120a.htm",
-   "checked": "2026-11-27T17:39:00Z"
-  },
-  {
-   "id": "2026-11-27-boj-tamura-yamanashi-speech",
-   "time": "2026-11-27T18:06:00Z",
-   "tag": "GLOBAL",
-   "headline": "BoJ's Tamura speaks in Yamanashi on activity, prices and monetary policy",
-   "take": "Bank of Japan Policy Board member Naoki Tamura gave a speech titled \"Economic Activity, Prices, and Monetary Policy in Japan\" at a meeting with local leaders in Yamanashi on Nov. 26. The BoJ has posted the text as a PDF on its site. AlphaGen read: Board members' regional speeches are one of the few official windows into BoJ thinking between policy meetings.",
-   "source_name": "Bank of Japan",
-   "source_url": "https://www.boj.or.jp/en/about/press/koen_2026/ko261126a.htm",
-   "checked": "2026-11-27T17:39:00Z"
-  },
-  {
-   "id": "2026-11-27-agencies-third-party-risk-comment-extended",
-   "time": "2026-11-27T18:18:00Z",
-   "tag": "CREDIT",
-   "headline": "Agencies extend third-party risk guidance comment period to Dec. 16",
-   "take": "The Federal Reserve Board, FDIC, OCC and NCUA said on Nov. 13 they will extend until Dec. 16 the comment period on proposed guidance for managing risks tied to third-party relationships; comments were originally due Nov. 16. The guidance takes a principles-based approach and is non-binding, and the agencies plan to rescind existing guidance and replace it with the finalized version. AlphaGen read: banks and fintech partners get an extra month to weigh in.",
-   "source_name": "Federal Reserve Board",
-   "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261113a.htm",
-   "checked": "2026-11-27T17:39:00Z"
   }
  ]
 }
