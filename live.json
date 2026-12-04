@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-04T10:12:26Z",
+ "updated": "2026-12-04T19:11:59Z",
  "items": [
+  {
+   "id": "live-0001193125-26-487753-5.02",
+   "time": "2026-12-04T13:15:13Z",
+   "tag": "EQUITIES",
+   "live": true,
+   "headline": "AIR Products & Chemicals reports an executive or board change",
+   "take": "AIR Products & Chemicals reported a change among its officers or directors in an SEC filing (Form 8-K, Item 5.02). Filed 8:15 AM ET, Dec 4.",
+   "source_name": "SEC EDGAR, APD Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2969/000119312526487753/0001193125-26-487753-index.htm",
+   "ticker": "NYSE:APD"
+  },
+  {
+   "id": "live-0001053507-26-000175-5.02",
+   "time": "2026-12-04T13:05:15Z",
+   "tag": "EQUITIES",
+   "live": true,
+   "headline": "American Tower reports an executive or board change",
+   "take": "American Tower reported a change among its officers or directors in an SEC filing (Form 8-K, Item 5.02). Filed 8:05 AM ET, Dec 4.",
+   "source_name": "SEC EDGAR, AMT Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1053507/000105350726000175/0001053507-26-000175-index.htm",
+   "ticker": "NYSE:AMT"
+  },
   {
    "id": "live-0001193125-26-487151-5.02",
    "time": "2026-12-03T22:00:17Z",
@@ -3278,28 +3300,6 @@
    "source_name": "SEC EDGAR, UPS Form 8-K",
    "source_url": "https://www.sec.gov/Archives/edgar/data/1090727/000162828026067381/0001628280-26-067381-index.htm",
    "ticker": "NYSE:UPS"
-  },
-  {
-   "id": "live-0001585689-26-000049-2.02",
-   "time": "2026-10-27T10:01:05Z",
-   "tag": "EARNINGS",
-   "live": true,
-   "headline": "Hilton Worldwide releases financial results",
-   "take": "Hilton Worldwide filed its results announcement with the SEC (Form 8-K, Item 2.02). Filed 6:01 AM ET, Oct 27. AlphaGen's breakdown follows on the Wire.",
-   "source_name": "SEC EDGAR, HLT Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1585689/000158568926000049/0001585689-26-000049-index.htm",
-   "ticker": "NYSE:HLT"
-  },
-  {
-   "id": "live-0001071739-26-000194-2.02",
-   "time": "2026-10-26T23:05:38Z",
-   "tag": "EARNINGS",
-   "live": true,
-   "headline": "Centene releases financial results",
-   "take": "Centene filed its results announcement with the SEC (Form 8-K, Item 2.02). Filed 7:05 PM ET, Oct 26. AlphaGen's breakdown follows on the Wire.",
-   "source_name": "SEC EDGAR, CNC Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1071739/000107173926000194/0001071739-26-000194-index.htm",
-   "ticker": "NYSE:CNC"
   }
  ]
 }
