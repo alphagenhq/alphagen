@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-04T20:44:22Z",
+ "updated": "2026-12-04T21:39:20Z",
  "items": [
+  {
+   "id": "2026-12-04-bls-sep-oct-nov-payrolls-141000-combined-avg-47000",
+   "time": "2026-12-04T21:42:00Z",
+   "tag": "MACRO",
+   "headline": "BLS: September–November payrolls total 141,000, about 47,000 a month",
+   "take": "With BLS's revised figures of +3,000 for September and +144,000 for October and -6,000 for November, nonfarm payrolls rose by a combined 141,000 over the three months, an average of 47,000 a month (AlphaGen calculation). BLS put the average monthly gain over the 12 months before November at 67,000. AlphaGen read: the three-month pace sits below that 12-month average, with October's gain doing most of the work.",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+   "checked": "2026-12-04T21:39:20Z"
+  },
+  {
+   "id": "2026-12-04-bls-nov-transport-warehousing-minus-13000-other-industries-little-changed",
+   "time": "2026-12-04T21:53:00Z",
+   "tag": "MACRO",
+   "headline": "BLS: November transportation and warehousing -13,000; most other industries little changed",
+   "take": "BLS said transportation and warehousing employment was little changed in November (-13,000), with couriers and messengers losing 22,000 jobs after an 18,000 gain in October. It listed mining and oil and gas extraction, construction, wholesale trade, information, professional and business services, social assistance, leisure and hospitality, other services and government as showing little or no change over the month. AlphaGen read: with health care (+17,000) and manufacturing (+13,000) the visible gains, the November print was a broad stall rather than a sector-specific drop.",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+   "checked": "2026-12-04T21:39:20Z"
+  },
+  {
+   "id": "2026-12-04-bea-oct-personal-outlays-69p3b-pce-63p8b-remainder-5p5b",
+   "time": "2026-12-04T22:04:00Z",
+   "tag": "MACRO",
+   "headline": "BEA: October personal outlays rose $69.3B, of which PCE was $63.8B",
+   "take": "BEA said personal outlays, the sum of PCE, personal interest payments and personal current transfer payments, increased $69.3 billion in October, while PCE increased $63.8 billion. The remaining $5.5 billion came from interest payments and transfer payments combined (AlphaGen calculation). AlphaGen read: consumer spending, not interest or transfers, accounts for about 92% of the rise in outlays; BEA's next release, covering November, is due Dec. 23.",
+   "source_name": "U.S. Bureau of Economic Analysis",
+   "source_url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
+   "checked": "2026-12-04T21:39:20Z"
+  },
+  {
+   "id": "2026-12-04-bea-oct-pce-price-index-0p3-after-0p5-sep-real-dpi-0p5-after-minus-0p2",
+   "time": "2026-12-04T22:15:00Z",
+   "tag": "MACRO",
+   "headline": "BEA: PCE prices rose 0.3% in October after 0.5% in September; real DPI +0.5%",
+   "take": "BEA's table shows the PCE price index up 0.3% in October after 0.5% in September, while the index excluding food and energy rose 0.3% in both months. Real disposable personal income rose 0.5% in October after falling 0.2% in September, and real PCE was 0.0% after 0.1%. AlphaGen read: headline monthly price growth slowed while core held steady, and income outpaced inflation in October after lagging it in September.",
+   "source_name": "U.S. Bureau of Economic Analysis",
+   "source_url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
+   "checked": "2026-12-04T21:39:20Z"
+  },
   {
    "id": "2026-12-04-bls-nov-not-in-labor-force-want-job-down-547k-5p5m",
    "time": "2026-12-04T20:49:22Z",
@@ -5045,46 +5085,6 @@
    "source_name": "FRED, Federal Reserve Bank of St. Louis",
    "source_url": "https://fred.stlouisfed.org/series/DGS10",
    "checked": "2026-11-28T15:39:11Z"
-  },
-  {
-   "id": "2026-11-28-ecb-vujcic-kocher-rate-meeting-market-expectations-energy-second-round",
-   "time": "2026-11-28T14:40:00Z",
-   "tag": "GLOBAL",
-   "headline": "ECB's Vujčić: market expectations for next meeting likely to prove accurate",
-   "take": "Asked whether inflation that is too high means a rate increase at the ECB's next meeting, which the interviewer put at around three weeks away, Vice-President Boris Vujčić said market expectations are likely to prove accurate as long as nothing unexpected happens before then. OeNB Governor Martin Kocher said the longer higher energy prices last, the likelier second-round effects become. The ECB's Governing Council is firmly focused on its 2% medium-term target, in Kocher's words; the interview, published Nov. 28, was conducted Nov. 23 and 26.",
-   "source_name": "ECB (interview with Vice-President Boris Vujčić and OeNB Governor Martin Kocher, Kurier)",
-   "source_url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html",
-   "checked": "2026-11-28T14:38:54Z"
-  },
-  {
-   "id": "2026-11-28-ecb-vujcic-euro-not-weak-dollar-rate-differential-eurep",
-   "time": "2026-11-28T14:48:00Z",
-   "tag": "FX",
-   "headline": "ECB's Vujčić: euro moving in a historical range vs the dollar, tracks rate gap",
-   "take": "Asked why the euro has weakened since the start of the year, Vice-President Vujčić said he would not use words like \"weak\" or \"strong\" and that the euro is moving within a historical range against the dollar, with the exchange rate typically following monetary policy expectations and the interest rate differential between the U.S. and the euro area. OeNB Governor Kocher added there is strong demand for the ECB's new EUREP 2.0 programme of repo agreements with central banks.",
-   "source_name": "ECB (interview with Vice-President Boris Vujčić and OeNB Governor Martin Kocher, Kurier)",
-   "source_url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html",
-   "checked": "2026-11-28T14:38:54Z"
-  },
-  {
-   "id": "2026-11-28-ecb-vujcic-france-not-greece-debt-lower-market-larger-budget-by-year-end",
-   "time": "2026-11-28T14:56:00Z",
-   "tag": "DEBT",
-   "headline": "ECB's Vujčić: France is not Greece; expects budget by year-end",
-   "take": "Vice-President Vujčić said he does not see France in the same situation as Greece during the sovereign debt crisis, citing lower public debt, a stronger and more diversified economy, greater wealth, and a larger, more liquid bond market with a more diversified investor base. He said he expects the budget to be passed before year-end. Kocher stressed that high deficits and rising public debt are still a problem and France needs a credible path to sustainable public finances.",
-   "source_name": "ECB (interview with Vice-President Boris Vujčić and OeNB Governor Martin Kocher, Kurier)",
-   "source_url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html",
-   "checked": "2026-11-28T14:38:54Z"
-  },
-  {
-   "id": "2026-11-28-ecb-vujcic-euro-area-growth-stronger-than-expected-near-potential",
-   "time": "2026-11-28T15:05:00Z",
-   "tag": "MACRO",
-   "headline": "ECB's Vujčić: euro-area growth stronger than forecasters expected, near potential",
-   "take": "Vice-President Vujčić said euro-area growth is stronger than the ECB and other forecasters expected and is approximately at the level the ECB estimates as potential growth, so in that sense it is not low, though he agreed Europe's potential growth rate is low because of structural problems. He pointed to structural reforms, including completing the banking union and the capital markets union, to raise it.",
-   "source_name": "ECB (interview with Vice-President Boris Vujčić and OeNB Governor Martin Kocher, Kurier)",
-   "source_url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html",
-   "checked": "2026-11-28T14:38:54Z"
   }
  ]
 }
