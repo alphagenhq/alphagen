@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-05T12:38:11Z",
+ "updated": "2026-12-05T13:39:21Z",
  "items": [
+  {
+   "id": "2026-12-05-fred-fed-balance-sheet-6p738t-dec2-up-5p7b-from-nov25",
+   "time": "2026-12-05T13:41:21Z",
+   "tag": "FED",
+   "headline": "FRED: Fed total assets $6.738T on Dec. 2, up $5.7B from Nov. 25",
+   "take": "Federal Reserve total assets (FRED series WALCL) were 6,737,773 million dollars on Dec. 2, up 5,729 million from 6,732,044 million on Nov. 25 and 7,862 million below the 6,745,635 million on Oct. 28. The weekly level has moved within a narrow band across the last six readings. That points to a balance sheet that is steady rather than shifting direction.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis",
+   "source_url": "https://fred.stlouisfed.org/series/WALCL",
+   "checked": "2026-12-05T13:39:21Z"
+  },
+  {
+   "id": "2026-12-05-fred-30y-minus-10y-0p34-dec3-from-0p39-nov25",
+   "time": "2026-12-05T13:49:21Z",
+   "tag": "RATES",
+   "headline": "FRED: 30-year minus 10-year Treasury spread 0.34 pt on Dec. 3, from 0.39 on Nov. 25",
+   "take": "The 30-year Treasury yield was 5.42% on Dec. 3 and the 10-year was 5.08%, a 0.34-point gap; on Nov. 25 the yields were 5.24% and 4.85%, a 0.39-point gap. The 10-year rose 23 bp over that span and the 30-year 18 bp, so the long end moved up slightly less than the 10-year. The curve between 10 and 30 years flattened a little while yields climbed.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis",
+   "source_url": "https://fred.stlouisfed.org/series/DGS30",
+   "checked": "2026-12-05T13:39:21Z"
+  },
+  {
+   "id": "2026-12-05-fred-2y-yield-93bp-above-sofr-dec3-from-66bp-nov25",
+   "time": "2026-12-05T13:57:21Z",
+   "tag": "RATES",
+   "headline": "FRED: 2-year Treasury yield 93 bp above SOFR on Dec. 3, from 66 bp on Nov. 25",
+   "take": "The 2-year Treasury yield was 4.86% on Dec. 3 against a SOFR of 3.93%, a gap of 93 bp; on Nov. 25 the readings were 4.61% and 3.95%, a 66 bp gap. The 2-year yield rose 25 bp while SOFR slipped 2 bp over that span. The widening gap shows the 2-year yield moving further above overnight funding costs.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis",
+   "source_url": "https://fred.stlouisfed.org/series/DGS2",
+   "checked": "2026-12-05T13:39:21Z"
+  },
+  {
+   "id": "2026-12-05-bls-ppi-oct-final-demand-6p5pct-ex-food-energy-trade-4p9pct-goods-10p2pct",
+   "time": "2026-12-05T14:05:21Z",
+   "tag": "MACRO",
+   "headline": "BLS: October final demand PPI up 6.5% from a year earlier; 4.9% excluding food, energy, trade",
+   "take": "The Producer Price Index for final demand rose 0.3% in October and 6.5% on an unadjusted basis over the 12 months ended in October, the largest 12-month rise since 7.4% in November 2022. Final demand less foods, energy, and trade services advanced 4.9% over the same 12 months, and final demand goods rose 10.2%. AlphaGen read: stripping out food, energy and trade margins lowers the annual rise by 1.6 points but leaves it high.",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": "https://www.bls.gov/news.release/ppi.nr0.htm",
+   "checked": "2026-12-05T13:39:21Z"
+  },
+  {
+   "id": "2026-12-05-bls-q2-county-wages-santa-clara-19p8pct-largest-gain",
+   "time": "2026-12-05T14:13:21Z",
+   "tag": "MACRO",
+   "headline": "BLS: Santa Clara, CA had the largest county Q2 over-the-year wage gain, 19.8%",
+   "take": "BLS reported on Dec. 2 that Santa Clara, CA, had the largest county second-quarter over-the-year wage gain, at 19.8%. AlphaGen read: a single county leading at that pace is a reminder that national averages can hide large regional differences.",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": "https://www.bls.gov/",
+   "checked": "2026-12-05T13:39:21Z"
+  },
+  {
+   "id": "2026-12-05-bls-oct-metro-jobless-rates-below-us-rate-in-228-of-387-areas",
+   "time": "2026-12-05T14:21:21Z",
+   "tag": "MACRO",
+   "headline": "BLS: October jobless rates were below the U.S. rate in 228 of 387 metro areas",
+   "take": "BLS reported on Dec. 2 that October unemployment rates were below the U.S. rate in 228 of 387 metropolitan areas, with jobs up over the year in 16. The national unemployment rate was 4.0% in November. Local labor markets are uneven, so national figures describe the average rather than any single metro area.",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": "https://www.bls.gov/",
+   "checked": "2026-12-05T13:39:21Z"
+  },
   {
    "id": "2026-12-05-gpc-files-motion-form-10-separation-early-feb-2027",
    "time": "2026-12-05T12:46:11Z",
@@ -5036,66 +5096,6 @@
    "source_name": "U.S. Census Bureau, Advance Economic Indicators Report, October 2026 (released Nov. 27, 2026)",
    "source_url": "https://www.census.gov/econ/indicators/2026/advance_report2610.pdf",
    "checked": "2026-11-29T00:38:53Z"
-  },
-  {
-   "id": "2026-11-28-census-adv-wholesale-inventories-oct-1023p4b-up-0p9",
-   "time": "2026-11-29T01:04:53Z",
-   "tag": "MACRO",
-   "headline": "Advance wholesale inventories $1,023.4B in October, up 0.9% on the month",
-   "take": "Census's advance estimate puts wholesale inventories at $1,023.4 billion at the end of October (seasonally adjusted), up 0.9% from September and up 8.5% from a year earlier. September was revised to $1,014.3 billion, with its monthly change revised from 0.7% to 0.8%. AlphaGen read: wholesale stocks are growing faster than retail stocks (8.5% vs. 5.1% year over year), a gap worth watching in the next retail sales data.",
-   "source_name": "U.S. Census Bureau, Advance Economic Indicators Report, October 2026 (released Nov. 27, 2026)",
-   "source_url": "https://www.census.gov/econ/indicators/2026/advance_report2610.pdf",
-   "checked": "2026-11-29T00:38:53Z"
-  },
-  {
-   "id": "2026-11-28-ecb-ces-oct-credit-access-tightening-expected-highest-since-oct-2023",
-   "time": "2026-11-29T01:16:53Z",
-   "tag": "GLOBAL",
-   "headline": "Euro-area households expect tighter credit; net share highest since Oct. 2023",
-   "take": "The ECB's October Consumer Expectations Survey says the net percentage of households expecting tighter credit conditions over the next 12 months rose from September to its highest value since October 2023. Employed respondents put the three-month probability of job loss at 9.4% (9.8% in July) while unemployed respondents put the probability of finding a job at 29.6% (30.8% in July). AlphaGen read: labor-market sentiment is mixed, but credit-access worries are rising.",
-   "source_name": "European Central Bank, Consumer Expectations Survey results - October 2026 (Nov. 27, 2026)",
-   "source_url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html",
-   "checked": "2026-11-29T00:38:53Z"
-  },
-  {
-   "id": "2026-11-28-fed-h15-5y-nov25-4p65-down-9bp-from-nov23",
-   "time": "2026-11-28T23:44:00Z",
-   "tag": "RATES",
-   "headline": "5-year Treasury yield 4.65% on Nov. 25, down 9bp from Nov. 23",
-   "take": "The Fed's H.15 release shows the 5-year constant-maturity Treasury yield at 4.65% on Nov. 25, versus 4.74% on Nov. 23, 4.69% on Nov. 24 and 4.71% on Nov. 20 (-9bp and -6bp from the two ends, AlphaGen calculation). The 2-year slipped only 2bp over Nov. 23-25, from 4.63% to 4.61%. AlphaGen read: the belly of the curve fell more than the front end in the final session before Thanksgiving.",
-   "source_name": "Federal Reserve Board, H.15 Selected Interest Rates (release of Nov. 27, 2026)",
-   "source_url": "https://www.federalreserve.gov/releases/h15/",
-   "checked": "2026-11-28T23:39:22Z"
-  },
-  {
-   "id": "2026-11-28-fed-h15-1m-bill-nov25-4p27-up-8bp-vs-ff-3p88",
-   "time": "2026-11-28T23:57:00Z",
-   "tag": "RATES",
-   "headline": "1-month Treasury yield 4.27% on Nov. 25, up 8bp from Nov. 20",
-   "take": "H.15 shows the 1-month constant-maturity Treasury yield at 4.27% on Nov. 25, from 4.19% on Nov. 20 and 4.21% on Nov. 24; the 3-month was 4.34% and the 1-year 4.56%. The effective federal funds rate was 3.88% in every column through Nov. 26, so the 1-month sat 39bp above it (AlphaGen calculation). AlphaGen read: bill yields are running above overnight funding, with the 3-month 7bp above the 1-month.",
-   "source_name": "Federal Reserve Board, H.15 Selected Interest Rates (release of Nov. 27, 2026)",
-   "source_url": "https://www.federalreserve.gov/releases/h15/",
-   "checked": "2026-11-28T23:39:22Z"
-  },
-  {
-   "id": "2026-11-28-fed-h15-7y-20y-nov25-4p74-5p28-down-from-nov23",
-   "time": "2026-11-29T00:10:00Z",
-   "tag": "RATES",
-   "headline": "7-year yield 4.74% and 20-year 5.28% on Nov. 25, both lower from Nov. 23",
-   "take": "H.15 shows the 7-year Treasury yield at 4.74% on Nov. 25, down 7bp from 4.81% on Nov. 23, and the 20-year at 5.28%, down 5bp from 5.33%. Against the 10-year at 4.85% the 20-year was 43bp higher (AlphaGen calculation). AlphaGen read: the 20-year stayed about 4bp above the 30-year's 5.24%, the 20-year/30-year inversion in the Fed's constant-maturity series.",
-   "source_name": "Federal Reserve Board, H.15 Selected Interest Rates (release of Nov. 27, 2026)",
-   "source_url": "https://www.federalreserve.gov/releases/h15/",
-   "checked": "2026-11-28T23:39:22Z"
-  },
-  {
-   "id": "2026-11-28-fed-h15-tips-real-yields-nov25-5y-2p52-7y-2p61-20y-2p98",
-   "time": "2026-11-29T00:23:00Z",
-   "tag": "RATES",
-   "headline": "TIPS real yields fell 6-7bp over Nov. 23-25: 5-year 2.52%, 20-year 2.98%",
-   "take": "H.15's inflation-indexed constant-maturity series shows the 5-year real yield at 2.52% on Nov. 25 (from 2.59% on Nov. 23), the 7-year at 2.61% (2.68%), the 20-year at 2.98% (3.04%) and the 30-year at 3.13% (3.17%). Subtracting from nominal yields gives breakevens of 2.13% at 5 and 7 years, 2.30% at 20 years and 2.11% at 30 years (AlphaGen calculation). AlphaGen read: the long end of the breakeven curve sits above the 5-to-7-year range.",
-   "source_name": "Federal Reserve Board, H.15 Selected Interest Rates (release of Nov. 27, 2026)",
-   "source_url": "https://www.federalreserve.gov/releases/h15/",
-   "checked": "2026-11-28T23:39:22Z"
   }
  ]
 }
