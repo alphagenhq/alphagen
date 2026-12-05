@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-05T21:39:21Z",
+ "updated": "2026-12-05T22:38:40Z",
  "items": [
+  {
+   "id": "2026-12-05-bls-oct-cpi-gasoline-up-1p0-after-9p1-12mo-37p4",
+   "time": "2026-12-05T22:41:40Z",
+   "tag": "ENERGY",
+   "headline": "BLS: October CPI gasoline index up 1.0% after 9.1% in September; 37.4% over 12 months",
+   "take": "BLS reports the October CPI gasoline index rose 1.0% seasonally adjusted after advancing 9.1% in September, and the 12-month change is 37.4%. Before seasonal adjustment, gasoline prices decreased 0.7% in October. AlphaGen read: the monthly increase is far smaller than September's, but the year-over-year gap shows how much fuel costs still weigh on headline CPI.",
+   "source_name": "BLS",
+   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+   "checked": "2026-12-05T22:38:40Z"
+  },
+  {
+   "id": "2026-12-05-bls-oct-cpi-energy-0p7-after-5p2-fuel-oil-2p0-after-15p3",
+   "time": "2026-12-05T22:54:40Z",
+   "tag": "MACRO",
+   "headline": "BLS: October CPI energy up 0.7% after 5.2% in September; fuel oil +2.0% after +15.3%",
+   "take": "The CPI energy index increased 0.7% in October after rising 5.2% in September, BLS says. Energy commodities rose 0.8% after 9.3%, and fuel oil rose 2.0% after 15.3%. AlphaGen read: energy slowed sharply from September but kept adding to the headline 0.4% rise.",
+   "source_name": "BLS",
+   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+   "checked": "2026-12-05T22:38:40Z"
+  },
+  {
+   "id": "2026-12-05-bls-oct-cpi-used-cars-down-1p2-after-0p7-new-vehicles-0p2",
+   "time": "2026-12-05T23:07:40Z",
+   "tag": "MACRO",
+   "headline": "BLS: October CPI used cars and trucks fell 1.2% after a 0.7% rise; new vehicles up 0.2%",
+   "take": "The CPI index for used cars and trucks declined 1.2% in October after rising 0.7% in September, BLS reports; the unadjusted 12-month change is -3.3%. New vehicles rose 0.2% on the month, with a 0.7% 12-month change. AlphaGen read: the used-car drop helped hold core goods to a 0.2% monthly gain.",
+   "source_name": "BLS",
+   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+   "checked": "2026-12-05T22:38:40Z"
+  },
+  {
+   "id": "2026-12-05-bls-oct-cpi-grocery-snacks-1p0-beef-0p9-beverages-down-0p3",
+   "time": "2026-12-05T23:19:40Z",
+   "tag": "MACRO",
+   "headline": "BLS: October CPI snacks up 1.0%, beef 0.9%; nonalcoholic beverages down 0.3%",
+   "take": "Within the October CPI food-at-home index, which rose 0.4%, BLS says the other food at home index increased 0.7% as snacks rose 1.0%, and the beef index rose 0.9%. Fruits and vegetables and dairy each rose 0.6%, while nonalcoholic beverages decreased 0.3% after rising 0.9% in September. AlphaGen read: price gains in the October grocery basket came from several categories, not one.",
+   "source_name": "BLS",
+   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+   "checked": "2026-12-05T22:38:40Z"
+  },
+  {
+   "id": "2026-12-05-bls-oct-cpi-nsa-index-337p511-cpi-w-331p147",
+   "time": "2026-12-05T23:30:40Z",
+   "tag": "MACRO",
+   "headline": "BLS: October CPI-U index 337.511, up 0.2% before seasonal adjustment; CPI-W 331.147",
+   "take": "BLS reports the CPI-U rose to an index level of 337.511 (1982-84=100), up 0.2% for the month before seasonal adjustment, while the CPI-W rose to 331.147, up 0.1%. The chained CPI-U increased 0.2% on the same basis. AlphaGen read: the unadjusted gain is smaller than the 0.4% seasonally adjusted headline, and November CPI is scheduled for Dec. 10 at 8:30 a.m. ET.",
+   "source_name": "BLS",
+   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+   "checked": "2026-12-05T22:38:40Z"
+  },
   {
    "id": "2026-12-05-fed-h15-3y-5y-7y-yields-dec3-up-17-18-17bp-from-nov27",
    "time": "2026-12-05T21:44:21Z",
@@ -5048,56 +5098,6 @@
    "source_name": "Board of Governors of the Federal Reserve System via FRED (WALCL)",
    "source_url": "https://fred.stlouisfed.org/series/WALCL",
    "checked": "2026-11-29T16:45:23Z"
-  },
-  {
-   "id": "2026-11-29-cook-chile-data-center-plans-2t-fraction-realized",
-   "time": "2026-11-29T15:39:27Z",
-   "tag": "FED",
-   "headline": "Cook: announced U.S. data-center plans top $2 trillion, only a fraction realized",
-   "take": "In a Nov. 20 speech to the Central Bank of Chile's annual conference, Governor Lisa Cook said companies have announced plans for \"more than $2 trillion in specific data center construction projects\" and that \"so far, only a fraction of this has been realized.\" She also said roughly one-half of the world's data-center capacity under construction is being built outside the U.S. AlphaGen read: the gap between announced and realized projects is a reminder that AI-investment figures are plans, not spending already in the data.",
-   "source_name": "Federal Reserve Board (Gov. Cook speech)",
-   "source_url": "https://www.federalreserve.gov/newsevents/speech/cook20261120a.htm",
-   "checked": "2026-11-29T15:39:27Z"
-  },
-  {
-   "id": "2026-11-29-cook-chile-waiting-to-act-has-a-cost-inflation-67-months",
-   "time": "2026-11-29T15:49:27Z",
-   "tag": "FED",
-   "headline": "Cook: inflation above 2% target for 67 months; \"waiting to act\" has a cost",
-   "take": "Governor Lisa Cook said in her Nov. 20 Santiago speech that inflation \"is well above the Fed's 2 percent target and has been for 67 months,\" and that \"waiting to act when a policy adjustment is required has a cost.\" She noted the FOMC raised the target range to 3-3/4 to 4 percent in September and that she supported that decision. AlphaGen read: the speech puts price stability, not employment, at the front of her framing of the dual mandate.",
-   "source_name": "Federal Reserve Board (Gov. Cook speech)",
-   "source_url": "https://www.federalreserve.gov/newsevents/speech/cook20261120a.htm",
-   "checked": "2026-11-29T15:39:27Z"
-  },
-  {
-   "id": "2026-11-29-cook-chile-ai-labor-demand-cooled-coding-translation",
-   "time": "2026-11-29T15:59:27Z",
-   "tag": "MACRO",
-   "headline": "Cook: little AI imprint on unemployment, but coding and translation demand cooled",
-   "take": "Governor Lisa Cook said on Nov. 20 that \"there is little evidence that AI is producing a significant imprint on the aggregate unemployment rate,\" while \"there is already some evidence that labor demand has cooled for coding jobs in the software industry and in simultaneous translation.\" She described the U.S. labor market as solid with still-low unemployment and modest hiring, citing a 4.1 percent unemployment rate and payroll gains of 165,000 in October. AlphaGen read: AI effects are showing up in specific occupations before they appear in the headline jobless rate.",
-   "source_name": "Federal Reserve Board (Gov. Cook speech)",
-   "source_url": "https://www.federalreserve.gov/newsevents/speech/cook20261120a.htm",
-   "checked": "2026-11-29T15:39:27Z"
-  },
-  {
-   "id": "2026-11-29-barr-ny-fed-inflation-too-high-expects-further-hikes-conditional",
-   "time": "2026-11-29T16:09:27Z",
-   "tag": "FED",
-   "headline": "Barr (Nov. 18): inflation \"too high\"; expects further rate increases if forecast holds",
-   "take": "Governor Michael Barr said at a New York Fed conference on Nov. 18 that \"the economy is strong, with low unemployment, solid consumer spending, and robust business investment\" but \"inflation is too high.\" He said that if the economy evolves as he forecasts, \"I expect it will be appropriate to raise rates further\" to return inflation to 2 percent, adding the views are his own and not necessarily those of the FOMC. AlphaGen read: the statement is conditional on his forecast and reflects one policymaker, not a committee decision.",
-   "source_name": "Federal Reserve Board (Gov. Barr speech)",
-   "source_url": "https://www.federalreserve.gov/newsevents/speech/barr20261118a.htm",
-   "checked": "2026-11-29T15:39:27Z"
-  },
-  {
-   "id": "2026-11-29-barr-ny-fed-44pct-low-income-communities-lihtc-4m-units",
-   "time": "2026-11-29T16:19:27Z",
-   "tag": "HOUSING",
-   "headline": "Barr: 44% of Americans live in low-income communities; LIHTC backed ~4M units",
-   "take": "In the same Nov. 18 speech, Governor Barr said recent estimates are that 44 percent of Americans live in low-income communities, where a fifth or more of people live below the poverty line, and that the Low-Income Housing Tax Credit \"has helped to create or preserve nearly 4 million units of housing over the past 40 years.\" He also cited a Syracuse fund with $30 million in seed money and $120 million from private partners. AlphaGen read: the speech frames community development finance as a supply-side tool for housing and local investment.",
-   "source_name": "Federal Reserve Board (Gov. Barr speech)",
-   "source_url": "https://www.federalreserve.gov/newsevents/speech/barr20261118a.htm",
-   "checked": "2026-11-29T15:39:27Z"
   }
  ]
 }
