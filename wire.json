@@ -1,6 +1,71 @@
 {
-  "updated": "2026-12-04T23:38:39Z",
+  "updated": "2026-12-05T00:38:31Z",
   "items": [
+    {
+      "id": "2026-12-04-amzn-13b-convertible-notes-due-2030-proposed-2b-option",
+      "time": "2026-12-05T00:40:31Z",
+      "tag": "DEBT",
+      "headline": "Amazon announces proposed $13.0B convertible senior notes due 2030",
+      "take": "In a release dated Dec. 1 and furnished with an 8-K on Dec. 4, Amazon said it intends to offer $13.0 billion of Convertible Senior Notes due 2030 in a private offering to qualified institutional buyers, with an option for initial purchasers to take up to $2.0 billion more. The notes are expected to mature Jan. 15, 2030, and Amazon plans capped call transactions and general corporate purposes for the proceeds. AlphaGen read: the release describes the offering as proposed and gives no conversion rate or pricing.",
+      "source_name": "Amazon.com, Inc. (Form 8-K, Exhibit 99.1)",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_ex99-1.htm",
+      "ticker": "NASDAQ:AMZN",
+      "checked": "2026-12-05T00:38:31Z"
+    },
+    {
+      "id": "2026-12-04-oxy-tender-offers-caps-raised-746p6m-1p253b-early-results",
+      "time": "2026-12-05T00:47:31Z",
+      "tag": "CREDIT",
+      "headline": "Occidental raises tender-offer caps to $746.6M and $1.25B after early results",
+      "take": "Occidental said it raised the Pool 1 cap from $500 million to $746.561 million and the Pool 2 cap from $500 million to $1.253439 billion, after tenders as of the Dec. 2 early tender time exceeded both caps. The offers expire Dec. 17 unless extended, and early settlement is expected on or about Dec. 4. AlphaGen read: the two raised caps add up to $2.0 billion of notes accepted for purchase.",
+      "source_name": "Occidental Petroleum (Form 8-K, Exhibit 99.1)",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/797468/000095015726001314/ex99-1.htm",
+      "ticker": "NYSE:OXY",
+      "checked": "2026-12-05T00:38:31Z"
+    },
+    {
+      "id": "2026-12-04-oxy-tender-6p625-2030-notes-707m-accepted-6p200-2040-prorated-10p7pct",
+      "time": "2026-12-05T00:54:31Z",
+      "tag": "DEBT",
+      "headline": "Occidental accepts $707.3M of 6.625% 2030 notes; 6.200% 2040 notes prorated at 10.7%",
+      "take": "Occidental said it accepted $707.338 million of the 6.625% Senior Notes due 2030 in full, while only 10.7% of tenders of the 6.200% Senior Notes due 2040 were accepted, or $39.388 million of $370.429 million tendered. It accepted none of the 7.950% 2029 debentures, 8.450% 2029 notes, 8.875% 2030 notes or 6.600% 2046 notes. AlphaGen read: acceptance priority levels, not tender size alone, decided which series were taken.",
+      "source_name": "Occidental Petroleum (Form 8-K, Exhibit 99.1)",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/797468/000095015726001314/ex99-1.htm",
+      "ticker": "NYSE:OXY",
+      "checked": "2026-12-05T00:38:31Z"
+    },
+    {
+      "id": "2026-12-04-fdx-redeem-eur1p25b-1p625pct-notes-due-2027-jan-6",
+      "time": "2026-12-05T01:01:31Z",
+      "tag": "DEBT",
+      "headline": "FedEx gives notice to redeem all €1.25B of 1.625% notes due 2027 on Jan. 6",
+      "take": "FedEx said on Dec. 4 it gave notice of its intention to redeem all €1,250,000,000 aggregate principal amount of its 1.625% notes due 2027, with a redemption date of Jan. 6, 2027. The 8-K notes it is not itself a notice of redemption. AlphaGen read: the filing does not say how the redemption will be funded.",
+      "source_name": "FedEx Corporation (Form 8-K, Item 8.01)",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1048911/000110465926134827/0001104659-26-134827-index.htm",
+      "ticker": "NYSE:FDX",
+      "checked": "2026-12-05T00:38:31Z"
+    },
+    {
+      "id": "2026-12-04-bmy-massacesi-rd-chief-medical-officer-base-1p4m-ltip-5p5m-jan-1",
+      "time": "2026-12-05T01:08:31Z",
+      "tag": "EQUITIES",
+      "headline": "Bristol Myers sets Massacesi pay at $1.4M base for R&D chief role from Jan. 1",
+      "take": "Bristol-Myers Squibb said its compensation committee approved, on Dec. 4, an annual base salary of $1,400,000, a target cash incentive of 100% of base salary and a target long-term incentive award of $5,500,000 for Cristian Massacesi, effective Jan. 1, 2027. He becomes Executive Vice President, Research & Development and Chief Medical Officer, as previously announced. AlphaGen read: the long-term award is expected to come with ordinary-course 2027 equity grants.",
+      "source_name": "Bristol-Myers Squibb (Form 8-K, Item 5.02)",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/14272/000114036126047053/0001140361-26-047053.txt",
+      "ticker": "NYSE:BMY",
+      "checked": "2026-12-05T00:38:31Z"
+    },
+    {
+      "id": "2026-12-04-fed-approves-first-bancorp-first-carolina-bancshares-merger",
+      "time": "2026-12-05T01:15:31Z",
+      "tag": "FED",
+      "headline": "Fed Board approves First Bancorp merger with First Carolina Bancshares",
+      "take": "The Federal Reserve Board announced on Dec. 4 its approval of First Bancorp, of Southern Pines, North Carolina, to merge with First Carolina Bancshares Corporation, of Florence, South Carolina, and indirectly acquire Carolina Bank & Trust. The Board also approved First Bank's merger with Carolina Bank & Trust and the establishment of branches at the latter's locations. AlphaGen read: the release lists no financial terms.",
+      "source_name": "Federal Reserve Board",
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+      "checked": "2026-12-05T00:38:31Z"
+    },
     {
       "id": "2026-12-04-bls-oct-cpi-medical-physicians-0p4-rx-0p3-airfares-apparel-up",
       "time": "2026-12-05T00:25:39Z",
@@ -5025,66 +5090,6 @@
       "source_url": "https://www.sec.gov/Archives/edgar/data/815097/000081509726000117/0000815097-26-000117.txt",
       "ticker": "NYSE:CCL",
       "checked": "2026-11-28T17:38:44Z"
-    },
-    {
-      "id": "2026-11-28-ecb-gc-dlt-assets-eurosystem-collateral-effective-june-2027",
-      "time": "2026-11-28T17:52:44Z",
-      "tag": "GLOBAL",
-      "headline": "ECB to accept DLT-issued assets reachable via T2S as collateral from June 2027",
-      "take": "The ECB Governing Council approved on Nov. 19 the acceptance of marketable assets issued on platforms licensed under the EU DLT Pilot Regime and reachable via TARGET2-Securities as eligible collateral for Eurosystem credit operations, with the decision due to take effect in June 2027. The ECB describes it as part of a roadmap to expand eligibility to assets issued and settled entirely on DLT networks. AlphaGen read: a gradual, rules-bound step that widens the collateral base without changing the policy rate.",
-      "source_name": "European Central Bank",
-      "source_url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html",
-      "checked": "2026-11-28T17:38:44Z"
-    },
-    {
-      "id": "2026-11-28-ecb-sweden-riksbank-t2-participation-agreement-signed-nov25",
-      "time": "2026-11-28T18:04:44Z",
-      "tag": "GLOBAL",
-      "headline": "ECB and Riksbank sign agreement for Sweden to join the T2 payment system",
-      "take": "The ECB said on Nov. 25 it concluded an agreement with Sveriges Riksbank for Sweden to join T2, the Eurosystem's real-time gross settlement system. The T2 currency participation agreement was signed by ECB President Christine Lagarde and Riksbank Governor Erik Thedéen. AlphaGen read: this is payments plumbing rather than monetary policy, extending Eurosystem settlement infrastructure to another currency.",
-      "source_name": "European Central Bank",
-      "source_url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html",
-      "checked": "2026-11-28T17:38:44Z"
-    },
-    {
-      "id": "2026-11-28-ecb-srep-2026-results-euro-area-banks-resilient-priorities-2027-29",
-      "time": "2026-11-28T18:16:44Z",
-      "tag": "CREDIT",
-      "headline": "ECB's 2026 SREP results: euro-area banks resilient despite heightened uncertainty",
-      "take": "The ECB Governing Council did not object on Nov. 9 to publishing the aggregated SREP 2026 results, which the ECB says show the euro-area banking sector has continued to be resilient amid heightened economic and geopolitical uncertainty. On Nov. 12 it also cleared publication of the 2026 risks and priorities exercise, listing supervisory priorities for 2027-29. AlphaGen read: supervisors are describing sector health in steady terms while setting a three-year agenda.",
-      "source_name": "European Central Bank",
-      "source_url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html",
-      "checked": "2026-11-28T17:38:44Z"
-    },
-    {
-      "id": "2026-11-28-ecb-fsr-nov-2026-special-features-ai-cybersecurity-large-ipos-passive",
-      "time": "2026-11-28T18:28:44Z",
-      "tag": "CREDIT",
-      "headline": "ECB Financial Stability Review: AI, cyber risk and large IPOs get special features",
-      "take": "The ECB's November 2026 Financial Stability Review, published Nov. 18, carries three special features: financial stability implications of AI adoption in the real economy and financial industry, the interplay between AI and cybersecurity, and the implications of large IPOs and equity issuance and how they interact with the trend toward passive investing. AlphaGen read: the ECB is flagging equity-market structure and AI as live stability topics alongside its usual vulnerability overview.",
-      "source_name": "European Central Bank",
-      "source_url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html",
-      "checked": "2026-11-28T17:38:44Z"
-    },
-    {
-      "id": "2026-11-28-fred-10y-real-yield-nov25-2p73-down-15bp-on-week",
-      "time": "2026-11-28T16:41:00Z",
-      "tag": "RATES",
-      "headline": "10-year real yield 2.73% on Nov. 25, down 15bp from 2.88% on Nov. 18",
-      "take": "FRED shows the 10-year inflation-indexed (TIPS) yield at 2.73% on Nov. 25, versus 2.79% on Nov. 24 and 2.88% on Nov. 18. The nominal 10-year yield fell from 5.07% to 4.85% over the same span, a 22bp drop, and the 10-year breakeven was 2.12% on Nov. 25. AlphaGen read: about two-thirds of the week's decline in the 10-year yield came from the real component rather than from lower inflation compensation.",
-      "source_name": "FRED, Federal Reserve Bank of St. Louis (DFII10, DGS10, T10YIE)",
-      "source_url": "https://fred.stlouisfed.org/series/DFII10",
-      "checked": "2026-11-28T16:39:47Z"
-    },
-    {
-      "id": "2026-11-28-fred-credit-tiers-nov26-bbb-1p24-bb-2p28-ccc-14p17",
-      "time": "2026-11-28T16:51:00Z",
-      "tag": "CREDIT",
-      "headline": "Credit spreads wider on Nov. 26 than Nov. 19: BBB 1.24%, BB 2.28%, CCC 14.17%",
-      "take": "ICE BofA option-adjusted spreads on FRED were 1.24% for BBB (from 1.17% on Nov. 19), 2.28% for BB (from 2.10%) and 14.17% for CCC and lower (from 13.61%) on Nov. 26. That is 7bp, 18bp and 56bp wider, respectively. AlphaGen read: the widening was largest in the lowest-rated tier, so the week's move was a rise in compensation for credit risk that grew with risk.",
-      "source_name": "FRED, Federal Reserve Bank of St. Louis (BAMLC0A4CBBB, BAMLH0A1HYBB, BAMLH0A3HYC)",
-      "source_url": "https://fred.stlouisfed.org/series/BAMLH0A3HYC",
-      "checked": "2026-11-28T16:39:47Z"
     }
   ]
 }
