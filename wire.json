@@ -1,6 +1,47 @@
 {
- "updated": "2026-12-05T20:39:49Z",
+ "updated": "2026-12-05T21:39:21Z",
  "items": [
+  {
+   "id": "2026-12-05-fed-h15-3y-5y-7y-yields-dec3-up-17-18-17bp-from-nov27",
+   "time": "2026-12-05T21:44:21Z",
+   "tag": "RATES",
+   "headline": "Fed H.15: 3-, 5- and 7-year Treasury yields up 17-18 bp from Nov. 27 to Dec. 3",
+   "take": "The Fed's H.15 release shows constant-maturity yields on Dec. 3 of 4.89% at 3 years, 4.92% at 5 years and 4.99% at 7 years, from 4.72%, 4.74% and 4.82% on Nov. 27. That is a rise of 17, 18 and 17 basis points. AlphaGen read: the middle of the curve moved by about the same amount, so the move was nearly uniform across these three maturities.",
+   "source_name": "Federal Reserve Board",
+   "source_url": "https://www.federalreserve.gov/releases/h15/",
+   "checked": "2026-12-05T21:39:21Z"
+  },
+  {
+   "id": "2026-12-05-fed-h15-1y-bill-4p49-dec3-27bp-above-3m-4p22",
+   "time": "2026-12-05T21:54:21Z",
+   "tag": "RATES",
+   "headline": "Fed H.15: 1-year bill 4.49% on Dec. 3, 27 bp above the 3-month at 4.22%",
+   "take": "Secondary-market Treasury bill yields in the H.15 release were 4.22% at 3 months and 4.49% at 1 year on Dec. 3, a 27 bp gap. On Nov. 27 they were 4.17% and 4.39%, a 22 bp gap. AlphaGen read: the bill curve between 3 months and 1 year steepened by 5 bp over the period.",
+   "source_name": "Federal Reserve Board",
+   "source_url": "https://www.federalreserve.gov/releases/h15/",
+   "checked": "2026-12-05T21:39:21Z"
+  },
+  {
+   "id": "2026-12-05-fed-h15-1m-treasury-4p29-dec3-40bp-above-effr-3p89",
+   "time": "2026-12-05T22:04:21Z",
+   "tag": "FED",
+   "headline": "Fed H.15: 1-month Treasury 4.29% on Dec. 3, 40 bp above the 3.89% funds rate",
+   "take": "The Fed's H.15 release lists the 1-month constant-maturity Treasury yield at 4.29% on Dec. 3, against an effective federal funds rate of 3.89%, a gap of 40 bp. The primary credit rate was 4.00% and the bank prime rate 7.00%. AlphaGen read: the shortest Treasury yield sat above the overnight policy rate.",
+   "source_name": "Federal Reserve Board",
+   "source_url": "https://www.federalreserve.gov/releases/h15/",
+   "checked": "2026-12-05T21:39:21Z"
+  },
+  {
+   "id": "2026-12-05-news-corp-8k-asx-daily-buyback-notices-1bn-program",
+   "time": "2026-12-05T22:14:21Z",
+   "tag": "EQUITIES",
+   "headline": "News Corp files ASX daily buy-back notices under $1B repurchase program",
+   "take": "News Corp filed a Form 8-K (Item 8.01) attaching two Appendix 3C daily buy-back notifications it provided to the Australian Securities Exchange for its Class A common stock. The filing says the program authorizes up to $1 billion of Class A and Class B shares, and the exhibit lists 357,131,404 Class A securities on issue. AlphaGen read: the filing describes the repurchase program as previously reported rather than newly authorized.",
+   "source_name": "SEC EDGAR, NWSA Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1564708/000156470826000275/0001564708-26-000275.txt",
+   "ticker": "NASDAQ:NWSA",
+   "checked": "2026-12-05T21:39:21Z"
+  },
   {
    "id": "2026-12-05-ffiec-camels-final-revisions-first-in-30-years",
    "time": "2026-12-05T20:41:49Z",
@@ -5057,46 +5098,6 @@
    "source_name": "Federal Reserve Board (Gov. Barr speech)",
    "source_url": "https://www.federalreserve.gov/newsevents/speech/barr20261118a.htm",
    "checked": "2026-11-29T15:39:27Z"
-  },
-  {
-   "id": "2026-11-29-waller-clearing-house-tokenized-markets-several-solutions",
-   "time": "2026-11-29T16:29:27Z",
-   "tag": "FED",
-   "headline": "Waller: tokenization \"still in the early innings\"; expects several solutions to emerge",
-   "take": "Governor Christopher Waller told The Clearing House annual conference on Nov. 17 that \"tokenization is still in the early innings of robust competition among new entrants, established firms, and combinations of each\" and that he finds it \"more likely that several different solutions will emerge to support different customers and use cases.\" He said open blockchain networks operating 24/7/365 offer a new paradigm for competition with traditional payment rails. AlphaGen read: the speech is about market structure and carries no figures or policy-rate signal.",
-   "source_name": "Federal Reserve Board (Gov. Waller speech)",
-   "source_url": "https://www.federalreserve.gov/newsevents/speech/waller20261117a.htm",
-   "checked": "2026-11-29T15:39:27Z"
-  },
-  {
-   "id": "2026-11-29-fred-retail-sales-oct-748p2b-up-6p8pct-vs-oct-2025",
-   "time": "2026-11-29T14:40:32Z",
-   "tag": "MACRO",
-   "headline": "Retail and food services sales $748.2B in October, 6.8% above a year earlier",
-   "take": "FRED's Census-sourced series shows seasonally adjusted retail and food services sales of $748,220 million in October 2026, versus $700,427 million in October 2025, a gain of 6.8% by our calculation. September was $746,637 million, so the monthly rise was 0.2%. AlphaGen read: the series is in current dollars, so the year-over-year gain includes price increases and is not a measure of real volumes.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis (Census Bureau)",
-   "source_url": "https://fred.stlouisfed.org/series/RSAFS",
-   "checked": "2026-11-29T14:40:32Z"
-  },
-  {
-   "id": "2026-11-29-fred-3mo-bill-4p34-above-fed-target-top-4p00",
-   "time": "2026-11-29T14:50:32Z",
-   "tag": "RATES",
-   "headline": "3-month Treasury yield 4.34% on Nov. 25, 34bp above the Fed's target range ceiling",
-   "take": "FRED shows the 3-month constant-maturity Treasury yield at 4.34% on Nov. 25, up from 4.19% on Nov. 6 and below a Nov. 23 reading of 4.37%. The Federal Reserve's federal funds target range on the series is 3.75% to 4.00%, so the 3-month yield sits 34 basis points above the top of the range. AlphaGen read: short bills are yielding more than the policy rate band.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis",
-   "source_url": "https://fred.stlouisfed.org/series/DGS3MO",
-   "checked": "2026-11-29T14:40:32Z"
-  },
-  {
-   "id": "2026-11-29-bls-cpi-oct-shelter-0p3-over-30pct-of-monthly-increase",
-   "time": "2026-11-29T15:00:32Z",
-   "tag": "MACRO",
-   "headline": "BLS: shelter index up 0.3% in October, over 30% of the monthly CPI increase",
-   "take": "BLS reports the CPI-U rose 0.4% in October on a seasonally adjusted basis after 0.6% in September, and that the shelter index rose 0.3%, accounting for over thirty percent of the monthly all items increase. The food index rose 0.5% and the energy index 0.7%. AlphaGen read: shelter is a large weight in the basket, so even a modest monthly rise there contributes a notable share of the headline change.",
-   "source_name": "U.S. Bureau of Labor Statistics",
-   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-   "checked": "2026-11-29T14:40:32Z"
   }
  ]
 }
