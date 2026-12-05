@@ -1,6 +1,56 @@
 {
-  "updated": "2026-12-05T16:38:33Z",
+  "updated": "2026-12-05T17:38:56Z",
   "items": [
+    {
+      "id": "2026-12-05-eia-summer-gas-generation-record-722bkwh-up-4pct",
+      "time": "2026-12-05T17:43:56Z",
+      "tag": "COMMODITIES",
+      "headline": "EIA: U.S. gas-fired power hit record 722 BkWh in summer 2026, up 4%",
+      "take": "EIA's Natural Gas Monthly shows U.S. natural gas-fired electricity generation rose to a record 722 billion kilowatthours over June–September 2026, up 4% (30.2 BkWh) from summer 2025. EIA said record-high temperatures raised space-cooling demand, and noted that growth in data center development and manufacturing activity has contributed to higher electricity demand. Natural gas held a 44% share of combined gas, renewables, coal and nuclear generation in both summers, so the record reflects a larger total pie rather than a bigger gas share.",
+      "source_name": "U.S. Energy Information Administration, Today in Energy",
+      "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68564",
+      "checked": "2026-12-05T17:38:56Z"
+    },
+    {
+      "id": "2026-12-05-eia-summer-renewables-380bkwh-up-13pct-solar-167gw",
+      "time": "2026-12-05T17:52:56Z",
+      "tag": "ENERGY",
+      "headline": "EIA: summer renewables output up 13% to 380 BkWh; solar capacity 167 GW",
+      "take": "EIA reported U.S. renewable generation rose 13% to 380 BkWh in summer 2026 (June–September), a new summer high, lifting renewables' share of combined gas, renewables, coal and nuclear generation from 21% to 23%. Wind generation increased 15%, and utility-scale solar capacity reached 167 gigawatts by August 2026, up 19% from a year earlier. EIA's November STEO forecasts renewable generation up 10% in summer 2027, to a 25% share, with gas-fired generation 1% lower; the forecast ties the direction of power-sector gas demand to the weather as much as to capacity.",
+      "source_name": "U.S. Energy Information Administration, Today in Energy",
+      "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68564",
+      "checked": "2026-12-05T17:38:56Z"
+    },
+    {
+      "id": "2026-12-05-fred-30y-minus-2y-0p56-dec3-from-0p63-nov25-1p24-year-ago",
+      "time": "2026-12-05T18:01:56Z",
+      "tag": "RATES",
+      "headline": "FRED: 30-year minus 2-year Treasury gap 0.56 pt on Dec. 3, from 0.63 on Nov. 25",
+      "take": "FRED shows the 30-year constant-maturity Treasury yield at 5.42% and the 2-year at 4.86% on Dec. 3, a gap of 0.56 percentage point versus 0.63 on Nov. 25 (5.24% and 4.61%) and 1.24 on Dec. 3, 2025 (4.73% and 3.49%). The 2-year has risen 25 bp since Nov. 25 while the 30-year has risen 18 bp. Front-end yields doing more of the moving is what flattens the long end of the curve, and the gap is now near its 2026 low of 0.53 on Sept. 21.",
+      "source_name": "FRED, Federal Reserve Bank of St. Louis (DGS30, DGS2)",
+      "source_url": "https://fred.stlouisfed.org/series/DGS30",
+      "checked": "2026-12-05T17:38:56Z"
+    },
+    {
+      "id": "2026-12-05-fred-2y-yield-52bp-above-3-month-dec3-from-27bp-nov25",
+      "time": "2026-12-05T18:10:56Z",
+      "tag": "RATES",
+      "headline": "FRED: 2-year Treasury yield 52 bp above 3-month bill on Dec. 3, from 27 bp on Nov. 25",
+      "take": "FRED shows the 2-year constant-maturity Treasury yield at 4.86% and the 3-month at 4.34% on Dec. 3, a 52 bp gap versus 27 bp on Nov. 25 (4.61% and 4.34%). The 3-month yield was unchanged at 4.34% across the period while the 2-year rose 25 bp. A 2-year yield that moves while the 3-month holds still means the change is in how markets price the path of policy beyond the next few months, not in the current bill rate.",
+      "source_name": "FRED, Federal Reserve Bank of St. Louis (DGS2, DGS3MO)",
+      "source_url": "https://fred.stlouisfed.org/series/DGS2",
+      "checked": "2026-12-05T17:38:56Z"
+    },
+    {
+      "id": "2026-12-05-bls-nov-jobless-rates-adult-men-3p7-women-3p6-hispanic-4p5",
+      "time": "2026-12-05T18:19:56Z",
+      "tag": "MACRO",
+      "headline": "BLS: November jobless rates adult men 3.7%, adult women 3.6%, Hispanic 4.5%",
+      "take": "BLS reported the November unemployment rate was 4.0% overall, versus 4.5% a year earlier, with adult men at 3.7%, adult women at 3.6% and Hispanic workers at 4.5%; BLS said these showed little or no change over the month. The labor force participation rate was 61.8% and the employment-population ratio 59.3%, both little changed since January. With payrolls at -6,000 for the month, a steady jobless rate alongside flat participation is the household-survey picture the Fed will weigh at its Dec. 8-9 meeting.",
+      "source_name": "U.S. Bureau of Labor Statistics, Employment Situation (November 2026)",
+      "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+      "checked": "2026-12-05T17:38:56Z"
+    },
     {
       "id": "2026-12-05-bls-oct-cpi-headline-0p4-core-0p3-ahead-of-dec-10",
       "time": "2026-12-05T16:40:33Z",
@@ -5046,56 +5096,6 @@
       "source_name": "U.S. Bureau of Labor Statistics via FRED, Federal Reserve Bank of St. Louis (CPILFESL)",
       "source_url": "https://fred.stlouisfed.org/series/CPILFESL",
       "checked": "2026-11-29T11:39:00Z"
-    },
-    {
-      "id": "2026-11-29-fred-core-pce-price-index-oct-6mo-annualized-3p0-vs-3mo-3p6",
-      "time": "2026-11-29T11:51:00Z",
-      "tag": "FED",
-      "headline": "Core PCE price index up 3.0% annualized over six months to October, 3.6% over three",
-      "take": "FRED's PCE price index excluding food and energy (PCEPILFE) rose from 129.395 in April to 131.312 in October, 3.0% annualized over six months (computed). From July (130.148) to October the annualized pace was 3.6% (computed). BEA reported the October core PCE price index up 3.3% from a year earlier. AlphaGen read: the three-month pace is running faster than the six-month pace.",
-      "source_name": "U.S. Bureau of Economic Analysis via FRED, Federal Reserve Bank of St. Louis (PCEPILFE)",
-      "source_url": "https://fred.stlouisfed.org/series/PCEPILFE",
-      "checked": "2026-11-29T11:39:00Z"
-    },
-    {
-      "id": "2026-11-29-fred-cpi-all-items-oct-6mo-annualized-3p1-vs-3mo-5p7",
-      "time": "2026-11-29T12:01:00Z",
-      "tag": "MACRO",
-      "headline": "CPI all-items index up 3.1% annualized over six months to October, 5.7% over three",
-      "take": "FRED's seasonally adjusted CPI for all urban consumers (CPIAUCSL) rose from 332.407 in April to 337.476 in October, a 3.1% annualized pace over six months (computed). Over the three months from July (332.813) the pace was 5.7% annualized (computed). AlphaGen read: the gap between the two windows is larger for headline than for core (2.7% vs 3.7% annualized), so the recent speed-up is not confined to core categories.",
-      "source_name": "U.S. Bureau of Labor Statistics via FRED, Federal Reserve Bank of St. Louis (CPIAUCSL)",
-      "source_url": "https://fred.stlouisfed.org/series/CPIAUCSL",
-      "checked": "2026-11-29T11:39:00Z"
-    },
-    {
-      "id": "2026-11-29-fred-retail-sales-oct-month-gain-0p2-after-0p8-sep-1p5-aug",
-      "time": "2026-11-29T12:11:00Z",
-      "tag": "MACRO",
-      "headline": "Retail and food services sales up 0.2% in October after 0.8% in September",
-      "take": "FRED's seasonally adjusted advance retail and food services sales (RSAFS) were $748.2 billion in October, up $1.6 billion (0.2%) from $746.6 billion in September (computed). The prior monthly changes were +0.8% in September and +1.5% in August, after a 0.4% decline in July (computed from the series). AlphaGen read: monthly gains have narrowed in each of the last three months.",
-      "source_name": "U.S. Census Bureau via FRED, Federal Reserve Bank of St. Louis (RSAFS)",
-      "source_url": "https://fred.stlouisfed.org/series/RSAFS",
-      "checked": "2026-11-29T11:39:00Z"
-    },
-    {
-      "id": "2026-11-29-bls-nov-real-earnings-due-dec10-after-oct-flat-all-employees",
-      "time": "2026-11-29T12:21:00Z",
-      "tag": "MACRO",
-      "headline": "BLS: November real earnings due Dec. 10; October real hourly pay flat for all employees",
-      "take": "BLS says its Real Earnings release for November 2026 is scheduled for Thursday, December 10, 2026, at 8:30 a.m. ET. The October release showed real average hourly earnings for all employees unchanged, as a 0.4% rise in average hourly earnings matched a 0.4% rise in CPI-U. For production and nonsupervisory employees, real hourly earnings rose 0.1% and real weekly earnings fell 0.3% on a 0.3% shorter workweek. AlphaGen read: the November print will be the next test of whether pay is keeping pace with prices.",
-      "source_name": "U.S. Bureau of Labor Statistics, Real Earnings - October 2026",
-      "source_url": "https://www.bls.gov/news.release/realer.nr0.htm",
-      "checked": "2026-11-29T11:39:00Z"
-    },
-    {
-      "id": "2026-11-29-bls-oct-manufacturing-plus-19k-101k-since-dec-2025-low",
-      "time": "2026-11-29T04:19:00Z",
-      "tag": "MACRO",
-      "headline": "BLS: manufacturing added 19,000 jobs in October, 101,000 since a December 2025 low",
-      "take": "In its October Employment Situation report (released Nov. 6), BLS says manufacturing employment continued to trend up (+19,000) and has increased by 101,000 since a recent low in December 2025. October gains occurred in computer and electronic product manufacturing (+7,000), machinery manufacturing (+4,000), and primary metal manufacturing (+4,000). BLS also reports the manufacturing average workweek was unchanged at 40.5 hours, with overtime up 0.1 hour to 3.1 hours. AlphaGen read: the three named industries account for 15,000 of the month's 19,000 gain (computed).",
-      "source_name": "U.S. Bureau of Labor Statistics, The Employment Situation - October 2026",
-      "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
-      "checked": "2026-11-29T03:39:00Z"
     }
   ]
 }
