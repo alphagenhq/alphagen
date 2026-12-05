@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-04T19:11:59Z",
+ "updated": "2026-12-05T01:52:28Z",
  "items": [
+  {
+   "id": "live-0001140361-26-047053-5.02",
+   "time": "2026-12-04T22:07:47Z",
+   "tag": "EQUITIES",
+   "live": true,
+   "headline": "Bristol Myers Squibb reports an executive or board change",
+   "take": "Bristol Myers Squibb reported a change among its officers or directors in an SEC filing (Form 8-K, Item 5.02). Filed 5:07 PM ET, Dec 4.",
+   "source_name": "SEC EDGAR, BMY Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/14272/000114036126047053/0001140361-26-047053-index.htm",
+   "ticker": "NYSE:BMY"
+  },
+  {
+   "id": "live-0000950157-26-001314-1.01",
+   "time": "2026-12-04T21:21:29Z",
+   "tag": "DEALS",
+   "live": true,
+   "headline": "Occidental Petroleum discloses a material agreement",
+   "take": "Occidental Petroleum reported entering a material definitive agreement in an SEC filing (Form 8-K, Item 1.01). Filed 4:21 PM ET, Dec 4.",
+   "source_name": "SEC EDGAR, OXY Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/797468/000095015726001314/0000950157-26-001314-index.htm",
+   "ticker": "NYSE:OXY"
+  },
   {
    "id": "live-0001193125-26-487753-5.02",
    "time": "2026-12-04T13:15:13Z",
@@ -3278,28 +3300,6 @@
    "source_name": "SEC EDGAR, RCL Form 8-K",
    "source_url": "https://www.sec.gov/Archives/edgar/data/884887/000088488726000042/0000884887-26-000042-index.htm",
    "ticker": "NYSE:RCL"
-  },
-  {
-   "id": "live-0000036966-26-000184-5.02",
-   "time": "2026-10-27T10:17:15Z",
-   "tag": "EQUITIES",
-   "live": true,
-   "headline": "First Horizon reports an executive or board change",
-   "take": "First Horizon reported a change among its officers or directors in an SEC filing (Form 8-K, Item 5.02). Filed 6:17 AM ET, Oct 27. AlphaGen's breakdown follows on the Wire.",
-   "source_name": "SEC EDGAR, FHN Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/36966/000003696626000184/0000036966-26-000184-index.htm",
-   "ticker": "NYSE:FHN"
-  },
-  {
-   "id": "live-0001628280-26-067381-2.02",
-   "time": "2026-10-27T10:05:34Z",
-   "tag": "EARNINGS",
-   "live": true,
-   "headline": "United Parcel Service releases financial results",
-   "take": "United Parcel Service filed its results announcement with the SEC (Form 8-K, Item 2.02). Filed 6:05 AM ET, Oct 27. AlphaGen's breakdown follows on the Wire.",
-   "source_name": "SEC EDGAR, UPS Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1090727/000162828026067381/0001628280-26-067381-index.htm",
-   "ticker": "NYSE:UPS"
   }
  ]
 }
