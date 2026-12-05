@@ -1,6 +1,46 @@
 {
-  "updated": "2026-12-05T15:39:34Z",
+  "updated": "2026-12-05T16:38:33Z",
   "items": [
+    {
+      "id": "2026-12-05-bls-oct-cpi-headline-0p4-core-0p3-ahead-of-dec-10",
+      "time": "2026-12-05T16:40:33Z",
+      "tag": "MACRO",
+      "headline": "BLS: October CPI-U up 0.4% after 0.6% in September; core up 0.3% for third month",
+      "take": "BLS reported the seasonally adjusted CPI-U rose 0.4% in October after 0.6% in September, and the index for all items less food and energy rose 0.3% in October, as it did in September and August. BLS did not collect October 2025 survey data because of a lapse in appropriations, so it cannot publish 12-month changes for most October 2026 indexes. The November CPI is scheduled for Dec. 10 at 8:30 a.m. ET; the same-pace core readings give that release a steady baseline to be compared against.",
+      "source_name": "U.S. Bureau of Labor Statistics, CPI Summary (October 2026)",
+      "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+      "checked": "2026-12-05T16:38:33Z"
+    },
+    {
+      "id": "2026-12-05-fred-henry-hub-3p14-dec1-from-3p29-nov25",
+      "time": "2026-12-05T16:52:33Z",
+      "tag": "ENERGY",
+      "headline": "FRED: Henry Hub natural gas spot $3.14/MMBtu on Dec. 1, from $3.29 on Nov. 25",
+      "take": "FRED's Henry Hub spot series (DHHNGSP) shows $3.14 on Dec. 1, down $0.15 from $3.29 on Nov. 25; it was $3.10 on Nov. 30 and $3.29 on Nov. 27. Over Nov. 25 to Dec. 1 the Brent and WTI crude series on FRED rose, so gas and oil spot readings moved in opposite directions in this window.",
+      "source_name": "FRED, Federal Reserve Bank of St. Louis (Henry Hub Natural Gas Spot Price)",
+      "source_url": "https://fred.stlouisfed.org/series/DHHNGSP",
+      "checked": "2026-12-05T16:38:33Z"
+    },
+    {
+      "id": "2026-12-05-fred-ig-oas-0p93-dec3-from-0p99-nov26",
+      "time": "2026-12-05T17:04:33Z",
+      "tag": "CREDIT",
+      "headline": "FRED: Investment-grade option-adjusted spread 0.93 pt on Dec. 3, from 0.99 on Nov. 26",
+      "take": "The ICE BofA US Corporate Index option-adjusted spread on FRED (BAMLC0A0CM) was 0.93 percentage point on Dec. 3, down 0.06 point from 0.99 on Nov. 26, and has declined each day from 0.97 on Nov. 27. A narrowing spread means the extra yield on investment-grade corporate bonds over Treasuries has been shrinking, which is consistent with calmer credit conditions in this window.",
+      "source_name": "FRED, Federal Reserve Bank of St. Louis (ICE BofA US Corporate Index OAS)",
+      "source_url": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
+      "checked": "2026-12-05T16:38:33Z"
+    },
+    {
+      "id": "2026-12-05-bls-oct-cpi-services-ex-energy-0p3-core-goods-0p2-transport-svcs-0p8",
+      "time": "2026-12-05T17:16:33Z",
+      "tag": "MACRO",
+      "headline": "BLS: October CPI services less energy +0.3%, core goods +0.2%, transportation services +0.8%",
+      "take": "In BLS's Table A, services less energy services rose 0.3% in October, commodities less food and energy commodities rose 0.2%, and transportation services rose 0.8%, after 0.6% in September. Shelter rose 0.3%, and new vehicles rose 0.2% while used cars and trucks fell 1.2%. The split shows the 0.3% core gain came from both services and goods rather than one category.",
+      "source_name": "U.S. Bureau of Labor Statistics, CPI Summary (October 2026)",
+      "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+      "checked": "2026-12-05T16:38:33Z"
+    },
     {
       "id": "2026-12-05-treasury-bill-calendar-dec7-10-seven-auctions",
       "time": "2026-12-05T15:45:00Z",
@@ -5056,46 +5096,6 @@
       "source_name": "U.S. Bureau of Labor Statistics, The Employment Situation - October 2026",
       "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
       "checked": "2026-11-29T03:39:00Z"
-    },
-    {
-      "id": "2026-11-29-ecb-gc-payment-attitudes-study-2026-digital-payments-cash-role",
-      "time": "2026-11-29T03:41:00Z",
-      "tag": "GLOBAL",
-      "headline": "ECB: 2026 study finds euro-area consumers using more digital payments, cash still important",
-      "take": "The ECB's Governing Council took note of the results of the 2026 study on the payment attitudes of consumers in the euro area on 12 November 2026 and approved its publication. The results show that consumers are increasingly using digital means of payment, while cash continues to play an important role, and that consumers' own preferences remain stable. AlphaGen read: the ECB is describing a shift in how people pay, not a shift in what they say they prefer.",
-      "source_name": "European Central Bank, Decisions taken by the Governing Council (November 2026)",
-      "source_url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html",
-      "checked": "2026-11-29T03:39:00Z"
-    },
-    {
-      "id": "2026-11-29-bea-mne-2024-us-parents-21p7pct-private-employment-india-mexico-uk",
-      "time": "2026-11-29T03:53:00Z",
-      "tag": "MACRO",
-      "headline": "BEA: U.S. parents were 21.7% of U.S. private employment in 2024; affiliates largest in India, Mexico, UK",
-      "take": "BEA reports U.S. parents accounted for 21.7 percent of total U.S. private industry employment in 2024, down from 21.9 percent in 2023, and 67.6 percent of worldwide U.S. multinational employment, down from 68.1 percent. Employment abroad by foreign affiliates rose 2.7 percent to 14.3 million and was largest in India, Mexico, and the United Kingdom. AlphaGen read: employment growth at foreign affiliates (2.7%) outpaced that at U.S. parents in the U.S. (0.1%) in 2024.",
-      "source_name": "U.S. Bureau of Economic Analysis, Activities of U.S. Multinational Enterprises, 2024",
-      "source_url": "https://www.bea.gov/news/2026/activities-us-multinational-enterprises-2024",
-      "checked": "2026-11-29T03:39:00Z"
-    },
-    {
-      "id": "2026-11-29-bea-mne-2023-revisions-parent-capex-891p9b-rd-481p5b",
-      "time": "2026-11-29T04:05:00Z",
-      "tag": "MACRO",
-      "headline": "BEA revises 2023 U.S. parent capex to $891.9B and R&D to $481.5B in multinational data",
-      "take": "BEA's update to 2023 multinational statistics lifts U.S. parents' expenditures for property, plant, and equipment to $891.9 billion from a preliminary $886.1 billion, and their R&D expenditures to $481.5 billion from $476.6 billion. For majority-owned foreign affiliates, 2023 capex was revised down to $214.0 billion from $216.2 billion and R&D up to $84.1 billion from $81.7 billion. AlphaGen read: the 2023 base for the 2024 growth rates moved by about 0.7% for parent capex, 1.0% for parent R&D and 2.9% for affiliate R&D (computed).",
-      "source_name": "U.S. Bureau of Economic Analysis, Activities of U.S. Multinational Enterprises, 2024",
-      "source_url": "https://www.bea.gov/news/2026/activities-us-multinational-enterprises-2024",
-      "checked": "2026-11-29T03:39:00Z"
-    },
-    {
-      "id": "2026-11-29-ppi-oct-processed-intermediate-goods-14p6-12mo-largest-since-jul-2022",
-      "time": "2026-11-29T02:45:00Z",
-      "tag": "MACRO",
-      "headline": "PPI: processed intermediate goods up 14.6% in 12 months to October, most since July 2022",
-      "take": "BLS reports prices for processed goods for intermediate demand advanced 0.4 percent in October, the third consecutive rise, and increased 14.6 percent for the 12 months ended in October, the largest 12-month rise since 17.2 percent in July 2022. Within the month, processed materials less foods and energy moved up 0.9 percent and processed foods and feeds advanced 1.0 percent, while processed energy goods declined 1.6 percent. AlphaGen read: the upstream goods gauge is running at its fastest 12-month pace in more than four years, even with energy goods lower on the month.",
-      "source_name": "U.S. Bureau of Labor Statistics, Producer Price Index, October 2026",
-      "source_url": "https://www.bls.gov/news.release/ppi.nr0.htm",
-      "checked": "2026-11-29T02:39:00Z"
     }
   ]
 }
