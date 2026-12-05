@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-05T22:38:40Z",
+ "updated": "2026-12-05T23:40:05Z",
  "items": [
+  {
+   "id": "2026-12-05-fred-10y-breakeven-2p11-dec4-2026-low-vs-2p50-may4",
+   "time": "2026-12-05T23:45:05Z",
+   "tag": "MACRO",
+   "headline": "FRED: 10-year breakeven 2.11% on Dec. 4, lowest of 2026; high was 2.50% on May 4",
+   "take": "FRED's 10-year breakeven inflation rate was 2.11% on Dec. 4, the lowest reading in its 2026 daily series, below 2.12% on Nov. 24 and Nov. 25. The 2026 high was 2.50% on May 4, so the measure is 39 bp under that peak (AlphaGen calculation). AlphaGen read: market-implied 10-year inflation compensation sits at its low for the year even as nominal and real yields are near their highs.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis",
+   "source_url": "https://fred.stlouisfed.org/series/T10YIE",
+   "checked": "2026-12-05T23:40:05Z"
+  },
+  {
+   "id": "2026-12-05-fred-10y-real-yield-2p95-dec3-ties-2026-high-oct5",
+   "time": "2026-12-05T23:56:05Z",
+   "tag": "RATES",
+   "headline": "FRED: 10-year real yield 2.95% on Dec. 3, matching its 2026 high of Oct. 5",
+   "take": "FRED's 10-year Treasury inflation-indexed yield was 2.95% on Dec. 3, equal to the 2026 high first set on Oct. 5. The 2026 low was 1.72% on Feb. 27, so the real yield is 123 bp above it (AlphaGen calculation). AlphaGen read: borrowing costs adjusted for expected inflation are as high as they have been this year.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis",
+   "source_url": "https://fred.stlouisfed.org/series/DFII10",
+   "checked": "2026-12-05T23:40:05Z"
+  },
+  {
+   "id": "2026-12-05-fred-10y-1p19-pts-above-effr-dec3-from-0p97-nov25",
+   "time": "2026-12-06T00:07:05Z",
+   "tag": "FED",
+   "headline": "FRED: 10-year Treasury 1.19 points above the effective funds rate on Dec. 3, from 0.97 on Nov. 25",
+   "take": "The 10-year Treasury yield was 5.08% on Dec. 3 and the effective federal funds rate 3.89%, a gap of 1.19 percentage points; on Nov. 25 the readings were 4.85% and 3.88%, a gap of 0.97 points (AlphaGen calculations from FRED data). AlphaGen read: the 10-year rose 23 bp while the policy-rate benchmark moved 1 bp, so the widening came almost entirely from the long end.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis",
+   "source_url": "https://fred.stlouisfed.org/series/DGS10",
+   "checked": "2026-12-05T23:40:05Z"
+  },
+  {
+   "id": "2026-12-05-fred-2y-4p86-3m-4p34-dec3-below-2026-highs-4p92-4p37",
+   "time": "2026-12-06T00:18:05Z",
+   "tag": "RATES",
+   "headline": "FRED: 2-year 4.86% and 3-month 4.34% on Dec. 3, 6 bp and 3 bp below 2026 highs",
+   "take": "FRED shows the 2-year Treasury yield at 4.86% on Dec. 3 against a 2026 high of 4.92% on Sept. 28, 6 bp higher (AlphaGen calculation). The 3-month yield was 4.34% against a 2026 high of 4.37% on Nov. 23, 3 bp higher. AlphaGen read: short-dated yields are within a few basis points of their yearly peaks while the effective funds rate is 3.89%.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis",
+   "source_url": "https://fred.stlouisfed.org/series/DGS2",
+   "checked": "2026-12-05T23:40:05Z"
+  },
   {
    "id": "2026-12-05-bls-oct-cpi-gasoline-up-1p0-after-9p1-12mo-37p4",
    "time": "2026-12-05T22:41:40Z",
@@ -5058,46 +5098,6 @@
    "source_name": "Bank of Canada",
    "source_url": "https://www.bankofcanada.ca/2026/11/speech-toni-gravelle-2026-11-18/",
    "checked": "2026-11-29T17:44:33Z"
-  },
-  {
-   "id": "2026-11-29-fred-building-permits-oct-1297k-lowest-since-may-2020",
-   "time": "2026-11-29T16:47:23Z",
-   "tag": "HOUSING",
-   "headline": "Building permits 1.297M in October, down 7.2% from September; lowest since May 2020",
-   "take": "Census building permits, as published on FRED, were 1,297 thousand at a seasonally adjusted annual rate in October versus 1,398 thousand in September (down 7.2%) and 1,418 thousand in October 2025 (down 8.5%). AlphaGen's check of the FRED history finds no lower reading since May 2020 (1,251 thousand). Permits came in 12 thousand below the 1,309 thousand October housing starts figure, so the pipeline of newly authorized units did not keep pace with the month's starts.",
-   "source_name": "U.S. Census Bureau via FRED (PERMIT)",
-   "source_url": "https://fred.stlouisfed.org/series/PERMIT",
-   "checked": "2026-11-29T16:45:23Z"
-  },
-  {
-   "id": "2026-11-29-bls-oct-aug-sep-payroll-revisions-combined-plus-84k",
-   "time": "2026-11-29T16:59:23Z",
-   "tag": "MACRO",
-   "headline": "BLS: August and September payroll gains revised up a combined 84,000",
-   "take": "BLS said August's payroll change was revised up by 53,000, from +133,000 to +186,000, and September's by 31,000, from +29,000 to +60,000. With these revisions, employment in August and September combined is 84,000 higher than previously reported. The upward revisions leave the prior two months' gains stronger than first published, so October's 165,000 follows a firmer base than the first estimates showed.",
-   "source_name": "U.S. Bureau of Labor Statistics (Employment Situation, October 2026)",
-   "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
-   "checked": "2026-11-29T16:45:23Z"
-  },
-  {
-   "id": "2026-11-29-bls-oct-payrolls-165k-vs-48k-12-month-average",
-   "time": "2026-11-29T17:11:23Z",
-   "tag": "MACRO",
-   "headline": "BLS: October payroll gain of 165,000 was above the 48,000 average of the prior 12 months",
-   "take": "Total nonfarm payroll employment rose by 165,000 in October, versus an average monthly gain of 48,000 over the prior 12 months, BLS reported. AlphaGen's calculation puts October at about 3.4 times that average. The unemployment rate was 4.1 percent, within the 4.1 to 4.3 percent range BLS says it has held since March.",
-   "source_name": "U.S. Bureau of Labor Statistics (Employment Situation, October 2026)",
-   "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
-   "checked": "2026-11-29T16:45:23Z"
-  },
-  {
-   "id": "2026-11-29-fred-walcl-5wk-oct21-nov25-6732b-down-21p6b",
-   "time": "2026-11-29T17:23:23Z",
-   "tag": "FED",
-   "headline": "Fed balance sheet $6.732T on Nov. 25, down $21.6B from Oct. 21",
-   "take": "The Federal Reserve's total assets (WALCL on FRED) were $6,732,044 million on Nov. 25, versus $6,753,604 million on Oct. 21, a decline of $21.6 billion over five weeks. In between, the weekly readings were 6,745,635 (Oct. 28), 6,748,145 (Nov. 4), 6,758,867 (Nov. 11) and 6,741,452 (Nov. 18), in millions. AlphaGen read: the balance sheet has drifted in a narrow band rather than moving in one direction.",
-   "source_name": "Board of Governors of the Federal Reserve System via FRED (WALCL)",
-   "source_url": "https://fred.stlouisfed.org/series/WALCL",
-   "checked": "2026-11-29T16:45:23Z"
   }
  ]
 }
