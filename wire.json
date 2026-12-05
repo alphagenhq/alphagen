@@ -1,6 +1,46 @@
 {
-  "updated": "2026-12-05T18:40:06Z",
+  "updated": "2026-12-05T19:39:21Z",
   "items": [
+    {
+      "id": "2026-12-05-fed-open-board-meeting-dec10-capital-rules-10am",
+      "time": "2026-12-05T19:42:21Z",
+      "tag": "FED",
+      "headline": "Fed Board sets Dec. 10 open meeting on final risk-based capital rules",
+      "take": "The Federal Reserve Board's notice, dated Dec. 3, schedules an open meeting for 10:00 a.m. on Thursday, Dec. 10 at the Martin Building in Washington, with a webcast. The single listed item is discussion of final rules to revise risk-based capital requirements, including adjustments to the surcharge for U.S. global systemically important banking organizations. AlphaGen read: the meeting falls on the same day as the November CPI release, scheduled for 8:30 a.m. ET.",
+      "source_name": "Federal Reserve Board",
+      "source_url": "https://www.federalreserve.gov/aboutthefed/boardmeetings/20261210open.htm",
+      "checked": "2026-12-05T19:39:21Z"
+    },
+    {
+      "id": "2026-12-05-fred-5y-breakeven-2p12-dec4-from-2p33-year-ago",
+      "time": "2026-12-05T19:53:21Z",
+      "tag": "RATES",
+      "headline": "FRED: 5-year breakeven inflation rate 2.12% on Dec. 4, from 2.33% a year ago",
+      "take": "The 5-year breakeven inflation rate was 2.12% on Dec. 4, down 8 bp from 2.20% on Dec. 1 and 21 bp below the 2.33% recorded on Dec. 4, 2025. The breakeven is the gap between the nominal 5-year Treasury yield and the 5-year TIPS yield. AlphaGen read: the market-implied inflation compensation has eased even as October CPI printed 0.4%.",
+      "source_name": "Federal Reserve Bank of St. Louis (FRED, T5YIE)",
+      "source_url": "https://fred.stlouisfed.org/series/T5YIE",
+      "checked": "2026-12-05T19:39:21Z"
+    },
+    {
+      "id": "2026-12-05-fred-3m-bill-4p34-dec3-62bp-above-year-ago-45bp-above-effr",
+      "time": "2026-12-05T20:04:21Z",
+      "tag": "RATES",
+      "headline": "FRED: 3-month Treasury yield 4.34% on Dec. 3, 62 bp above a year ago",
+      "take": "The 3-month constant-maturity Treasury yield was 4.34% on Dec. 3, versus 3.72% on Dec. 3, 2025, a 62 bp rise. The effective federal funds rate was 3.89% on both dates, so the 3-month yield sits 45 bp above it today. AlphaGen read: bill yields remain well above the policy-rate benchmark.",
+      "source_name": "Federal Reserve Bank of St. Louis (FRED, DGS3MO and DFF)",
+      "source_url": "https://fred.stlouisfed.org/series/DGS3MO",
+      "checked": "2026-12-05T19:39:21Z"
+    },
+    {
+      "id": "2026-12-05-fred-sofr-3p93-dec3-4bp-above-effr-from-7bp-nov25",
+      "time": "2026-12-05T20:15:21Z",
+      "tag": "RATES",
+      "headline": "FRED: SOFR 3.93% on Dec. 3, 4 bp above the effective fed funds rate",
+      "take": "The Secured Overnight Financing Rate was 3.93% on Dec. 3 against an effective federal funds rate of 3.89%, a 4 bp gap. On Nov. 25 SOFR was 3.95% against 3.88%, a 7 bp gap. AlphaGen read: the secured-funding premium over the unsecured benchmark narrowed this week as SOFR eased from 4.02% on Dec. 1.",
+      "source_name": "Federal Reserve Bank of St. Louis (FRED, SOFR and DFF)",
+      "source_url": "https://fred.stlouisfed.org/series/SOFR",
+      "checked": "2026-12-05T19:39:21Z"
+    },
     {
       "id": "2026-12-05-ecb-ai-programme-4700-users-1p7m-requests-700-ideas",
       "time": "2026-12-05T18:42:06Z",
@@ -5055,47 +5095,6 @@
       "source_name": "U.S. Bureau of Labor Statistics",
       "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
       "checked": "2026-11-29T13:40:03Z"
-    },
-    {
-      "id": "2026-11-29-nwsa-second-asx-buyback-notices-nov27-8k-357m-class-a-shares",
-      "time": "2026-11-29T14:26:00Z",
-      "tag": "EQUITIES",
-      "ticker": "NASDAQ:NWSA",
-      "headline": "News Corp files two more ASX daily buy-back notices under $1B program",
-      "take": "News Corp's Form 8-K filed Nov. 27 (Item 8.01) attaches two ASX Appendix 3C daily buy-back notifications as Exhibits 99.1 and 99.2; the first is dated Nov. 26, 2026 and lists 357,131,404 Class A shares on issue and Goldman Sachs & Co. LLC as broker. The program permits repurchases of up to an aggregate US$1 billion of Class A and Class B common stock, and no ASX-listed CDIs will be repurchased. AlphaGen read: the filing is an ASX-rule disclosure and, in the text read here, does not itself state a repurchase amount.",
-      "source_name": "SEC EDGAR, NWSA Form 8-K",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1564708/000156470826000270/0001564708-26-000270.txt",
-      "checked": "2026-11-29T13:40:03Z"
-    },
-    {
-      "id": "2026-11-29-fred-10yr-485-46bp-below-oct-peak-88bp-above-feb-low",
-      "time": "2026-11-29T12:44:00Z",
-      "tag": "RATES",
-      "headline": "10-year Treasury yield 46bp below its October peak, 88bp above February low",
-      "take": "FRED's daily 10-year constant-maturity yield (DGS10) was 4.85% on Nov. 25, versus a 5.31% high on Oct. 5 and a 3.97% low on Feb. 27 within the past year of daily data. That is 46bp below the peak and 88bp above the trough (computed). AlphaGen read: the yield has retraced about a third of its climb from the February low, but it still sits far closer to the high than the low.",
-      "source_name": "Board of Governors of the Federal Reserve System (H.15) via FRED, Federal Reserve Bank of St. Louis (DGS10)",
-      "source_url": "https://fred.stlouisfed.org/series/DGS10",
-      "checked": "2026-11-29T12:41:00Z"
-    },
-    {
-      "id": "2026-11-29-fred-30yr-5p24-43bp-below-oct-peak-2yr-31bp-below-sep-peak",
-      "time": "2026-11-29T12:51:00Z",
-      "tag": "RATES",
-      "headline": "30-year yield 43bp below its October high; 2-year 31bp below its September high",
-      "take": "FRED shows the 30-year Treasury yield at 5.24% on Nov. 25, against a 5.67% peak on Oct. 7 (43bp lower, computed). The 2-year yield was 4.61%, versus a 4.92% peak on Sept. 28 (31bp lower) and a 3.38% low on Feb. 27 (123bp higher), all computed from daily data over the past year. AlphaGen read: the long end has pulled back further than the 2-year from its peak.",
-      "source_name": "Board of Governors of the Federal Reserve System (H.15) via FRED, Federal Reserve Bank of St. Louis (DGS30, DGS2)",
-      "source_url": "https://fred.stlouisfed.org/series/DGS30",
-      "checked": "2026-11-29T12:41:00Z"
-    },
-    {
-      "id": "2026-11-29-fred-wti-82p24-28pct-below-apr-high-brent-91p80",
-      "time": "2026-11-29T12:58:00Z",
-      "tag": "COMMODITIES",
-      "headline": "WTI crude 28.2% below its April high on Nov. 24, Brent 33.6% below",
-      "take": "FRED's EIA-sourced daily spot series show WTI at $82.24 a barrel on Nov. 24, 28.2% below its $114.58 high on Apr. 7, and Brent at $91.80, 33.6% below its $138.21 high that day (computed). Both remain well above their Dec. 16, 2025 lows of $55.44 and $59.93, by $26.80 and $31.87 (computed). AlphaGen read: crude has retraced a large share of the spring spike without returning to last winter's levels.",
-      "source_name": "U.S. Energy Information Administration via FRED, Federal Reserve Bank of St. Louis (DCOILWTICO, DCOILBRENTEU)",
-      "source_url": "https://fred.stlouisfed.org/series/DCOILWTICO",
-      "checked": "2026-11-29T12:41:00Z"
     }
   ]
 }
