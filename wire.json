@@ -1,6 +1,59 @@
 {
- "updated": "2026-12-05T03:38:00Z",
+ "updated": "2026-12-05T11:38:48Z",
  "items": [
+  {
+   "id": "2026-12-05-fed-fomc-dec-8-9-meeting-with-sep",
+   "time": "2026-12-05T11:39:48Z",
+   "tag": "FED",
+   "headline": "Fed calendar: FOMC meets Dec. 8-9, meeting associated with projections",
+   "take": "The Federal Reserve's 2026 FOMC calendar lists the December meeting as Dec. 8-9 and marks it as a meeting associated with a Summary of Economic Projections. AlphaGen read: it is the only FOMC meeting left on the 2026 calendar, so the week ahead centers on the decision and the new projections.",
+   "source_name": "Federal Reserve Board",
+   "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "checked": "2026-12-05T11:38:48Z"
+  },
+  {
+   "id": "2026-12-05-bls-nov-cpi-real-earnings-dec-10-830-et",
+   "time": "2026-12-05T11:46:48Z",
+   "tag": "MACRO",
+   "headline": "BLS schedule: November CPI and Real Earnings due Dec. 10 at 8:30 a.m. ET",
+   "take": "BLS's December 2026 release schedule lists the Consumer Price Index for November 2026 and Real Earnings for November 2026 on Thursday, Dec. 10 at 8:30 a.m. ET, with Productivity and Costs (revised, Q3) on Dec. 8 at 8:30 a.m. and the Producer Price Index for November on Dec. 15. AlphaGen read: CPI lands one day after the FOMC meeting ends.",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+   "checked": "2026-12-05T11:38:48Z"
+  },
+  {
+   "id": "2026-12-05-ual-amendment-4-tax-benefits-plan-to-dec-2029-exercise-price-500",
+   "time": "2026-12-05T11:54:48Z",
+   "tag": "EQUITIES",
+   "headline": "United Airlines extends tax benefits plan to Dec. 4, 2029; exercise price $200 to $500",
+   "take": "In a Dec. 4 Form 8-K, United Airlines Holdings said its board approved Amendment No. 4 to its Tax Benefits Preservation Plan, extending the expiration to the close of business on Dec. 4, 2029 and changing the exercise price per one one-thousandth of a Series A Junior Participating preferred share from $200.00 to $500.00. The company reported about $10.6 billion of federal net operating loss carryforwards as of Dec. 31, 2025 and plans to seek stockholder approval at its 2027 annual meeting. AlphaGen read: the plan continues to deter any person or group from acquiring 4.9% or more of the common stock without board approval.",
+   "source_name": "SEC EDGAR, United Airlines Holdings Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/100517/000114036126047026/0001140361-26-047026.txt",
+   "ticker": "NASDAQ:UAL",
+   "checked": "2026-12-05T11:38:48Z"
+  },
+  {
+   "id": "2026-12-05-fpl-sells-2p5b-first-mortgage-bonds-2036-2056-2066",
+   "time": "2026-12-05T12:02:48Z",
+   "tag": "DEBT",
+   "headline": "Florida Power & Light sells $2.5B of first mortgage bonds in three tranches",
+   "take": "NextEra Energy's Dec. 4 Form 8-K says Florida Power & Light sold $550 million of 5.75% first mortgage bonds due Dec. 1, 2036, $1,250 million of 6.30% bonds due Dec. 1, 2056 and $700 million of 6.40% bonds due Dec. 1, 2066, together $2.5 billion (AlphaGen calculation). AlphaGen read: the three coupons run from 5.75% to 6.40%, with the longest tranche at the top.",
+   "source_name": "SEC EDGAR, NextEra Energy Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/753308/000075330826000092/0000753308-26-000092.txt",
+   "ticker": "NYSE:NEE",
+   "checked": "2026-12-05T11:38:48Z"
+  },
+  {
+   "id": "2026-12-05-mrk-lavizzo-mourey-retire-board-dec-31-2026",
+   "time": "2026-12-05T12:10:48Z",
+   "tag": "EQUITIES",
+   "headline": "Merck director Lavizzo-Mourey to retire from board effective Dec. 31",
+   "take": "Merck's Dec. 4 Form 8-K says Risa J. Lavizzo-Mourey gave notice on Dec. 1, 2026 of her intention to retire from the Board of Directors as of Dec. 31, 2026. The filing says the retirement is not due to any disagreement with the company on operations, policies or practices.",
+   "source_name": "SEC EDGAR, Merck & Co. Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000257/0000310158-26-000257.txt",
+   "ticker": "NYSE:MRK",
+   "checked": "2026-12-05T11:38:48Z"
+  },
   {
    "id": "2026-12-04-fred-euro-1p0894-dollars-nov23-from-1p1004-nov16",
    "time": "2026-12-05T04:23:00Z",
@@ -5037,56 +5090,6 @@
    "take": "FRED shows the 2-year constant-maturity yield at 4.61% on Nov. 25, 2026, versus 3.43% on Nov. 25, 2025. The 10-year moved from 4.01% to 4.85% (+84bp) and the 30-year from 4.67% to 5.24% (+57bp), over the same dates, while the Fed's target range is 3.75% to 4.00% on both dates. AlphaGen read: the front end rose the most, so the 10-year minus 2-year gap narrowed to 24bp from 58bp.",
    "source_name": "FRED, Federal Reserve Bank of St. Louis (DGS2, DGS10, DGS30, DFEDTARU, DFEDTARL)",
    "source_url": "https://fred.stlouisfed.org/series/DGS2",
-   "checked": "2026-11-28T21:39:50Z"
-  },
-  {
-   "id": "2026-11-28-fred-10y-real-yield-2p73-vs-1p79-year-ago-breakeven-2p12",
-   "time": "2026-11-28T21:49:41Z",
-   "tag": "RATES",
-   "headline": "10-year yield up 84bp on the year to 4.85%: real yield +94bp, breakeven -10bp",
-   "take": "FRED's 10-year Treasury inflation-indexed (real) yield was 2.73% on Nov. 25, 2026, versus 1.79% on Nov. 25, 2025, a rise of 94bp. The 10-year breakeven inflation rate was 2.12%, versus 2.22%, down 10bp, and the nominal 10-year went from 4.01% to 4.85%. AlphaGen read: the year's increase in the 10-year yield sits entirely in the real component, since the breakeven fell.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis (DFII10, T10YIE, DGS10)",
-   "source_url": "https://fred.stlouisfed.org/series/DFII10",
-   "checked": "2026-11-28T21:39:50Z"
-  },
-  {
-   "id": "2026-11-28-fred-mortgage30-nov25-7p21-vs-6p23-year-ago-up-98bp",
-   "time": "2026-11-28T21:56:41Z",
-   "tag": "HOUSING",
-   "headline": "30-year mortgage rate 7.21% on Nov. 25, up 98bp from 6.23% a year earlier",
-   "take": "Freddie Mac's 30-year fixed mortgage rate, as published by FRED, was 7.21% for the week of Nov. 25, 2026, versus 6.23% for the week of Nov. 26, 2025, an increase of 98bp. Over the same dates the 10-year Treasury yield rose 84bp, from 4.01% to 4.85% (Nov. 25 each year). AlphaGen read: mortgage rates rose more than the 10-year yield over the year, so the gap between them widened by 14bp.",
-   "source_name": "Freddie Mac via FRED, Federal Reserve Bank of St. Louis (MORTGAGE30US)",
-   "source_url": "https://fred.stlouisfed.org/series/MORTGAGE30US",
-   "checked": "2026-11-28T21:39:50Z"
-  },
-  {
-   "id": "2026-11-28-fred-gasoline-nov23-3p642-vs-3p061-year-ago-up-19pct",
-   "time": "2026-11-28T22:03:41Z",
-   "tag": "ENERGY",
-   "headline": "Regular gasoline $3.642 a gallon in the week of Nov. 23, up 19.0% from a year earlier",
-   "take": "FRED's weekly U.S. regular all-formulations retail gasoline price was $3.642 per gallon on Nov. 23, 2026, versus $3.061 on Nov. 24, 2025, up $0.581 or 19.0%. The weekly series was $3.805 on Nov. 16 and $4.153 on Nov. 2. AlphaGen read: pump prices are well below their early-November level but still about a fifth above a year ago.",
-   "source_name": "U.S. Energy Information Administration via FRED (GASREGW)",
-   "source_url": "https://fred.stlouisfed.org/series/GASREGW",
-   "checked": "2026-11-28T21:39:50Z"
-  },
-  {
-   "id": "2026-11-28-fred-wti-82p24-brent-91p80-vs-year-ago-henry-hub-3p30-down-20pct",
-   "time": "2026-11-28T22:10:41Z",
-   "tag": "COMMODITIES",
-   "headline": "WTI up 39.1% and Brent up 41.6% on the year at Nov. 24; Henry Hub down 20.5%",
-   "take": "FRED's daily spot series show WTI at $82.24 on Nov. 24, 2026, versus $59.11 on Nov. 24, 2025 (+39.1%), and Brent at $91.80 versus $64.83 (+41.6%). Henry Hub natural gas was $3.30 per million Btu versus $4.15 (-20.5%). AlphaGen read: over the year crude rose by roughly two-fifths while Henry Hub fell by about a fifth.",
-   "source_name": "U.S. Energy Information Administration via FRED (DCOILWTICO, DCOILBRENTEU, DHHNGSP)",
-   "source_url": "https://fred.stlouisfed.org/series/DCOILWTICO",
-   "checked": "2026-11-28T21:39:50Z"
-  },
-  {
-   "id": "2026-11-28-fred-hy-oas-3p77-vs-3p00-year-ago-ig-0p99-vs-0p82",
-   "time": "2026-11-28T22:17:41Z",
-   "tag": "CREDIT",
-   "headline": "High-yield spread 3.77% on Nov. 26, up from 3.00% a year earlier; IG 0.99% from 0.82%",
-   "take": "ICE BofA's U.S. high-yield option-adjusted spread, via FRED, was 3.77% on Nov. 26, 2026, versus 3.00% on Nov. 26, 2025, up 77bp. The investment-grade index spread was 0.99% versus 0.82%, up 17bp. AlphaGen read: high yield widened about four and a half times as much as investment grade over the year, 77bp against 17bp.",
-   "source_name": "ICE Data Indices via FRED, Federal Reserve Bank of St. Louis (BAMLH0A0HYM2, BAMLC0A0CM)",
-   "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
    "checked": "2026-11-28T21:39:50Z"
   }
  ]
