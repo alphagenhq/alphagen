@@ -1,6 +1,56 @@
 {
-  "updated": "2026-12-05T17:38:56Z",
+  "updated": "2026-12-05T18:40:06Z",
   "items": [
+    {
+      "id": "2026-12-05-ecb-ai-programme-4700-users-1p7m-requests-700-ideas",
+      "time": "2026-12-05T18:42:06Z",
+      "tag": "GLOBAL",
+      "headline": "ECB: internal AI platform has 4,700 users and 1.7M requests this year",
+      "take": "In his Dec. 4 Paris speech, ECB Vice-President Boris Vujčić said the ECB's secure environment for large language models has 4,700 active users, almost the entire ECB population, and has processed over 1.7 million requests this year, almost doubling last year's figure. More than 700 ideas have been added to the ECB's AI inventory, with work across 28 business areas to identify priorities. AlphaGen read: the central bank is describing AI as an operating tool already in daily use, which frames how it will treat AI in its own analysis.",
+      "source_name": "European Central Bank (speech by Vice-President Boris Vujčić)",
+      "source_url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
+      "checked": "2026-12-05T18:40:06Z"
+    },
+    {
+      "id": "2026-12-05-ecb-2027-digitalisation-20-research-projects-25-ai-assistants",
+      "time": "2026-12-05T18:53:06Z",
+      "tag": "GLOBAL",
+      "headline": "ECB plans ~20 AI research projects and at least 25 AI assistants in 2027",
+      "take": "Vujčić said the ECB's digitalisation programme for 2027 in its central banking business areas will launch around 20 research projects with academics and deliver at least 25 AI assistants, many built by ECB staff. He said the largest productivity gains so far have come not from general-purpose assistants but from tools built around a specific task, with the knowledge of the ECB's own experts built in. AlphaGen read: the ECB's own experience points to narrow, task-specific tools over generic chatbots as the source of efficiency gains.",
+      "source_name": "European Central Bank (speech by Vice-President Boris Vujčić)",
+      "source_url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
+      "checked": "2026-12-05T18:40:06Z"
+    },
+    {
+      "id": "2026-12-05-ecb-ai-safeguards-single-inventory-human-review-eu-data",
+      "time": "2026-12-05T19:04:06Z",
+      "tag": "GLOBAL",
+      "headline": "ECB sets AI standards: one inventory, risk analysis, human review, EU-only data",
+      "take": "Vujčić said every AI idea and system at the ECB is recorded in a single inventory and every tool on its central platforms undergoes a dedicated risk analysis. All AI-generated output is subject to human review and validation, with staff remaining fully accountable, and all data used by its AI systems are processed and stored exclusively within the European Union. AlphaGen read: the safeguards read as a template for how a supervisor-grade institution intends to keep accountability with people as AI use scales.",
+      "source_name": "European Central Bank (speech by Vice-President Boris Vujčić)",
+      "source_url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
+      "checked": "2026-12-05T18:40:06Z"
+    },
+    {
+      "id": "2026-12-05-ecb-vujcic-ai-demand-growth-ict-services-asml-85pct-chips",
+      "time": "2026-12-05T19:15:06Z",
+      "tag": "GLOBAL",
+      "headline": "ECB's Vujčić: AI demand adding to euro area growth, led by ICT services",
+      "take": "Vujčić said that since the beginning of the year, AI-related demand has made a tangible contribution to euro area growth, particularly in information and communication services, and that AI-related exports, particularly core data centre goods, have grown rapidly. He added that over 85% of microchips manufactured worldwide rely on Dutch technology during at least part of their production process, citing ASML. AlphaGen read: the ECB sees Europe as a supplier to the AI build-out as well as an adopter, which feeds directly into its growth assessment.",
+      "source_name": "European Central Bank (speech by Vice-President Boris Vujčić)",
+      "source_url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
+      "checked": "2026-12-05T18:40:06Z"
+    },
+    {
+      "id": "2026-12-05-ecb-vujcic-stretched-us-equity-valuations-household-exposure",
+      "time": "2026-12-05T19:26:06Z",
+      "tag": "GLOBAL",
+      "headline": "ECB's Vujčić: stretched U.S. equity valuations a global stability risk",
+      "take": "Vujčić said stretched valuations in U.S. equity markets pose risks to global financial stability, and that these risks are also relevant for the euro area given the significant exposure households in the region have built to U.S. technology stocks in recent years. He tied this to the AI build-out, noting hyperscalers' capital needs have contributed to upward pressure on interest rates in both the United States and the euro area. AlphaGen read: the ECB is flagging household balance sheets, not only banks, as a channel for any U.S. tech-valuation reset.",
+      "source_name": "European Central Bank (speech by Vice-President Boris Vujčić)",
+      "source_url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
+      "checked": "2026-12-05T18:40:06Z"
+    },
     {
       "id": "2026-12-05-eia-summer-gas-generation-record-722bkwh-up-4pct",
       "time": "2026-12-05T17:43:56Z",
@@ -5046,56 +5096,6 @@
       "source_name": "U.S. Energy Information Administration via FRED, Federal Reserve Bank of St. Louis (DCOILWTICO, DCOILBRENTEU)",
       "source_url": "https://fred.stlouisfed.org/series/DCOILWTICO",
       "checked": "2026-11-29T12:41:00Z"
-    },
-    {
-      "id": "2026-11-29-fred-initial-claims-189k-13p3pct-below-year-ago",
-      "time": "2026-11-29T13:05:00Z",
-      "tag": "MACRO",
-      "headline": "Initial jobless claims 189,000 for week ended Nov. 21, 13.3% below a year earlier",
-      "take": "FRED's seasonally adjusted initial claims (ICSA) were 189,000 in the week ended Nov. 21, versus 218,000 in the week ended Nov. 22, 2025, a 13.3% drop (computed). The 52-week high in the series is 235,000 (week of Dec. 6, 2025); the 52-week low of 189,000 was also recorded in the week of July 18. AlphaGen read: layoff filings are at the bottom of their one-year range, consistent with the 4.1% October unemployment rate.",
-      "source_name": "U.S. Employment and Training Administration via FRED, Federal Reserve Bank of St. Louis (ICSA)",
-      "source_url": "https://fred.stlouisfed.org/series/ICSA",
-      "checked": "2026-11-29T12:41:00Z"
-    },
-    {
-      "id": "2026-11-29-fred-industrial-production-oct-102p24-up-1p7pct-year",
-      "time": "2026-11-29T13:12:00Z",
-      "tag": "MACRO",
-      "headline": "Industrial production index 102.24 in October, 1.7% above a year earlier",
-      "take": "FRED's Federal Reserve industrial production index (INDPRO, 2017=100) was 102.2421 in October versus 100.5732 in October 2025, up 1.7% over 12 months (computed). The index fell from 102.6785 in September, so the year-over-year gain comes despite October's monthly decline. AlphaGen read: factory and utility output is growing modestly year on year, well below the pace of retail spending.",
-      "source_name": "Board of Governors of the Federal Reserve System via FRED, Federal Reserve Bank of St. Louis (INDPRO)",
-      "source_url": "https://fred.stlouisfed.org/series/INDPRO",
-      "checked": "2026-11-29T12:41:00Z"
-    },
-    {
-      "id": "2026-11-29-fred-housing-starts-oct-1p309m-up-2p8pct-year-range-1p18-1p52m",
-      "time": "2026-11-29T13:19:00Z",
-      "tag": "HOUSING",
-      "headline": "Housing starts 1.309M in October, 2.8% above a year earlier; 2026 range 1.182M-1.522M",
-      "take": "FRED's Census housing starts series (HOUST) shows 1,309 thousand units at a seasonally adjusted annual rate in October, versus 1,273 thousand in October 2025, up 2.8% (computed). Within 2026 the monthly range has run from 1,182 thousand in May to 1,522 thousand in March. AlphaGen read: October's rebound leaves starts near the middle of this year's band, not at either extreme.",
-      "source_name": "U.S. Census Bureau and HUD via FRED, Federal Reserve Bank of St. Louis (HOUST)",
-      "source_url": "https://fred.stlouisfed.org/series/HOUST",
-      "checked": "2026-11-29T12:41:00Z"
-    },
-    {
-      "id": "2026-11-29-week-ahead-jolts-dec1-factory-orders-dec3-jobs-report-dec4",
-      "time": "2026-11-29T13:26:00Z",
-      "tag": "MACRO",
-      "headline": "Week ahead: JOLTS and construction Dec. 1, factory orders Dec. 3, jobs report Dec. 4",
-      "take": "Official schedules list October JOLTS job openings (BLS) and October construction spending (Census) for Tuesday, Dec. 1 at 10:00 a.m. ET, the full manufacturers' shipments, inventories and orders report for Thursday, Dec. 3 at 10:00 a.m. ET, and the November Employment Situation for Friday, Dec. 4 at 8:30 a.m. ET. AlphaGen read: the jobs report is the week's anchor, arriving five days before the Dec. 9 FOMC decision.",
-      "source_name": "U.S. Bureau of Labor Statistics and U.S. Census Bureau release schedules",
-      "source_url": "https://www.bls.gov/schedule/news_release/current_year.asp",
-      "checked": "2026-11-29T12:41:00Z"
-    },
-    {
-      "id": "2026-11-29-fred-core-cpi-oct-6mo-annualized-2p7-vs-3mo-3p7",
-      "time": "2026-11-29T11:41:00Z",
-      "tag": "MACRO",
-      "headline": "Core CPI index up 2.7% annualized over six months to October, 3.7% over three",
-      "take": "FRED's seasonally adjusted CPI for all items less food and energy (CPILFESL) rose from 335.423 in April to 339.900 in October, a 2.7% annualized pace over six months (computed). The latest three months (July to October) ran at 3.7% annualized (computed), from 336.789 to 339.900. AlphaGen read: the shorter window is running about a full percentage point faster than the longer one, so the October core reading sits in a firmer stretch than the half-year average suggests.",
-      "source_name": "U.S. Bureau of Labor Statistics via FRED, Federal Reserve Bank of St. Louis (CPILFESL)",
-      "source_url": "https://fred.stlouisfed.org/series/CPILFESL",
-      "checked": "2026-11-29T11:39:00Z"
     }
   ]
 }
