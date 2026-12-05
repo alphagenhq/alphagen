@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-05T01:43:52Z",
+ "updated": "2026-12-05T02:39:41Z",
  "items": [
+  {
+   "id": "2026-12-04-fred-treasury-yields-dec3-vs-year-ago-2y-plus-137bp-10y-plus-102bp",
+   "time": "2026-12-05T02:44:41Z",
+   "tag": "RATES",
+   "headline": "FRED: 2-year yield 4.86% Dec. 3, 137 bp above a year earlier; 10-year +102 bp",
+   "take": "FRED's constant-maturity Treasury series show the 2-year yield at 4.86% on Dec. 3, 2026, versus 3.49% on Dec. 3, 2025 (+137 bp). The 10-year was 5.08% versus 4.06% (+102 bp), the 30-year 5.42% versus 4.73% (+69 bp) and the 3-month 4.34% versus 3.72% (+62 bp), all AlphaGen calculations. AlphaGen read: the biggest year-over-year rise is at the short end, which is why the curve is flatter than a year ago.",
+   "source_name": "Federal Reserve Bank of St. Louis (FRED), Treasury constant-maturity series",
+   "source_url": "https://fred.stlouisfed.org/series/DGS2",
+   "checked": "2026-12-05T02:39:41Z"
+  },
+  {
+   "id": "2026-12-04-fred-mortgage-rate-10y-spread-2p13-dec3-from-2p36-nov25",
+   "time": "2026-12-05T02:57:41Z",
+   "tag": "HOUSING",
+   "headline": "FRED: mortgage rate 7.21%, 2.13 pts over 10-year Treasury, from 2.36 on Nov. 25",
+   "take": "Freddie Mac's 30-year fixed mortgage rate was 7.21% on Dec. 3, unchanged from Nov. 25, while the 10-year Treasury yield rose from 4.85% to 5.08%, per FRED. That narrows the gap to 2.13 percentage points from 2.36; a year earlier (Dec. 4, 2025) it was 2.08 points (6.19% versus 4.11%), all AlphaGen calculations. AlphaGen read: the spread absorbed the whole rise in Treasury yields over the period.",
+   "source_name": "Freddie Mac via FRED; U.S. Treasury via FRED",
+   "source_url": "https://fred.stlouisfed.org/series/MORTGAGE30US",
+   "checked": "2026-12-05T02:39:41Z"
+  },
+  {
+   "id": "2026-12-04-eia-gasoline-8-straight-weekly-declines-3p505-nov30-from-4p354-oct5",
+   "time": "2026-12-05T03:10:41Z",
+   "tag": "ENERGY",
+   "headline": "EIA: regular gasoline $3.505 on Nov. 30, eight straight weekly declines",
+   "take": "EIA's weekly U.S. regular gasoline retail price, published on FRED, was $3.505 a gallon in the week of Nov. 30, down 13.7 cents from $3.642 on Nov. 23 and 84.9 cents below $4.354 on Oct. 5. The series has fallen in each of the last eight weeks, per AlphaGen's calculation. AlphaGen read: the weekly declines were largest in November, from 15.8 to 19.0 cents a week through Nov. 23, before easing to 13.7 cents.",
+   "source_name": "U.S. Energy Information Administration via FRED",
+   "source_url": "https://fred.stlouisfed.org/series/GASREGW",
+   "checked": "2026-12-05T02:39:41Z"
+  },
+  {
+   "id": "2026-12-04-fred-10y-5p08-30y-5p42-dec3-below-2026-highs-5p31-oct5-5p67-oct7",
+   "time": "2026-12-05T03:23:41Z",
+   "tag": "DEBT",
+   "headline": "FRED: 10-year 5.08% Dec. 3, 23 bp below its 2026 high of 5.31% on Oct. 5",
+   "take": "FRED's Treasury constant-maturity series show the 10-year yield at 5.08% on Dec. 3, versus a 2026 high of 5.31% on Oct. 5 (23 bp lower). The 30-year was 5.42% versus its 2026 high of 5.67% on Oct. 7 (25 bp lower), and the 2-year 4.86% versus 4.92% on Sept. 28 (6 bp lower), all AlphaGen calculations from daily data since Jan. 1. AlphaGen read: yields are nearer their 2026 highs at the short end than at the long end.",
+   "source_name": "Federal Reserve Bank of St. Louis (FRED), Treasury constant-maturity series",
+   "source_url": "https://fred.stlouisfed.org/series/DGS10",
+   "checked": "2026-12-05T02:39:41Z"
+  },
   {
    "id": "2026-12-04-bea-county-gdp-large-counties-136-up-12-down-san-mateo-12p5",
    "time": "2026-12-05T02:33:52Z",
@@ -5048,46 +5088,6 @@
    "source_name": "U.S. Bureau of Labor Statistics, Consumer Price Index",
    "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
    "checked": "2026-11-28T20:39:16Z"
-  },
-  {
-   "id": "2026-11-28-fred-10y-30y-spread-nov25-39bp-from-34bp-nov18",
-   "time": "2026-11-28T19:46:43Z",
-   "tag": "RATES",
-   "headline": "30-year yield sat 39bp above the 10-year on Nov. 25, from 34bp on Nov. 18",
-   "take": "FRED shows the 30-year Treasury yield at 5.24% and the 10-year at 4.85% on Nov. 25, a gap of 0.39 percentage point. On Nov. 18 the readings were 5.41% and 5.07%, a gap of 0.34. AlphaGen read: the 10-year fell 22bp over the week and the 30-year 17bp, so the long end rallied by less, leaving the curve's far end slightly steeper.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis",
-   "source_url": "https://fred.stlouisfed.org/series/DGS30",
-   "checked": "2026-11-28T19:44:43Z"
-  },
-  {
-   "id": "2026-12-09-fomc-boc-same-day-calendar-oct-core-pce-3p3",
-   "time": "2026-11-28T19:58:43Z",
-   "tag": "FED",
-   "headline": "FOMC decision with projections and Bank of Canada decision both due Dec. 9",
-   "take": "The official calendars list the FOMC rate decision, with projections, for Dec. 9, and the Bank of Canada rate announcement the same day at 9:45 a.m. ET. The most recent BEA reading put October core PCE inflation at 3.3% from a year earlier, with the headline index at 3.8%. AlphaGen read: both central banks decide within hours of each other, one day before November CPI is due on Dec. 10.",
-   "source_name": "Federal Reserve Board",
-   "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-   "checked": "2026-11-28T19:44:43Z"
-  },
-  {
-   "id": "2026-12-08-census-oct-trade-bls-q3-productivity-due-830am",
-   "time": "2026-11-28T20:10:43Z",
-   "tag": "MACRO",
-   "headline": "Census sets October trade for Dec. 8, same morning as revised Q3 productivity",
-   "take": "The official schedules list U.S. International Trade in Goods and Services for October at 8:30 a.m. ET on Dec. 8 (Census) and revised third-quarter Productivity and Costs at 8:30 a.m. ET the same day (BLS). BEA's second estimate put third-quarter real GDP growth at 4.3%, revised up from 3.4%. AlphaGen read: the revised productivity figures will be the first to build on that upgraded output estimate.",
-   "source_name": "U.S. Census Bureau",
-   "source_url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html",
-   "checked": "2026-11-28T19:44:43Z"
-  },
-  {
-   "id": "2026-12-01-census-construction-spending-oct-dec3-factory-orders-full",
-   "time": "2026-11-28T20:22:43Z",
-   "tag": "HOUSING",
-   "headline": "Census schedules October construction spending for Dec. 1 at 10:00 a.m. ET",
-   "take": "The Census Bureau's release calendar lists Construction Spending for October at 10:00 a.m. ET on Dec. 1, the same hour as BLS's October JOLTS. The full Manufacturers' Shipments, Inventories and Orders report follows on Dec. 3 at 10:00 a.m. ET. AlphaGen read: the week's early releases cover job openings, building and factory activity before the Dec. 4 jobs report.",
-   "source_name": "U.S. Census Bureau",
-   "source_url": "https://www.census.gov/construction/c30/release.html",
-   "checked": "2026-11-28T19:44:43Z"
   }
  ]
 }
