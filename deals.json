@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-05T11:38:48Z",
+ "updated": "2026-12-05T20:39:49Z",
  "items": [
+  {
+   "id": "2026-12-02-stran-harte-hanks",
+   "time": "2026-12-05T20:39:49Z",
+   "type": "M&A",
+   "headline": "Stran & Company to acquire Harte Hanks for $4.60 per share in cash",
+   "parties": "Acquirer: Stran & Company, Inc.; Target: Harte Hanks, Inc.",
+   "value": 0.0353,
+   "value_text": "About $35.3M total equity value",
+   "status": "Announced",
+   "announced": "2026-12-02",
+   "sector": "Marketing services",
+   "take": "Stran signed a definitive merger agreement to acquire Harte Hanks at $4.60 per share in cash, about $35.3 million of equity value on about 7.67 million fully diluted shares. Closing is expected in Q1 2027, funded by cash and a $45 million revolver, with no financing condition and no Stran stockholder vote.",
+   "source_name": "Stran & Company (GlobeNewswire)",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/02/3413839/0/en/stran-company-to-acquire-longtime-partner-harte-hanks-creating-an-approximately-276-million-branded-engagement-fulfillment-and-customer-experience-company.html",
+   "tickers": [
+    "NASDAQ:SWAG",
+    "NASDAQ:HHS"
+   ],
+   "checked": "2026-12-05T20:39:49Z"
+  },
   {
    "id": "2026-12-04-fpl-2p5b-first-mortgage-bonds",
    "time": "2026-12-05T12:18:48Z",
