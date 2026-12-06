@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-06T00:44:00Z",
+ "updated": "2026-12-06T01:44:22Z",
  "items": [
+  {
+   "id": "2026-12-06-fred-sloos-ci-tightening-1p7-q4",
+   "time": "2026-12-06T01:46:22Z",
+   "tag": "CREDIT",
+   "headline": "FRED: net 1.7% of banks tightened C&I standards for large firms in Q4, from 0.0% in Q3",
+   "take": "FRED's Federal Reserve survey series shows a net 1.7% of domestic banks tightening standards on commercial and industrial loans to large and middle-market firms in the Oct. 1, 2026 reading, versus 0.0% on July 1, 8.1% on April 1 and 6.5% on Oct. 1, 2025. AlphaGen read: the net share is positive but far below the 18.5% of April 2025, so the survey does not show a broad lending squeeze.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis",
+   "source_url": "https://fred.stlouisfed.org/series/DRTSCILM",
+   "checked": "2026-12-06T01:44:22Z"
+  },
+  {
+   "id": "2026-12-06-fred-ecb-deposit-rate-2p50-since-sept",
+   "time": "2026-12-06T01:58:22Z",
+   "tag": "GLOBAL",
+   "headline": "FRED: ECB deposit facility rate 2.50% on Dec. 4, 50 bp above the 2.00% held from June 2025",
+   "take": "The ECB deposit facility rate was 2.50% on Dec. 4, 2026, unchanged since Sept. 16, when it rose from 2.25%. The series shows 2.00% from June 11, 2025 until a rise to 2.25% on June 17, 2026. AlphaGen read: two 25 bp steps in 2026 put the rate back at its March 2025 level.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis",
+   "source_url": "https://fred.stlouisfed.org/series/ECBDFR",
+   "checked": "2026-12-06T01:44:22Z"
+  },
+  {
+   "id": "2026-12-06-fred-retail-sales-oct-up-6p8pct-yoy",
+   "time": "2026-12-06T02:10:22Z",
+   "tag": "MACRO",
+   "headline": "FRED: October retail sales $748.2B, 6.8% above a year earlier and 0.2% above September",
+   "take": "Advance retail and food services sales were $748,220 million in October 2026, versus $700,427 million in October 2025 and $746,637 million in September (AlphaGen calculations: +6.8% and +0.2%). The series is in current dollars. AlphaGen read: the series is nominal, so the 12-month gain mixes price and volume effects.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis",
+   "source_url": "https://fred.stlouisfed.org/series/RSAFS",
+   "checked": "2026-12-06T01:44:22Z"
+  },
+  {
+   "id": "2026-12-06-fred-wheat-maize-oct-yoy",
+   "time": "2026-12-06T02:22:22Z",
+   "tag": "COMMODITIES",
+   "headline": "FRED: global wheat price $217.49 a tonne in October, 38.2% above a year earlier; maize up 9.5%",
+   "take": "Global wheat averaged $217.49 per metric ton in October 2026, versus $157.39 in October 2025, a 38.2% rise by AlphaGen calculation. Maize averaged $216.92 per metric ton, up 9.5% from $198.02. Both fell from September readings of $246.85 and $236.92, respectively. AlphaGen read: October's decline left grains well above their year-ago levels.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis",
+   "source_url": "https://fred.stlouisfed.org/series/PWHEAMTUSDM",
+   "checked": "2026-12-06T01:44:22Z"
+  },
+  {
+   "id": "2026-12-06-fred-copper-aluminum-oct-yoy",
+   "time": "2026-12-06T02:34:22Z",
+   "tag": "COMMODITIES",
+   "headline": "FRED: copper $14,508 a tonne in October, 35.1% above a year earlier; aluminum up 9.6%",
+   "take": "Global copper averaged $14,508 per metric ton in October 2026, versus $10,740 a year earlier, up 35.1% by AlphaGen calculation. Aluminum averaged $3,061 per metric ton, up 9.6% from $2,793. AlphaGen read: the gap between copper and aluminum shows metals have not moved together over the year.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis",
+   "source_url": "https://fred.stlouisfed.org/series/PCOPPUSDM",
+   "checked": "2026-12-06T01:44:22Z"
+  },
   {
    "id": "2026-12-06-fred-fed-total-assets-6p738t-dec2-up-202b-from-year-ago",
    "time": "2026-12-06T01:25:00Z",
@@ -5048,56 +5098,6 @@
    "source_name": "Federal Reserve Board (H.4.1)",
    "source_url": "https://www.federalreserve.gov/releases/h41/20261127/",
    "checked": "2026-11-29T19:39:56Z"
-  },
-  {
-   "id": "2026-11-29-fed-h41-nov25-wednesday-tga-923p6b-reserves-2p929t",
-   "time": "2026-11-29T20:11:56Z",
-   "tag": "RATES",
-   "headline": "Fed H.4.1: Treasury cash balance $923.6B and reserve balances $2.929T on Wednesday, Nov. 25",
-   "take": "The H.4.1 shows the Treasury General Account at $923,563 million and reserve balances with Federal Reserve Banks at $2,928,659 million on Wednesday, Nov. 25. The week averages were $902,038 million and $2,963,667 million, so the Wednesday TGA ran $21.5B above its average and reserves $35.0B below theirs. AlphaGen read: a higher Treasury cash balance and lower reserves moved in opposite directions within the week.",
-   "source_name": "Federal Reserve Board (H.4.1)",
-   "source_url": "https://www.federalreserve.gov/releases/h41/20261127/",
-   "checked": "2026-11-29T19:39:56Z"
-  },
-  {
-   "id": "2026-11-29-fed-h41-nov25-reverse-repos-327p1b-avg-320p0b-down-8p2b-yoy",
-   "time": "2026-11-29T20:23:56Z",
-   "tag": "FED",
-   "headline": "Fed H.4.1: reverse repurchase agreements $327.1B on Nov. 25; week average $320.0B",
-   "take": "The H.4.1 lists reverse repurchase agreements of $327,128 million on Wednesday, Nov. 25, and a week average of $320,031 million, down $4,392 million from the prior week and $8,227 million from a year earlier. This is the Fed's total reverse-repo line, a broader item than the overnight facility take-up of $0.300B that FRED showed for the same day. AlphaGen read: the two series measure different things and should not be compared directly.",
-   "source_name": "Federal Reserve Board (H.4.1)",
-   "source_url": "https://www.federalreserve.gov/releases/h41/20261127/",
-   "checked": "2026-11-29T19:39:56Z"
-  },
-  {
-   "id": "2026-11-29-fed-cal-bowman-house-fsc-dec1-1000",
-   "time": "2026-11-29T18:44:47Z",
-   "tag": "FED",
-   "headline": "Fed calendar: Bowman testifies to House Financial Services Dec. 1 at 10:00 a.m. ET",
-   "take": "The Federal Reserve Board's December calendar lists testimony by Vice Chair for Supervision Michelle W. Bowman on Dec. 1 at 10:00 a.m., titled \"Hearing on Oversight of Prudential Regulators,\" before the U.S. House Financial Services Committee. It is the only speaker event the calendar shows for Dec. 1-10. AlphaGen read: a supervision-focused hearing, so bank-regulation remarks are the likelier subject than rates.",
-   "source_name": "Federal Reserve Board",
-   "source_url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
-   "checked": "2026-11-29T18:44:47Z"
-  },
-  {
-   "id": "2026-11-29-fed-cal-fomc-dec8-9-press-conf-1430",
-   "time": "2026-11-29T18:55:47Z",
-   "tag": "FED",
-   "headline": "FOMC meets Dec. 8-9; Fed lists press conference Dec. 9 at 2:30 p.m. ET",
-   "take": "The Fed's December calendar shows a two-day FOMC meeting on Dec. 8-9, with the meeting entry at 2:00 p.m. and an FOMC press conference at 2:30 p.m. on Dec. 9. It lists the minutes of the meeting for Dec. 30 at 2:00 p.m. AlphaGen read: the previous meeting held the federal funds range at 3.75%-4.00%, so Dec. 9 is the next scheduled decision point.",
-   "source_name": "Federal Reserve Board",
-   "source_url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
-   "checked": "2026-11-29T18:44:47Z"
-  },
-  {
-   "id": "2026-11-29-fed-cal-z1-dec10-g19-dec7",
-   "time": "2026-11-29T19:06:47Z",
-   "tag": "MACRO",
-   "headline": "Fed calendar: G.19 consumer credit Dec. 7; Z.1 Financial Accounts Dec. 10",
-   "take": "The Fed's December calendar lists G.19 Consumer Credit on Dec. 7 at 3:00 p.m. ET and the Z.1 Financial Accounts of the United States on Dec. 10 at 12:00 p.m. Both fall in the week of the Dec. 8-9 FOMC meeting. AlphaGen read: Z.1 is the Fed's quarterly household and corporate balance-sheet snapshot, a debt and net-worth read the market tracks alongside rate decisions.",
-   "source_name": "Federal Reserve Board",
-   "source_url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
-   "checked": "2026-11-29T18:44:47Z"
   }
  ]
 }
