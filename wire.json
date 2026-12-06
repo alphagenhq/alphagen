@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-06T11:38:54Z",
+  "updated": "2026-12-06T12:44:06Z",
   "items": [
+    {
+      "id": "2026-12-06-bls-oct-cpi-lodging-away-from-home-0p6-after-2p0-sept",
+      "time": "2026-12-06T12:49:06Z",
+      "tag": "MACRO",
+      "headline": "BLS: October CPI lodging away from home up 0.6% after 2.0% in September",
+      "take": "BLS reports the lodging away from home index rose 0.6% in October after rising 2.0% the previous month. The shelter index increased 0.3% after 0.4% in September, with owners' equivalent rent up 0.3% and rent up 0.2%. AlphaGen read: the hotel-stay component cooled sharply from September's jump, which helped shelter's monthly gain ease by 0.1 point.",
+      "source_name": "U.S. Bureau of Labor Statistics",
+      "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+      "checked": "2026-12-06T12:44:06Z"
+    },
+    {
+      "id": "2026-12-06-bls-oct-cpi-education-0p3-household-furnishings-0p2-personal-care-airfares-apparel-up",
+      "time": "2026-12-06T13:14:06Z",
+      "tag": "MACRO",
+      "headline": "BLS: October CPI education up 0.3%, household furnishings and operations 0.2%",
+      "take": "In BLS's October CPI, the education index rose 0.3% and the household furnishings and operations index rose 0.2%. BLS also said the personal care, airline fares and apparel indexes increased over the month. AlphaGen read: these smaller components rose alongside the 0.3% core gain, which BLS reports was the same as in September and August.",
+      "source_name": "U.S. Bureau of Labor Statistics",
+      "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+      "checked": "2026-12-06T12:44:06Z"
+    },
     {
       "id": "2026-12-06-bea-pio-html-only-from-january-2027-next-release-dec-23",
       "time": "2026-12-06T11:46:54Z",
@@ -5073,28 +5093,6 @@
       "source_name": "Euronext (GlobeNewswire release, Nov. 26, 2026)",
       "source_url": "https://www.globenewswire.com/news-release/2026/11/26/3411031/0/en/euronext-athens-holding-s-a-to-merge-with-and-into-euronext-n-v.html",
       "ticker": "EURONEXT:ENX",
-      "checked": "2026-11-29T23:46:03Z"
-    },
-    {
-      "id": "2026-11-29-euronext-athens-merger-timetable-egm-jan26-2027",
-      "time": "2026-11-30T00:10:00Z",
-      "tag": "DEALS",
-      "headline": "Euronext, Euronext Athens set Jan. 26, 2027 shareholder meetings on merger",
-      "take": "Euronext says both companies' extraordinary general meetings are set for Jan. 26, 2027, the merger proposal was filed Nov. 27 with publication expected Dec. 1, and creditor opposition periods are expected to end March 2, 2027. Completion is subject to approval by both general meetings, Dutch and Greek procedures, and the Greek pre-merger certificate; the merger becomes effective the day after the Dutch notarial deed is executed, and the release calls the timetable indicative. AlphaGen read: no effective date has been announced, so the January votes are the first firm checkpoint.",
-      "source_name": "Euronext (GlobeNewswire release, Nov. 26, 2026)",
-      "source_url": "https://www.globenewswire.com/news-release/2026/11/26/3411031/0/en/euronext-athens-holding-s-a-to-merge-with-and-into-euronext-n-v.html",
-      "ticker": "EURONEXT:ENX",
-      "checked": "2026-11-29T23:46:03Z"
-    },
-    {
-      "id": "2026-11-29-merck-kgaa-rapid-micro-tender-0p75-expires-dec8",
-      "time": "2026-11-30T00:22:00Z",
-      "tag": "DEALS",
-      "headline": "Merck KGaA tender for Rapid Micro Biosystems: $0.75 cash, expires Dec. 8",
-      "take": "Merck KGaA, Darmstadt, Germany, through EMD Holdings NewCo II, commenced a tender offer on Nov. 24 for Rapid Micro Biosystems at $0.75 per share in cash. The offer expires one minute after 11:59 p.m. ET on Dec. 8, 2026 unless extended or terminated earlier; it has a majority minimum condition and no financing condition, and support agreements cover about 20.4% of Class A shares. AlphaGen read: Merck's Nov. 16 release said closing was expected in December 2026, so the Dec. 8 expiration is the next hard date.",
-      "source_name": "Merck KGaA, Darmstadt, Germany (GlobeNewswire release, Nov. 24, 2026)",
-      "source_url": "https://www.globenewswire.com/news-release/2026/11/24/3409373/0/en/merck-kgaa-darmstadt-germany-announces-commencement-of-tender-offer-to-acquire-rapid-micro-biosystems-inc.html",
-      "ticker": "NASDAQ:RPID",
       "checked": "2026-11-29T23:46:03Z"
     }
   ]
