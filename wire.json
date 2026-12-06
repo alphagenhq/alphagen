@@ -1,6 +1,46 @@
 {
-  "updated": "2026-12-06T03:39:48Z",
+  "updated": "2026-12-06T11:38:54Z",
   "items": [
+    {
+      "id": "2026-12-06-bea-pio-html-only-from-january-2027-next-release-dec-23",
+      "time": "2026-12-06T11:46:54Z",
+      "tag": "MACRO",
+      "headline": "BEA: personal income release goes HTML-only from January 2027; next out Dec. 23",
+      "take": "BEA says it will no longer produce identical PDF and HTML versions of its news release and that, starting in January 2027, the Personal Income and Outlays release will be posted in HTML only. The next release, covering November, is set for Dec. 23, 2026 at 8:30 a.m. EST. AlphaGen read: the change is about format, not data, but anyone who scrapes the PDF will need to switch to the HTML or the interactive tables.",
+      "source_name": "U.S. Bureau of Economic Analysis",
+      "source_url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
+      "checked": "2026-12-06T11:38:54Z"
+    },
+    {
+      "id": "2026-12-06-bea-pio-oct-revisions-april-september-qcew-ces",
+      "time": "2026-12-06T11:58:54Z",
+      "tag": "MACRO",
+      "headline": "BEA: October income report revised April–September, using Q2 wage data and new CES",
+      "take": "BEA says estimates for April through September were updated in the October Personal Income and Outlays release. For April through June, compensation, personal taxes and contributions for government social insurance reflect second-quarter wage and salary data from the BLS Quarterly Census of Employment and Wages; July through September reflect updated BLS Current Employment Statistics data. AlphaGen read: earlier monthly income and saving figures for those months may differ from what was first published.",
+      "source_name": "U.S. Bureau of Economic Analysis",
+      "source_url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
+      "checked": "2026-12-06T11:38:54Z"
+    },
+    {
+      "id": "2026-12-06-fred-henry-hub-3p14-dec1-14c-below-nov23-band-3p10-3p30",
+      "time": "2026-12-06T12:10:54Z",
+      "tag": "ENERGY",
+      "headline": "FRED: Henry Hub gas $3.14 on Dec. 1, 14 cents below Nov. 23; band $3.10–$3.30",
+      "take": "FRED shows the Henry Hub natural gas spot price at $3.14 per million Btu on Dec. 1, down 14 cents (4.3%) from $3.28 on Nov. 23. The six readings from Nov. 23 to Dec. 1 ranged from $3.10 on Nov. 30 to $3.30 on Nov. 24, a 20-cent band. AlphaGen read: gas was steady inside that band while Brent and WTI moved much more over the same stretch.",
+      "source_name": "FRED, Federal Reserve Bank of St. Louis",
+      "source_url": "https://fred.stlouisfed.org/series/DHHNGSP",
+      "checked": "2026-12-06T11:38:54Z"
+    },
+    {
+      "id": "2026-12-06-fred-initial-claims-181k-nov28-lowest-of-six-weeks",
+      "time": "2026-12-06T12:22:54Z",
+      "tag": "MACRO",
+      "headline": "FRED: initial jobless claims 181,000 in week of Nov. 28, lowest of six weekly readings",
+      "take": "FRED shows initial jobless claims of 181,000 for the week of Nov. 28, down from 191,000 the prior week, 14,000 below the Oct. 24 reading of 195,000 and 21,000 below the 202,000 readings of Nov. 7 and Nov. 14. It is the lowest of the six weekly readings from Oct. 24. AlphaGen read: a reading near the low end of this window points to few layoffs.",
+      "source_name": "FRED, Federal Reserve Bank of St. Louis",
+      "source_url": "https://fred.stlouisfed.org/series/ICSA",
+      "checked": "2026-12-06T11:38:54Z"
+    },
     {
       "id": "2026-12-06-bls-oct-ppi-final-demand-goods-0p5-foods-1p3-energy-minus-0p1",
       "time": "2026-12-06T03:44:48Z",
@@ -5056,48 +5096,6 @@
       "source_url": "https://www.globenewswire.com/news-release/2026/11/24/3409373/0/en/merck-kgaa-darmstadt-germany-announces-commencement-of-tender-offer-to-acquire-rapid-micro-biosystems-inc.html",
       "ticker": "NASDAQ:RPID",
       "checked": "2026-11-29T23:46:03Z"
-    },
-    {
-      "id": "2026-11-29-first-citizens-united-fidelity-assets-5p9b-deposits-4p5b",
-      "time": "2026-11-30T00:34:00Z",
-      "tag": "CREDIT",
-      "headline": "First Citizens buys United Fidelity Bank from FDIC: $5.9B assets, $4.5B deposits",
-      "take": "First Citizens Bank agreed with the FDIC to buy assets out of receivership and assume deposits of United Fidelity Bank, fsb, of Evansville, Ind., which it says amounts to assets of $5.9 billion, deposits of $4.5 billion and loans of $3.1 billion as of Sept. 30, 2026, estimates subject to adjustment. Starting Nov. 28, the former branches operate as a division of First Citizens Bank, with a conversion to its systems at a later date. AlphaGen read: the release gives no closing date and describes balances as estimates, so final figures depend on the closing-date balance sheet and FDIC settlement.",
-      "source_name": "First Citizens BancShares (PR Newswire release, Nov. 27, 2026)",
-      "source_url": "https://www.prnewswire.com/news-releases/first-citizens-bank-enters-into-whole-bank-purchase-of-united-fidelity-bank-fsb-302951956.html",
-      "ticker": "NASDAQ:FCNCA",
-      "checked": "2026-11-29T23:46:03Z"
-    },
-    {
-      "id": "2026-11-29-first-citizens-united-fidelity-discount-2p6b-no-deposit-premium",
-      "time": "2026-11-30T00:46:00Z",
-      "tag": "CREDIT",
-      "headline": "First Citizens' United Fidelity bid: ~$2.6B asset discount, no deposit premium",
-      "take": "First Citizens Bank says its winning bid for United Fidelity Bank provided for an asset discount of approximately $2.6 billion and no deposit premium. The deal covers 20 former branches in Indiana, Illinois, Colorado and Florida plus two U.S. Virgin Islands branches operating as Bank of St. Croix; the release calls it a whole bank purchase won through competitive bidding. AlphaGen read: the discount is the figure to watch against the $3.1 billion of loans assumed, though final amounts remain subject to adjustment.",
-      "source_name": "First Citizens BancShares (PR Newswire release, Nov. 27, 2026)",
-      "source_url": "https://www.prnewswire.com/news-releases/first-citizens-bank-enters-into-whole-bank-purchase-of-united-fidelity-bank-fsb-302951956.html",
-      "ticker": "NASDAQ:FCNCA",
-      "checked": "2026-11-29T23:46:03Z"
-    },
-    {
-      "id": "2026-11-29-bls-oct-cpi-food-up-0p5-home-0p4-away-0p5",
-      "time": "2026-11-29T22:42:00Z",
-      "tag": "MACRO",
-      "headline": "BLS: October CPI food index rose 0.5%; food at home 0.4%, away from home 0.5%",
-      "take": "BLS reported the food index increased 0.5% in October, with the food at home index up 0.4% and food away from home up 0.5%. The all-items CPI rose 0.4% on the month after 0.6% in September. AlphaGen read: food rose faster than the 0.3% core CPI pace, so grocery and restaurant bills added to the October increase.",
-      "source_name": "BLS (Consumer Price Index, October 2026)",
-      "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-      "checked": "2026-11-29T22:45:00Z"
-    },
-    {
-      "id": "2026-11-29-fred-30y-10y-spread-39bp-nov25-from-34bp-nov18",
-      "time": "2026-11-29T22:55:00Z",
-      "tag": "RATES",
-      "headline": "30-year yield sat 39bp above the 10-year on Nov. 25, up from 34bp on Nov. 18",
-      "take": "FRED shows the 30-year Treasury yield at 5.24% and the 10-year at 4.85% on Nov. 25, a 0.39-point gap; on Nov. 18 it was 5.41% and 5.07%, a 0.34-point gap. Both yields fell over the week, the 10-year by 22bp and the 30-year by 17bp. AlphaGen read: long bonds rallied a little less than 10-year notes, so the gap between them widened.",
-      "source_name": "FRED, Federal Reserve Bank of St. Louis (DGS30, DGS10)",
-      "source_url": "https://fred.stlouisfed.org/series/DGS30",
-      "checked": "2026-11-29T22:45:00Z"
     }
   ]
 }
