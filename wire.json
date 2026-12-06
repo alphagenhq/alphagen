@@ -1,6 +1,46 @@
 {
-  "updated": "2026-12-06T15:40:17Z",
+  "updated": "2026-12-06T16:45:37Z",
   "items": [
+    {
+      "id": "2026-12-06-bls-oct-cpi-food-at-home-0p4-largest-since-april-0p7",
+      "time": "2026-12-06T16:47:37Z",
+      "tag": "MACRO",
+      "headline": "BLS: October CPI food at home up 0.4%, largest monthly gain since April's 0.7%",
+      "take": "BLS reports the food-at-home index rose 0.4% in October, after -0.1% in September, 0.0% in August and -0.1% in July; April's 0.7% is the only larger monthly change in Table A (April to October). Food away from home rose 0.5%. AlphaGen read: grocery prices stopped drifting lower in October after three soft months, which matters for the November CPI due Dec. 10.",
+      "source_name": "U.S. Bureau of Labor Statistics",
+      "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+      "checked": "2026-12-06T16:45:37Z"
+    },
+    {
+      "id": "2026-12-06-bls-oct-cpi-electricity-0p9-largest-since-april-2p1-gas-minus-0p8",
+      "time": "2026-12-06T16:57:37Z",
+      "tag": "ENERGY",
+      "headline": "BLS: October CPI electricity up 0.9%, biggest gain since April; piped gas down 0.8%",
+      "take": "In BLS Table A the electricity index rose 0.9% in October after +0.2% in September and -0.2% in August; April's +2.1% is the only larger monthly change since. Utility (piped) gas service fell 0.8% after -0.3%, and energy services rose 0.6% after +0.1%. AlphaGen read: the energy-services gain came from electricity while piped gas fell.",
+      "source_name": "U.S. Bureau of Labor Statistics",
+      "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+      "checked": "2026-12-06T16:45:37Z"
+    },
+    {
+      "id": "2026-12-06-bls-oct-cpi-medical-care-commodities-0p5-first-rise-in-table",
+      "time": "2026-12-06T17:07:37Z",
+      "tag": "MACRO",
+      "headline": "BLS: October CPI medical care commodities up 0.5% after six straight declines",
+      "take": "BLS Table A shows medical care commodities, a not seasonally adjusted series, rose 0.5% in October after falling in each of the prior six months shown (April -0.4%, May -0.7%, June -0.2%, July -0.6%, August -0.2%, September -0.7%). The prescription drugs index rose 0.3% and the overall medical care index 0.3%. AlphaGen read: October ended a half-year slide in this goods category, though one month is not a trend.",
+      "source_name": "U.S. Bureau of Labor Statistics",
+      "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+      "checked": "2026-12-06T16:45:37Z"
+    },
+    {
+      "id": "2026-12-06-fred-case-shiller-national-sep-two-straight-declines-0p4pct-below-july",
+      "time": "2026-12-06T17:17:37Z",
+      "tag": "HOUSING",
+      "headline": "FRED: Case-Shiller national home price index fell in Aug. and Sept., 0.4% below July",
+      "take": "The Case-Shiller U.S. National Home Price Index (not seasonally adjusted, via FRED) read 335.754 in September, down 0.3% from 336.779 in August, which was itself 0.1% below July's 337.204. September sits 0.4% below July, the highest reading of 2026 in the series. AlphaGen read: the index rose each month from February through July before the two declines; because it is not seasonally adjusted, small monthly moves carry less weight.",
+      "source_name": "FRED, Federal Reserve Bank of St. Louis",
+      "source_url": "https://fred.stlouisfed.org/series/CSUSHPINSA",
+      "checked": "2026-12-06T16:45:37Z"
+    },
     {
       "id": "2026-12-06-bea-county-gdp-medium-small-counties-403-up-1592-up",
       "time": "2026-12-06T15:48:00Z",
@@ -5053,46 +5093,6 @@
       "source_name": "EIA Press Release (11/10/2026), Short-Term Energy Outlook",
       "source_url": "https://www.eia.gov/pressroom/releases/press594.php",
       "checked": "2026-11-30T03:44:39Z"
-    },
-    {
-      "id": "2026-11-30-eia-gas-heating-season-withdrawals-1900-bcf-march-inventories-4pct-above-avg",
-      "time": "2026-11-30T04:17:39Z",
-      "tag": "COMMODITIES",
-      "headline": "EIA forecasts 1,900 Bcf of gas withdrawals this winter, March stocks 4% above average",
-      "take": "In a Nov. 18 analysis EIA forecasts natural gas withdrawals of 1,900 billion cubic feet over the Nov. 1 to March 31 heating season, leaving inventories 4% above the 2022-2026 five-year average at the end of March 2027. Storage ended the injection season at 3,810 Bcf, almost 2% above the five-year average. AlphaGen read: EIA expects the cushion over the average to widen by the end of winter.",
-      "source_name": "EIA Today in Energy (Nov. 18, 2026)",
-      "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68484",
-      "checked": "2026-11-30T03:44:39Z"
-    },
-    {
-      "id": "2026-11-30-eia-gas-2026-refill-season-weekly-injections-108-to-15-bcf-surplus-peak-198-bcf",
-      "time": "2026-11-30T04:28:39Z",
-      "tag": "COMMODITIES",
-      "headline": "EIA: 2026 gas refill surplus peaked at 198 Bcf in early August",
-      "take": "EIA says the surplus over the five-year average peaked at 198 billion cubic feet, or 7%, for the week ending Aug. 7. Weekly injections ranged from 108 Bcf in early June to 15 Bcf in late August, and net injections for the season were 2 Bcf less than the five-year average. AlphaGen read: the cushion shrank from 7% above the five-year average at its peak to almost 2% at season end.",
-      "source_name": "EIA Today in Energy (Nov. 18, 2026)",
-      "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68484",
-      "checked": "2026-11-30T03:44:39Z"
-    },
-    {
-      "id": "2026-11-30-cpi-oct-full-service-meals-0p7-limited-0p4",
-      "time": "2026-11-30T02:44:25Z",
-      "tag": "MACRO",
-      "headline": "BLS: October CPI full service meals rose 0.7%, limited service meals 0.4%",
-      "take": "BLS reports the food away from home index rose 0.5% in October, with the full service meals index up 0.7% and the limited service meals index up 0.4%. AlphaGen read: the sit-down category rose faster than the quick-service category, so the restaurant increase was not driven by fast food alone.",
-      "source_name": "U.S. Bureau of Labor Statistics, Consumer Price Index",
-      "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-      "checked": "2026-11-30T02:44:25Z"
-    },
-    {
-      "id": "2026-11-30-cpi-oct-food-away-0p5-largest-of-seven-monthly-readings",
-      "time": "2026-11-30T02:54:25Z",
-      "tag": "MACRO",
-      "headline": "BLS: October food away from home CPI +0.5%, largest of seven monthly readings",
-      "take": "BLS Table A shows seasonally adjusted food away from home changes of 0.2% in April, 0.3% in May, 0.2% in June, 0.3% in July, 0.3% in August and 0.2% in September, then 0.5% in October. AlphaGen read: October's 0.5% was the biggest of those seven readings, about double the 0.25% April-September average.",
-      "source_name": "U.S. Bureau of Labor Statistics, Consumer Price Index",
-      "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-      "checked": "2026-11-30T02:44:25Z"
     }
   ]
 }
