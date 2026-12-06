@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-06T21:44:13Z",
+ "updated": "2026-12-06T22:39:24Z",
  "items": [
+  {
+   "id": "2026-12-06-rba-dec-8-decision-230pm-aedt-conference-330pm",
+   "time": "2026-12-06T22:45:00Z",
+   "tag": "GLOBAL",
+   "headline": "RBA sets Dec. 8 decision for 2:30 pm AEDT, press conference at 3:30 pm",
+   "take": "The Reserve Bank of Australia's Monetary Policy Board meets Dec. 7–8, with the decision statement due Dec. 8 at 2.30 pm AEDT and a media conference at 3.30 pm AEDT, per its calendar. That is 10:30 pm and 11:30 pm ET on Dec. 7. AlphaGen read: the cash rate target stands at 4.85% after the Nov. 3 increase, so this is the first decision since that hike.",
+   "source_name": "RBA (coming up calendar)",
+   "source_url": "https://www.rba.gov.au/coming-up/",
+   "checked": "2026-12-06T22:39:24Z"
+  },
+  {
+   "id": "2026-12-06-rba-dec-calendar-chart-pack-dec-9-cfr-dec-15-minutes-dec-22",
+   "time": "2026-12-06T22:57:00Z",
+   "tag": "GLOBAL",
+   "headline": "RBA calendar: Chart Pack Dec. 9, regulators' statement Dec. 15, minutes Dec. 22",
+   "take": "After the Dec. 8 decision, the RBA lists its Chart Pack on Dec. 9 at 11.30 am AEDT, the Council of Financial Regulators' quarterly statement on Dec. 15 at 2.30 pm AEDT, and the minutes of the December Board meeting on Dec. 22 at 11.30 am AEDT. No Statement on Monetary Policy is listed for December. AlphaGen read: the minutes, not the decision, are where the Board's reasoning on the cash rate path will be spelled out.",
+   "source_name": "RBA (coming up calendar)",
+   "source_url": "https://www.rba.gov.au/coming-up/",
+   "checked": "2026-12-06T22:39:24Z"
+  },
+  {
+   "id": "2026-12-06-rba-nov-3-statement-inflation-above-3pct-expectations-risk",
+   "time": "2026-12-06T23:09:00Z",
+   "tag": "GLOBAL",
+   "headline": "RBA's Nov. 3 statement: inflation seen above 3% for the coming year, expectations risk",
+   "take": "In its Nov. 3 decision statement the RBA's Monetary Policy Board said inflation \"is now expected to remain above 3 per cent for the coming year\" and that \"there is an increasing risk that higher inflation expectations will become embedded.\" It raised the cash rate target 25 bp to 4.85%, saying a further tightening in financial conditions was warranted to support the return of inflation to target. Six members voted to raise; three voted to leave it at 4.60%. AlphaGen read: the Board framed the hike around expectations, which is the language to watch on Dec. 8.",
+   "source_name": "Reserve Bank of Australia",
+   "source_url": "https://www.rba.gov.au/media-releases/2026/mr-26-30.html",
+   "checked": "2026-12-06T22:39:24Z"
+  },
+  {
+   "id": "2026-12-06-fred-hy-to-ig-spread-ratio-3p74-dec3-vs-3p57-year-ago",
+   "time": "2026-12-06T23:21:00Z",
+   "tag": "CREDIT",
+   "headline": "FRED: high-yield spread is 3.7 times the investment-grade spread, 3.57 a year ago",
+   "take": "On Dec. 3 the ICE BofA high-yield option-adjusted spread was 3.48 points and the investment-grade spread 0.93, a ratio of 3.74 (computed by AlphaGen). A year earlier the figures were 2.89 and 0.81, a ratio of 3.57; on Nov. 26 it was 3.81. The 2026 range of the daily ratio is 3.27 on Sept. 1 to 3.91 on Feb. 5. AlphaGen read: junk spreads are wide relative to safer credit but have narrowed from their November level.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis",
+   "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
+   "checked": "2026-12-06T22:39:24Z"
+  },
   {
    "id": "2026-12-06-oxy-pool2-accepted-1p253b-fills-cap-10-series",
    "time": "2026-12-06T21:46:00Z",
@@ -5054,47 +5094,6 @@
    "source_name": "U.S. Bureau of Economic Analysis (Activities of U.S. Multinational Enterprises, 2024)",
    "source_url": "https://www.bea.gov/news/2026/activities-us-multinational-enterprises-2024",
    "checked": "2026-11-30T15:50:00Z"
-  },
-  {
-   "id": "2026-11-30-bea-multinational-activities-2023-revisions",
-   "time": "2026-11-30T16:20:00Z",
-   "tag": "MACRO",
-   "headline": "BEA revises 2023 multinational data: parent R&D to $481.5B, employment to 29.84M",
-   "take": "In the same release, BEA revised its 2023 statistics: U.S. parent R&D expenditures went to $481.5 billion from $476.6 billion preliminary, and U.S. parent PP&E expenditures to $891.9 billion from $886.1 billion. U.S. parent employment was revised to 29,841.8 thousand from 29,890.6 thousand, and foreign affiliate employment to 13,958.5 thousand from 14,008.4 thousand. AlphaGen read: the base-year changes are small, so 2024's growth rates sit on a slightly lower employment base and a slightly higher spending base.",
-   "source_name": "U.S. Bureau of Economic Analysis (Activities of U.S. Multinational Enterprises, 2024)",
-   "source_url": "https://www.bea.gov/news/2026/activities-us-multinational-enterprises-2024",
-   "checked": "2026-11-30T15:50:00Z"
-  },
-  {
-   "id": "2026-11-30-fred-sofr-3p98-nov27-from-3p95-nov25-10bp-above-effr",
-   "time": "2026-11-30T14:41:00Z",
-   "tag": "RATES",
-   "headline": "SOFR 3.98% on Nov. 27, up from 3.95% on Nov. 25 and 3.92% on Nov. 20",
-   "take": "FRED shows the Secured Overnight Financing Rate at 3.98% on Nov. 27, versus 3.95% on Nov. 25 and 3.92% on both Nov. 20 and Nov. 23 (no rate was posted for Nov. 26). The effective federal funds rate was 3.88% on Nov. 26, so SOFR sat 10 basis points above it, against 7 basis points on Nov. 25. AlphaGen read: overnight secured funding has drifted higher through the target range of 3.75%-4.00% over the past week.",
-   "source_name": "Federal Reserve Bank of New York via FRED (SOFR, DFF)",
-   "source_url": "https://fred.stlouisfed.org/series/SOFR",
-   "checked": "2026-11-30T14:39:23Z"
-  },
-  {
-   "id": "2026-11-30-eia-gasoline-5-straight-weekly-declines-4p284-to-3p642-nov23",
-   "time": "2026-11-30T14:51:00Z",
-   "tag": "ENERGY",
-   "headline": "Regular gasoline down five straight weeks, 64.2 cents since Oct. 19",
-   "take": "EIA's weekly U.S. regular retail gasoline price, via FRED, fell from $4.284 a gallon on Oct. 19 to $4.269, $4.153, $3.995, $3.805 and $3.642 on Nov. 23, a drop of 64.2 cents or 15.0% over five weekly readings. AlphaGen read: the pump-price relief since late October is large, though the price remains above the year-earlier level.",
-   "source_name": "U.S. Energy Information Administration via FRED (GASREGW)",
-   "source_url": "https://fred.stlouisfed.org/series/GASREGW",
-   "checked": "2026-11-30T14:39:23Z"
-  },
-  {
-   "id": "2026-11-30-kdp-8k-item-502-executive-board-change-filed-nov30",
-   "time": "2026-11-30T15:01:00Z",
-   "tag": "EQUITIES",
-   "headline": "Keurig Dr Pepper files 8-K reporting an officer or director change",
-   "take": "Keurig Dr Pepper filed a Form 8-K under Item 5.02 (departure or appointment of directors or certain officers) at 9:11 AM ET on Nov. 30. Item 5.02 covers changes among directors and named officers. AlphaGen read: the filing's own text names the change; check the 8-K before drawing conclusions.",
-   "source_name": "SEC EDGAR, KDP Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1418135/000141813526000069/0001418135-26-000069-index.htm",
-   "ticker": "NASDAQ:KDP",
-   "checked": "2026-11-30T14:39:23Z"
   }
  ]
 }
