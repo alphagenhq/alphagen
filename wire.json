@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-05T23:40:05Z",
+ "updated": "2026-12-06T00:44:00Z",
  "items": [
+  {
+   "id": "2026-12-06-fred-fed-total-assets-6p738t-dec2-up-202b-from-year-ago",
+   "time": "2026-12-06T01:25:00Z",
+   "tag": "FED",
+   "headline": "FRED: Fed total assets $6.738T on Dec. 2, up $202.0B (3.1%) from Dec. 3, 2025",
+   "take": "Federal Reserve total assets were $6,737,773 million on Dec. 2, versus $6,535,781 million on Dec. 3, 2025, an increase of $202.0 billion or 3.1% (AlphaGen calculation). The 2026 series ranges from $6,573,602 million on Jan. 7 to $6,759,955 million on Aug. 12. AlphaGen read: the balance sheet is about $22 billion below its 2026 peak and well above its January low.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis",
+   "source_url": "https://fred.stlouisfed.org/series/WALCL",
+   "checked": "2026-12-06T00:44:00Z"
+  },
+  {
+   "id": "2026-12-06-fred-bea-effr-3p89-vs-pce-inflation-3p8-core-3p3-real-gap",
+   "time": "2026-12-06T01:12:00Z",
+   "tag": "FED",
+   "headline": "Effective funds rate 3.89% is 0.09 pt above October PCE inflation of 3.8%, 0.59 above core",
+   "take": "The effective federal funds rate was 3.89% on Dec. 3 (FRED). BEA reports the October PCE price index up 3.8% from a year earlier and 3.3% excluding food and energy. Subtracting, the funds rate sits 0.09 percentage point above headline PCE inflation and 0.59 point above the core rate (AlphaGen calculations, mixing a Dec. 3 rate with October inflation). AlphaGen read: on these measures the policy rate is only slightly positive in real terms heading into the Dec. 8-9 FOMC meeting.",
+   "source_name": "BEA; FRED, Federal Reserve Bank of St. Louis",
+   "source_url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
+   "checked": "2026-12-06T00:44:00Z"
+  },
+  {
+   "id": "2026-12-06-fred-10y-5p08-dec3-real-2p95-breakeven-2p13-vs-year-ago",
+   "time": "2026-12-06T00:58:00Z",
+   "tag": "RATES",
+   "headline": "FRED: 10-year 5.08% on Dec. 3 is 2.95% real plus 2.13% breakeven; real leg up 113 bp YoY",
+   "take": "The 10-year Treasury constant-maturity yield was 5.08% on Dec. 3, the 10-year TIPS real yield 2.95% and the 10-year breakeven rate 2.13%. A year earlier (Dec. 3, 2025) the figures were 4.06%, 1.82% and 2.24%. The nominal yield is up 102 bp, the real yield up 113 bp and the breakeven down 11 bp (AlphaGen calculations). AlphaGen read: the year's rise in long yields has come entirely from the real component, not from higher inflation compensation.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis",
+   "source_url": "https://fred.stlouisfed.org/series/DGS10",
+   "checked": "2026-12-06T00:44:00Z"
+  },
+  {
+   "id": "2026-12-06-fred-hy-spread-3p48-dec3-59bp-above-year-ago-ccc-13p50-vs-8p79",
+   "time": "2026-12-06T00:45:00Z",
+   "tag": "CREDIT",
+   "headline": "FRED: high-yield spread 3.48 pts on Dec. 3, 59 bp above a year ago; CCC up 471 bp",
+   "take": "The ICE BofA US High Yield spread was 3.48 percentage points on Dec. 3, versus 2.89 on Dec. 3, 2025, a rise of 59 bp. The investment-grade spread was 0.93 versus 0.81 (+12 bp), BBB 1.17 versus 1.03 (+14 bp), BB 2.04 versus 1.75 (+29 bp) and CCC and lower 13.50 versus 8.79 (+471 bp) (AlphaGen calculations). AlphaGen read: the year-over-year widening is concentrated in the lowest-rated tier, while investment-grade spreads have moved far less.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis",
+   "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
+   "checked": "2026-12-06T00:44:00Z"
+  },
   {
    "id": "2026-12-05-fred-10y-breakeven-2p11-dec4-2026-low-vs-2p50-may4",
    "time": "2026-12-05T23:45:05Z",
@@ -5058,46 +5098,6 @@
    "source_name": "Federal Reserve Board",
    "source_url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
    "checked": "2026-11-29T18:44:47Z"
-  },
-  {
-   "id": "2026-11-29-fed-cal-h41-dec3-dec10-reserve-balances",
-   "time": "2026-11-29T19:17:47Z",
-   "tag": "FED",
-   "headline": "Fed H.4.1 reserve-balance releases set for Dec. 3 and Dec. 10 at 4:30 p.m. ET",
-   "take": "The Fed's December calendar lists the H.4.1, Factors Affecting Reserve Balances, for Dec. 3, 10, 17, 24 and 31 at 4:30 p.m. The next two fall on Dec. 3 and Dec. 10, the latter the day after the FOMC decision. AlphaGen read: the Dec. 10 report is the first weekly balance-sheet read after the Dec. 9 meeting.",
-   "source_name": "Federal Reserve Board",
-   "source_url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
-   "checked": "2026-11-29T18:44:47Z"
-  },
-  {
-   "id": "2026-11-29-fed-cal-h10-fx-dec7-g5-dec1",
-   "time": "2026-11-29T19:28:47Z",
-   "tag": "FX",
-   "headline": "Fed H.10 exchange-rate release set for Dec. 7 at 4:15 p.m. ET; G.5 on Dec. 1",
-   "take": "The Fed's December calendar lists the G.5 Foreign Exchange Rates release on Dec. 1 at 4:15 p.m. and the weekly H.10 Foreign Exchange Rates on Dec. 7, 14, 21 and 28, also at 4:15 p.m. H.10 is the series behind the Fed's published dollar rates for the euro, yen and other currencies. AlphaGen read: the Dec. 7 H.10 is the next scheduled update of those rates.",
-   "source_name": "Federal Reserve Board",
-   "source_url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
-   "checked": "2026-11-29T18:44:47Z"
-  },
-  {
-   "id": "2026-11-29-boc-mpr-oct-inflation-around-3pct-through-2027-near-2pct-mid-2028",
-   "time": "2026-11-29T18:10:00Z",
-   "tag": "GLOBAL",
-   "headline": "Bank of Canada: inflation seen near 3% through much of 2027, near 2% by mid-2028",
-   "take": "The Bank of Canada's summary of its October 2026 Monetary Policy Report says inflation in Canada has been higher than anticipated and is projected to remain around 3% through much of 2027, then return close to 2% by the middle of 2028. The Bank's framework, renewed for January 2027 to December 2031, keeps total CPI inflation near the 2% target. AlphaGen read: the projection implies roughly two years above target, which frames why Governor Macklem's Nov. 24 speech stressed the 2% anchor.",
-   "source_name": "Bank of Canada (Monetary Policy Report, October 2026, as summarized on its Nov. 24 speech page)",
-   "source_url": "https://www.bankofcanada.ca/2026/11/keeping-inflation-low-and-stable-in-an-uncertain-world/",
-   "checked": "2026-11-29T17:44:33Z"
-  },
-  {
-   "id": "2026-11-29-boc-gravelle-edmonton-nov18-scenario-analysis-risk-management",
-   "time": "2026-11-29T17:50:00Z",
-   "tag": "GLOBAL",
-   "headline": "BoC's Gravelle (Nov. 18) on scenario analysis and risk management in monetary policy",
-   "take": "Bank of Canada Deputy Governor Toni Gravelle spoke on Nov. 18 to the Edmonton Chamber of Commerce on \"Scenario analysis and risk-management approach to monetary policy,\" according to the Bank's media advisory; the text was embargoed until 12:30 p.m. ET and the event included audience Q&A. AlphaGen read: a deputy governor devoting a speech to scenario analysis shows the Bank framing policy around a range of outcomes rather than a single forecast, consistent with the elevated-inflation projections in its October report.",
-   "source_name": "Bank of Canada",
-   "source_url": "https://www.bankofcanada.ca/2026/11/speech-toni-gravelle-2026-11-18/",
-   "checked": "2026-11-29T17:44:33Z"
   }
  ]
 }
