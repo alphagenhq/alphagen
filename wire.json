@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-06T01:44:22Z",
+ "updated": "2026-12-06T02:39:07Z",
  "items": [
+  {
+   "id": "2026-12-06-eia-summer-gas-generation-record-722-bkwh-up-4pct",
+   "time": "2026-12-06T02:47:07Z",
+   "tag": "ENERGY",
+   "headline": "EIA: natural gas power generation hit a summer record of 722 BkWh in 2026",
+   "take": "EIA's Dec. 3 Today in Energy note says U.S. natural gas-fired generation rose to a record 722 billion kWh over June-September 2026, up 4% (30.2 BkWh) from summer 2025, while renewable generation rose 13% to 380 BkWh. Gas held a 44% share of combined gas, renewables, coal and nuclear generation in both summers. AlphaGen read: record heat and data-center and manufacturing load pushed gas use up even as renewables grew, so gas demand from power remains a swing factor for the fuel's market.",
+   "source_name": "U.S. Energy Information Administration",
+   "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68564",
+   "checked": "2026-12-06T02:39:07Z"
+  },
+  {
+   "id": "2026-12-06-bls-oct-ppi-basic-organic-chemicals-3p9-led-processed-goods",
+   "time": "2026-12-06T02:57:07Z",
+   "tag": "MACRO",
+   "headline": "BLS: October PPI basic organic chemicals up 3.9%, over 40% of processed-goods gain",
+   "take": "BLS says more than 40 percent of the October rise in processed goods for intermediate demand (+0.4%, the third consecutive rise) traced to basic organic chemicals, which moved up 3.9%. Diesel fuel fell 7.9% in the same index, and processed materials less foods and energy rose 0.9%. AlphaGen read: the October pipeline pressure came from chemicals and materials rather than energy, which fell.",
+   "source_name": "Bureau of Labor Statistics",
+   "source_url": "https://www.bls.gov/news.release/ppi.nr0.htm",
+   "checked": "2026-12-06T02:39:07Z"
+  },
+  {
+   "id": "2026-12-06-bls-oct-ppi-machinery-vehicle-wholesaling-margins-down-4p2",
+   "time": "2026-12-06T03:07:07Z",
+   "tag": "MACRO",
+   "headline": "BLS: October PPI machinery and vehicle wholesaling margins fell 4.2%",
+   "take": "BLS reports that margins for final demand trade services decreased 0.2% in October, with margins for machinery and vehicle wholesaling falling 4.2%. Final demand services overall rose 0.2%, the fifth consecutive advance, with truck transportation of freight up 3.9% accounting for over 80% of that rise. AlphaGen read: trade margins offset part of the transport-cost increase in the services index.",
+   "source_name": "Bureau of Labor Statistics",
+   "source_url": "https://www.bls.gov/news.release/ppi.nr0.htm",
+   "checked": "2026-12-06T02:39:07Z"
+  },
+  {
+   "id": "2026-12-06-eia-utility-solar-167gw-up-19pct-renewables-25pct-summer-2027",
+   "time": "2026-12-06T03:17:07Z",
+   "tag": "ENERGY",
+   "headline": "EIA: utility solar at 167 GW in August, up 19%; renewables seen at 25% in summer 2027",
+   "take": "EIA says U.S. utility-scale solar capacity reached 167 gigawatts by August 2026, up 19% from a year earlier, and wind generation rose 15% in summer while renewables' share of generation rose from 21% to 23%. The November STEO forecasts renewable generation up 10% in summer 2027 to a 25% share, with gas-fired generation 1% lower than in summer 2026 on milder weather. AlphaGen read: EIA's forecast ties any 2027 dip in gas burn to weather and renewables growth.",
+   "source_name": "U.S. Energy Information Administration",
+   "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68564",
+   "checked": "2026-12-06T02:39:07Z"
+  },
   {
    "id": "2026-12-06-fred-sloos-ci-tightening-1p7-q4",
    "time": "2026-12-06T01:46:22Z",
@@ -5058,46 +5098,6 @@
    "source_name": "BLS / U.S. Treasury",
    "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
    "checked": "2026-11-29T20:39:00Z"
-  },
-  {
-   "id": "2026-11-29-treasury-bills-nov30-dec3-13wk-26wk-6wk-17wk-4wk-8wk",
-   "time": "2026-11-29T21:17:00Z",
-   "tag": "DEBT",
-   "headline": "Treasury bill calendar: six auctions Nov. 30-Dec. 3, settling Dec. 3 and Dec. 8",
-   "take": "Treasury's tentative schedule lists 13-week and 26-week bill auctions on Monday, Nov. 30 and a 6-week bill on Tuesday, Dec. 1, all settling Thursday, Dec. 3. A 17-week bill follows Wednesday, Dec. 2, and 4-week and 8-week bills Thursday, Dec. 3, settling Tuesday, Dec. 8. AlphaGen read: the bill auctions follow the usual weekly rhythm into the first week of December.",
-   "source_name": "U.S. Treasury (Tentative Auction Schedule)",
-   "source_url": "https://home.treasury.gov/system/files/221/TentativeAuctionScheduleQ42026.pdf",
-   "checked": "2026-11-29T20:39:00Z"
-  },
-  {
-   "id": "2026-11-29-treasury-bills-dec7-dec10-13wk-26wk-6wk-17wk-4wk-8wk-settle-dec10-15",
-   "time": "2026-11-29T21:30:00Z",
-   "tag": "DEBT",
-   "headline": "Treasury bill calendar: auctions Dec. 7-10 settle Dec. 10 and Dec. 15",
-   "take": "Treasury lists 13-week and 26-week bill auctions Monday, Dec. 7 and a 6-week bill Tuesday, Dec. 8, settling Thursday, Dec. 10. The 17-week bill is set for Wednesday, Dec. 9 and 4-week and 8-week bills for Thursday, Dec. 10, settling Tuesday, Dec. 15, the same day as the 3-year, 10-year and 30-year sales. AlphaGen read: Dec. 15 is a heavy settlement date for Treasury.",
-   "source_name": "U.S. Treasury (Tentative Auction Schedule)",
-   "source_url": "https://home.treasury.gov/system/files/221/TentativeAuctionScheduleQ42026.pdf",
-   "checked": "2026-11-29T20:39:00Z"
-  },
-  {
-   "id": "2026-11-29-fed-h41-nov25-treasuries-4p593t-mbs-1p870t-71pct-of-outright",
-   "time": "2026-11-29T19:47:56Z",
-   "tag": "FED",
-   "headline": "Fed H.4.1: Treasuries $4.593T, MBS $1.870T on Nov. 25; Treasuries 71.0% of outright",
-   "take": "The Fed's H.4.1 released Nov. 27 shows U.S. Treasury securities of $4,592,998 million and mortgage-backed securities of $1,869,590 million on Wednesday, Nov. 25, against securities held outright of $6,464,936 million. Treasuries are 71.0% of the outright total by our calculation. AlphaGen read: the portfolio is now weighted more heavily toward Treasuries than MBS.",
-   "source_name": "Federal Reserve Board (H.4.1)",
-   "source_url": "https://www.federalreserve.gov/releases/h41/20261127/",
-   "checked": "2026-11-29T19:39:56Z"
-  },
-  {
-   "id": "2026-11-29-fed-h41-weekavg-treasuries-up-398p6b-mbs-down-183p3b-vs-year-ago",
-   "time": "2026-11-29T19:59:56Z",
-   "tag": "FED",
-   "headline": "Fed H.4.1: Treasury holdings up $398.6B, MBS down $183.3B from a year ago (week avg.)",
-   "take": "In the week ended Nov. 25, average Treasury holdings were $4,589,732 million, up $398,630 million from the comparable week a year earlier, while average MBS holdings of $1,879,552 million were down $183,301 million, per the H.4.1. Securities held outright rose $215,329 million over the same span (average $6,471,631 million). AlphaGen read: Treasury additions have more than offset the MBS decline.",
-   "source_name": "Federal Reserve Board (H.4.1)",
-   "source_url": "https://www.federalreserve.gov/releases/h41/20261127/",
-   "checked": "2026-11-29T19:39:56Z"
   }
  ]
 }
