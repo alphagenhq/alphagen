@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-07T21:43:56Z",
+ "updated": "2026-12-07T22:44:00Z",
  "items": [
+  {
+   "id": "2026-12-07-ppi-truck-freight-3p9-services-fifth-rise",
+   "time": "2026-12-07T22:46:00Z",
+   "tag": "MACRO",
+   "headline": "BLS PPI: truck freight up 3.9% in October, over 80% of final demand services gain",
+   "take": "The BLS Producer Price Index for final demand services rose 0.2% in October, the fifth consecutive advance. Over 80 percent of the October increase is attributable to prices for truck transportation of freight, which rose 3.9 percent, while margins for machinery and vehicle wholesaling fell 4.2 percent. AlphaGen read: the services gain traced mostly to one freight category rather than to a broad rise across services.",
+   "source_name": "U.S. Bureau of Labor Statistics, Producer Price Index",
+   "source_url": "https://www.bls.gov/news.release/ppi.nr0.htm",
+   "checked": "2026-12-07T22:44:00Z"
+  },
+  {
+   "id": "2026-12-07-bls-production-worker-pay-32p86",
+   "time": "2026-12-07T23:04:00Z",
+   "tag": "MACRO",
+   "headline": "BLS: November production workers' hourly pay up 8 cents to $32.86; workweek 33.8 hours",
+   "take": "BLS reported that average hourly earnings of private-sector production and nonsupervisory employees rose 8 cents, or 0.2%, to $32.86 in November, with their average workweek unchanged at 33.8 hours. For all private employees, hourly earnings rose 8 cents to $38.10 and the workweek held at 34.4 hours. AlphaGen calculation: production workers' pay is about 86% of the all-employee average.",
+   "source_name": "U.S. Bureau of Labor Statistics, Employment Situation",
+   "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+   "checked": "2026-12-07T22:44:00Z"
+  },
+  {
+   "id": "2026-12-07-fred-10y-30y-over-sofr-dec3",
+   "time": "2026-12-07T23:22:00Z",
+   "tag": "RATES",
+   "headline": "FRED: 10-year Treasury 1.15 pts above SOFR on Dec. 3, from 0.90 on Nov. 25",
+   "take": "FRED data show the 10-year Treasury yield at 5.08% on Dec. 3 against SOFR at 3.93%, a gap of 1.15 percentage points versus 0.90 points on Nov. 25 (4.85% and 3.95%). The 30-year yield was 5.42%, 1.49 points above SOFR from 1.29. AlphaGen calculation: the gaps widened because Treasury yields rose while SOFR edged lower.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis",
+   "source_url": "https://fred.stlouisfed.org/series/DGS10",
+   "checked": "2026-12-07T22:44:00Z"
+  },
   {
    "id": "2026-12-07-sce-1y-inflation-3p5-3y-3p2-5y-3p0",
    "time": "2026-12-07T21:45:56Z",
@@ -5056,36 +5086,6 @@
    "source_name": "FRED, Federal Reserve Bank of St. Louis",
    "source_url": "https://fred.stlouisfed.org/series/DEXJPUS",
    "checked": "2026-12-01T02:50:00Z"
-  },
-  {
-   "id": "2026-12-01-bea-oct-personal-income-0p7pct-dpi-0p8-saving-rate-4p1",
-   "time": "2026-12-01T01:47:30Z",
-   "tag": "MACRO",
-   "headline": "BEA: October personal income up $201.8B (0.7%); saving rate 4.1%",
-   "take": "BEA's Nov. 25 release said personal income rose $201.8 billion (0.7%) in October after 0.3% in September, and disposable personal income rose $200.5 billion (0.8%); real disposable income rose 0.5% after falling 0.2%. Personal saving was $1.00 trillion, a saving rate of 4.1% of disposable income. AlphaGen read: income outpaced spending in October, which is what lifted the saving rate.",
-   "source_name": "U.S. Bureau of Economic Analysis",
-   "source_url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
-   "checked": "2026-12-01T01:39:30Z"
-  },
-  {
-   "id": "2026-12-01-bea-oct-pce-63p8b-goods-11p8b-services-52p1b-real-pce-down-5p8b",
-   "time": "2026-12-01T01:54:30Z",
-   "tag": "MACRO",
-   "headline": "BEA: October consumer spending up $63.8B, but real spending fell $5.8B",
-   "take": "BEA said current-dollar personal consumption expenditures rose $63.8 billion (0.3%) in October, made up of $11.8 billion more on goods and $52.1 billion more on services. After adjusting for prices, real PCE decreased $5.8 billion (less than 0.1%). AlphaGen read: services accounted for most of the nominal gain, and with the PCE price index also up 0.3%, the nominal rise did not translate into higher real spending.",
-   "source_name": "U.S. Bureau of Economic Analysis",
-   "source_url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
-   "checked": "2026-12-01T01:39:30Z"
-  },
-  {
-   "id": "2026-12-01-bea-oct-income-driven-by-compensation-social-benefits-dividends",
-   "time": "2026-12-01T02:01:30Z",
-   "tag": "MACRO",
-   "headline": "BEA: October income gain led by wages, a one-time Medicare rebate and dividends",
-   "take": "BEA said the $201.8 billion rise in October personal income mainly reflected higher compensation (led by private wages and salaries), government social benefits and personal income receipts on assets. Within social benefits, BEA attributed the increase mainly to one-time payments from the Medicare Improvement Fund premium rebate, and within asset income to personal dividend income. AlphaGen read: part of the October income jump came from a one-time payment, so it is not a clean run-rate. The next release is due Dec. 23.",
-   "source_name": "U.S. Bureau of Economic Analysis",
-   "source_url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
-   "checked": "2026-12-01T01:39:30Z"
   }
  ]
 }
