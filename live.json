@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-05T01:52:28Z",
+ "updated": "2026-12-07T16:08:08Z",
  "items": [
+  {
+   "id": "live-0001467373-26-000051-5.02",
+   "time": "2026-12-07T11:31:53Z",
+   "tag": "EQUITIES",
+   "live": true,
+   "headline": "Accenture reports an executive or board change",
+   "take": "Accenture reported a change among its officers or directors in an SEC filing (Form 8-K, Item 5.02). Filed 6:31 AM ET, Dec 7.",
+   "source_name": "SEC EDGAR, ACN Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000051/0001467373-26-000051-index.htm",
+   "ticker": "NYSE:ACN"
+  },
   {
    "id": "live-0001140361-26-047053-5.02",
    "time": "2026-12-04T22:07:47Z",
@@ -3289,17 +3300,6 @@
    "source_name": "SEC EDGAR, IVZ Form 8-K",
    "source_url": "https://www.sec.gov/Archives/edgar/data/914208/000091420826000367/0000914208-26-000367-index.htm",
    "ticker": "NYSE:IVZ"
-  },
-  {
-   "id": "live-0000884887-26-000042-2.02",
-   "time": "2026-10-27T10:32:00Z",
-   "tag": "EARNINGS",
-   "live": true,
-   "headline": "Royal Caribbean Cruises releases financial results",
-   "take": "Royal Caribbean Cruises filed its results announcement with the SEC (Form 8-K, Item 2.02). Filed 6:32 AM ET, Oct 27. AlphaGen's breakdown follows on the Wire.",
-   "source_name": "SEC EDGAR, RCL Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/884887/000088488726000042/0000884887-26-000042-index.htm",
-   "ticker": "NYSE:RCL"
   }
  ]
 }
