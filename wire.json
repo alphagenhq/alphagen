@@ -1,6 +1,56 @@
 {
-  "updated": "2026-12-07T15:45:16Z",
+  "updated": "2026-12-07T19:39:56Z",
   "items": [
+    {
+      "id": "2026-12-07-bls-ppi-final-demand-transport-warehousing-jan-oct-compound-17p3",
+      "time": "2026-12-07T19:42:56Z",
+      "tag": "MACRO",
+      "headline": "BLS PPI: final demand transport and warehousing up 2.0% in October, about 17.3% Jan–Oct",
+      "take": "BLS's Table A shows final demand transportation and warehousing services rose 2.0% in October after 3.4% in September and 2.4% in August, with declines of 0.3% in June and 1.1% in July. Compounding the ten 2026 monthly changes in the table (1.0, 0.8, 2.2, 3.7, 2.1, -0.3, -1.1, 2.4, 3.4, 2.0) gives about 17.3%, using rounded figures, versus about 2.9% for final demand services less trade, transportation and warehousing. AlphaGen read: the transport component has risen far faster than the rest of services over this window.",
+      "source_name": "U.S. Bureau of Labor Statistics, Producer Price Index",
+      "source_url": "https://www.bls.gov/news.release/ppi.nr0.htm",
+      "checked": "2026-12-07T19:39:56Z"
+    },
+    {
+      "id": "2026-12-07-bls-ppi-final-demand-services-4p2-vs-goods-9p5-jan-oct-compound",
+      "time": "2026-12-07T19:53:56Z",
+      "tag": "MACRO",
+      "headline": "BLS PPI: final demand services up about 4.2% Jan–Oct on monthly changes, goods about 9.5%",
+      "take": "BLS's Table A shows final demand services rose 0.2% in October, the fifth consecutive advance, after 1.0% in September; the only monthly decline in 2026 was 0.2% in May. Compounding the ten monthly changes in the table gives about 4.2% for services and about 9.5% for final demand goods, using rounded figures. AlphaGen read: goods prices have run well ahead of services over this window, while services rose in nine of ten months.",
+      "source_name": "U.S. Bureau of Labor Statistics, Producer Price Index",
+      "source_url": "https://www.bls.gov/news.release/ppi.nr0.htm",
+      "checked": "2026-12-07T19:39:56Z"
+    },
+    {
+      "id": "2026-12-07-bls-ppi-intermediate-trade-margins-1p6-vs-final-demand-trade-minus-0p2",
+      "time": "2026-12-07T20:04:56Z",
+      "tag": "MACRO",
+      "headline": "BLS PPI: intermediate trade margins up 1.6% in October while final demand trade fell 0.2%",
+      "take": "BLS reports margins for trade services for intermediate demand rose 1.6% in October, while margins for final demand trade services decreased 0.2%. Compounding the ten 2026 monthly changes in the tables gives about 12.1% for intermediate trade services versus about 3.8% for final demand trade services, using rounded figures. AlphaGen read: margins on intermediate sales have widened much faster than margins on sales to final buyers over this window.",
+      "source_name": "U.S. Bureau of Labor Statistics, Producer Price Index",
+      "source_url": "https://www.bls.gov/news.release/ppi.nr0.htm",
+      "checked": "2026-12-07T19:39:56Z"
+    },
+    {
+      "id": "2026-12-07-bls-ppi-final-demand-foods-1p3-oct-largest-since-feb-2p3",
+      "time": "2026-12-07T20:15:56Z",
+      "tag": "COMMODITIES",
+      "headline": "BLS PPI: final demand foods up 1.3% in October, largest monthly rise since February",
+      "take": "BLS's Table A shows the final demand foods index rose 1.3% in October after 1.1% in September, the biggest monthly gain since February's 2.3%. Compounding the ten 2026 monthly changes (-1.3, 2.3, -0.6, 0.3, 0.6, -0.5, -1.0, -0.2, 1.1, 1.3) gives about 2.0%, using rounded figures. AlphaGen read: the index fell in five of the first eight months, so the last two readings are a change of direction.",
+      "source_name": "U.S. Bureau of Labor Statistics, Producer Price Index",
+      "source_url": "https://www.bls.gov/news.release/ppi.nr0.htm",
+      "checked": "2026-12-07T19:39:56Z"
+    },
+    {
+      "id": "2026-12-07-bls-ppi-intermediate-transport-warehousing-jan-oct-compound-10p4",
+      "time": "2026-12-07T20:26:56Z",
+      "tag": "MACRO",
+      "headline": "BLS PPI: intermediate transport and warehousing up 1.2% in October, about 10.4% Jan–Oct",
+      "take": "BLS's Table C shows transportation and warehousing services for intermediate demand rose 1.2% in October after 1.8% in September and 1.3% in August, with a 3.1% jump in April and a 0.2% decline in July. Compounding the ten 2026 monthly changes (0.5, 0.7, 0.6, 3.1, 1.0, 0.0, -0.2, 1.3, 1.8, 1.2) gives about 10.4%, using rounded figures, versus about 3.2% for the table's other-services column. AlphaGen read: intermediate freight costs have risen several times faster than other intermediate services.",
+      "source_name": "U.S. Bureau of Labor Statistics, Producer Price Index",
+      "source_url": "https://www.bls.gov/news.release/ppi.nr0.htm",
+      "checked": "2026-12-07T19:39:56Z"
+    },
     {
       "id": "2026-12-07-fred-cpi-headline-3m-5p7-annualized-core-3p7-oct",
       "time": "2026-12-07T15:48:16Z",
@@ -5038,59 +5088,6 @@
       "source_name": "FRED, Federal Reserve Bank of St. Louis",
       "source_url": "https://fred.stlouisfed.org/series/DFII10",
       "checked": "2026-12-01T00:38:45Z"
-    },
-    {
-      "id": "2026-11-30-cheniere-spl-expansion-phase1-fid-6p5-7p0-mtpa",
-      "time": "2026-11-30T23:47:00Z",
-      "tag": "ENERGY",
-      "headline": "Cheniere takes FID on Sabine Pass Phase 1, adding 6.5-7.0 mtpa of LNG capacity",
-      "take": "Cheniere said Nov. 30 its board made a positive final investment decision on Phase 1 of the SPL Expansion Project and issued full notice to proceed to Bechtel for a single train (Train 7) plus supporting infrastructure. Inclusive of estimated debottlenecking, Phase 1 has expected total capacity of approximately 6.5 to 7.0 million tonnes per annum. AlphaGen read: the company describes it as an over 10% increase in combined liquefaction capacity.",
-      "source_name": "Cheniere Energy (Form 8-K, Exhibit 99.1)",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/3570/000119312526482241/d149491dex991.htm",
-      "ticker": "NYSE:LNG",
-      "checked": "2026-11-30T23:38:54Z"
-    },
-    {
-      "id": "2026-11-30-cheniere-spl-3p25b-term-loan-funds-about-half-phase1",
-      "time": "2026-11-30T23:57:00Z",
-      "tag": "CREDIT",
-      "headline": "Sabine Pass closed a $3.25B term loan to fund about half of Phase 1 cost",
-      "take": "Cheniere said Sabine Pass Liquefaction, a subsidiary of Cheniere Partners, closed a $3.25 billion Senior Secured Term Loan on Nov. 24, 2026. Borrowings will fund approximately half of the total expected cost of Phase 1 of the SPL Expansion Project, with the remaining costs expected to come from Cheniere Partners cash flows. AlphaGen read: the project is financed roughly half with new secured debt at the subsidiary level, per the company.",
-      "source_name": "Cheniere Energy (Form 8-K, Exhibit 99.1)",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/3570/000119312526482241/d149491dex991.htm",
-      "ticker": "NYSE:CQP",
-      "checked": "2026-11-30T23:38:54Z"
-    },
-    {
-      "id": "2026-11-30-cheniere-run-rate-guidance-66-70-mtpa-dcf-27-30-per-share",
-      "time": "2026-12-01T00:08:00Z",
-      "tag": "EQUITIES",
-      "headline": "Cheniere updates run-rate outlook: 66-70 mtpa and $27-$30 DCF per share with Phase 1",
-      "take": "Cheniere's updated run-rate table shows production of 66-70 mtpa with Phase 1 of the SPL Expansion, versus 60-63 mtpa before it, with consolidated adjusted EBITDA of $8.5-$9.3 billion and distributable cash flow of $4.7-$5.3 billion. It now forecasts over $30 billion of available cash through 2030 (previously over $25 billion), of which over $20 billion remains to be deployed. AlphaGen read: the company's run-rate DCF per share assumes about 175 million shares and leverage below 4.0x.",
-      "source_name": "Cheniere Energy (Form 8-K, Exhibit 99.1)",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/3570/000119312526482241/d149491dex991.htm",
-      "ticker": "NYSE:LNG",
-      "checked": "2026-11-30T23:38:54Z"
-    },
-    {
-      "id": "2026-11-30-ecb-lagarde-euro-area-q3-gdp-0p4-oct-inflation-4p0-energy-21p0",
-      "time": "2026-12-01T00:18:00Z",
-      "tag": "GLOBAL",
-      "headline": "Lagarde: euro area Q3 GDP +0.4% q/q; October inflation 4.0%, energy 21.0%",
-      "take": "In her Nov. 30 hearing before the European Parliament's ECON Committee, ECB President Christine Lagarde said euro area real GDP grew 0.4% quarter on quarter in Q3 after 0.6% in Q2, and headline inflation rose to 4.0% in October from 3.8% in September. Energy inflation stood at 21.0% after 19.0%, and inflation excluding energy and food edged up from 2.5% to 2.6%. AlphaGen read: she described risks as skewed to the upside for inflation and the downside for growth.",
-      "source_name": "European Central Bank",
-      "source_url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html",
-      "checked": "2026-11-30T23:38:54Z"
-    },
-    {
-      "id": "2026-11-30-ecb-lagarde-rates-held-oct-after-two-25bp-hikes-projections-dec-17",
-      "time": "2026-12-01T00:28:00Z",
-      "tag": "GLOBAL",
-      "headline": "Lagarde: ECB held rates in October after 25bp hikes in June and September",
-      "take": "Lagarde told the European Parliament on Nov. 30 that the ECB kept its three key interest rates unchanged at its October meeting, after raising them by 25 basis points in both June and September. She said the ECB is following a data-dependent, meeting-by-meeting approach and is not pre-committing to a particular rate path, and that the next Eurosystem staff projections are due Dec. 17. AlphaGen read: she also noted euro area unemployment edged up to 6.5% in September.",
-      "source_name": "European Central Bank",
-      "source_url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html",
-      "checked": "2026-11-30T23:38:54Z"
     }
   ]
 }
