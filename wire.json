@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-07T13:39:20Z",
+ "updated": "2026-12-07T14:44:18Z",
  "items": [
+  {
+   "id": "2026-12-07-cpi-food-away-vs-home-apr-oct",
+   "time": "2026-12-07T14:52:18Z",
+   "tag": "MACRO",
+   "headline": "BLS: CPI food away from home up about 2.0% Apr-Oct, food at home about 1.2%",
+   "take": "BLS's October CPI table shows food away from home rising 0.2%, 0.3%, 0.2%, 0.3%, 0.3%, 0.2% and 0.5% from April through October, while food at home moved 0.7%, 0.1%, 0.2%, -0.1%, 0.0%, -0.1% and 0.4%. Compounded, that is about 2.0% for food away from home, 1.2% for food at home and 1.6% for total food. AlphaGen read: food-away-from-home prices rose every month while grocery prices were flat or lower for most of the summer before October's 0.4% gain. (Compounded by AlphaGen from BLS Table A seasonally adjusted monthly changes for April through October 2026, which are rounded, so the totals are approximate.)",
+   "source_name": "U.S. Bureau of Labor Statistics, Consumer Price Index, October 2026",
+   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+   "checked": "2026-12-07T14:44:18Z"
+  },
+  {
+   "id": "2026-12-07-cpi-gasoline-apr-oct-13pct",
+   "time": "2026-12-07T15:04:18Z",
+   "tag": "ENERGY",
+   "headline": "BLS: CPI gasoline up about 13.2% Apr-Oct, with 14.5% in the last three months",
+   "take": "BLS's October CPI table shows the seasonally adjusted gasoline index at +5.4% in April, +7.0% in May, -9.7% in June, -2.9% in July, +3.9% in August, +9.1% in September and +1.0% in October. Compounded, gasoline rose about 13.2% from April to October, and about 14.5% over August to October alone; energy commodities rose about 13.7% over April to October. AlphaGen read: the gains were concentrated in August and September, after the June and July declines. (Compounded by AlphaGen from BLS Table A seasonally adjusted monthly changes for April through October 2026, which are rounded, so the totals are approximate.)",
+   "source_name": "U.S. Bureau of Labor Statistics, Consumer Price Index, October 2026",
+   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+   "checked": "2026-12-07T14:44:18Z"
+  },
+  {
+   "id": "2026-12-07-cpi-apparel-apr-oct-0p8",
+   "time": "2026-12-07T15:16:18Z",
+   "tag": "MACRO",
+   "headline": "BLS: CPI apparel up about 0.8% Apr-Oct, with one monthly decline and one flat reading",
+   "take": "BLS's October CPI table shows the apparel index at +0.6% in April, +0.3% in May, -0.6% in June, +0.1% in July, 0.0% in August, +0.3% in September and +0.1% in October. Compounded, apparel rose about 0.8% from April to October, and about 0.4% over August to October. AlphaGen read: apparel prices rose more slowly than the roughly 2.2% rise in the all-items index over the same seven months. (Compounded by AlphaGen from BLS Table A seasonally adjusted monthly changes for April through October 2026, which are rounded, so the totals are approximate.)",
+   "source_name": "U.S. Bureau of Labor Statistics, Consumer Price Index, October 2026",
+   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+   "checked": "2026-12-07T14:44:18Z"
+  },
+  {
+   "id": "2026-12-07-cpi-energy-services-apr-oct-1p9",
+   "time": "2026-12-07T15:28:18Z",
+   "tag": "ENERGY",
+   "headline": "BLS: CPI energy services up about 1.9% Apr-Oct, only about 0.3% in last three months",
+   "take": "BLS's October CPI table shows energy services at +1.6% in April, +0.4% in May, -0.7% in June, +0.3% in July, -0.4% in August, +0.1% in September and +0.6% in October. Compounded, energy services rose about 1.9% from April to October and about 0.3% over August to October, as electricity (+0.9% in October) rose while piped gas fell 0.8%. AlphaGen read: utility-bill prices rose much more slowly than gasoline over the same period. (Compounded by AlphaGen from BLS Table A seasonally adjusted monthly changes for April through October 2026, which are rounded, so the totals are approximate.)",
+   "source_name": "U.S. Bureau of Labor Statistics, Consumer Price Index, October 2026",
+   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+   "checked": "2026-12-07T14:44:18Z"
+  },
   {
    "id": "2026-12-07-bea-q3-pce-prices-2p1-core-2p5-unchanged-second-estimate",
    "time": "2026-12-07T14:29:20Z",
@@ -5052,46 +5092,6 @@
    "source_name": "BLS, Consumer Price Index Summary, October 2026",
    "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
    "checked": "2026-11-30T22:40:16Z"
-  },
-  {
-   "id": "2026-11-30-cpi-utility-gas-apr-oct-minus-1p6-vs-electricity-plus-2p7",
-   "time": "2026-11-30T23:04:16Z",
-   "tag": "ENERGY",
-   "headline": "CPI utility gas service down about 1.6% Apr-Oct while electricity rose about 2.7%",
-   "take": "BLS's October CPI table shows seasonally adjusted monthly utility (piped) gas service changes of -0.1%, -0.5%, 0.5%, 0.7%, -1.1%, -0.3% and -0.8% from April through October, about -1.6% cumulatively, including three straight declines from August. Electricity rose about 2.7% over the same months by the same method. AlphaGen read: the two household utility indexes have moved in opposite directions, though the compounding uses BLS's rounded monthly figures and is approximate.",
-   "source_name": "BLS, Consumer Price Index Summary, October 2026",
-   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-   "checked": "2026-11-30T22:40:16Z"
-  },
-  {
-   "id": "2026-11-30-cpi-energy-index-apr-oct-about-8p4pct-vs-all-items-2p2",
-   "time": "2026-11-30T23:15:16Z",
-   "tag": "MACRO",
-   "headline": "CPI energy index up about 8.4% Apr-Oct vs about 2.2% for all items",
-   "take": "BLS's October CPI table shows seasonally adjusted monthly energy index changes of 3.8%, 3.9%, -5.7%, -1.5%, 2.1%, 5.2% and 0.7% from April through October, which compounds to about 8.4%. All items rose 0.6%, 0.5%, -0.4%, 0.1%, 0.4%, 0.6% and 0.4% over the same months, about 2.2% cumulatively. AlphaGen read: energy has outpaced the overall index over seven months, though the compounding uses BLS's rounded monthly figures and is approximate.",
-   "source_name": "BLS, Consumer Price Index Summary, October 2026",
-   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-   "checked": "2026-11-30T22:40:16Z"
-  },
-  {
-   "id": "2026-11-30-fred-treasury-curve-nov18-25-2y-down-19bp-10y-down-22bp-30y-down-17bp",
-   "time": "2026-11-30T23:26:16Z",
-   "tag": "RATES",
-   "headline": "Treasury yields fell Nov. 18-25: 2-year down 19bp, 10-year down 22bp, 30-year down 17bp",
-   "take": "FRED's daily Treasury constant-maturity series show the 2-year yield at 4.61% on Nov. 25 versus 4.80% on Nov. 18, the 10-year at 4.85% versus 5.07%, and the 30-year at 5.24% versus 5.41%. AlphaGen read: the 10-year fell slightly more than the 2-year, so the move was close to a parallel shift lower rather than a change in curve shape.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis (DGS2, DGS10, DGS30)",
-   "source_url": "https://fred.stlouisfed.org/series/DGS10",
-   "checked": "2026-11-30T22:40:16Z"
-  },
-  {
-   "id": "2026-11-30-cpi-shelter-apr-oct-about-2p1-cumulative-vs-core-1p7",
-   "time": "2026-11-30T21:39:52Z",
-   "tag": "MACRO",
-   "headline": "CPI shelter up about 2.1% Apr-Oct vs about 1.7% for all items less food and energy",
-   "take": "BLS's October CPI table shows seasonally adjusted monthly shelter changes of 0.6%, 0.3%, 0.1%, 0.1%, 0.3%, 0.4% and 0.3% from April through October, which compounds to about 2.1%. All items less food and energy rose 0.4%, 0.2%, 0.0%, 0.2%, 0.3%, 0.3% and 0.3% over the same months, about 1.7% cumulatively. AlphaGen read: shelter has moved faster than the core index over seven months, though the compounding uses BLS's rounded monthly figures and is approximate.",
-   "source_name": "BLS, Consumer Price Index Summary, October 2026",
-   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-   "checked": "2026-11-30T21:39:52Z"
   }
  ]
 }
