@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-06T22:39:24Z",
+ "updated": "2026-12-07T00:40:32Z",
  "items": [
+  {
+   "id": "2026-12-07-bls-nov-cpi-real-earnings-due-dec-10-830am",
+   "time": "2026-12-07T01:00:00Z",
+   "tag": "MACRO",
+   "headline": "BLS: November CPI and real earnings both due Thursday, Dec. 10, at 8:30 a.m. ET",
+   "take": "BLS says the Consumer Price Index release for November 2026 is scheduled for Thursday, Dec. 10, 2026, at 8:30 a.m. (ET), and the Real Earnings release for November is scheduled for the same day. October's CPI-U rose 0.4% after 0.6% in September, and the index excluding food and energy rose 0.3%. AlphaGen read: Thursday's report shows whether core prices keep that 0.3% monthly pace.",
+   "source_name": "BLS (Consumer Price Index news release)",
+   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+   "checked": "2026-12-07T00:40:32Z"
+  },
+  {
+   "id": "2026-12-07-bls-core-cpi-1p7pct-apr-oct-shelter-2p1",
+   "time": "2026-12-07T01:12:00Z",
+   "tag": "MACRO",
+   "headline": "BLS: core CPI up about 1.7% from April to October; shelter about 2.1%",
+   "take": "Compounding the seasonally adjusted monthly changes in BLS's Table A for April through October (0.4, 0.2, 0.0, 0.2, 0.3, 0.3, 0.3) gives about 1.7% for all items less food and energy; shelter (0.6, 0.3, 0.1, 0.1, 0.3, 0.4, 0.3) gives about 2.1%. These are AlphaGen calculations from rounded monthly figures, so they are approximate. AlphaGen read: shelter has risen faster than the core index it sits in.",
+   "source_name": "BLS (Consumer Price Index news release)",
+   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+   "checked": "2026-12-07T00:40:32Z"
+  },
+  {
+   "id": "2026-12-07-bls-core-goods-0p6-vs-services-2p0-apr-oct",
+   "time": "2026-12-07T01:24:00Z",
+   "tag": "MACRO",
+   "headline": "BLS: core goods up about 0.6% since April; services less energy services about 2.0%",
+   "take": "Compounding BLS's Table A monthly changes for April through October, commodities less food and energy commodities rose about 0.6% (0.0, -0.1, -0.1, 0.2, 0.1, 0.3, 0.2) and services less energy services about 2.0% (0.5, 0.3, 0.0, 0.2, 0.3, 0.4, 0.3). These are AlphaGen calculations from rounded monthly figures. AlphaGen read: services have supplied most of the core increase over the period.",
+   "source_name": "BLS (Consumer Price Index news release)",
+   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+   "checked": "2026-12-07T00:40:32Z"
+  },
+  {
+   "id": "2026-12-07-fred-germany-10y-3p42-oct-80bp-above-year-ago",
+   "time": "2026-12-07T01:36:00Z",
+   "tag": "GLOBAL",
+   "headline": "FRED: Germany's 10-year yield 3.42% in October, about 80 bp above a year earlier",
+   "take": "FRED's long-term government bond yield series for Germany was 3.42% in October 2026, down from 3.47% in September and up from 2.62% in October 2025, a rise of about 80 bp. FRED's U.K. series was 5.34% in October, 1.92 points above Germany's. AlphaGen read: the German yield has climbed from 3.07% in July.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis (OECD long-term interest rates, Germany)",
+   "source_url": "https://fred.stlouisfed.org/series/IRLTLT01DEM156N",
+   "checked": "2026-12-07T00:40:32Z"
+  },
   {
    "id": "2026-12-06-rba-dec-8-decision-230pm-aedt-conference-330pm",
    "time": "2026-12-06T22:45:00Z",
@@ -5054,46 +5094,6 @@
    "source_name": "National Association of Realtors (Pending Home Sales, October 2026)",
    "source_url": "https://www.nar.realtor/newsroom/pending-home-sales-decreased-4-7-percent-october-2026",
    "checked": "2026-11-30T16:44:33Z"
-  },
-  {
-   "id": "2026-11-30-nar-pending-sales-oct-metros-cincinnati-4p7-austin-9p7-smallest-declines",
-   "time": "2026-11-30T17:40:00Z",
-   "tag": "HOUSING",
-   "headline": "NAR: Cincinnati (-4.7%) and Austin (-9.7%) had the smallest October pending-sales declines",
-   "take": "NAR's ranking of the 10 metros with the smallest year-over-year pending-sales declines, using Realtor.com Economics data, led with Cincinnati at -4.7% and Austin at -9.7%, followed by Hartford (-10.0%), Indianapolis (-11.3%) and Chicago (-11.9%). Pittsburgh (-12.4%), Nashville and Buffalo (-12.7% each), Jacksonville (-12.8%) and Cleveland (-12.8%) completed the list. AlphaGen read: even the best-performing metros declined, consistent with NAR's finding that all four regions fell.",
-   "source_name": "National Association of Realtors (Pending Home Sales, October 2026)",
-   "source_url": "https://www.nar.realtor/newsroom/pending-home-sales-decreased-4-7-percent-october-2026",
-   "checked": "2026-11-30T16:44:33Z"
-  },
-  {
-   "id": "2026-11-30-bea-multinational-activities-employment",
-   "time": "2026-11-30T15:46:00Z",
-   "tag": "MACRO",
-   "headline": "BEA: U.S. multinationals employed 44.2 million worldwide in 2024, up 0.9%",
-   "take": "BEA's Nov. 20 release says worldwide employment by U.S. multinational enterprises increased 0.9 percent to 44.2 million workers in 2024 (preliminary), from 43.8 million in 2023 (revised). Employment in the United States by U.S. parents rose 0.1 percent to 29.9 million, while employment abroad by foreign affiliates rose 2.7 percent to 14.3 million. AlphaGen read: the growth in headcount came mostly from overseas affiliates, which is why the U.S. parent share slipped to 67.6 percent from 68.1 percent.",
-   "source_name": "U.S. Bureau of Economic Analysis (Activities of U.S. Multinational Enterprises, 2024)",
-   "source_url": "https://www.bea.gov/news/2026/activities-us-multinational-enterprises-2024",
-   "checked": "2026-11-30T15:50:00Z"
-  },
-  {
-   "id": "2026-11-30-bea-multinational-activities-value-added",
-   "time": "2026-11-30T15:55:00Z",
-   "tag": "MACRO",
-   "headline": "BEA: U.S. parents' value added up 8.5% to $5.7 trillion in 2024, 21.8% of private output",
-   "take": "BEA reports worldwide current-dollar value added of U.S. multinational enterprises increased 8.0 percent to $7.4 trillion in 2024. Value added by U.S. parents rose 8.5 percent to $5.7 trillion, and foreign affiliate value added rose 6.5 percent to $1.8 trillion. U.S. parents accounted for 21.8 percent of total U.S. private-industry value added, up from 21.2 percent in 2023. AlphaGen read: large multinationals' direct contribution to U.S. output grew faster than their affiliates abroad.",
-   "source_name": "U.S. Bureau of Economic Analysis (Activities of U.S. Multinational Enterprises, 2024)",
-   "source_url": "https://www.bea.gov/news/2026/activities-us-multinational-enterprises-2024",
-   "checked": "2026-11-30T15:50:00Z"
-  },
-  {
-   "id": "2026-11-30-bea-multinational-activities-capex-rd",
-   "time": "2026-11-30T16:07:00Z",
-   "tag": "MACRO",
-   "headline": "BEA: U.S. multinationals' R&D rose 10.1% to $622.7B in 2024; capex up 7.1% to $1.2T",
-   "take": "BEA says worldwide R&D expenditures of U.S. multinational enterprises increased 10.1 percent to $622.7 billion in 2024, of which U.S. parents accounted for $536.5 billion, or 69.6 percent of business R&D performed in the United States. Worldwide property, plant, and equipment expenditures rose 7.1 percent to $1.2 trillion, with U.S. parents at $968.7 billion, or 36.5 percent of all U.S. private-business capital expenditures. AlphaGen read: R&D outgrew capital spending, and the release publishes these U.S.-parent shares of domestic activity for the first time.",
-   "source_name": "U.S. Bureau of Economic Analysis (Activities of U.S. Multinational Enterprises, 2024)",
-   "source_url": "https://www.bea.gov/news/2026/activities-us-multinational-enterprises-2024",
-   "checked": "2026-11-30T15:50:00Z"
   }
  ]
 }
