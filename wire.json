@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-07T12:45:30Z",
+ "updated": "2026-12-07T13:39:20Z",
  "items": [
+  {
+   "id": "2026-12-07-bea-q3-pce-prices-2p1-core-2p5-unchanged-second-estimate",
+   "time": "2026-12-07T14:29:20Z",
+   "tag": "MACRO",
+   "headline": "BEA: Q3 PCE price index up 2.1% annualized, core 2.5%, both unrevised in second estimate",
+   "take": "BEA's second estimate for the third quarter put the PCE price index up 2.1% at an annual rate and the PCE price index excluding food and energy up 2.5%, both the same as previously estimated. The gross domestic purchases price index was revised down 0.3 percentage point to 2.7%, from 3.0%. AlphaGen read: the PCE inflation readings were not changed in the revision, which instead raised real GDP to 4.3% from 3.4%; the third estimate is due Dec. 23 at 8:30 a.m. EST.",
+   "source_name": "U.S. Bureau of Economic Analysis, GDP (Second Estimate) and Corporate Profits, 3rd Quarter 2026",
+   "source_url": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026",
+   "checked": "2026-12-07T13:39:20Z"
+  },
+  {
+   "id": "2026-12-07-bls-cpi-index-title-changes-jan-2027-data-feb-11",
+   "time": "2026-12-07T14:13:20Z",
+   "tag": "MACRO",
+   "headline": "BLS to rename three CPI index titles with January 2027 data on Feb. 11, 2027",
+   "take": "BLS said that with the publication of January 2027 CPI data on February 11, 2027, several index titles will change: \"wireless telephone services\" becomes \"wireless telephone service\"; \"physicians' services\" becomes \"physician services\"; and \"music instruments and accessories\" becomes \"music instruments and accessories including instrument rentals.\" The notice appears in the October CPI release, which also lists the November CPI release for Thursday, Dec. 10 at 8:30 a.m. ET. AlphaGen read: these are title changes announced ahead of time; the notice does not mention any change in how the indexes are calculated.",
+   "source_name": "U.S. Bureau of Labor Statistics, CPI Summary (October 2026)",
+   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+   "checked": "2026-12-07T13:39:20Z"
+  },
+  {
+   "id": "2026-12-07-cpi-used-new-vehicles-apr-oct",
+   "time": "2026-12-07T13:57:20Z",
+   "tag": "MACRO",
+   "headline": "BLS: used cars up about 0.2%, new vehicles about 0.3% Apr-Oct after October used-car drop",
+   "take": "In the October CPI table, the used cars and trucks index changed 0.0%, 0.1%, -0.2%, 0.4%, 0.4%, 0.7% and -1.2% from April through October, which compounds to about 0.2% over the seven months. New vehicles moved -0.2%, -0.3%, 0.0%, 0.1%, 0.3%, 0.2% and 0.2%, about 0.3% compounded. BLS lists 12-month changes of 0.7% for new vehicles and -3.3% for used cars and trucks. AlphaGen read: October's used-car decline offset most of the prior four months' gains, leaving both indexes close to their April levels on the monthly figures.",
+   "source_name": "U.S. Bureau of Labor Statistics, CPI Summary (October 2026)",
+   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+   "checked": "2026-12-07T13:39:20Z"
+  },
+  {
+   "id": "2026-12-07-cpi-medical-services-vs-commodities-apr-oct",
+   "time": "2026-12-07T13:41:20Z",
+   "tag": "MACRO",
+   "headline": "BLS: medical services up about 1.4% Apr-Oct while medical commodities fell about 2.3%",
+   "take": "BLS's October CPI table shows monthly seasonally adjusted changes in medical care services of 0.0%, 0.5%, -0.1%, 0.6%, -0.2%, 0.3% and 0.3% from April through October. Compounding those rounded figures gives about 1.4% over the seven months. Medical care commodities, which the table footnotes as not seasonally adjusted, fell in six of the seven months and rose 0.5% in October; compounded, they are down about 2.3% since April. AlphaGen read: services and commodities moved in opposite directions across the stretch, a split the headline medical care index (up 0.3% in October) blends together.",
+   "source_name": "U.S. Bureau of Labor Statistics, CPI Summary (October 2026)",
+   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+   "checked": "2026-12-07T13:39:20Z"
+  },
   {
    "id": "2026-12-07-acn-ceo-americas-sharma-appointed-walsh-terminated",
    "time": "2026-12-07T12:48:30Z",
@@ -5051,46 +5091,6 @@
    "take": "BLS's October CPI table shows seasonally adjusted monthly shelter changes of 0.6%, 0.3%, 0.1%, 0.1%, 0.3%, 0.4% and 0.3% from April through October, which compounds to about 2.1%. All items less food and energy rose 0.4%, 0.2%, 0.0%, 0.2%, 0.3%, 0.3% and 0.3% over the same months, about 1.7% cumulatively. AlphaGen read: shelter has moved faster than the core index over seven months, though the compounding uses BLS's rounded monthly figures and is approximate.",
    "source_name": "BLS, Consumer Price Index Summary, October 2026",
    "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-   "checked": "2026-11-30T21:39:52Z"
-  },
-  {
-   "id": "2026-11-30-cpi-gasoline-apr-oct-monthly-swings-5p4-to-minus-9p7-about-13pct",
-   "time": "2026-11-30T21:47:52Z",
-   "tag": "ENERGY",
-   "headline": "CPI gasoline swung from +7.0% in May to -9.7% in June; up about 13.2% Apr-Oct",
-   "take": "BLS's seasonally adjusted gasoline index changed 5.4% in April, 7.0% in May, -9.7% in June, -2.9% in July, 3.9% in August, 9.1% in September and 1.0% in October. Compounded, those seven monthly changes are about 13.2%, using BLS's rounded figures. AlphaGen read: the path matters more than the endpoint, with three monthly moves of 7% or more in one direction or the other.",
-   "source_name": "BLS, Consumer Price Index Summary, October 2026",
-   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-   "checked": "2026-11-30T21:39:52Z"
-  },
-  {
-   "id": "2026-11-30-cpi-food-away-from-home-apr-oct-about-2p0-vs-food-at-home-1p2",
-   "time": "2026-11-30T21:55:52Z",
-   "tag": "MACRO",
-   "headline": "CPI food away from home up about 2.0% Apr-Oct, ahead of about 1.2% for food at home",
-   "take": "BLS's October CPI table shows food away from home rising 0.2%, 0.3%, 0.2%, 0.3%, 0.3%, 0.2% and 0.5% from April through October, about 2.0% compounded. Food at home changed 0.7%, 0.1%, 0.2%, -0.1%, 0.0%, -0.1% and 0.4% over the same months, about 1.2%. AlphaGen read: restaurant prices have risen steadily every month in the period, while grocery prices have been uneven, and the totals are approximate because they compound rounded monthly figures.",
-   "source_name": "BLS, Consumer Price Index Summary, October 2026",
-   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-   "checked": "2026-11-30T21:39:52Z"
-  },
-  {
-   "id": "2026-11-30-cpi-electricity-apr-oct-about-2p7-after-minus-1p0-june-oct-0p9",
-   "time": "2026-11-30T22:03:52Z",
-   "tag": "ENERGY",
-   "headline": "CPI electricity up about 2.7% Apr-Oct, with October at 0.9% after a 1.0% June drop",
-   "take": "BLS's seasonally adjusted electricity index changed 2.1% in April, 0.6% in May, -1.0% in June, 0.1% in July, -0.2% in August, 0.2% in September and 0.9% in October, about 2.7% compounded. Utility (piped) gas service fell 0.8% in October, after -0.3% in September. AlphaGen read: October's electricity gain was the largest monthly rise since April, while the natural gas utility index moved the other way.",
-   "source_name": "BLS, Consumer Price Index Summary, October 2026",
-   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-   "checked": "2026-11-30T21:39:52Z"
-  },
-  {
-   "id": "2026-11-30-boe-sepah-sanctions-pra-restricted-new-deposits-since-aug-2025",
-   "time": "2026-11-30T22:11:52Z",
-   "tag": "GLOBAL",
-   "headline": "BoE: Sepah barred from new deposits since Aug. 2025, under UK sanctions since Oct. 2025",
-   "take": "The Bank of England's Nov. 30 statement on Bank Sepah International Plc says UK sanctions were reintroduced for the firm on Oct. 1, 2025, after UN sanctions were reimposed on Sept. 28, 2025. The PRA had imposed additional business restrictions on Aug. 29, 2025, including no new deposits other than interest credited to existing depositors. The Bank also said Sepah's circumstances do not reflect the stability of the wider UK banking sector. AlphaGen read: the notes show the firm's position was already restricted well before the Nov. 27 failing-or-likely-to-fail decision.",
-   "source_name": "Bank of England, Statement on Bank Sepah International Plc",
-   "source_url": "https://www.bankofengland.co.uk/news/2026/november/boe-statement-bank-sepah-international-plc",
    "checked": "2026-11-30T21:39:52Z"
   }
  ]
