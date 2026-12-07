@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-04T12:39:07Z",
+ "updated": "2026-12-07T12:45:30Z",
  "items": [
+  {
+   "id": "2026-12-07-wti-henry-hub-dec1",
+   "time": "2026-12-07T12:45:30Z",
+   "title": "WTI crude $86.72 and Henry Hub gas $3.14 on Dec. 1",
+   "subtitle": "WTI crude oil spot price (dollars per barrel) and Henry Hub natural gas spot price (dollars per million Btu), via FRED",
+   "series": [
+    {
+     "id": "DCOILWTICO",
+     "label": "WTI crude oil, $/barrel",
+     "t": "lvl"
+    },
+    {
+     "id": "DHHNGSP",
+     "label": "Henry Hub natural gas, $/MMBtu",
+     "t": "lvl"
+    }
+   ],
+   "start": "2025-12-01",
+   "units": "Dollars",
+   "take": "FRED shows WTI crude at $86.72 a barrel on Dec. 1, from $82.77 on Nov. 30 and $81.42 on Nov. 23, while Henry Hub natural gas was $3.14 per million Btu on Dec. 1, from $3.10 on Nov. 30 and $3.28 on Nov. 23. AlphaGen read: oil rose while gas edged lower over the window, so a barrel of WTI was worth about 27.6 million-Btu of gas at Henry Hub prices on Dec. 1, from 24.8 on Nov. 23 (our calculation).",
+   "source": "FRED, Federal Reserve Bank of St. Louis (U.S. Energy Information Administration)",
+   "source_url": "https://fred.stlouisfed.org/series/DCOILWTICO",
+   "checked": "2026-12-07T12:47:30Z"
+  },
   {
    "id": "2026-12-04-brent-wti-dec1",
    "time": "2026-12-04T12:39:07Z",
