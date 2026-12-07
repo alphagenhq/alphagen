@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-07T00:40:32Z",
+ "updated": "2026-12-07T01:44:46Z",
  "items": [
+  {
+   "id": "2026-12-07-bls-ppi-oct-processed-intermediate-goods-14p6pct-yoy-vs-17p2-jul-2022",
+   "time": "2026-12-07T01:50:00Z",
+   "tag": "MACRO",
+   "headline": "BLS: processed intermediate goods prices up 14.6% in 12 months to October",
+   "take": "BLS reports processed goods for intermediate demand rose 0.4% in October, the third consecutive rise, and 14.6% over the 12 months ended in October, the largest 12-month rise since 17.2% in July 2022. Processed materials less foods and energy rose 0.9% in the month and processed foods and feeds 1.0%, while processed energy goods fell 1.6%. AlphaGen read: the 12-month rate sits only a few points below the 2022 peak the release cites, so input costs remain a live inflation channel.",
+   "source_name": "BLS (Producer Price Index news release)",
+   "source_url": "https://www.bls.gov/news.release/ppi.nr0.htm",
+   "checked": "2026-12-07T01:44:46Z"
+  },
+  {
+   "id": "2026-12-07-bls-ppi-core-final-demand-0p5-oct-4p9pct-yoy-jan-oct-compound-4p5",
+   "time": "2026-12-07T02:02:00Z",
+   "tag": "MACRO",
+   "headline": "BLS: PPI final demand ex foods, energy, trade up 0.5% in October, 4.9% in 12 months",
+   "take": "BLS says the PPI for final demand less foods, energy, and trade services rose 0.5% in October, the same as September, and advanced 4.9% over the 12 months ended in October, against 3.5% in the 12 months ended October 2025 in the release table. Compounding the table's January-through-October monthly changes (0.5, 0.5, 0.2, 0.5, 0.8, 0.2, 0.4, 0.3, 0.5, 0.5) gives about 4.5%. AlphaGen read: every monthly change in that column from January through October is positive, which is why the annual rate is elevated.",
+   "source_name": "BLS (Producer Price Index news release)",
+   "source_url": "https://www.bls.gov/news.release/ppi.nr0.htm",
+   "checked": "2026-12-07T01:44:46Z"
+  },
+  {
+   "id": "2026-12-07-bea-q3-gdp-revisions-real-3p4-to-4p3-final-sales-4p9-to-5p8-purchases-prices-3p0-to-2p7",
+   "time": "2026-12-07T02:14:00Z",
+   "tag": "MACRO",
+   "headline": "BEA: Q3 real GDP revised to 4.3% from 3.4%; purchases prices cut to 2.7%",
+   "take": "BEA's second estimate puts third-quarter real GDP growth at an annual rate of 4.3%, up from 3.4% in the advance estimate, and real final sales to private domestic purchasers at 5.8%, up from 4.9%. The price index for gross domestic purchases was revised down to 2.7% from 3.0%, and the PCE price index (2.1%) and the core PCE price index (2.5%) were unchanged. AlphaGen read: the revision moved real growth while leaving the PCE inflation readings unchanged; BEA's next release, the third estimate, is Dec. 23 at 8:30 a.m. EST.",
+   "source_name": "BEA (GDP, Second Estimate, 3rd Quarter 2026)",
+   "source_url": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026",
+   "checked": "2026-12-07T01:44:46Z"
+  },
+  {
+   "id": "2026-12-07-bea-oct-real-dpi-up-0p5-real-pce-0p0-saving-rate-4p1",
+   "time": "2026-12-07T02:26:00Z",
+   "tag": "MACRO",
+   "headline": "BEA: October real disposable income up 0.5% while real spending was flat",
+   "take": "BEA reports real disposable personal income rose 0.5% in October after falling 0.2% in September, while real PCE was flat in the release table (0.0%, after 0.1% in September; BEA puts the dollar change at -$5.8 billion). Personal saving was $1.00 trillion and the saving rate 4.1% of disposable income. AlphaGen read: income rose faster than real spending in October, and BEA's notes say government social benefits included one-time payments tied to the Medicare Improvement Fund premium rebate.",
+   "source_name": "BEA (Personal Income and Outlays, October 2026)",
+   "source_url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
+   "checked": "2026-12-07T01:44:46Z"
+  },
   {
    "id": "2026-12-07-bls-nov-cpi-real-earnings-due-dec-10-830am",
    "time": "2026-12-07T01:00:00Z",
@@ -5054,46 +5094,6 @@
    "source_name": "Clariant (GlobeNewswire release)",
    "source_url": "https://www.globenewswire.com/news-release/2026/11/30/3411636/0/en/clariant-to-become-a-global-consumer-solutions-leader-through-the-acquisition-of-ashland-and-the-divestment-of-adsorbents.html",
    "checked": "2026-11-30T17:44:58Z"
-  },
-  {
-   "id": "2026-11-30-clariant-ashland-financing-cdr-equity-adsorbents-sale-mti",
-   "time": "2026-11-30T18:28:58Z",
-   "tag": "CREDIT",
-   "headline": "Clariant funds Ashland deal with CD&R equity, Adsorbents sale and new debt; leverage about 3.2x",
-   "take": "Clariant says the Ashland purchase is financed by a committed CD&R equity investment (about CHF 1.4-1.5 billion for about a 30% stake), proceeds from selling its Adsorbents business to Minerals Technologies at an enterprise value of USD 957 million, and new acquisition debt backed by a committed bridge from JPMorgan, Morgan Stanley and UBS. Initial leverage is about 3.2x net debt to Q3 2026 LTM EBITDA at signing, about 2.8x including run-rate synergies. AlphaGen read: three funding legs mean the equity vote at Clariant's January 2027 meeting is a gating item.",
-   "source_name": "Clariant (GlobeNewswire release)",
-   "source_url": "https://www.globenewswire.com/news-release/2026/11/30/3411636/0/en/clariant-to-become-a-global-consumer-solutions-leader-through-the-acquisition-of-ashland-and-the-divestment-of-adsorbents.html",
-   "checked": "2026-11-30T17:44:58Z"
-  },
-  {
-   "id": "2026-11-30-nar-pending-home-sales-oct-63p0-down-4p7-mom-16p7-yoy",
-   "time": "2026-11-30T17:05:00Z",
-   "tag": "HOUSING",
-   "headline": "NAR: October pending home sales index 63.0, down 4.7% on month and 16.7% on year",
-   "take": "NAR's Nov. 18 report says the Pending Home Sales Index was 63.0 in October, down 4.7% from September and 16.7% from a year earlier. Pending sales declined in all four major regions both month over month and year over year. AlphaGen read: contract signings are the leading edge of closings, so a decline of this size on both comparisons points to soft existing-home closings ahead.",
-   "source_name": "National Association of Realtors (Pending Home Sales, October 2026)",
-   "source_url": "https://www.nar.realtor/newsroom/pending-home-sales-decreased-4-7-percent-october-2026",
-   "checked": "2026-11-30T16:44:33Z"
-  },
-  {
-   "id": "2026-11-30-nar-pending-home-sales-oct-regions-west-45p8-south-74p5",
-   "time": "2026-11-30T17:15:00Z",
-   "tag": "HOUSING",
-   "headline": "NAR: pending sales fell most in the West (-6.9%) and South (-6.3%) in October",
-   "take": "Per NAR, October pending sales fell 6.9% in the West to an index of 45.8 and 6.3% in the South to 74.5, versus 2.7% in the Midwest (65.5) and 0.8% in the Northeast (58.5). Year over year, the declines were 20.3% in the West, 18.7% in the South, 14.0% in the Midwest and 11.1% in the Northeast. AlphaGen read: the weakness was broad, with the West the lowest index and the steepest annual drop.",
-   "source_name": "National Association of Realtors (Pending Home Sales, October 2026)",
-   "source_url": "https://www.nar.realtor/newsroom/pending-home-sales-decreased-4-7-percent-october-2026",
-   "checked": "2026-11-30T16:44:33Z"
-  },
-  {
-   "id": "2026-11-30-nar-yun-october-could-be-low-point-two-record-lows-existing-sales-mid-1990s",
-   "time": "2026-11-30T17:28:00Z",
-   "tag": "HOUSING",
-   "headline": "NAR's Yun: October may mark contract low; annual existing sales could be lowest since mid-1990s",
-   "take": "NAR Chief Economist Lawrence Yun said \"October could mark the low point in contract signings for this housing cycle, as mortgage rates appear to have topped out.\" He added that two consecutive months of record-low pending contracts point to very sluggish fourth-quarter closings and that annual existing-home sales could be the lowest since the mid-1990s. AlphaGen read: this is NAR's own outlook, not a forecast we are making; the next pending-sales report will show whether contracts stabilized.",
-   "source_name": "National Association of Realtors (Pending Home Sales, October 2026)",
-   "source_url": "https://www.nar.realtor/newsroom/pending-home-sales-decreased-4-7-percent-october-2026",
-   "checked": "2026-11-30T16:44:33Z"
   }
  ]
 }
