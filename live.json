@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-08T05:01:11Z",
+ "updated": "2026-12-08T16:34:34Z",
  "items": [
+  {
+   "id": "live-0001628280-26-077816-5.02",
+   "time": "2026-12-08T13:16:37Z",
+   "tag": "EQUITIES",
+   "live": true,
+   "headline": "LPL Financial reports an executive or board change",
+   "take": "LPL Financial reported a change among its officers or directors in an SEC filing (Form 8-K, Item 5.02). Filed 8:16 AM ET, Dec 8.",
+   "source_name": "SEC EDGAR, LPLA Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1397911/000162828026077816/0001628280-26-077816-index.htm",
+   "ticker": "NASDAQ:LPLA"
+  },
+  {
+   "id": "live-0001193125-26-490278-5.02",
+   "time": "2026-12-08T13:10:20Z",
+   "tag": "EQUITIES",
+   "live": true,
+   "headline": "Genuine Parts reports an executive or board change",
+   "take": "Genuine Parts reported a change among its officers or directors in an SEC filing (Form 8-K, Item 5.02). Filed 8:10 AM ET, Dec 8.",
+   "source_name": "SEC EDGAR, GPC Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/40987/000119312526490278/0001193125-26-490278-index.htm",
+   "ticker": "NYSE:GPC"
+  },
+  {
+   "id": "live-0001171843-26-007951-2.02",
+   "time": "2026-12-08T11:55:17Z",
+   "tag": "EARNINGS",
+   "live": true,
+   "headline": "Autozone releases financial results",
+   "take": "Autozone filed its results announcement with the SEC (Form 8-K, Item 2.02). Filed 6:55 AM ET, Dec 8.",
+   "source_name": "SEC EDGAR, AZO Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/866787/000117184326007951/0001171843-26-007951-index.htm",
+   "ticker": "NYSE:AZO"
+  },
   {
    "id": "live-0000060667-26-000134-5.02",
    "time": "2026-12-07T22:30:15Z",
@@ -3267,39 +3300,6 @@
    "source_name": "SEC EDGAR, SHW Form 8-K",
    "source_url": "https://www.sec.gov/Archives/edgar/data/89800/000008980026000054/0000089800-26-000054-index.htm",
    "ticker": "NYSE:SHW"
-  },
-  {
-   "id": "live-0001053507-26-000154-2.02",
-   "time": "2026-10-27T11:03:35Z",
-   "tag": "EARNINGS",
-   "live": true,
-   "headline": "American Tower releases financial results",
-   "take": "American Tower filed its results announcement with the SEC (Form 8-K, Item 2.02). Filed 7:03 AM ET, Oct 27. AlphaGen's breakdown follows on the Wire.",
-   "source_name": "SEC EDGAR, AMT Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1053507/000105350726000154/0001053507-26-000154-index.htm",
-   "ticker": "NYSE:AMT"
-  },
-  {
-   "id": "live-0001818874-26-000065-2.02",
-   "time": "2026-10-27T11:02:59Z",
-   "tag": "EARNINGS",
-   "live": true,
-   "headline": "Sofi Technologies releases financial results",
-   "take": "Sofi Technologies filed its results announcement with the SEC (Form 8-K, Item 2.02). Filed 7:02 AM ET, Oct 27. AlphaGen's breakdown follows on the Wire.",
-   "source_name": "SEC EDGAR, SOFI Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1818874/000181887426000065/0001818874-26-000065-index.htm",
-   "ticker": "NASDAQ:SOFI"
-  },
-  {
-   "id": "live-0001633917-26-000086-2.02",
-   "time": "2026-10-27T11:02:43Z",
-   "tag": "EARNINGS",
-   "live": true,
-   "headline": "PayPal Holdings releases financial results",
-   "take": "PayPal Holdings filed its results announcement with the SEC (Form 8-K, Item 2.02). Filed 7:02 AM ET, Oct 27. AlphaGen's breakdown follows on the Wire.",
-   "source_name": "SEC EDGAR, PYPL Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1633917/000163391726000086/0001633917-26-000086-index.htm",
-   "ticker": "NASDAQ:PYPL"
   }
  ]
 }
