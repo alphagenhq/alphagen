@@ -1,6 +1,47 @@
 {
- "updated": "2026-12-08T02:52:00Z",
+ "updated": "2026-12-08T03:44:39Z",
  "items": [
+  {
+   "id": "2026-12-08-fred-hy-spread-3p55-dec4-down-13bp-on-week-ig-0p94-down-3bp",
+   "time": "2026-12-08T04:34:00Z",
+   "tag": "CREDIT",
+   "headline": "FRED: high-yield spread 3.55% on Dec. 4, down 13bp from Nov. 27",
+   "take": "The high-yield option-adjusted spread on FRED was 3.55% on Dec. 4, versus 3.68% on Nov. 27, a decline of 13bp. The investment-grade spread was 0.94%, down 3bp from 0.97% on the earlier date. Both measures ended the period below where they began, even though the Dec. 4 high-yield reading was above its Dec. 3 level of 3.48%.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis",
+   "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
+   "checked": "2026-12-08T03:44:39Z"
+  },
+  {
+   "id": "2026-12-08-fred-yields-week-dec4-2y-up-10bp-10y-up-7bp-30y-up-4bp",
+   "time": "2026-12-08T04:22:00Z",
+   "tag": "RATES",
+   "headline": "FRED: 2-year yield up 10bp, 10-year up 7bp over week to Dec. 4",
+   "take": "FRED shows the 2-year Treasury yield at 4.79% on Dec. 4, up 10bp from 4.69% on Nov. 27; the 10-year was 5.01%, up 7bp from 4.94%, and the 30-year was 5.37%, up 4bp from 5.33%. The 10-year minus 2-year gap narrowed from 25bp to 22bp over the same span. Shorter maturities moved up the most over the week, which is what narrowed that gap.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis",
+   "source_url": "https://fred.stlouisfed.org/series/DGS10",
+   "checked": "2026-12-08T03:44:39Z"
+  },
+  {
+   "id": "2026-12-08-bls-nov-want-a-job-down-547k-to-5p5m-marginally-attached-1p5m",
+   "time": "2026-12-08T04:10:00Z",
+   "tag": "MACRO",
+   "headline": "BLS: people outside labor force wanting a job fell 547,000 to 5.5M in November",
+   "take": "BLS reported that the number of people not in the labor force who currently want a job decreased by 547,000 to 5.5 million in November. The marginally attached group changed little at 1.5 million, while the unemployment rate was 4.0 percent and participation was 61.8 percent. The drop in people who want work but are not counted as unemployed came in a month when payrolls changed by -6,000.",
+   "source_name": "BLS, Employment Situation Summary (Nov 2026)",
+   "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+   "checked": "2026-12-08T03:44:39Z"
+  },
+  {
+   "id": "2026-12-08-low-ellison-40m-performance-option-hurdles-250-325",
+   "time": "2026-12-08T03:58:00Z",
+   "tag": "EQUITIES",
+   "headline": "Lowe's board approves ~$40M performance option for CEO Ellison",
+   "take": "Lowe's said in an 8-K that its board approved on Dec. 2, 2026 a performance stock option award for President and CEO Marvin Ellison with a grant date value of approximately $40 million. The exercise price is the closing share price on the Dec. 11, 2026 grant date and the term is 10 years; one-fourth of the shares can vest at each of $250, $275, $300 and $325 (trailing 20-trading-day average close), and the award also requires service through the fourth anniversary of the grant. The structure ties the award to both continued employment and the stock-price hurdles the filing sets.",
+   "source_name": "SEC EDGAR, LOW Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/60667/000006066726000134/0000060667-26-000134.txt",
+   "ticker": "NYSE:LOW",
+   "checked": "2026-12-08T03:44:39Z"
+  },
   {
    "id": "2026-12-08-jpm-paul-ryan-elected-director-risk-committee",
    "time": "2026-12-08T02:40:00Z",
@@ -5052,46 +5093,6 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/1418135/000141813526000069/0001418135-26-000069-index.htm",
    "ticker": "NASDAQ:KDP",
    "checked": "2026-12-01T16:40:06Z"
-  },
-  {
-   "id": "2026-12-01-bowman-testimony-exam-cycle-threshold-3b-to-6b",
-   "time": "2026-12-01T15:44:14Z",
-   "tag": "FED",
-   "headline": "Bowman: agencies raised 18-month exam-cycle asset threshold from $3B to $6B",
-   "take": "In testimony to the House Financial Services Committee on Dec. 1, Fed Vice Chair for Supervision Michelle Bowman said the federal banking agencies issued an interim final rule in September increasing the applicable asset threshold from $3 billion to $6 billion, expanding eligibility for the 18-month exam cycle as required by the 21st Century ROAD to Housing Act. She said the Board will also consider broader reforms to asset-based thresholds, including the $10 billion community bank definition. AlphaGen read: more small banks fall under a lighter exam calendar.",
-   "source_name": "Federal Reserve Board, Bowman testimony to House Financial Services Committee (Dec. 1, 2026)",
-   "source_url": "https://www.federalreserve.gov/newsevents/testimony/bowman20261201a.htm",
-   "checked": "2026-12-01T15:44:20Z"
-  },
-  {
-   "id": "2026-12-01-bowman-testimony-basel-iii-gsib-finalize-shortly-stress-test-averaging",
-   "time": "2026-12-01T15:54:14Z",
-   "tag": "FED",
-   "headline": "Bowman: Fed expects to finalize Basel III and GSIB surcharge 'shortly'",
-   "take": "Bowman told the House Financial Services Committee on Dec. 1 that the Fed expects to finalize the Basel III proposal and the GSIB surcharge framework shortly. She also said the Board finalized stress-testing reforms on Sept. 30, which reduce stress capital buffer volatility by averaging results from the two most recent annual tests. AlphaGen read: no final rule or effective date was announced in the testimony.",
-   "source_name": "Federal Reserve Board, Bowman testimony to House Financial Services Committee (Dec. 1, 2026)",
-   "source_url": "https://www.federalreserve.gov/newsevents/testimony/bowman20261201a.htm",
-   "checked": "2026-12-01T15:44:20Z"
-  },
-  {
-   "id": "2026-12-01-bowman-testimony-regulation-o-thresholds-1979-auto-adjust-5-years",
-   "time": "2026-12-01T16:04:14Z",
-   "tag": "FED",
-   "headline": "Bowman: Reg O proposal would auto-adjust thresholds every five years",
-   "take": "In her Dec. 1 testimony, Bowman said the Board requested comment in July on modernizing Regulation O, whose thresholds in many cases had not been updated since 1979. She said the proposal would include a mechanism to automatically adjust fixed-dollar thresholds every five years. AlphaGen read: this is a proposal out for comment, not a final rule.",
-   "source_name": "Federal Reserve Board, Bowman testimony to House Financial Services Committee (Dec. 1, 2026)",
-   "source_url": "https://www.federalreserve.gov/newsevents/testimony/bowman20261201a.htm",
-   "checked": "2026-12-01T15:44:20Z"
-  },
-  {
-   "id": "2026-12-01-bowman-testimony-starling-second-report-svb-fragmented-responsibility",
-   "time": "2026-12-01T16:14:14Z",
-   "tag": "FED",
-   "headline": "Bowman: Starling's second SVB report cites fragmented Board-Reserve Bank authority",
-   "take": "Bowman said in Dec. 1 testimony that Starling Advisory Group's second report found supervisory actions failed to mitigate SVB's key vulnerabilities, which it attributed to fragmented responsibility, authority and accountability between the Board and Reserve Banks. She said the first report found supervisory staff knew, or should have known, about SVB's key vulnerabilities as early as March 2022. AlphaGen read: the Fed is tying its supervision restructuring to these findings.",
-   "source_name": "Federal Reserve Board, Bowman testimony to House Financial Services Committee (Dec. 1, 2026)",
-   "source_url": "https://www.federalreserve.gov/newsevents/testimony/bowman20261201a.htm",
-   "checked": "2026-12-01T15:44:20Z"
   }
  ]
 }
