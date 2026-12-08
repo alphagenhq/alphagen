@@ -1,6 +1,66 @@
 {
-  "updated": "2026-12-07T23:39:18Z",
+  "updated": "2026-12-08T00:39:14Z",
   "items": [
+    {
+      "id": "2026-12-07-fred-hy-oas-3p55-dec4-up-7bp-ig-0p94",
+      "time": "2026-12-08T00:42:00Z",
+      "tag": "CREDIT",
+      "headline": "FRED: high-yield spread widens 7bp to 3.55% on Dec. 4; investment grade 0.94%",
+      "take": "The ICE BofA US High Yield option-adjusted spread was 3.55% on Dec. 4, up from 3.48% on both Dec. 2 and Dec. 3 and below 3.68% on Nov. 27. The ICE BofA US Corporate index spread was 0.94%, up 1bp from 0.93%. High yield moved 7bp against 1bp for investment grade, so the Dec. 4 widening was concentrated in lower-rated debt.",
+      "source_name": "ICE BofA US High Yield Index Option-Adjusted Spread (FRED)",
+      "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
+      "checked": "2026-12-08T00:39:14Z"
+    },
+    {
+      "id": "2026-12-07-fred-bb-2p10-ccc-13p58-bbb-1p18-dec4",
+      "time": "2026-12-08T00:51:00Z",
+      "tag": "CREDIT",
+      "headline": "FRED: BB spread up 6bp to 2.10% and CCC up 8bp to 13.58% on Dec. 4; BBB 1.18%",
+      "take": "FRED's ICE BofA option-adjusted spreads on Dec. 4 were 2.10% for BB (2.04% on Dec. 3), 13.58% for CCC and lower (13.50%), and 1.18% for BBB (1.17%). BB and CCC are still below their Nov. 27 readings of 2.19% and 14.09%. BB and CCC widened 6bp and 8bp against 1bp for BBB, which shows the Dec. 4 move was in the lower-rated tiers.",
+      "source_name": "ICE BofA BB US High Yield Index Option-Adjusted Spread (FRED)",
+      "source_url": "https://fred.stlouisfed.org/series/BAMLH0A1HYBB",
+      "checked": "2026-12-08T00:39:14Z"
+    },
+    {
+      "id": "2026-12-07-fred-10y-breakeven-2p12-5y-2p11-dec7",
+      "time": "2026-12-08T01:00:00Z",
+      "tag": "RATES",
+      "headline": "FRED: 10-year breakeven inflation 2.12% on Dec. 7, 5-year 2.11%",
+      "take": "FRED shows the 10-year breakeven inflation rate at 2.12% on Dec. 7, up from 2.11% on Dec. 4 and below 2.18% on Dec. 1. The 5-year breakeven was 2.11%, down from 2.12% on Dec. 4 and 2.20% on Dec. 1. The 10-year rate is now 1bp above the 5-year rate, after being 1bp below it on Dec. 4.",
+      "source_name": "Federal Reserve Bank of St. Louis, FRED (10-Year Breakeven Inflation Rate)",
+      "source_url": "https://fred.stlouisfed.org/series/T10YIE",
+      "checked": "2026-12-08T00:39:14Z"
+    },
+    {
+      "id": "2026-12-07-fred-on-rrp-0p686b-dec7-from-0p504b-dec4",
+      "time": "2026-12-08T01:09:00Z",
+      "tag": "FED",
+      "headline": "FRED: overnight reverse repo take-up $0.686B on Dec. 7, up from $0.504B on Dec. 4",
+      "take": "Overnight reverse repurchase agreement take-up was $0.686B on Dec. 7, up from $0.504B on Dec. 4, $0.940B on Dec. 3 and $0.242B on Nov. 30. The Fed's target range was 3.75% to 4.00% on Dec. 7. Take-up has stayed below $1B on every observation since Nov. 30.",
+      "source_name": "Federal Reserve Bank of St. Louis, FRED (Overnight Reverse Repurchase Agreements)",
+      "source_url": "https://fred.stlouisfed.org/series/RRPONTSYD",
+      "checked": "2026-12-08T00:39:14Z"
+    },
+    {
+      "id": "2026-12-07-fred-sofr-3p91-dec4-2bp-above-effr-from-4p03-nov30",
+      "time": "2026-12-08T01:18:00Z",
+      "tag": "RATES",
+      "headline": "FRED: SOFR 3.91% on Dec. 4, 2bp above fed funds; down from 4.03% on Nov. 30",
+      "take": "The Secured Overnight Financing Rate was 3.91% on Dec. 4, versus an effective fed funds rate of 3.89% and a target range of 3.75% to 4.00%. SOFR was 4.03% on Nov. 30, 3bp above the top of the range, and has fallen 12bp since. That puts it 9bp below the top of the range.",
+      "source_name": "Federal Reserve Bank of St. Louis, FRED (SOFR)",
+      "source_url": "https://fred.stlouisfed.org/series/SOFR",
+      "checked": "2026-12-08T00:39:14Z"
+    },
+    {
+      "id": "2026-12-07-fred-2y-45bp-above-3m-bill-dec4-from-52bp-dec3",
+      "time": "2026-12-08T01:27:00Z",
+      "tag": "RATES",
+      "headline": "FRED: 2-year Treasury yield 45bp above 3-month bill on Dec. 4, from 52bp on Dec. 3",
+      "take": "The 2-year constant-maturity Treasury yield was 4.79% on Dec. 4 against 4.34% for the 3-month bill, a 45bp gap, down from 52bp on Dec. 3 (4.86% and 4.34%) and up from 34bp on Nov. 27 (4.69% and 4.35%). The 2-year yield fell 7bp on Dec. 4 while the 3-month yield was unchanged.",
+      "source_name": "Federal Reserve Bank of St. Louis, FRED (2-Year Treasury Constant Maturity)",
+      "source_url": "https://fred.stlouisfed.org/series/DGS2",
+      "checked": "2026-12-08T00:39:14Z"
+    },
     {
       "id": "2026-12-07-fed-g19-oct-consumer-credit-1p4pct-annual-rate",
       "time": "2026-12-07T23:41:18Z",
@@ -5028,66 +5088,6 @@
       "source_name": "ECB, Interview with The Banker",
       "source_url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
       "checked": "2026-12-01T12:43:17Z"
-    },
-    {
-      "id": "2026-12-01-ecb-cipollone-banker-130-firms-digital-euro-ai-call",
-      "time": "2026-12-01T13:05:17Z",
-      "tag": "GLOBAL",
-      "headline": "ECB: 130 banks, fintechs and universities answered digital euro innovation call",
-      "take": "Cipollone said that in September the ECB invited private companies and organisations to explore how the digital euro can foster innovation, including applications of AI, and that 130 banks, fintechs and universities expressed interest. He cited agentic AI, fraud detection and conditional payments as possible uses, such as automating compensation claims for train delays. He called the biggest question the impact of AI on productivity, saying there is a lot of uncertainty but AI could be \"really transformational\".",
-      "source_name": "ECB, Interview with The Banker",
-      "source_url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
-      "checked": "2026-12-01T12:43:17Z"
-    },
-    {
-      "id": "2026-12-01-eia-global-electricity-31p8t-kwh-2025-vs-15p1t-2000-renewables-34pct",
-      "time": "2026-12-01T13:13:17Z",
-      "tag": "ENERGY",
-      "headline": "EIA: world generated 31.8T kWh in 2025, more than double 2000; renewables at 34%",
-      "take": "EIA said the world generated 31.8 trillion kWh of electricity in 2025 versus 15.1 trillion in 2000, a 2.1-fold increase by our calculation. Renewables rose from 2.9 trillion to 10.6 trillion kWh, lifting their share from 19% to 34% and surpassing coal, whose share fell from a 41% peak in 2007 to 33% in 2025. AlphaGen read: EIA says renewables became the world's largest source of generation in 2025, ahead of coal.",
-      "source_name": "EIA, Today in Energy",
-      "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68525",
-      "checked": "2026-12-01T12:43:17Z"
-    },
-    {
-      "id": "2026-12-01-eia-china-us-india-17p3t-kwh-2025-more-than-rest-of-world",
-      "time": "2026-12-01T13:21:17Z",
-      "tag": "ENERGY",
-      "headline": "EIA: China, U.S. and India generated 17.3T kWh in 2025, more than the rest of the world",
-      "take": "EIA said China, the United States and India have been the world's three largest electricity generators since 2013 and together produced 17.3 trillion kWh in 2025, more than the rest of the world combined. China generated 10.7 trillion kWh in 2025, up from 1.4 trillion in 2000, an average annual growth rate of 9%, while the U.S. produced 4.5 trillion kWh, with natural gas at 40%, renewables 26% and nuclear 17%. AlphaGen read: China alone was about one-third of the world's 31.8 trillion kWh.",
-      "source_name": "EIA, Today in Energy",
-      "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68525",
-      "checked": "2026-12-01T12:43:17Z"
-    },
-    {
-      "id": "2026-12-01-rba-nov3-cash-rate-4p85-hike-25bp",
-      "time": "2026-12-01T11:45:46Z",
-      "tag": "GLOBAL",
-      "headline": "RBA raised cash rate target 25bp to 4.85% on Nov. 3",
-      "take": "The Reserve Bank of Australia's Board decided on Nov. 3 to increase the cash rate target by 25 basis points to 4.85 per cent (Media Release 2026-30). The RBA's calendar lists its next Monetary Policy Board meeting for Dec. 7-8. AlphaGen read: the move came about a week after the Bank of Canada's Oct. 28 hike, and both banks have raised rates this autumn.",
-      "source_name": "Reserve Bank of Australia",
-      "source_url": "https://www.rba.gov.au/media-releases/2026/mr-26-30.html",
-      "checked": "2026-12-01T11:45:46Z"
-    },
-    {
-      "id": "2026-12-01-rba-nov3-vote-6-3-hike-vs-hold-4p60",
-      "time": "2026-12-01T11:57:46Z",
-      "tag": "GLOBAL",
-      "headline": "RBA's Nov. 3 hike was a split decision: six for 4.85%, three to hold at 4.60%",
-      "take": "The RBA's statement says the increase was agreed by majority: six members voted to raise the cash rate target to 4.85 per cent and three voted to leave it unchanged at 4.60 per cent. AlphaGen read: a 6-3 vote shows meaningful internal disagreement over the pace of tightening going into the December meeting.",
-      "source_name": "Reserve Bank of Australia",
-      "source_url": "https://www.rba.gov.au/media-releases/2026/mr-26-30.html",
-      "checked": "2026-12-01T11:45:46Z"
-    },
-    {
-      "id": "2026-12-01-boc-oct28-policy-rate-2p5-hike-25bp-energy-prices",
-      "time": "2026-12-01T12:09:46Z",
-      "tag": "GLOBAL",
-      "headline": "Bank of Canada raised policy rate 25bp to 2.5% on Oct. 28, citing energy prices",
-      "take": "The Bank of Canada raised its target for the overnight rate by 25 basis points to 2.5%, with the Bank Rate at 2.75% and the deposit rate at 2.45%. It said Governing Council decided to increase the policy rate to reduce the risk that continuing high energy prices spread broadly to the prices of other goods and services. AlphaGen read: the Bank framed the move around the risk of energy prices spreading to other prices.",
-      "source_name": "Bank of Canada",
-      "source_url": "https://www.bankofcanada.ca/2026/10/fad-press-release-2026-10-28/",
-      "checked": "2026-12-01T11:45:46Z"
     }
   ]
 }
