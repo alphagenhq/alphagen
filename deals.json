@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-07T23:39:18Z",
+  "updated": "2026-12-08T01:38:35Z",
   "items": [
+    {
+      "id": "2026-12-07-onsemi-completes-ferric",
+      "time": "2026-12-08T01:45:00Z",
+      "type": "M&A",
+      "headline": "onsemi completes Ferric acquisition for about $600M cash plus up to $175M contingent",
+      "parties": "Acquirer: onsemi; Target: Ferric, Inc.",
+      "value": 0.6,
+      "value_text": "$600.0 million cash plus up to $175.0 million contingent on revenue milestones",
+      "status": "Completed",
+      "announced": "2026-11-02",
+      "sector": "Semiconductors",
+      "take": "ON Semiconductor reported in an 8-K that it completed the Ferric acquisition on Dec. 7, 2026. Consideration was approximately $600.0 million in cash plus up to $175.0 million contingent on specified revenue milestones.",
+      "source_name": "SEC EDGAR, ON Form 8-K",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1097864/000114036126047209/0001140361-26-047209.txt",
+      "tickers": [
+        "NASDAQ:ON"
+      ],
+      "checked": "2026-12-08T01:38:35Z"
+    },
     {
       "id": "2026-12-07-verizon-fidium",
       "time": "2026-12-07T23:44:18Z",
