@@ -1,6 +1,70 @@
 {
- "updated": "2026-12-09T21:44:00Z",
+ "updated": "2026-12-09T22:38:23Z",
  "items": [
+  {
+   "id": "2026-12-09-fomc-raises-target-range-4-to-4p25-12-0-vote",
+   "time": "2026-12-09T22:45:00Z",
+   "tag": "FED",
+   "headline": "FOMC raises federal funds target range 1/4 point to 4%-4¼% in a 12-0 vote",
+   "take": "The Federal Open Market Committee raised the target range for the federal funds rate by 1/4 percentage point to 4 to 4-1/4 percent, approved by a 12-0 vote. The statement says economic activity is expanding at a strong pace, inflation remains elevated, and that the action will help support a timely return of inflation to the 2 percent goal. A unanimous hike alongside language that productivity and capital investment are strong points to a committee focused on inflation rather than growth risk.",
+   "source_name": "Federal Reserve Board (FOMC statement, Dec. 9, 2026)",
+   "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+   "checked": "2026-12-09T22:38:23Z"
+  },
+  {
+   "id": "2026-12-09-boc-raises-overnight-rate-25bp-to-2p75-cpi-3p1",
+   "time": "2026-12-09T22:50:00Z",
+   "tag": "GLOBAL",
+   "headline": "Bank of Canada raises overnight rate 25bp to 2.75%, citing less slack",
+   "take": "The Bank of Canada raised its overnight rate target by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%. It said CPI inflation was 3.1% in October and that Canada's economy grew 2.4% over the first three quarters of 2026, which suggests less slack than previously assessed. The Bank's next scheduled rate announcement is January 27, 2027, so the Fed and BoC both tightened on the same day.",
+   "source_name": "Bank of Canada (press release, Dec. 9, 2026)",
+   "source_url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+   "checked": "2026-12-09T22:38:23Z"
+  },
+  {
+   "id": "2026-12-09-avgo-q4-rev-35p4b-up-97-ai-semis-22p3b-q1-guide-38p7b",
+   "time": "2026-12-09T22:56:00Z",
+   "tag": "EARNINGS",
+   "headline": "Broadcom Q4 revenue $35.4B, up 97%; guides Q1 revenue to about $38.7B",
+   "take": "Broadcom reported fiscal Q4 revenue of $35.4 billion, up 97% from the prior-year period, with GAAP diluted EPS of $3.22 and non-GAAP diluted EPS of $3.91. CEO Hock Tan said AI semiconductor revenue was $22.3 billion, up 245% year over year, and the company expects $26.0 billion in Q1 fiscal 2027 against revenue guidance of about $38.7 billion. The quarterly dividend was raised 11% to $0.72 per share.",
+   "source_name": "Broadcom Inc. (Form 8-K, Exhibit 99.1 earnings release)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+   "ticker": "NASDAQ:AVGO",
+   "checked": "2026-12-09T22:38:23Z"
+  },
+  {
+   "id": "2026-12-09-adbe-q4-rev-6p87b-fy27-targets-28p0-28p1b-arr-growth-3pct",
+   "time": "2026-12-09T23:02:00Z",
+   "tag": "EARNINGS",
+   "headline": "Adobe Q4 revenue $6.87B; FY27 revenue target $27.90-$28.10B",
+   "take": "Adobe reported fiscal Q4 revenue of $6.87 billion, up 11% year over year, with GAAP diluted EPS of $4.80 and non-GAAP EPS of $6.38; fiscal 2026 revenue was $26.64 billion. For FY2027 it targets revenue of $27.90 billion to $28.10 billion and non-GAAP EPS of $28.00 to $28.20, and expects ending ARR to grow approximately 3% versus 9.5% growth in FY2026. The slower ARR target is the figure to watch against the revenue guide.",
+   "source_name": "Adobe Inc. (Form 8-K, Exhibit 99.1 earnings release)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/adbeex991q426.htm",
+   "ticker": "NASDAQ:ADBE",
+   "checked": "2026-12-09T22:38:23Z"
+  },
+  {
+   "id": "2026-12-09-kkr-amends-buyback-auto-adds-500m-when-50m-or-less-remains",
+   "time": "2026-12-09T23:08:00Z",
+   "tag": "EQUITIES",
+   "headline": "KKR amends repurchase program to add $500M automatically when $50M or less remains",
+   "take": "In an 8-K dated Dec. 9, KKR said it amended its repurchase program so that when the remaining available amount becomes $50 million or less, the total available amount automatically increases by an additional $500 million on top of the remaining amount. The program has no expiration date and does not require any specific repurchase. It is a refill mechanism rather than a new fixed authorization.",
+   "source_name": "KKR & Co. Inc. (Form 8-K, Item 8.01)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1404912/000114036126047536/0001140361-26-047536.txt",
+   "ticker": "NYSE:KKR",
+   "checked": "2026-12-09T22:38:23Z"
+  },
+  {
+   "id": "2026-12-09-kdp-declares-0p23-quarterly-dividend-payable-jan-15",
+   "time": "2026-12-09T23:14:00Z",
+   "tag": "EQUITIES",
+   "headline": "Keurig Dr Pepper declares $0.23 quarterly dividend, payable Jan. 15",
+   "take": "Keurig Dr Pepper's board declared a regular quarterly cash dividend of $0.23 per share on its common stock, payable January 15, 2027 to shareholders of record on January 4, 2027, per an 8-K filed Dec. 9. The filing gives no change to the dividend rate or other policy language. It is a routine declaration for income-focused holders.",
+   "source_name": "Keurig Dr Pepper Inc. (Form 8-K, Item 8.01 and Exhibit 99.1)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1418135/000141813526000071/0001418135-26-000071.txt",
+   "ticker": "NASDAQ:KDP",
+   "checked": "2026-12-09T22:38:23Z"
+  },
   {
    "id": "2026-12-09-ecb-lane-eurozone-growth-1p2-energy-shock-german-fiscal-ngeu",
    "time": "2026-12-09T21:52:00Z",
@@ -5042,68 +5106,6 @@
    "source_name": "FRED, Federal Reserve Bank of St. Louis (DEXUSEU)",
    "source_url": "https://fred.stlouisfed.org/series/DEXUSEU",
    "checked": "2026-12-02T02:44:20Z"
-  },
-  {
-   "id": "2026-12-01-fred-gdpnow-q4-3p10-from-2p90-nov26",
-   "time": "2026-12-02T01:40:00Z",
-   "tag": "MACRO",
-   "headline": "FRED: GDPNow Q4 reading is 3.10%, up 0.20 point from AlphaGen's Nov. 26 item",
-   "take": "FRED's GDPNow series shows 3.1036% for the fourth quarter of 2026, versus the 2.9019% in AlphaGen's Nov. 26 item, a rise of 0.20 percentage point (computed). The series shows 3.2721% for the third quarter. AlphaGen read: GDPNow is the Atlanta Fed's model-based tracking estimate that changes with each data release, not an official GDP figure.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis (GDPNow)",
-   "source_url": "https://fred.stlouisfed.org/series/GDPNOW",
-   "checked": "2026-12-02T01:38:48Z"
-  },
-  {
-   "id": "2026-12-01-fred-reserve-balances-nov25-2p964t-down-16b-wk",
-   "time": "2026-12-02T01:52:00Z",
-   "tag": "FED",
-   "headline": "FRED: bank reserve balances were $2.964T on Nov. 25, down $16.0B on the week",
-   "take": "Reserve balances with Federal Reserve Banks stood at $2,963.7 billion on Nov. 25, down $16.0 billion from Nov. 18 and $69.9 billion above the Oct. 28 reading of $2,893.8 billion (computed from FRED's weekly series). AlphaGen read: reserves have recovered from the late-October reading but slipped in the latest week.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis (WRESBAL)",
-   "source_url": "https://fred.stlouisfed.org/series/WRESBAL",
-   "checked": "2026-12-02T01:38:48Z"
-  },
-  {
-   "id": "2026-12-01-fred-tga-nov25-902b-down-97p7b-from-oct28",
-   "time": "2026-12-02T02:04:00Z",
-   "tag": "DEBT",
-   "headline": "FRED: Treasury General Account was $902.0B on Nov. 25, $97.7B below its Oct. 28 level",
-   "take": "The Treasury's account at the Fed stood at $902.0 billion on Nov. 25, down $14.6 billion from Nov. 18 and $97.7 billion below the $999.7 billion reading on Oct. 28 (computed from FRED's weekly series). AlphaGen read: the account is a major counterpart to bank reserves on the Fed's balance sheet.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis (WTREGEN)",
-   "source_url": "https://fred.stlouisfed.org/series/WTREGEN",
-   "checked": "2026-12-02T01:38:48Z"
-  },
-  {
-   "id": "2026-12-01-fred-tga-down-97b-reserves-up-70b-since-oct28",
-   "time": "2026-12-02T02:16:00Z",
-   "tag": "RATES",
-   "headline": "FRED: since Oct. 28, reserves rose $69.9B while the Treasury's account fell $97.7B",
-   "take": "Between Oct. 28 and Nov. 25, FRED's weekly series show reserve balances rising from $2,893.8 billion to $2,963.7 billion and the Treasury General Account falling from $999.7 billion to $902.0 billion (computed changes: +$69.9 billion and -$97.7 billion). AlphaGen read: the two series moved in opposite directions over the four weeks, though reserves also slipped in the latest week.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis (WRESBAL, WTREGEN)",
-   "source_url": "https://fred.stlouisfed.org/series/WRESBAL",
-   "checked": "2026-12-02T01:38:48Z"
-  },
-  {
-   "id": "2026-12-01-mrvl-8k-item-202-results",
-   "time": "2026-12-02T00:40:40Z",
-   "tag": "EARNINGS",
-   "headline": "Marvell Technology files 8-K Item 2.02 results announcement after the close",
-   "take": "Marvell Technology filed a Form 8-K under Item 2.02, results of operations, at 4:06 p.m. ET on Dec. 1. Item 2.02 is the item companies use to furnish their earnings announcements. AlphaGen read: the filing's results figures had not yet been read by the desk, so no revenue or earnings numbers are cited here.",
-   "source_name": "SEC EDGAR, MRVL Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133339/0001104659-26-133339-index.htm",
-   "ticker": "NASDAQ:MRVL",
-   "checked": "2026-12-02T00:38:40Z"
-  },
-  {
-   "id": "2026-12-01-mdb-8k-item-202-results",
-   "time": "2026-12-02T00:52:40Z",
-   "tag": "EARNINGS",
-   "headline": "MongoDB files 8-K Item 2.02 results announcement after the close",
-   "take": "MongoDB filed a Form 8-K under Item 2.02, results of operations, at 4:06 p.m. ET on Dec. 1. Item 2.02 is the item companies use to furnish their earnings announcements. AlphaGen read: the filing's results figures had not yet been read by the desk, so no revenue or earnings numbers are cited here.",
-   "source_name": "SEC EDGAR, MDB Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1441816/000162828026076462/0001628280-26-076462-index.htm",
-   "ticker": "NASDAQ:MDB",
-   "checked": "2026-12-02T00:38:40Z"
   }
  ]
 }
