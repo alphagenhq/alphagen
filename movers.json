@@ -1,89 +1,77 @@
 {
- "updated": "2026-12-04T14:44:26Z",
- "items": [
-  {
-   "id": "2026-12-04-ULTA",
-   "time": "2026-12-04T14:44:26Z",
-   "ticker": "ULTA",
-   "name": "Ulta Beauty",
-   "headline": "Raises FY26 outlook after Q3 net sales up 7.8%",
-   "catalyst": "Dec. 3 8-K with Q3 fiscal 2026 earnings release.",
-   "thesis": "Ulta reported third-quarter net sales of $3,081.5 million versus $2,857.6 million, a 7.8% increase, and diluted EPS of $5.90 versus $5.14. It raised fiscal 2026 diluted EPS guidance to $29.05-$29.25 from $28.70-$29.00.",
-   "source_name": "Ulta Beauty, Inc. (Form 8-K, Exhibit 99.1)",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1403568/000110465926134325/ulta-ex99d1.htm",
-   "checked": "2026-12-04T14:44:26Z"
-  },
-  {
-   "id": "2026-12-04-HAL",
-   "time": "2026-12-04T14:44:26Z",
-   "ticker": "HAL",
-   "name": "Halliburton",
-   "headline": "Adds $3.7B to share repurchase authorization",
-   "catalyst": "Dec. 3 8-K (Item 8.01).",
-   "thesis": "Halliburton's board authorized an additional $3.7 billion of share repurchases on Dec. 2, leaving approximately $5 billion available. The filing says the program may be modified, suspended or discontinued at any time.",
-   "source_name": "Halliburton Co. (Form 8-K)",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/45012/000004501226000080/0000045012-26-000080.txt",
-   "checked": "2026-12-04T14:44:26Z"
-  },
-  {
-   "id": "2026-12-04-DIS",
-   "time": "2026-12-04T14:44:26Z",
-   "ticker": "DIS",
-   "name": "Walt Disney",
-   "headline": "Appoints Doug McMillon to board effective Feb. 2, 2027",
-   "catalyst": "Dec. 3 8-K (Items 5.02, 8.01).",
-   "thesis": "Disney's board appointed former Walmart President and CEO Doug McMillon as a director effective Feb. 2, 2027. The board's composition does not change until then.",
-   "source_name": "Walt Disney Co. (Form 8-K, Exhibit 99.1)",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000073/fy2027_q1x8kxbodxdmxex991.htm",
-   "checked": "2026-12-04T14:44:26Z"
-  },
-  {
-   "id": "2026-12-04-IDXX",
-   "time": "2026-12-04T14:44:26Z",
-   "ticker": "IDXX",
-   "name": "IDEXX Laboratories",
-   "headline": "Board adds 5 million shares to repurchase program",
-   "catalyst": "Dec. 3 8-K (Item 8.01).",
-   "thesis": "IDEXX's board authorized repurchases of up to 5 million additional shares, on top of approximately 2.23 million shares remaining as of Dec. 1, 2026. The program has no specified expiration date.",
-   "source_name": "IDEXX Laboratories (Form 8-K, Exhibit 99.1)",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/874716/000087471626000154/ex991-2026idxxsharerepurch.htm",
-   "checked": "2026-12-04T14:44:26Z"
-  },
-  {
-   "id": "2026-12-03-KR",
-   "time": "2026-12-03T14:39:45Z",
-   "ticker": "KR",
-   "name": "Kroger",
-   "headline": "Raises FY26 adjusted EPS guidance and adds $2B buyback",
-   "catalyst": "Dec. 3 8-K with Q3 2026 earnings release.",
-   "thesis": "Kroger lifted full-year 2026 adjusted EPS guidance to $5.20 to $5.35 from $5.10 to $5.30 and approved a new $2 billion repurchase authorization. It reaffirmed identical sales without fuel guidance of 0.2% to 0.8%.",
-   "source_name": "The Kroger Co. (Form 8-K, Exhibit 99.1)",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/tm2630942d1_ex99-1.htm",
-   "checked": "2026-12-03T14:39:45Z"
-  },
-  {
-   "id": "2026-12-03-DG",
-   "time": "2026-12-03T14:39:45Z",
-   "ticker": "DG",
-   "name": "Dollar General",
-   "headline": "Narrows FY26 EPS guidance to $7.90-$8.00 after Q3",
-   "catalyst": "Dec. 3 8-K with Q3 fiscal 2026 earnings release.",
-   "thesis": "Dollar General reported Q3 net sales up 4.5% to $11.1 billion and diluted EPS of $1.49 versus $1.28. It now expects fiscal 2026 diluted EPS of about $7.90 to $8.00, versus $7.80 to $8.00 before.",
-   "source_name": "Dollar General Corporation (Form 8-K, Exhibit 99)",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/29534/000110465926134075/tm2630604d1_ex99.htm",
-   "checked": "2026-12-03T14:39:45Z"
-  },
-  {
-   "id": "2026-12-03-VSCO",
-   "time": "2026-12-03T17:39:49Z",
-   "ticker": "VSCO",
-   "name": "Victoria's Secret",
-   "headline": "Raises FY26 net sales outlook and plans Adore Me wind-down",
-   "catalyst": "Dec. 3 third-quarter 2026 earnings release.",
-   "thesis": "Victoria's Secret raised full-year 2026 net sales guidance to $7.197B-$7.237B from $7.100B-$7.180B and reported third-quarter net sales of $1.637B versus $1.472B a year earlier. It also announced a wind-down of the Adore Me business, expected to be substantially complete by mid-fiscal 2027.",
-   "source_name": "Victoria's Secret & Co. (GlobeNewswire release)",
-   "source_url": "https://www.globenewswire.com/news-release/2026/12/03/3414619/0/en/victoria-s-secret-co-reports-third-quarter-2026-results.html",
-   "checked": "2026-12-03T17:39:49Z"
-  }
- ]
+  "updated": "2026-12-09T17:39:28Z",
+  "items": [
+    {
+      "id": "2026-12-09-LULU",
+      "time": "2026-12-09T17:39:28Z",
+      "ticker": "LULU",
+      "name": "lululemon athletica",
+      "headline": "Plans footwear exit and updates 2026 outlook with Q3 results",
+      "catalyst": "Dec. 8 8-K (Items 2.02, 8.01) with Q3 fiscal 2026 results.",
+      "thesis": "lululemon reported third-quarter net revenue down 9% to $2.3 billion, comparable sales down 13% and diluted EPS of $1.74 versus $2.59. The company plans to exit footwear and said it intends to cease selling footwear products in the first half of 2027.",
+      "source_name": "lululemon athletica inc. (Form 8-K, Exhibit 99.1)",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1397187/000139718726000149/lulu-20261101xex991.htm",
+      "checked": "2026-12-09T17:39:28Z"
+    },
+    {
+      "id": "2026-12-09-SNPS",
+      "time": "2026-12-09T17:39:28Z",
+      "ticker": "SNPS",
+      "name": "Synopsys",
+      "headline": "Reports record Q4 revenue of $2.612B; backlog about $14B",
+      "catalyst": "Dec. 8 8-K (Item 2.02) with Q4 fiscal 2026 results.",
+      "thesis": "Synopsys reported fourth-quarter revenue of $2.612 billion versus $2.255 billion a year earlier and fiscal 2026 revenue of $9.774 billion. It cited backlog of approximately $14 billion and expects fiscal 2027 revenue of $11.150 billion at the midpoint.",
+      "source_name": "Synopsys, Inc. (Form 8-K, Exhibit 99.1)",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/883241/000119312526491035/d165275dex991.htm",
+      "checked": "2026-12-09T17:39:28Z"
+    },
+    {
+      "id": "2026-12-09-AMD",
+      "time": "2026-12-09T17:39:28Z",
+      "ticker": "AMD",
+      "name": "Advanced Micro Devices",
+      "headline": "Names Mark Papermaster president; Forrest Norrod to retire Sept. 16, 2027",
+      "catalyst": "Dec. 8 8-K (Item 5.02).",
+      "thesis": "AMD appointed Mark Papermaster President effective Dec. 8, 2026, and he will continue as Chief Technology Officer. Forrest Norrod, head of the Data Center Solutions Business Group, notified AMD on Dec. 2 of his intention to retire effective Sept. 16, 2027, and will serve in an advisory role until then.",
+      "source_name": "Advanced Micro Devices, Inc. (Form 8-K)",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000223/0000002488-26-000223.txt",
+      "checked": "2026-12-09T17:39:28Z"
+    },
+    {
+      "id": "2026-12-09-SYF",
+      "time": "2026-12-09T17:39:28Z",
+      "ticker": "SYF",
+      "name": "Synchrony Financial",
+      "headline": "To acquire Wayfair card portfolio; November credit statistics released",
+      "catalyst": "Dec. 8 8-Ks (Item 7.01).",
+      "thesis": "Synchrony said it has entered into agreements to acquire the Wayfair co-branded and private label credit card portfolio, with loan receivables of approximately $0.5 billion, and expects to record a reserve of approximately $70 million in the fourth quarter. Its separate monthly statistics show a November net charge-off rate of 5.7% and a 30+ delinquency rate of 4.5%.",
+      "source_name": "Synchrony Financial (Form 8-K)",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1601712/000160171226000049/0001601712-26-000049.txt",
+      "checked": "2026-12-09T17:39:28Z"
+    },
+    {
+      "id": "2026-12-09-TMUS",
+      "time": "2026-12-09T17:39:28Z",
+      "ticker": "TMUS",
+      "name": "T-Mobile US",
+      "headline": "Reiterates 2026 guidance at UBS conference",
+      "catalyst": "Dec. 7 8-K (Item 7.01) with Exhibit 99.1.",
+      "thesis": "T-Mobile said it reiterated 2026 guidance at the UBS Global Media and Communications Conference. It expects total device subsidies to increase further in 2027 and plans to increase spending on physical distribution in smaller markets and rural areas.",
+      "source_name": "T-Mobile US, Inc. (Form 8-K, Exhibit 99.1)",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1283699/000119312526490052/d188855dex991.htm",
+      "checked": "2026-12-09T17:39:28Z"
+    },
+    {
+      "id": "2026-12-09-META",
+      "time": "2026-12-09T17:39:28Z",
+      "ticker": "META",
+      "name": "Meta Platforms",
+      "headline": "Board says CTO Bosworth is no longer a designated officer under SEC rules",
+      "catalyst": "Dec. 8 8-K (Item 5.02).",
+      "thesis": "Meta disclosed that on Dec. 3, 2026 its Board determined Andrew Bosworth, Chief Technology Officer, is no longer required to be designated an officer under Rule 16a-1(f) and Rule 3b-7, effective immediately. The filing says he continues his responsibilities as Chief Technology Officer.",
+      "source_name": "Meta Platforms, Inc. (Form 8-K)",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026077948/0001628280-26-077948.txt",
+      "checked": "2026-12-09T17:39:28Z"
+    }
+  ]
 }

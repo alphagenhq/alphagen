@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-08T01:38:35Z",
+  "updated": "2026-12-09T17:39:28Z",
   "items": [
+    {
+      "id": "2026-12-09-synchrony-wayfair-card-portfolio",
+      "time": "2026-12-09T17:44:00Z",
+      "type": "M&A",
+      "headline": "Synchrony agrees to acquire Wayfair co-branded and private label credit card portfolio",
+      "parties": "Acquirer: Synchrony Financial; Seller/program partner: Wayfair",
+      "value": null,
+      "value_text": "Undisclosed; portfolio of approximately $0.5 billion in loan receivables",
+      "status": "Pending",
+      "announced": "2026-12-08",
+      "sector": "Consumer Finance",
+      "take": "Synchrony said in a Dec. 8 8-K that, as of Dec. 1, 2026, it has entered into agreements to acquire the Wayfair co-branded and private label credit card portfolio, with loan receivables of approximately $0.5 billion. It expects to record a reserve of approximately $70 million in the fourth quarter of 2026, with completion and launch expected in the second half of 2027.",
+      "source_name": "SEC EDGAR, SYF Form 8-K",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1601712/000160171226000049/0001601712-26-000049.txt",
+      "tickers": [
+        "NYSE:SYF",
+        "NYSE:W"
+      ],
+      "checked": "2026-12-09T17:39:28Z"
+    },
     {
       "id": "2026-12-07-onsemi-completes-ferric",
       "time": "2026-12-08T01:45:00Z",
