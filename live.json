@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-08T16:34:34Z",
+ "updated": "2026-12-09T02:07:06Z",
  "items": [
+  {
+   "id": "live-0001628280-26-077948-5.02",
+   "time": "2026-12-08T21:38:52Z",
+   "tag": "EQUITIES",
+   "live": true,
+   "headline": "Meta Platforms reports an executive or board change",
+   "take": "Meta Platforms reported a change among its officers or directors in an SEC filing (Form 8-K, Item 5.02). Filed 4:38 PM ET, Dec 8.",
+   "source_name": "SEC EDGAR, META Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026077948/0001628280-26-077948-index.htm",
+   "ticker": "NASDAQ:META"
+  },
+  {
+   "id": "live-0001193125-26-491035-2.02",
+   "time": "2026-12-08T21:19:16Z",
+   "tag": "EARNINGS",
+   "live": true,
+   "headline": "Synopsys releases financial results",
+   "take": "Synopsys filed its results announcement with the SEC (Form 8-K, Item 2.02). Filed 4:19 PM ET, Dec 8.",
+   "source_name": "SEC EDGAR, SNPS Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/883241/000119312526491035/0001193125-26-491035-index.htm",
+   "ticker": "NASDAQ:SNPS"
+  },
+  {
+   "id": "live-0000002488-26-000223-5.02",
+   "time": "2026-12-08T21:09:08Z",
+   "tag": "EQUITIES",
+   "live": true,
+   "headline": "Advanced Micro Devices reports an executive or board change",
+   "take": "Advanced Micro Devices reported a change among its officers or directors in an SEC filing (Form 8-K, Item 5.02). Filed 4:09 PM ET, Dec 8.",
+   "source_name": "SEC EDGAR, AMD Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000223/0000002488-26-000223-index.htm",
+   "ticker": "NASDAQ:AMD"
+  },
+  {
+   "id": "live-0001397187-26-000149-2.02",
+   "time": "2026-12-08T21:08:38Z",
+   "tag": "EARNINGS",
+   "live": true,
+   "headline": "Lululemon Athletica releases financial results",
+   "take": "Lululemon Athletica filed its results announcement with the SEC (Form 8-K, Item 2.02). Filed 4:08 PM ET, Dec 8.",
+   "source_name": "SEC EDGAR, LULU Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1397187/000139718726000149/0001397187-26-000149-index.htm",
+   "ticker": "NASDAQ:LULU"
+  },
+  {
+   "id": "live-0001193125-26-491005-5.02",
+   "time": "2026-12-08T21:05:17Z",
+   "tag": "EQUITIES",
+   "live": true,
+   "headline": "T-Mobile US reports an executive or board change",
+   "take": "T-Mobile US reported a change among its officers or directors in an SEC filing (Form 8-K, Item 5.02). Filed 4:05 PM ET, Dec 8.",
+   "source_name": "SEC EDGAR, TMUS Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1283699/000119312526491005/0001193125-26-491005-index.htm",
+   "ticker": "NASDAQ:TMUS"
+  },
   {
    "id": "live-0001628280-26-077816-5.02",
    "time": "2026-12-08T13:16:37Z",
@@ -3245,61 +3300,6 @@
    "source_name": "SEC EDGAR, PCAR Form 8-K",
    "source_url": "https://www.sec.gov/Archives/edgar/data/75362/000119312526432729/0001193125-26-432729-index.htm",
    "ticker": "NASDAQ:PCAR"
-  },
-  {
-   "id": "live-0001628280-26-067418-2.02",
-   "time": "2026-10-27T12:02:30Z",
-   "tag": "EARNINGS",
-   "live": true,
-   "headline": "Ecolab releases financial results",
-   "take": "Ecolab filed its results announcement with the SEC (Form 8-K, Item 2.02). Filed 8:02 AM ET, Oct 27. AlphaGen's breakdown follows on the Wire.",
-   "source_name": "SEC EDGAR, ECL Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/31462/000162828026067418/0001628280-26-067418-index.htm",
-   "ticker": "NYSE:ECL"
-  },
-  {
-   "id": "live-0001628280-26-067411-2.02",
-   "time": "2026-10-27T11:30:23Z",
-   "tag": "EARNINGS",
-   "live": true,
-   "headline": "Boeing releases financial results",
-   "take": "Boeing filed its results announcement with the SEC (Form 8-K, Item 2.02). Filed 7:30 AM ET, Oct 27. AlphaGen's breakdown follows on the Wire.",
-   "source_name": "SEC EDGAR, BA Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026067411/0001628280-26-067411-index.htm",
-   "ticker": "NYSE:BA"
-  },
-  {
-   "id": "live-0001193125-26-432665-2.02",
-   "time": "2026-10-27T11:17:11Z",
-   "tag": "EARNINGS",
-   "live": true,
-   "headline": "HCA Healthcare releases financial results",
-   "take": "HCA Healthcare filed its results announcement with the SEC (Form 8-K, Item 2.02). Filed 7:17 AM ET, Oct 27. AlphaGen's breakdown follows on the Wire.",
-   "source_name": "SEC EDGAR, HCA Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/860730/000119312526432665/0001193125-26-432665-index.htm",
-   "ticker": "NYSE:HCA"
-  },
-  {
-   "id": "live-0000064040-26-000053-2.02",
-   "time": "2026-10-27T11:15:06Z",
-   "tag": "EARNINGS",
-   "live": true,
-   "headline": "S&P Global releases financial results",
-   "take": "S&P Global filed its results announcement with the SEC (Form 8-K, Item 2.02). Filed 7:15 AM ET, Oct 27. AlphaGen's breakdown follows on the Wire.",
-   "source_name": "SEC EDGAR, SPGI Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/64040/000006404026000053/0000064040-26-000053-index.htm",
-   "ticker": "NYSE:SPGI"
-  },
-  {
-   "id": "live-0000089800-26-000054-2.02",
-   "time": "2026-10-27T11:04:25Z",
-   "tag": "EARNINGS",
-   "live": true,
-   "headline": "Sherwin Williams releases financial results",
-   "take": "Sherwin Williams filed its results announcement with the SEC (Form 8-K, Item 2.02). Filed 7:04 AM ET, Oct 27. AlphaGen's breakdown follows on the Wire.",
-   "source_name": "SEC EDGAR, SHW Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/89800/000008980026000054/0000089800-26-000054-index.htm",
-   "ticker": "NYSE:SHW"
   }
  ]
 }
