@@ -1,6 +1,77 @@
 {
- "updated": "2026-12-09T22:38:23Z",
+ "updated": "2026-12-09T23:38:38Z",
  "items": [
+  {
+   "id": "2026-12-09-nvda-8k-kress-20m-rsu-retention-15m-four-officers-huang-1-salary",
+   "time": "2026-12-09T23:41:00Z",
+   "tag": "EQUITIES",
+   "headline": "NVIDIA 8-K: Kress gets $20M RSUs as interim CEO; Huang salary cut to $1",
+   "take": "NVIDIA's 8-K says its Compensation Committee approved, effective Dec. 8, retention RSUs with a $15M target value each for Colette Kress, Nicholas Parker, Debora Shoquist and Timothy Teter, vesting quarterly over two years. Kress also receives a $250,000 cash stipend and a $20M-target RSU grant for her tenure as interim CEO in November 2026. The filing says Jen-Hsun Huang resigned Nov. 11 over Code of Conduct violations, forfeited about $189M of unvested equity, and after reinstatement agreed to a $1 base salary through fiscal 2028. Leadership-continuity awards of this size signal how much the board wants the executive bench to stay put.",
+   "source_name": "SEC EDGAR, NVIDIA Form 8-K (Item 5.02)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/0001045810-26-000100.txt",
+   "ticker": "NASDAQ:NVDA",
+   "checked": "2026-12-09T23:38:38Z"
+  },
+  {
+   "id": "2026-12-09-fred-2s10s-0p14-dec9-from-0p18-dec8-breakeven-2p11",
+   "time": "2026-12-09T23:48:00Z",
+   "tag": "RATES",
+   "headline": "FRED: 10y-2y Treasury spread 0.14 pt on Dec. 9, from 0.18 on Dec. 8",
+   "take": "FRED shows the 10-year minus 2-year Treasury spread at 0.14 percentage point on Dec. 9, down from 0.18 on Dec. 8 and 0.22 on Dec. 7. The 10-year breakeven inflation rate was 2.11% on Dec. 9, from 2.13% on Dec. 8. The spread has narrowed 8 basis points in two sessions, which is the curve's reading of the day the FOMC raised rates.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis (T10Y2Y, T10YIE)",
+   "source_url": "https://fred.stlouisfed.org/series/T10Y2Y",
+   "checked": "2026-12-09T23:38:38Z"
+  },
+  {
+   "id": "2026-12-09-fred-brent-101p36-dec8-from-95p19-wti-84p21-gap-17p15",
+   "time": "2026-12-09T23:55:00Z",
+   "tag": "COMMODITIES",
+   "headline": "FRED: Brent $101.36 on Dec. 8, up $6.17 from Dec. 7; WTI $84.21",
+   "take": "FRED's daily spot series show Brent at $101.36 a barrel on Dec. 8, up $6.17 from $95.19 on Dec. 7, while WTI was $84.21, up $0.63 from $83.58. The Brent-WTI gap widened to $17.15 from $11.61 the session before. A gap this wide shows the global benchmark moving much more than the U.S. one in a single day.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis (DCOILBRENTEU, DCOILWTICO)",
+   "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+   "checked": "2026-12-09T23:38:38Z"
+  },
+  {
+   "id": "2026-12-09-fred-henry-hub-3p09-dec8-from-2p54-dec7",
+   "time": "2026-12-10T00:02:00Z",
+   "tag": "ENERGY",
+   "headline": "FRED: Henry Hub natural gas spot $3.09 on Dec. 8, up $0.55 from Dec. 7",
+   "take": "FRED's Henry Hub spot price was $3.09 per million BTU on Dec. 8, up $0.55 from $2.54 on both Dec. 4 and Dec. 7 and back near the $3.10 of Dec. 2. It had been $3.14 on Dec. 1. The series has swung in a $0.60 range in the first six sessions of December.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis (DHHNGSP)",
+   "source_url": "https://fred.stlouisfed.org/series/DHHNGSP",
+   "checked": "2026-12-09T23:38:38Z"
+  },
+  {
+   "id": "2026-12-09-fred-on-rrp-0p281b-dec9-from-0p481b-dec8",
+   "time": "2026-12-10T00:09:00Z",
+   "tag": "FED",
+   "headline": "FRED: Fed overnight reverse repo take-up $0.281B on Dec. 9, from $0.481B",
+   "take": "Overnight reverse repurchase agreement take-up at the Fed was $0.281 billion on Dec. 9, down from $0.481 billion on Dec. 8 and $0.686 billion on Dec. 7, per FRED. The facility has been running below $1 billion this week. Usage of the facility remains very small.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis (RRPONTSYD)",
+   "source_url": "https://fred.stlouisfed.org/series/RRPONTSYD",
+   "checked": "2026-12-09T23:38:38Z"
+  },
+  {
+   "id": "2026-12-09-ecb-elderson-85pct-supervised-banks-use-genai-data-centre-lending-1p2pct",
+   "time": "2026-12-10T00:16:00Z",
+   "tag": "GLOBAL",
+   "headline": "ECB's Elderson: 85% of supervised banks use generative AI; data-centre loans 1.2%",
+   "take": "In a Dec. 9 speech in Aosta, ECB Executive Board member Frank Elderson said 85% of banks under ECB supervision use generative AI, up from 45% in 2024, and that direct data-centre financing is 1.2% of banks' corporate credit exposures. He cited the ECB's Financial Stability Review estimate that major tech firms had more than USD 4 trillion of off-balance-sheet commitments by Q2 2026, and said the ECB will run deep dives and on-site inspections on data-centre lending in 2027. Supervisors are treating AI-linked lending as a credit-underwriting question before it becomes a loss question.",
+   "source_name": "European Central Bank (Elderson speech, Dec. 9, 2026)",
+   "source_url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
+   "checked": "2026-12-09T23:38:38Z"
+  },
+  {
+   "id": "2026-12-09-boe-systemic-resilience-council-first-meeting-four-workstreams",
+   "time": "2026-12-10T00:23:00Z",
+   "tag": "GLOBAL",
+   "headline": "Bank of England convenes first Systemic Resilience Council; four workstreams set",
+   "take": "The Bank of England said the Systemic Resilience Council met for the first time on Dec. 2, co-chaired by Sarah Breeden and Katharine Braddick. It agreed four workstreams: recovery of core banking and payment services after severe cyber disruption, recovery of sterling rates markets including gilts, frontier AI models for cyber defence, and cryptographic agility for post-quantum cryptography. The Council meets again in summer 2027. Naming gilt-market recovery as its own workstream puts market plumbing alongside bank resilience.",
+   "source_name": "Bank of England (statement, Dec. 9, 2026)",
+   "source_url": "https://www.bankofengland.co.uk/news/2026/december/first-meeting-of-the-systemic-resilience-council",
+   "checked": "2026-12-09T23:38:38Z"
+  },
   {
    "id": "2026-12-09-fomc-raises-target-range-4-to-4p25-12-0-vote",
    "time": "2026-12-09T22:45:00Z",
@@ -5031,81 +5102,6 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/0001441816/000162828026076462/mdb-103126xex991xrelease.htm",
    "ticker": "NASDAQ:MDB",
    "checked": "2026-12-02T03:39:35Z"
-  },
-  {
-   "id": "2026-12-01-mdb-atlas-up-29pct-605m-customers-71900",
-   "time": "2026-12-02T04:01:35Z",
-   "tag": "EQUITIES",
-   "headline": "MongoDB says Atlas revenue rose 29%; Atlas-related subscription revenue was $605.4M",
-   "take": "MongoDB said Atlas revenue was up 29% year over year in the third quarter of fiscal 2027 and enterprise advanced and other revenue was up 10%. Atlas-related subscription revenue was $605.4 million, which AlphaGen computes as 77% of the $781.7 million total. MongoDB reported more than 71,900 total customers and 3,080 customers over $100,000, from 2,694 a year earlier.",
-   "source_name": "MongoDB (Form 8-K, Exhibit 99.1 earnings release)",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/0001441816/000162828026076462/mdb-103126xex991xrelease.htm",
-   "ticker": "NASDAQ:MDB",
-   "checked": "2026-12-02T03:39:35Z"
-  },
-  {
-   "id": "2026-12-01-mdb-raises-fy27-revenue-guidance-3p055-3p060b-q4-814-819m",
-   "time": "2026-12-02T04:15:35Z",
-   "tag": "EARNINGS",
-   "headline": "MongoDB raises FY2027 revenue guidance to $3.055B-$3.060B",
-   "take": "MongoDB said it is raising full-year fiscal 2027 guidance on strength in Atlas and Enterprise Advanced, and guided fourth-quarter revenue to $814 million to $819 million. Full-year non-GAAP net income per share is guided at $6.64 to $6.68. AlphaGen read: guidance is the company's own outlook, not an AlphaGen forecast.",
-   "source_name": "MongoDB (Form 8-K, Exhibit 99.1 earnings release)",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/0001441816/000162828026076462/mdb-103126xex991xrelease.htm",
-   "ticker": "NASDAQ:MDB",
-   "checked": "2026-12-02T03:39:35Z"
-  },
-  {
-   "id": "2026-12-01-mdb-firebolt-acquisition-about-164m-net-cash",
-   "time": "2026-12-02T04:29:35Z",
-   "tag": "DEALS",
-   "headline": "MongoDB announces Firebolt acquisition for approximately $164M in net cash",
-   "take": "In its quarterly release, MongoDB announced the Firebolt acquisition for approximately $164 million, net cash and subject to adjustments. AlphaGen read: the deal is small against the $2.4 billion in cash, cash equivalents, short-term investments and restricted cash the company reported, though the release does not frame it that way.",
-   "source_name": "MongoDB (Form 8-K, Exhibit 99.1 earnings release)",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/0001441816/000162828026076462/mdb-103126xex991xrelease.htm",
-   "ticker": "NASDAQ:MDB",
-   "checked": "2026-12-02T03:39:35Z"
-  },
-  {
-   "id": "2026-12-01-mrvl-q3-fy27-revenue-3p155b-up-52pct-gaap-eps-0p75",
-   "time": "2026-12-02T02:52:20Z",
-   "tag": "EARNINGS",
-   "headline": "Marvell Q3 FY2027 net revenue of $3.155B grew 52% from a year earlier",
-   "take": "Marvell reported net revenue of $3.155 billion for the quarter ended Oct. 31, 2026, which it called a record and said grew 52% year over year. GAAP diluted income per share was $0.75 and non-GAAP was $1.11. AlphaGen read: the figures are as reported by the company; AlphaGen has not independently adjusted them.",
-   "source_name": "Marvell Technology (company earnings release)",
-   "source_url": "https://investor.marvell.com/news-events/press-releases/detail/1045/marvell-technology-inc-reports-third-quarter-of-fiscal-year-2027-financial-results-and-provides-update-on-lumentum-transaction",
-   "ticker": "NASDAQ:MRVL",
-   "checked": "2026-12-02T02:44:20Z"
-  },
-  {
-   "id": "2026-12-01-mrvl-q4-fy27-outlook-rev-3p900b-nongaap-eps-1p47",
-   "time": "2026-12-02T03:04:20Z",
-   "tag": "EQUITIES",
-   "headline": "Marvell guides Q4 FY2027 net revenue to $3.900B, plus or minus 5%",
-   "take": "Marvell's outlook calls for Q4 net revenue of $3.900 billion plus or minus 5%, GAAP diluted income per share of $0.89 plus or minus $0.09 and non-GAAP of $1.47 plus or minus $0.09. Non-GAAP gross margin is guided to 59.0% to 60.0%. AlphaGen read: these are company expectations, not results.",
-   "source_name": "Marvell Technology (company earnings release)",
-   "source_url": "https://investor.marvell.com/news-events/press-releases/detail/1045/marvell-technology-inc-reports-third-quarter-of-fiscal-year-2027-financial-results-and-provides-update-on-lumentum-transaction",
-   "ticker": "NASDAQ:MRVL",
-   "checked": "2026-12-02T02:44:20Z"
-  },
-  {
-   "id": "2026-12-01-fred-fed-total-assets-6p732t-nov25-down-9p4b-wk",
-   "time": "2026-12-02T03:16:20Z",
-   "tag": "FED",
-   "headline": "FRED: Fed total assets were $6.732T on Nov. 25, down $9.4B on the week",
-   "take": "FRED's WALCL series shows Federal Reserve total assets of $6,732,044 million on Nov. 25, down $9,408 million from Nov. 18 and $26,823 million below the Nov. 11 reading of $6,758,867 million (computed). AlphaGen read: the balance sheet has drifted lower over the past two weeks, a weekly series that revises with each H.4.1 release.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis (WALCL)",
-   "source_url": "https://fred.stlouisfed.org/series/WALCL",
-   "checked": "2026-12-02T02:44:20Z"
-  },
-  {
-   "id": "2026-12-01-fred-euro-1p0894-nov23-down-0p0110-from-nov16",
-   "time": "2026-12-02T03:28:20Z",
-   "tag": "FX",
-   "headline": "FRED: euro bought $1.0894 on Nov. 23, down 1.0% from $1.1004 on Nov. 16",
-   "take": "FRED's DEXUSEU series shows 1.0894 U.S. dollars per euro on Nov. 23, versus 1.1004 on Nov. 16, a decline of 0.0110 or 1.0% (computed). The Nov. 20 reading was 1.0981. AlphaGen read: the move is in the Federal Reserve's daily noon buying-rate data, which lags the current day.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis (DEXUSEU)",
-   "source_url": "https://fred.stlouisfed.org/series/DEXUSEU",
-   "checked": "2026-12-02T02:44:20Z"
   }
  ]
 }
