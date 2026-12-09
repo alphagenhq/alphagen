@@ -1,6 +1,58 @@
 {
- "updated": "2026-12-09T19:50:00Z",
+ "updated": "2026-12-09T20:43:00Z",
  "items": [
+  {
+   "id": "2026-12-09-tmus-hofmeyr-elected-board-dec3-deutsche-telekom-designee",
+   "time": "2026-12-09T20:46:00Z",
+   "tag": "EQUITIES",
+   "headline": "T-Mobile elects Deutsche Telekom's Jan Hofmeyr to its board",
+   "take": "T-Mobile US said in an 8-K signed Dec. 8 that Jan Hofmeyr was elected to its Board of Directors on Dec. 3 and appointed to the Nominating, Corporate Governance and Compliance Committee, effective immediately. He was selected as a Deutsche Telekom designee under the Second Amended and Restated Stockholders' Agreement dated June 22, 2020, and is a member of Deutsche Telekom's Board of Management responsible for Product and Technology.",
+   "source_name": "SEC EDGAR, TMUS Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1283699/000119312526491005/0001193125-26-491005.txt",
+   "ticker": "NASDAQ:TMUS",
+   "checked": "2026-12-09T20:43:00Z"
+  },
+  {
+   "id": "2026-12-09-nwsa-8k-item-8p01-repurchase-program-1b-asx-disclosures",
+   "time": "2026-12-09T20:55:00Z",
+   "tag": "EQUITIES",
+   "headline": "News Corp 8-K furnishes ASX buyback disclosures under $1B repurchase program",
+   "take": "News Corporation filed an 8-K (Item 8.01) dated Dec. 7 attaching two notices given to the Australian Securities Exchange under its stock repurchase program, which authorizes up to $1 billion of Class A and Class B common stock. The company says ASX rules require daily disclosure of any program transactions. The exhibits, not the 8-K body, carry the transaction details.",
+   "source_name": "SEC EDGAR, NWSA Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1564708/000156470826000277/0001564708-26-000277.txt",
+   "ticker": "NASDAQ:NWSA",
+   "checked": "2026-12-09T20:43:00Z"
+  },
+  {
+   "id": "2026-12-09-fred-2y-yield-88bp-above-sofr-dec7-from-93bp-dec3",
+   "time": "2026-12-09T21:04:00Z",
+   "tag": "RATES",
+   "headline": "FRED: 2-year Treasury yield 88bp above SOFR on Dec. 7, from 93bp on Dec. 3",
+   "take": "The 2-year Treasury yield was 4.79% on Dec. 7 and SOFR was 3.91%, an 88 basis-point gap; on Dec. 3 the yields were 4.86% and 3.93%, a 93bp gap. Both readings are for the latest dates FRED has published. The gap narrowed by 5bp over the period.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis",
+   "source_url": "https://fred.stlouisfed.org/series/DGS2",
+   "checked": "2026-12-09T20:43:00Z"
+  },
+  {
+   "id": "2026-12-09-fred-10y-5p01-dec7-equals-real-2p89-plus-breakeven-2p12",
+   "time": "2026-12-09T21:13:00Z",
+   "tag": "RATES",
+   "headline": "FRED: 10-year yield 5.01% on Dec. 7 splits into 2.89% real and 2.12% breakeven",
+   "take": "On Dec. 7 the 10-year Treasury yield was 5.01%, the 10-year TIPS real yield was 2.89% and the 10-year breakeven inflation rate was 2.12%; 2.89 plus 2.12 equals 5.01. The real yield accounts for about 58% of the nominal yield. Most of the 10-year level is therefore a real-rate story rather than an inflation-expectations one.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis",
+   "source_url": "https://fred.stlouisfed.org/series/DGS10",
+   "checked": "2026-12-09T20:43:00Z"
+  },
+  {
+   "id": "2026-12-09-fred-mortgage-7p21-dec3-2p13-pts-above-10y-5p08",
+   "time": "2026-12-09T21:23:00Z",
+   "tag": "HOUSING",
+   "headline": "FRED: 30-year mortgage rate 7.21% on Dec. 3, 2.13 pts above the 10-year yield",
+   "take": "The 30-year fixed mortgage rate in FRED's weekly series was 7.21% for Dec. 3, unchanged from Nov. 25 and within the 7.11%-7.28% range of the last six readings. The 10-year Treasury yield was 5.08% on Dec. 3, leaving a 2.13 percentage-point gap. The series is published weekly, so the Treasury comparison uses the same date.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis",
+   "source_url": "https://fred.stlouisfed.org/series/MORTGAGE30US",
+   "checked": "2026-12-09T20:43:00Z"
+  },
   {
    "id": "2026-12-09-clx-8k-item-5p02-dec-9-officer-director-change",
    "time": "2026-12-09T19:47:00Z",
@@ -5054,56 +5106,6 @@
    "source_name": "U.S. Bureau of Labor Statistics via FRED, Federal Reserve Bank of St. Louis (CPIAUCSL, CPILFESL)",
    "source_url": "https://fred.stlouisfed.org/series/CPIAUCSL",
    "checked": "2026-12-01T23:39:14Z"
-  },
-  {
-   "id": "2026-12-01-fred-2y-yield-0p85-above-effective-fed-funds-nov30-from-0p73",
-   "time": "2026-12-02T00:07:14Z",
-   "tag": "RATES",
-   "headline": "FRED: 2-year Treasury yield sat 0.85 points above the effective fed funds rate",
-   "take": "The 2-year Treasury constant-maturity yield was 4.74% on Nov. 30 against an effective federal funds rate of 3.89%, a gap of 0.85 percentage point (computed), versus 0.73 on Nov. 25 when the yield was 4.61% and the effective rate 3.88%. AlphaGen read: the gap widened by 12 bp over three trading days as the 2-year yield rose 13 bp while the effective rate moved up 1 bp.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis (DGS2, DFF)",
-   "source_url": "https://fred.stlouisfed.org/series/DGS2",
-   "checked": "2026-12-01T23:39:14Z"
-  },
-  {
-   "id": "2026-12-01-fred-yields-nov30-2y-4p74-10y-4p93-30y-5p31",
-   "time": "2026-12-01T22:39:44Z",
-   "tag": "RATES",
-   "headline": "FRED: 2-year yield rose to 4.74% on Nov. 30 as the 10-year eased to 4.93%",
-   "take": "The 2-year Treasury yield was 4.74% on Nov. 30, up 5 bp from 4.69% on Nov. 27 and 13 bp above its 4.61% close on Nov. 25. The 10-year yield was 4.93%, down 1 bp, and the 30-year was 5.31%, down 2 bp, FRED constant-maturity data show. The 2-year rising while longer maturities eased is what flattened the 10-year-minus-2-year gap to 0.19 points (AlphaGen computation).",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis (DGS2, DGS10, DGS30)",
-   "source_url": "https://fred.stlouisfed.org/series/DGS2",
-   "checked": "2026-12-01T22:38:44Z"
-  },
-  {
-   "id": "2026-12-01-fred-3m-yield-4p32-nov30-32bp-above-fed-target-top",
-   "time": "2026-12-01T22:50:44Z",
-   "tag": "RATES",
-   "headline": "FRED: 3-month Treasury yield of 4.32% sat 32 bp above the Fed's 4.00% ceiling",
-   "take": "The 3-month constant-maturity Treasury yield was 4.32% on Nov. 30, down 3 bp from 4.35% on Nov. 27, while the Fed's federal funds target range stood at 3.75% to 4.00%, FRED data show. That puts the bill yield 32 bp above the top of the range (AlphaGen computation), while the effective fed funds rate printed 3.89%. Bill yields and the policy rate are measured differently, so the gap is a data point rather than a verdict on the next Fed move.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis (DGS3MO, DFEDTARU, DFEDTARL, DFF)",
-   "source_url": "https://fred.stlouisfed.org/series/DGS3MO",
-   "checked": "2026-12-01T22:38:44Z"
-  },
-  {
-   "id": "2026-12-01-fred-10y-real-yield-2p78-breakeven-2p15-nov30-nominal-4p93",
-   "time": "2026-12-01T23:01:44Z",
-   "tag": "MACRO",
-   "headline": "FRED: 10-year yield of 4.93% = 2.78% real yield plus 2.15% breakeven (Nov. 30)",
-   "take": "The 10-year Treasury yield was 4.93% on Nov. 30, with the 10-year inflation-indexed (real) yield at 2.78% and the 10-year breakeven inflation rate at 2.15%, FRED data show. Since Nov. 18, the nominal yield fell 14 bp from 5.07%, the real yield fell 10 bp from 2.88% and breakeven inflation fell 4 bp from 2.19% (AlphaGen computation). Most of the recent pullback in the 10-year therefore came through the real component, not through lower inflation compensation.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis (DGS10, DFII10, T10YIE)",
-   "source_url": "https://fred.stlouisfed.org/series/DFII10",
-   "checked": "2026-12-01T22:38:44Z"
-  },
-  {
-   "id": "2026-12-01-fred-on-rrp-dec1-0p570b-from-0p242b-nov30",
-   "time": "2026-12-01T23:12:44Z",
-   "tag": "RATES",
-   "headline": "FRED: Fed reverse repo take-up rose to $0.570 billion on Dec. 1 from $0.242 billion",
-   "take": "Take-up at the Fed's overnight reverse repurchase facility was $0.570 billion on Dec. 1, up from $0.242 billion on Nov. 30 and $0.350 billion on Nov. 27, FRED data show. The facility has stayed below $0.6 billion on every observation since Nov. 19 (AlphaGen check of the dated series), so the daily moves are small in dollar terms.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis (RRPONTSYD)",
-   "source_url": "https://fred.stlouisfed.org/series/RRPONTSYD",
-   "checked": "2026-12-01T22:38:44Z"
   }
  ]
 }
