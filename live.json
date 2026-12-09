@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-09T02:07:06Z",
+ "updated": "2026-12-09T14:49:02Z",
  "items": [
+  {
+   "id": "live-0001206774-26-000630-5.02",
+   "time": "2026-12-09T12:30:30Z",
+   "tag": "EQUITIES",
+   "live": true,
+   "headline": "Clorox reports an executive or board change",
+   "take": "Clorox reported a change among its officers or directors in an SEC filing (Form 8-K, Item 5.02). Filed 7:30 AM ET, Dec 9.",
+   "source_name": "SEC EDGAR, CLX Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/21076/000120677426000630/0001206774-26-000630-index.htm",
+   "ticker": "NYSE:CLX"
+  },
+  {
+   "id": "live-0001858681-26-000074-5.02",
+   "time": "2026-12-09T12:30:22Z",
+   "tag": "EQUITIES",
+   "live": true,
+   "headline": "Apollo Global Management reports an executive or board change",
+   "take": "Apollo Global Management reported a change among its officers or directors in an SEC filing (Form 8-K, Item 5.02). Filed 7:30 AM ET, Dec 9.",
+   "source_name": "SEC EDGAR, APO Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1858681/000185868126000074/0001858681-26-000074-index.htm",
+   "ticker": "NYSE:APO"
+  },
   {
    "id": "live-0001628280-26-077948-5.02",
    "time": "2026-12-08T21:38:52Z",
@@ -3278,28 +3300,6 @@
    "source_name": "SEC EDGAR, ITW Form 8-K",
    "source_url": "https://www.sec.gov/Archives/edgar/data/49826/000004982626000057/0000049826-26-000057-index.htm",
    "ticker": "NYSE:ITW"
-  },
-  {
-   "id": "live-0000831259-26-000045-2.02",
-   "time": "2026-10-27T12:08:34Z",
-   "tag": "EARNINGS",
-   "live": true,
-   "headline": "Freeport-Mcmoran releases financial results",
-   "take": "Freeport-Mcmoran filed its results announcement with the SEC (Form 8-K, Item 2.02). Filed 8:08 AM ET, Oct 27. AlphaGen's breakdown follows on the Wire.",
-   "source_name": "SEC EDGAR, FCX Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/831259/000083125926000045/0000831259-26-000045-index.htm",
-   "ticker": "NYSE:FCX"
-  },
-  {
-   "id": "live-0001193125-26-432729-2.02",
-   "time": "2026-10-27T12:05:16Z",
-   "tag": "EARNINGS",
-   "live": true,
-   "headline": "Paccar releases financial results",
-   "take": "Paccar filed its results announcement with the SEC (Form 8-K, Item 2.02). Filed 8:05 AM ET, Oct 27. AlphaGen's breakdown follows on the Wire.",
-   "source_name": "SEC EDGAR, PCAR Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/75362/000119312526432729/0001193125-26-432729-index.htm",
-   "ticker": "NASDAQ:PCAR"
   }
  ]
 }
