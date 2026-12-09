@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-09T20:43:00Z",
+ "updated": "2026-12-09T21:44:00Z",
  "items": [
+  {
+   "id": "2026-12-09-ecb-lane-eurozone-growth-1p2-energy-shock-german-fiscal-ngeu",
+   "time": "2026-12-09T21:52:00Z",
+   "tag": "GLOBAL",
+   "headline": "ECB's Lane: eurozone growth near 1.2% held up by German fiscal support and AI demand",
+   "take": "In a Le Monde interview published Dec. 8, ECB Executive Board member Philip Lane was asked about eurozone growth of around 1.2% this year and said he expects this sort of growth to continue, albeit at a low level. He said an energy shock has weighed on growth this year, while fiscal stimulus in Germany, the final years of the Next Generation EU programme in some countries, and AI-driven demand have bolstered the economy. Taken together, he describes low growth that is leaning on fiscal and AI-related support.",
+   "source_name": "European Central Bank (Interview with Philip R. Lane, Le Monde, 8 December 2026)",
+   "source_url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
+   "checked": "2026-12-09T21:44:00Z"
+  },
+  {
+   "id": "2026-12-09-ecb-lane-ai-european-supply-chain-adoption-faster-than-internet",
+   "time": "2026-12-09T22:02:00Z",
+   "tag": "GLOBAL",
+   "headline": "ECB's Lane: AI is lifting European suppliers, adoption faster than the internet's",
+   "take": "Philip Lane told Le Monde that AI is driving demand for European products used in the supply chain of semiconductors and data centres, naming ASML, Zeiss and Schneider as companies posting very strong results. He said cutting-edge models are developed mainly in the United States and China, that Europe is seeing fairly strong adoption and a great deal of investment, and that a large proportion of it involves buying licences to use U.S. models. He said the rate of adoption is faster and more widespread than the internet's was 30 years ago; the licence point suggests European AI spending partly flows abroad.",
+   "source_name": "European Central Bank (Interview with Philip R. Lane, Le Monde, 8 December 2026)",
+   "source_url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
+   "checked": "2026-12-09T21:44:00Z"
+  },
+  {
+   "id": "2026-12-09-ecb-lane-france-weak-investment-high-savings-spread-drag",
+   "time": "2026-12-09T22:12:00Z",
+   "tag": "GLOBAL",
+   "headline": "ECB's Lane on France: weak investment and high savings, spread a \"drag\" on the economy",
+   "take": "Philip Lane told Le Monde that France's results over the past year or two have been very modest, with weak residential and corporate construction investment and a fairly high household savings rate holding back consumption. He said political and fiscal uncertainties lead consumers and businesses to wait, that the French-German spread is a drag on the French economy, and that the risk premium diverts public finances to servicing debt and generally makes financing more expensive for French businesses and mortgages. The interview presents the spread as a growth channel as well as a market signal.",
+   "source_name": "European Central Bank (Interview with Philip R. Lane, Le Monde, 8 December 2026)",
+   "source_url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
+   "checked": "2026-12-09T21:44:00Z"
+  },
+  {
+   "id": "2026-12-09-ecb-lane-rejects-direct-ecb-purchases-of-government-debt-proposal",
+   "time": "2026-12-09T22:22:00Z",
+   "tag": "GLOBAL",
+   "headline": "ECB's Lane: letting the ECB buy government debt directly \"would be a disaster\"",
+   "take": "Asked about a Nov. 6 manifesto from Jean-Luc Mélenchon that, as the interviewer described it, proposes amending the European treaties to let the ECB buy public debt directly from member states and write off the debt it holds, Philip Lane said it \"would be a disaster.\" He said it would undermine the idea that the ECB acts purely to control inflation, and that investors would ask why they should believe inflation will return to 2% if the central bank is financing governments, which he said would raise interest rates. The remarks restate the ECB's long-standing independence argument rather than a new policy step.",
+   "source_name": "European Central Bank (Interview with Philip R. Lane, Le Monde, 8 December 2026)",
+   "source_url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
+   "checked": "2026-12-09T21:44:00Z"
+  },
+  {
+   "id": "2026-12-09-ecb-lane-tightening-holding-back-investment-consumption-waited-until-june",
+   "time": "2026-12-09T22:32:00Z",
+   "tag": "GLOBAL",
+   "headline": "ECB's Lane: tightening is holding back investment and consumption",
+   "take": "Philip Lane told Le Monde that monetary tightening is holding back investment and consumption, so the ECB is not taking its decision lightly and is weighing the cost to the economy. He said the ECB did not react when the war began in March but waited until June, took the summer to decide on a second rise, and took the autumn to assess a third in December. He also said the global interest rate environment has changed, with governments devoting a larger share of resources to debt service. The sequencing he describes is the ECB's own account of why its response has been gradual.",
+   "source_name": "European Central Bank (Interview with Philip R. Lane, Le Monde, 8 December 2026)",
+   "source_url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
+   "checked": "2026-12-09T21:44:00Z"
+  },
   {
    "id": "2026-12-09-tmus-hofmeyr-elected-board-dec3-deutsche-telekom-designee",
    "time": "2026-12-09T20:46:00Z",
@@ -5054,58 +5104,6 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/1441816/000162828026076462/0001628280-26-076462-index.htm",
    "ticker": "NASDAQ:MDB",
    "checked": "2026-12-02T00:38:40Z"
-  },
-  {
-   "id": "2026-12-01-lin-8k-item-101-material-agreement",
-   "time": "2026-12-02T01:04:40Z",
-   "tag": "DEALS",
-   "headline": "Linde files 8-K Item 1.01 disclosing entry into a material definitive agreement",
-   "take": "Linde filed a Form 8-K under Item 1.01, entry into a material definitive agreement, at 4:06 p.m. ET on Dec. 1. The filing alert does not state the agreement's counterparty or terms in the desk's data. AlphaGen read: Item 1.01 filings can cover financing, supply or transaction agreements, so the exhibit is the place to look for specifics.",
-   "source_name": "SEC EDGAR, LIN Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1707925/000119312526483696/0001193125-26-483696-index.htm",
-   "ticker": "NASDAQ:LIN",
-   "checked": "2026-12-02T00:38:40Z"
-  },
-  {
-   "id": "2026-12-01-rok-8k-item-101-material-agreement",
-   "time": "2026-12-02T01:16:40Z",
-   "tag": "DEALS",
-   "headline": "Rockwell Automation files 8-K Item 1.01 disclosing a material agreement",
-   "take": "Rockwell Automation filed a Form 8-K under Item 1.01, entry into a material definitive agreement, at 4:27 p.m. ET on Dec. 1. The filing alert does not state the agreement's counterparty or terms in the desk's data. AlphaGen read: Item 1.01 filings can cover financing, supply or transaction agreements, so the exhibit is the place to look for specifics.",
-   "source_name": "SEC EDGAR, ROK Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1024478/000119312526483761/0001193125-26-483761-index.htm",
-   "ticker": "NYSE:ROK",
-   "checked": "2026-12-02T00:38:40Z"
-  },
-  {
-   "id": "2026-12-01-bea-q3-gdi-4p4-profits-up-206b-after-384b",
-   "time": "2026-12-01T23:43:14Z",
-   "tag": "MACRO",
-   "headline": "BEA: Q3 real GDI rose 4.4%; corporate profits up $206.0B after $384.0B in Q2",
-   "take": "BEA's second estimate, released Nov. 25, put real gross domestic income up 4.4% at an annual rate in the third quarter, from 2.3% (revised) in the second, and the average of real GDP and real GDI up 4.4%, from 2.2% (revised). Profits from current production increased $206.0 billion in the third quarter, compared with an increase of $384.0 billion in the second. AlphaGen read: the income-side measure matched the 4.3% real GDP growth rate, so both gauges show a third-quarter acceleration.",
-   "source_name": "U.S. Bureau of Economic Analysis",
-   "source_url": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026",
-   "checked": "2026-12-01T23:39:14Z"
-  },
-  {
-   "id": "2026-12-01-fred-brent-wti-spread-9p56-nov24-from-5p17-nov20-3p21-nov13",
-   "time": "2026-12-01T23:51:14Z",
-   "tag": "COMMODITIES",
-   "headline": "FRED: Brent traded $9.56 above WTI on Nov. 24, from $3.21 on Nov. 13",
-   "take": "FRED's EIA-sourced daily spot series show Brent at $91.80 and WTI at $82.24 a barrel on Nov. 24, a gap of $9.56, versus $5.17 on Nov. 20 and $3.21 on Nov. 13 (computed). The gap peaked at $9.78 on Nov. 23 within that window, when WTI was $81.42 and Brent $91.20. AlphaGen read: from Nov. 20 to Nov. 24 WTI fell $5.35 while Brent fell $0.96, so the wider gap came mostly from WTI.",
-   "source_name": "U.S. Energy Information Administration via FRED, Federal Reserve Bank of St. Louis (DCOILBRENTEU, DCOILWTICO)",
-   "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
-   "checked": "2026-12-01T23:39:14Z"
-  },
-  {
-   "id": "2026-12-01-fred-cpi-headline-3mo-5p7-annualized-vs-core-3p7-oct",
-   "time": "2026-12-01T23:59:14Z",
-   "tag": "MACRO",
-   "headline": "FRED: headline CPI ran 5.7% annualized over three months to October, core 3.7%",
-   "take": "FRED's seasonally adjusted CPI index shows all items up at a 5.7% annualized rate over the three months from July to October, versus 3.7% for the index excluding food and energy; over six months from April the rates were 3.1% and 2.7% (computed). BLS reported October all-items CPI up 0.4% and the index excluding food and energy up 0.3%, and its energy index rose 2.1% in August, 5.2% in September and 0.7% in October. AlphaGen read: the 2.0-point gap over three months lines up with the run of energy increases.",
-   "source_name": "U.S. Bureau of Labor Statistics via FRED, Federal Reserve Bank of St. Louis (CPIAUCSL, CPILFESL)",
-   "source_url": "https://fred.stlouisfed.org/series/CPIAUCSL",
-   "checked": "2026-12-01T23:39:14Z"
   }
  ]
 }
