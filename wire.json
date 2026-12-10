@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-10T19:39:11Z",
+ "updated": "2026-12-10T20:38:46Z",
  "items": [
+  {
+   "id": "2026-12-10-fred-industrial-production-oct-102p24-down-0p4pct-on-month",
+   "tag": "MACRO",
+   "headline": "FRED: Industrial production index 102.24 in October, down 0.4% from September",
+   "take": "The Federal Reserve's industrial production index (2017=100), as published on FRED (INDPRO), was 102.2421 in October, down from 102.6785 in September, a 0.4% monthly decline. It stands 1.7% above the 100.5732 reading of October 2025. Output fell back in October after a September gain but remains above its year-ago level.",
+   "source_name": "Federal Reserve Board via FRED, Federal Reserve Bank of St. Louis (INDPRO)",
+   "source_url": "https://fred.stlouisfed.org/series/INDPRO",
+   "time": "2026-12-10T20:46:00Z",
+   "checked": "2026-12-10T20:38:46Z"
+  },
+  {
+   "id": "2026-12-10-fred-gdpnow-q4-1p51-vs-q3-3p27",
+   "tag": "MACRO",
+   "headline": "FRED: Atlanta Fed GDPNow reads 1.51% for Q4, against 3.27% for Q3",
+   "take": "FRED's GDPNOW series, the Atlanta Fed's GDP nowcast, shows 1.5080% for the fourth quarter of 2026 (observation dated Oct. 1) and 3.2721% for the third quarter. A model-based nowcast is not an official GDP estimate. The gap points to a slower pace of growth than the third quarter if the tracking estimate holds.",
+   "source_name": "Federal Reserve Bank of Atlanta via FRED, Federal Reserve Bank of St. Louis (GDPNOW)",
+   "source_url": "https://fred.stlouisfed.org/series/GDPNOW",
+   "time": "2026-12-10T20:58:00Z",
+   "checked": "2026-12-10T20:38:46Z"
+  },
+  {
+   "id": "2026-12-10-fred-on-rrp-2p645b-dec10-from-0p281b-dec9",
+   "tag": "RATES",
+   "headline": "FRED: Overnight reverse repo take-up rose to $2.645B on Dec. 10 from $0.281B",
+   "take": "The New York Fed's overnight reverse repurchase facility take-up, as published on FRED (RRPONTSYD), was $2.645 billion on Dec. 10, up from $0.281 billion on Dec. 9 and $0.481 billion on Dec. 8. The balance remains small in absolute terms. Usage of the facility is still near the bottom of its recent range.",
+   "source_name": "Federal Reserve Bank of New York via FRED, Federal Reserve Bank of St. Louis (RRPONTSYD)",
+   "source_url": "https://fred.stlouisfed.org/series/RRPONTSYD",
+   "time": "2026-12-10T21:10:00Z",
+   "checked": "2026-12-10T20:38:46Z"
+  },
+  {
+   "id": "2026-12-10-fred-broad-dollar-index-124p59-dec4-from-123p99-nov27",
+   "tag": "FX",
+   "headline": "FRED: Fed's broad dollar index 124.59 on Dec. 4, up from 123.99 on Nov. 27",
+   "take": "The Federal Reserve's nominal broad U.S. dollar index (Jan. 2006=100), as published on FRED (DTWEXBGS), was 124.5892 on Dec. 4, up 0.6 index points from 123.9881 on Nov. 27. The index peaked this period at 124.6154 on Dec. 3. The measure has edged up over the past week of observations.",
+   "source_name": "Federal Reserve Board via FRED, Federal Reserve Bank of St. Louis (DTWEXBGS)",
+   "source_url": "https://fred.stlouisfed.org/series/DTWEXBGS",
+   "time": "2026-12-10T21:22:00Z",
+   "checked": "2026-12-10T20:38:46Z"
+  },
   {
    "id": "2026-12-10-fred-uk-10y-gilt-yield-5p34-oct-up-77bp-on-year",
    "tag": "GLOBAL",
@@ -5058,48 +5098,6 @@
    "source_name": "Federal Reserve Bank of St. Louis (FRED, DHHNGSP)",
    "source_url": "https://fred.stlouisfed.org/series/DHHNGSP",
    "checked": "2026-12-03T00:39:10Z"
-  },
-  {
-   "id": "2026-12-02-fred-brent-98p28-dec1-down-85c-7p08-above-nov23",
-   "time": "2026-12-03T00:40:10Z",
-   "tag": "COMMODITIES",
-   "headline": "FRED: Brent crude $98.28 on Dec. 1, down 85 cents from Nov. 30, $7.08 above Nov. 23",
-   "take": "Brent crude was $98.28 a barrel on Dec. 1, down $0.85 from $99.13 on Nov. 30 and $1.63 below the $99.91 reading on Nov. 27. It was still $7.08 above the $91.20 recorded on Nov. 23. AlphaGen read: the first pullback after a run from $91.20 to $99.91 over four sessions is small relative to that climb.",
-   "source_name": "Federal Reserve Bank of St. Louis (FRED, DCOILBRENTEU)",
-   "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
-   "checked": "2026-12-03T00:39:10Z"
-  },
-  {
-   "id": "2026-12-02-mrvl-data-center-growth-75pct-q3-fy27-q4-more-than-doubling",
-   "time": "2026-12-03T00:29:30Z",
-   "tag": "EARNINGS",
-   "headline": "Marvell: Q3 Data Center revenue growth accelerated to 75%; Q4 seen more than doubling",
-   "take": "Marvell said Data Center revenue growth accelerated to 75% year over year in the quarter ended Oct. 31, within total net revenue of $3.155 billion, up 52%. CEO Matt Murphy said the company expects growth to accelerate further in the fourth fiscal quarter, with Data Center more than doubling year over year, and is raising its fiscal 2028 revenue outlook versus guidance given at its Oct. 6 Investor Day. AlphaGen read: the release cites a growth rate for Data Center, not a segment dollar figure, and the Q4 comment is management's expectation, not a result.",
-   "source_name": "Marvell Technology, Inc. (Form 8-K Exhibit 99.1, SEC EDGAR)",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133339/tm2630963d1_ex99-1.htm",
-   "ticker": "NASDAQ:MRVL",
-   "checked": "2026-12-02T23:39:30Z"
-  },
-  {
-   "id": "2026-12-02-mrvl-lumentum-s4-all-stock-fy31-eps-target-35-close-end-2027",
-   "time": "2026-12-03T00:16:30Z",
-   "tag": "DEALS",
-   "headline": "Marvell updates Lumentum deal: S-4 filing, FY31 combined EPS target above $35",
-   "take": "Marvell said it entered an agreement on Nov. 1, 2026 to acquire Lumentum Holdings in an all-stock transaction, and that it would file its Form S-4 registration statement and joint proxy on Dec. 1. The company said it targets combined non-GAAP EPS of over $35 by fiscal 2031 versus a stand-alone target of over $30, expects the deal to be accretive to revenue, non-GAAP gross and operating margins and non-GAAP EPS in the first full year after close, and is 'increasingly optimistic' about closing by the end of calendar 2027. AlphaGen read: these are company targets and the deal remains subject to the S-4 process and stockholder votes.",
-   "source_name": "Marvell Technology, Inc. (Form 8-K Exhibit 99.1, SEC EDGAR)",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133339/tm2630963d1_ex99-1.htm",
-   "ticker": "NASDAQ:MRVL",
-   "checked": "2026-12-02T23:39:30Z"
-  },
-  {
-   "id": "2026-12-02-ecb-lagarde-emerge-equities-one-third-eur10t-deposits-1p2t-needs",
-   "time": "2026-12-03T00:04:30Z",
-   "tag": "GLOBAL",
-   "headline": "Lagarde: about one-third of euro area consumers invest in equities, vs nearly two-thirds in U.S.",
-   "take": "In a Dec. 2 speech in Amsterdam, ECB President Christine Lagarde said around one-third of euro area consumers invest in equities versus nearly two-thirds in the United States, and that EU households hold around EUR 10 trillion in low-yield bank deposits. She cited an estimate that strategic financing needs in defence, AI, clean energy and grids could approach an additional EUR 1.2 trillion a year until 2031. AlphaGen read: the speech is about household savings and investment capacity, not monetary policy settings.",
-   "source_name": "European Central Bank (speech by Christine Lagarde, EMERGE Europe 2026)",
-   "source_url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html",
-   "checked": "2026-12-02T23:39:30Z"
   }
  ]
 }
