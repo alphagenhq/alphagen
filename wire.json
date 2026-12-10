@@ -1,6 +1,56 @@
 {
-  "updated": "2026-12-10T16:38:50Z",
+  "updated": "2026-12-10T17:44:37Z",
   "items": [
+    {
+      "id": "2026-12-10-bls-nov-cpi-minus-0p1-yoy-3p7",
+      "time": "2026-12-10T17:47:00Z",
+      "tag": "MACRO",
+      "headline": "BLS: November CPI fell 0.1% on the month; 12-month rate 3.7%",
+      "take": "BLS reported the all-items CPI-U decreased 0.1% seasonally adjusted in November, after rising 0.4% in October and 0.6% in September. Over the last 12 months the all-items index increased 3.7% before seasonal adjustment. A monthly decline alongside a 3.7% annual rate shows how much of the year's inflation was built in earlier months.",
+      "source_name": "U.S. Bureau of Labor Statistics (Consumer Price Index, November 2026)",
+      "source_url": "https://www.bls.gov/news.release/pdf/cpi.pdf",
+      "checked": "2026-12-10T17:44:37Z"
+    },
+    {
+      "id": "2026-12-10-bls-nov-core-cpi-0p2-yoy-2p9-shelter-0p4",
+      "time": "2026-12-10T17:59:00Z",
+      "tag": "MACRO",
+      "headline": "BLS: November core CPI +0.2%, 2.9% over 12 months; shelter +0.4%",
+      "take": "The index for all items less food and energy rose 0.2% in November after rising 0.3% in each of the preceding three months, and was up 2.9% over the year. The shelter index rose 0.4% over the month and 3.7% over 12 months. Core ran slower than the prior three months while shelter picked up.",
+      "source_name": "U.S. Bureau of Labor Statistics (Consumer Price Index, November 2026)",
+      "source_url": "https://www.bls.gov/news.release/pdf/cpi.pdf",
+      "checked": "2026-12-10T17:44:37Z"
+    },
+    {
+      "id": "2026-12-10-bls-nov-cpi-energy-minus-4p6-gasoline-minus-8p6",
+      "time": "2026-12-10T18:11:00Z",
+      "tag": "ENERGY",
+      "headline": "BLS: November energy CPI fell 4.6%; gasoline down 8.6%, largest drag",
+      "take": "BLS said the energy index declined 4.6% in November after a 0.7% increase in October, and the gasoline index fell 8.6%, the largest contributor to the monthly all-items decrease. Energy was still up 13.9% over the 12 months ending in November, and gasoline up 22.2% before seasonal adjustment. The monthly energy drop pulled the headline below zero while the year-over-year level stayed elevated.",
+      "source_name": "U.S. Bureau of Labor Statistics (Consumer Price Index, November 2026)",
+      "source_url": "https://www.bls.gov/news.release/pdf/cpi.pdf",
+      "checked": "2026-12-10T17:44:37Z"
+    },
+    {
+      "id": "2026-12-10-bls-nov-cpi-food-0p5-at-home-0p6-yoy-3p4",
+      "time": "2026-12-10T18:23:00Z",
+      "tag": "MACRO",
+      "headline": "BLS: November food CPI +0.5%; food at home +0.6%, away from home +0.3%",
+      "take": "The food index increased 0.5% in November, with food at home up 0.6% and food away from home up 0.3%, and was up 3.4% over 12 months. Food was one of the components that rose while energy fell in the November report.",
+      "source_name": "U.S. Bureau of Labor Statistics (Consumer Price Index, November 2026)",
+      "source_url": "https://www.bls.gov/news.release/pdf/cpi.pdf",
+      "checked": "2026-12-10T17:44:37Z"
+    },
+    {
+      "id": "2026-12-10-bls-nov-cpi-nsa-minus-0p4-core-flat-no-oct-12m",
+      "time": "2026-12-10T18:35:00Z",
+      "tag": "MACRO",
+      "headline": "BLS: unadjusted November CPI fell 0.4%; some 12-month rates unavailable",
+      "take": "Before seasonal adjustment the all-items index fell 0.4% in November, and core was unchanged (0.0%). BLS notes that November 2025 values are not available and that October 2026 12-month changes are not available, both because of the 2025 lapse in appropriations. The next CPI release, for December, is scheduled for Jan. 13, 2027 at 8:30 a.m. ET.",
+      "source_name": "U.S. Bureau of Labor Statistics (Consumer Price Index, November 2026)",
+      "source_url": "https://www.bls.gov/news.release/pdf/cpi.pdf",
+      "checked": "2026-12-10T17:44:37Z"
+    },
     {
       "id": "2026-12-10-bea-q3-gdi-4p4-avg-gdp-gdi-4p4",
       "time": "2026-12-10T16:46:00Z",
@@ -5052,59 +5102,6 @@
       "source_url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-q3fy27xexhibit991.htm",
       "ticker": "NYSE:CRM",
       "checked": "2026-12-02T21:39:32Z"
-    },
-    {
-      "id": "2026-12-02-crm-crpo-33p6b-up-14pct-rpo-65p3b-asr-25b-133m-shares",
-      "time": "2026-12-02T22:01:32Z",
-      "tag": "EQUITIES",
-      "headline": "Salesforce cRPO $33.6B, up 14%; $25B buyback settled for 133M shares",
-      "take": "Salesforce reported current remaining performance obligation of $33.6 billion, up 14% year over year, and total RPO of $65.3 billion, up 10%. It said it completed final settlement of its $25 billion accelerated share repurchase, covering 133 million shares, a 14% reduction in shares outstanding. AlphaGen read: Q3 operating cash flow was $1.6 billion, down 29% from a year earlier.",
-      "source_name": "Salesforce (Form 8-K, Exhibit 99.1 earnings release)",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-q3fy27xexhibit991.htm",
-      "ticker": "NYSE:CRM",
-      "checked": "2026-12-02T21:39:32Z"
-    },
-    {
-      "id": "2026-12-02-five-below-q3-sales-1p30b-up-25p4pct-comps-15p9pct-eps-1p55",
-      "time": "2026-12-02T22:12:32Z",
-      "tag": "EARNINGS",
-      "headline": "Five Below Q3 net sales $1.30B, up 25.4%; comparable sales up 15.9%",
-      "take": "Five Below reported Q3 fiscal 2026 net sales of $1.30 billion, up 25.4% from $1.04 billion, with comparable sales up 15.9%. Diluted EPS was $1.55 versus $0.66 a year earlier, and net income was $84.6 million versus $36.5 million. AlphaGen read: the company repurchased about 1.7 million shares for about $400.0 million in the quarter.",
-      "source_name": "Five Below (Form 8-K, Exhibit 99.1 earnings release)",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/0001177609/000117760926000083/q32026fivebelowexhibit991.htm",
-      "ticker": "NASDAQ:FIVE",
-      "checked": "2026-12-02T21:39:32Z"
-    },
-    {
-      "id": "2026-12-02-five-below-raises-fy26-outlook-sales-5p76-5p80b-comps-12p6-13p3pct",
-      "time": "2026-12-02T22:23:32Z",
-      "tag": "EARNINGS",
-      "headline": "Five Below raises FY26 net sales outlook to $5.76B-$5.80B",
-      "take": "Five Below raised its fiscal 2026 net sales outlook to $5.76 billion to $5.80 billion from $5.63 billion to $5.71 billion, and comparable sales to up 12.6% to 13.3%. Q4 net sales are guided to $1.91 billion to $1.95 billion with comparable sales up 4% to 6%, and Q4 diluted EPS of $5.20 to $5.44. AlphaGen read: full-year diluted EPS is guided to $12.89 to $13.13 versus $12.10 to $12.58 previously.",
-      "source_name": "Five Below (Form 8-K, Exhibit 99.1 earnings release)",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/0001177609/000117760926000083/q32026fivebelowexhibit991.htm",
-      "ticker": "NASDAQ:FIVE",
-      "checked": "2026-12-02T21:39:32Z"
-    },
-    {
-      "id": "2026-12-02-fred-wti-dec1-86p72-up-3p95-highest-since-nov20",
-      "time": "2026-12-02T20:39:37Z",
-      "tag": "ENERGY",
-      "headline": "FRED: WTI crude rose $3.95 to $86.72 on Dec. 1, highest reading since Nov. 20",
-      "take": "WTI spot crude was $86.72 per barrel on Dec. 1, up $3.95 (4.8%, computed) from $82.77 on Nov. 30. It was last at or above that level on Nov. 20, when it was $87.59. AlphaGen read: the Dec. 1 reading reversed most of the Nov. 23 drop to $81.42.",
-      "source_name": "FRED, Federal Reserve Bank of St. Louis (DCOILWTICO, U.S. Energy Information Administration)",
-      "source_url": "https://fred.stlouisfed.org/series/DCOILWTICO",
-      "checked": "2026-12-02T20:39:37Z"
-    },
-    {
-      "id": "2026-12-02-fred-brent-wti-spread-11p56-dec1-from-16p36-nov30",
-      "time": "2026-12-02T20:55:37Z",
-      "tag": "COMMODITIES",
-      "headline": "FRED: Brent-WTI spread narrowed to $11.56 on Dec. 1 from $16.36 the day before",
-      "take": "Brent spot was $98.28 per barrel on Dec. 1, down $0.85 from $99.13 on Nov. 30, while WTI was $86.72, so the Brent-WTI gap (computed) was $11.56 versus $16.36 on Nov. 30. It was $5.17 on Nov. 20. AlphaGen read: the narrowing on Dec. 1 came from WTI rising while Brent edged lower.",
-      "source_name": "FRED, Federal Reserve Bank of St. Louis (DCOILBRENTEU, DCOILWTICO, U.S. Energy Information Administration)",
-      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
-      "checked": "2026-12-02T20:39:37Z"
     }
   ]
 }

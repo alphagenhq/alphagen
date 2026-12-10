@@ -1,77 +1,89 @@
 {
- "updated": "2026-12-10T14:39:33Z",
- "items": [
-  {
-   "id": "2026-12-10-AVGO",
-   "time": "2026-12-10T14:39:33Z",
-   "ticker": "AVGO",
-   "name": "Broadcom",
-   "headline": "Q4 revenue up 97% and first-quarter guidance near $38.7B",
-   "catalyst": "Dec. 9 8-K (Items 2.02, 8.01) with Q4 fiscal 2026 results.",
-   "thesis": "Broadcom reported fourth-quarter revenue of $35.4 billion, up 97% from the prior-year period, with GAAP diluted EPS of $3.22. It guided first-quarter fiscal 2027 revenue to approximately $38.7 billion and raised its quarterly dividend 11% to $0.72 per share.",
-   "source_name": "Broadcom Inc. (Form 8-K, Exhibit 99.1)",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
-   "checked": "2026-12-10T14:39:33Z"
-  },
-  {
-   "id": "2026-12-10-ADBE",
-   "time": "2026-12-10T14:39:33Z",
-   "ticker": "ADBE",
-   "name": "Adobe",
-   "headline": "Closes fiscal 2026 with record revenue and targets about $11B operating cash flow",
-   "catalyst": "Dec. 9 8-K (Item 2.02) with Q4 fiscal 2026 results.",
-   "thesis": "Adobe reported record fourth-quarter revenue of $6.87 billion, 11% year-over-year growth, and said FY26 AI-first revenue more than tripled to over $450 million. Its interim CFO said FY27 targets approximately $11 billion in operating cash flow.",
-   "source_name": "Adobe Inc. (Form 8-K, Exhibit 99.1)",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/adbeex991q426.htm",
-   "checked": "2026-12-10T14:39:33Z"
-  },
-  {
-   "id": "2026-12-10-NVDA",
-   "time": "2026-12-10T14:39:33Z",
-   "ticker": "NVDA",
-   "name": "NVIDIA",
-   "headline": "8-K details executive pay changes after CEO resignation and reinstatement",
-   "catalyst": "Dec. 9 8-K (Item 5.02) on compensation actions approved Dec. 7.",
-   "thesis": "The filing says Jen-Hsun Huang resigned Nov. 11 over Code of Conduct violations, forfeiting about $189 million of unvested equity, and after reinstatement agreed to a $1 base salary through fiscal 2028. It also describes $15 million target retention RSUs for four executive officers and a $20 million target RSU grant plus $250,000 cash stipend for Colette Kress for her interim CEO tenure.",
-   "source_name": "SEC EDGAR, NVIDIA Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/0001045810-26-000100.txt",
-   "checked": "2026-12-10T14:39:33Z"
-  },
-  {
-   "id": "2026-12-10-SNPS",
-   "time": "2026-12-10T14:39:33Z",
-   "ticker": "SNPS",
-   "name": "Synopsys",
-   "headline": "Record Q4 revenue of $2.612B and fiscal 2027 revenue target of $11.1B-$11.2B",
-   "catalyst": "Dec. 8 8-K (Item 2.02) with Q4 fiscal 2026 results.",
-   "thesis": "Synopsys reported record fourth-quarter revenue of $2.612 billion and exited fiscal 2026 with record backlog of approximately $14 billion, up more than $3 billion from the prior quarter. Its fiscal 2027 revenue target is $11.100 billion to $11.200 billion.",
-   "source_name": "Synopsys (Form 8-K, Exhibit 99.1)",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/883241/000119312526491035/d165275dex991.htm",
-   "checked": "2026-12-10T14:39:33Z"
-  },
-  {
-   "id": "2026-12-10-AMD",
-   "time": "2026-12-10T14:39:33Z",
-   "ticker": "AMD",
-   "name": "Advanced Micro Devices",
-   "headline": "Names Mark Papermaster president; data center chief Forrest Norrod to retire",
-   "catalyst": "Dec. 8 8-K (Item 5.02).",
-   "thesis": "AMD said Mark Papermaster was appointed President effective Dec. 8 and will continue as CTO. Forrest Norrod, EVP and GM of the Data Center Solutions Business Group, plans to retire effective Sept. 16, 2027 and will serve in an advisory role until then.",
-   "source_name": "SEC EDGAR, AMD Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000223/0000002488-26-000223.txt",
-   "checked": "2026-12-10T14:39:33Z"
-  },
-  {
-   "id": "2026-12-10-KKR",
-   "time": "2026-12-10T14:39:33Z",
-   "ticker": "KKR",
-   "name": "KKR & Co.",
-   "headline": "Amends buyback so $500M is added when $50M or less remains",
-   "catalyst": "Dec. 9 8-K (Item 8.01).",
-   "thesis": "KKR said it amended its repurchase program so that when the remaining available amount reaches $50 million or less, the total automatically increases by an additional $500 million. The program has no expiration date and does not require any specific repurchase.",
-   "source_name": "SEC EDGAR, KKR Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1404912/000114036126047536/0001140361-26-047536.txt",
-   "checked": "2026-12-10T14:39:33Z"
-  }
- ]
+  "updated": "2026-12-10T17:44:37Z",
+  "items": [
+    {
+      "id": "2026-12-10-AVGO",
+      "time": "2026-12-10T17:44:37Z",
+      "ticker": "AVGO",
+      "name": "Broadcom",
+      "headline": "Q4 revenue up 97% and first-quarter guidance near $38.7B",
+      "catalyst": "Dec. 9 8-K (Items 2.02, 8.01) with Q4 fiscal 2026 results.",
+      "thesis": "Broadcom reported fourth-quarter revenue of $35.4 billion, up 97% from the prior-year period, with GAAP diluted EPS of $3.22. It guided first-quarter fiscal 2027 revenue to approximately $38.7 billion and raised its quarterly dividend 11% to $0.72 per share.",
+      "source_name": "Broadcom Inc. (Form 8-K, Exhibit 99.1)",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+      "checked": "2026-12-10T14:39:33Z"
+    },
+    {
+      "id": "2026-12-10-ADBE",
+      "time": "2026-12-10T17:44:37Z",
+      "ticker": "ADBE",
+      "name": "Adobe",
+      "headline": "Closes fiscal 2026 with record revenue and targets about $11B operating cash flow",
+      "catalyst": "Dec. 9 8-K (Item 2.02) with Q4 fiscal 2026 results.",
+      "thesis": "Adobe reported record fourth-quarter revenue of $6.87 billion, 11% year-over-year growth, and said FY26 AI-first revenue more than tripled to over $450 million. Its interim CFO said FY27 targets approximately $11 billion in operating cash flow.",
+      "source_name": "Adobe Inc. (Form 8-K, Exhibit 99.1)",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/adbeex991q426.htm",
+      "checked": "2026-12-10T14:39:33Z"
+    },
+    {
+      "id": "2026-12-10-LULU",
+      "time": "2026-12-10T17:44:37Z",
+      "ticker": "LULU",
+      "name": "lululemon athletica",
+      "headline": "Q3 revenue down 9%, footwear exit planned, 2026 outlook updated",
+      "catalyst": "Dec. 8 8-K (Items 2.02, 8.01) with Q3 fiscal 2026 results.",
+      "thesis": "lululemon reported Q3 net revenue down 9% to $2.3 billion with comparable sales down 13%, and diluted EPS of $1.74 versus $2.59, including $0.56 per share from tariff refunds. It plans to exit footwear and expects 2026 net revenue of $10.260-$10.360 billion.",
+      "source_name": "lululemon athletica (Form 8-K, Exhibit 99.1 earnings release)",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1397187/000139718726000149/lulu-20261101xex991.htm",
+      "checked": "2026-12-10T17:44:37Z"
+    },
+    {
+      "id": "2026-12-10-NVDA",
+      "time": "2026-12-10T17:44:37Z",
+      "ticker": "NVDA",
+      "name": "NVIDIA",
+      "headline": "8-K details executive pay changes after CEO resignation and reinstatement",
+      "catalyst": "Dec. 9 8-K (Item 5.02) on compensation actions approved Dec. 7.",
+      "thesis": "The filing says Jen-Hsun Huang resigned Nov. 11 over Code of Conduct violations, forfeiting about $189 million of unvested equity, and after reinstatement agreed to a $1 base salary through fiscal 2028. It also describes $15 million target retention RSUs for four executive officers and a $20 million target RSU grant plus $250,000 cash stipend for Colette Kress for her interim CEO tenure.",
+      "source_name": "SEC EDGAR, NVIDIA Form 8-K",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/0001045810-26-000100.txt",
+      "checked": "2026-12-10T14:39:33Z"
+    },
+    {
+      "id": "2026-12-10-SNPS",
+      "time": "2026-12-10T17:44:37Z",
+      "ticker": "SNPS",
+      "name": "Synopsys",
+      "headline": "Record Q4 revenue of $2.612B and fiscal 2027 revenue target of $11.1B-$11.2B",
+      "catalyst": "Dec. 8 8-K (Item 2.02) with Q4 fiscal 2026 results.",
+      "thesis": "Synopsys reported record fourth-quarter revenue of $2.612 billion and exited fiscal 2026 with record backlog of approximately $14 billion, up more than $3 billion from the prior quarter. Its fiscal 2027 revenue target is $11.100 billion to $11.200 billion.",
+      "source_name": "Synopsys (Form 8-K, Exhibit 99.1)",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/883241/000119312526491035/d165275dex991.htm",
+      "checked": "2026-12-10T14:39:33Z"
+    },
+    {
+      "id": "2026-12-10-AMD",
+      "time": "2026-12-10T17:44:37Z",
+      "ticker": "AMD",
+      "name": "Advanced Micro Devices",
+      "headline": "Names Mark Papermaster president; data center chief Forrest Norrod to retire",
+      "catalyst": "Dec. 8 8-K (Item 5.02).",
+      "thesis": "AMD said Mark Papermaster was appointed President effective Dec. 8 and will continue as CTO. Forrest Norrod, EVP and GM of the Data Center Solutions Business Group, plans to retire effective Sept. 16, 2027 and will serve in an advisory role until then.",
+      "source_name": "SEC EDGAR, AMD Form 8-K",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000223/0000002488-26-000223.txt",
+      "checked": "2026-12-10T14:39:33Z"
+    },
+    {
+      "id": "2026-12-10-KKR",
+      "time": "2026-12-10T17:44:37Z",
+      "ticker": "KKR",
+      "name": "KKR & Co.",
+      "headline": "Amends buyback so $500M is added when $50M or less remains",
+      "catalyst": "Dec. 9 8-K (Item 8.01).",
+      "thesis": "KKR said it amended its repurchase program so that when the remaining available amount reaches $50 million or less, the total automatically increases by an additional $500 million. The program has no expiration date and does not require any specific repurchase.",
+      "source_name": "SEC EDGAR, KKR Form 8-K",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1404912/000114036126047536/0001140361-26-047536.txt",
+      "checked": "2026-12-10T14:39:33Z"
+    }
+  ]
 }
