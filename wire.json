@@ -1,6 +1,56 @@
 {
-  "updated": "2026-12-10T15:44:02Z",
+  "updated": "2026-12-10T16:38:50Z",
   "items": [
+    {
+      "id": "2026-12-10-bea-q3-gdi-4p4-avg-gdp-gdi-4p4",
+      "time": "2026-12-10T16:46:00Z",
+      "tag": "MACRO",
+      "headline": "BEA: Q3 real GDI up 4.4% vs 2.3% in Q2; GDP-GDI average 4.4%",
+      "take": "BEA's second estimate put real gross domestic income up 4.4% annualized in Q3, against 2.3% (revised) in Q2. The average of real GDP and real GDI also rose 4.4%, versus 2.2% in Q2, and real GDP was 4.3%. Income-side growth matching output-side growth is a consistency check on the Q3 GDP revision; the third estimate is due Dec. 23.",
+      "source_name": "U.S. Bureau of Economic Analysis (GDP Second Estimate, 3rd Quarter 2026)",
+      "source_url": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026",
+      "checked": "2026-12-10T16:38:50Z"
+    },
+    {
+      "id": "2026-12-10-bls-eci-0p8-import-export-prices-1p1",
+      "time": "2026-12-10T16:58:00Z",
+      "tag": "MACRO",
+      "headline": "BLS: Q3 ECI +0.8%; October import and export prices each +1.1%",
+      "take": "BLS's latest-numbers panel lists the Employment Cost Index up 0.8% in Q3 2026 and both the U.S. import price index and export price index up 1.1% in October. Nonfarm productivity rose 4.9% in Q3 while unit labor costs fell 2.0% at an annualized rate. In this data, cost pressure shows up on the goods-price side rather than in labor costs per unit of output.",
+      "source_name": "U.S. Bureau of Labor Statistics (Latest Numbers)",
+      "source_url": "https://www.bls.gov/bls/",
+      "checked": "2026-12-10T16:38:50Z"
+    },
+    {
+      "id": "2026-12-10-boc-global-backdrop-strong-us-dollar",
+      "time": "2026-12-10T17:10:00Z",
+      "tag": "FX",
+      "headline": "BoC: Canadian dollar and most other currencies weaker vs a strong US dollar",
+      "take": "In its Dec. 9 rate decision the Bank of Canada said the Canadian dollar and most other currencies have depreciated against a strong US dollar, and that global financial conditions have tightened modestly since October, with volatile sovereign yields and wider corporate bond spreads. It also said US activity has been stronger than expected, supported by robust consumer spending and AI investment. The BoC lists dollar strength as part of the global backdrop alongside its 25bp hike to 2.75%.",
+      "source_name": "Bank of Canada (press release, Dec. 9, 2026)",
+      "source_url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+      "checked": "2026-12-10T16:38:50Z"
+    },
+    {
+      "id": "2026-12-10-boc-q3-growth-2p2-tariff-drag-q4",
+      "time": "2026-12-10T17:22:00Z",
+      "tag": "GLOBAL",
+      "headline": "BoC: Q3 growth 2.2%; Q4 seen slower as new US tariffs weigh on exports",
+      "take": "The Bank of Canada said Canada's economy grew 2.2% in Q3, in line with its projection, that employment rose in November, and that the unemployment rate remains around 6½%. It expects growth to slow in Q4 as exports are dragged down by new US tariffs, and still expects growth to pick up early next year. The Bank cites trade as one of the important remaining uncertainties for its rate path.",
+      "source_name": "Bank of Canada (press release, Dec. 9, 2026)",
+      "source_url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+      "checked": "2026-12-10T16:38:50Z"
+    },
+    {
+      "id": "2026-12-10-boc-core-inflation-ex-gasoline-2p2",
+      "time": "2026-12-10T17:34:00Z",
+      "tag": "MACRO",
+      "headline": "BoC: October CPI 3.1%, 2.2% excluding gasoline; producer prices seen adding pressure",
+      "take": "The Bank of Canada said CPI inflation was 3.1% in October, or 2.2% excluding gasoline, with measures of core inflation little changed. It said lower energy prices have improved the near-term inflation outlook, but elevated producer and import price inflation are expected to put upward pressure on consumer prices in the months ahead. The 0.9-point gap between headline and ex-gasoline inflation shows how much of the 3.1% reading comes from gasoline.",
+      "source_name": "Bank of Canada (press release, Dec. 9, 2026)",
+      "source_url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+      "checked": "2026-12-10T16:38:50Z"
+    },
     {
       "id": "2026-12-10-fred-30y-2y-spread-55bp-dec8-from-57bp-dec1",
       "time": "2026-12-10T15:46:00Z",
@@ -5055,56 +5105,6 @@
       "source_name": "FRED, Federal Reserve Bank of St. Louis (DCOILBRENTEU, DCOILWTICO, U.S. Energy Information Administration)",
       "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
       "checked": "2026-12-02T20:39:37Z"
-    },
-    {
-      "id": "2026-12-02-fred-sofr-4p02-dec1-above-4p00-range-top-13bp-over-effr",
-      "time": "2026-12-02T21:12:37Z",
-      "tag": "RATES",
-      "headline": "FRED: SOFR 4.02% on Dec. 1, 2 bp above the top of the Fed's 3.75%-4.00% range",
-      "take": "The Secured Overnight Financing Rate was 4.02% on Dec. 1, down from 4.03% on Nov. 30, with the Fed's federal funds target range at 3.75% to 4.00%. The effective federal funds rate was 3.89% on Nov. 30, 13 bp (computed) below SOFR on Dec. 1. AlphaGen read: the secured rate remains above the policy range ceiling.",
-      "source_name": "FRED, Federal Reserve Bank of St. Louis (SOFR, DFEDTARU, DFEDTARL, DFF, Federal Reserve Bank of New York and Board of Governors)",
-      "source_url": "https://fred.stlouisfed.org/series/SOFR",
-      "checked": "2026-12-02T20:39:37Z"
-    },
-    {
-      "id": "2026-12-02-fred-5y-breakeven-2p17-nov30-up-6bp-from-nov24-10y-2p15",
-      "time": "2026-12-02T21:29:37Z",
-      "tag": "RATES",
-      "headline": "FRED: 5-year breakeven inflation rate 2.17% on Nov. 30, up 6 bp from Nov. 24",
-      "take": "The 5-year breakeven inflation rate was 2.17% on Nov. 30, up from 2.11% on Nov. 24 (6 bp, computed), while the 10-year breakeven was 2.15%. AlphaGen read: the 5-year measure sits 2 bp above the 10-year, so the market-implied inflation gap between the two horizons is small.",
-      "source_name": "FRED, Federal Reserve Bank of St. Louis (T5YIE, T10YIE, Federal Reserve Bank of St. Louis)",
-      "source_url": "https://fred.stlouisfed.org/series/T5YIE",
-      "checked": "2026-12-02T20:39:37Z"
-    },
-    {
-      "id": "2026-12-02-bls-ppi-oct-unprocessed-energy-materials-down-7p7-crude-10p3",
-      "time": "2026-12-02T19:43:00Z",
-      "tag": "COMMODITIES",
-      "headline": "BLS: October PPI unprocessed energy materials fell 7.7%; crude petroleum down 10.3%",
-      "take": "The Producer Price Index for unprocessed goods for intermediate demand fell 3.1% in October, the largest decline since June, with unprocessed energy materials down 7.7% and crude petroleum prices down 10.3%, BLS said. Unprocessed nonfood materials less energy fell 0.9% and foodstuffs 0.2%, while raw milk rose 8.2%. AlphaGen read: energy was the largest driver of the October decline in raw-material prices.",
-      "source_name": "U.S. Bureau of Labor Statistics, Producer Price Index (October 2026)",
-      "source_url": "https://www.bls.gov/news.release/ppi.nr0.htm",
-      "checked": "2026-12-02T19:38:46Z"
-    },
-    {
-      "id": "2026-12-02-bls-ppi-oct-processed-energy-goods-down-1p6-materials-up-0p9",
-      "time": "2026-12-02T19:53:00Z",
-      "tag": "MACRO",
-      "headline": "BLS: October PPI processed energy goods fell 1.6% while processed materials rose 0.9%",
-      "take": "Processed goods for intermediate demand rose 0.4% in October, the third consecutive rise, BLS reported. Processed energy goods fell 1.6%, while processed materials less foods and energy rose 0.9% and processed foods and feeds 1.0%; the 12-month increase was 14.6%. AlphaGen read: outside energy, input costs for producers were still climbing in October.",
-      "source_name": "U.S. Bureau of Labor Statistics, Producer Price Index (October 2026)",
-      "source_url": "https://www.bls.gov/news.release/ppi.nr0.htm",
-      "checked": "2026-12-02T19:38:46Z"
-    },
-    {
-      "id": "2026-12-02-fred-wti-nov23-81p42-down-6p17-one-day",
-      "time": "2026-12-02T20:03:00Z",
-      "tag": "ENERGY",
-      "headline": "FRED: WTI crude fell $6.17 in one session on Nov. 23, to $81.42 a barrel",
-      "take": "WTI spot crude was $81.42 per barrel on Nov. 23, down $6.17 (7.0%, computed) from $87.59 on Nov. 20, then $82.24 on Nov. 24. It had been $89.53 on Nov. 17. AlphaGen read: most of the week's decline in the U.S. benchmark came in a single reading.",
-      "source_name": "FRED, Federal Reserve Bank of St. Louis (DCOILWTICO, U.S. Energy Information Administration)",
-      "source_url": "https://fred.stlouisfed.org/series/DCOILWTICO",
-      "checked": "2026-12-02T19:38:46Z"
     }
   ]
 }
