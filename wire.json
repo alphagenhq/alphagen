@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-10T20:38:46Z",
+ "updated": "2026-12-10T21:38:31Z",
  "items": [
+  {
+   "id": "2026-12-10-trade-ytd-deficit-down-10p3b-exports-up-11p6pct",
+   "tag": "MACRO",
+   "headline": "Trade: year-to-date deficit down $10.3B; exports up 11.6%, imports up 8.8%",
+   "take": "Through October, the U.S. goods and services deficit decreased $10.3 billion, or 1.3 percent, from the same period in 2025. Exports increased $332.2 billion, or 11.6 percent, and imports increased $321.9 billion, or 8.8 percent. Export growth has slightly outpaced import growth this year, so the cumulative gap is narrower even though October's monthly deficit widened.",
+   "source_name": "U.S. Census Bureau and Bureau of Economic Analysis (U.S. International Trade in Goods and Services, October 2026)",
+   "source_url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
+   "time": "2026-12-10T21:50:00Z",
+   "checked": "2026-12-10T21:38:31Z"
+  },
+  {
+   "id": "2026-12-10-trade-3mo-avg-deficit-110p0b-up-57p9b-on-year",
+   "tag": "MACRO",
+   "headline": "Trade: three-month average deficit $110.0B, up $57.9B from a year earlier",
+   "take": "The average goods and services deficit increased $10.5 billion to $110.0 billion for the three months ending in October, and was $57.9 billion wider than in the three months ending October 2025. Average exports rose $6.5 billion to $323.4 billion and average imports rose $17.0 billion to $433.4 billion. The smoothed series shows the recent widening is not just a one-month swing.",
+   "source_name": "U.S. Census Bureau and Bureau of Economic Analysis (U.S. International Trade in Goods and Services, October 2026)",
+   "source_url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
+   "time": "2026-12-10T22:00:00Z",
+   "checked": "2026-12-10T21:38:31Z"
+  },
+  {
+   "id": "2026-12-10-trade-vietnam-deficit-33p7b-taiwan-25p3b-eu-10p8b",
+   "tag": "MACRO",
+   "headline": "Trade: October deficit with Vietnam widened to $33.7B; EU gap narrowed to $10.8B",
+   "take": "The goods deficit with Vietnam rose $8.3 billion to $33.7 billion in October as imports increased $8.5 billion to $35.6 billion. The Taiwan deficit rose $3.4 billion to $25.3 billion, while the deficit with the European Union fell $3.3 billion to $10.8 billion on a $3.6 billion rise in exports to $42.6 billion. Vietnam and Taiwan were the two largest increases among the countries the release highlights.",
+   "source_name": "U.S. Census Bureau and Bureau of Economic Analysis (U.S. International Trade in Goods and Services, October 2026)",
+   "source_url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
+   "time": "2026-12-10T22:10:00Z",
+   "checked": "2026-12-10T21:38:31Z"
+  },
+  {
+   "id": "2026-12-10-trade-q3-mexico-deficit-81p1b-korea-29p6b-canada-8p7b",
+   "tag": "MACRO",
+   "headline": "Trade: Q3 deficit with Mexico widened $28.7B to $81.1B; Canada's narrowed to $8.7B",
+   "take": "On a balance-of-payments basis, the third-quarter deficit with Mexico increased $28.7 billion to $81.1 billion, with imports up $27.0 billion to $194.4 billion. The South Korea deficit rose $15.4 billion to $29.6 billion, while the Canada deficit decreased $6.1 billion to $8.7 billion. Mexico was the largest single bilateral deficit of the quarter, ahead of Vietnam at $72.4 billion.",
+   "source_name": "U.S. Census Bureau and Bureau of Economic Analysis (U.S. International Trade in Goods and Services, October 2026)",
+   "source_url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
+   "time": "2026-12-10T22:20:00Z",
+   "checked": "2026-12-10T21:38:31Z"
+  },
+  {
+   "id": "2026-12-10-trade-real-goods-deficit-128p0b-up-6p7pct-vs-nominal-10p7pct",
+   "tag": "MACRO",
+   "headline": "Trade: real goods deficit rose 6.7% to $128.0B in October, vs 10.7% nominal",
+   "take": "In 2017 dollars on a Census basis, the real goods deficit increased $8.1 billion, or 6.7 percent, to $128.0 billion in October, compared with a 10.7 percent rise in the nominal deficit. Real exports of goods rose 3.5 percent to $156.9 billion and real imports rose 4.9 percent to $284.9 billion. Real imports grew more slowly than nominal imports, which indicates part of the nominal increase reflected prices.",
+   "source_name": "U.S. Census Bureau and Bureau of Economic Analysis (U.S. International Trade in Goods and Services, October 2026)",
+   "source_url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
+   "time": "2026-12-10T22:30:00Z",
+   "checked": "2026-12-10T21:38:31Z"
+  },
+  {
+   "id": "2026-12-10-trade-oct-goods-exports-219p3b-crude-up-2p0b-services-imports-82p1b",
+   "tag": "MACRO",
+   "headline": "Trade: October goods exports up $8.5B to $219.3B; crude oil exports up $2.0B",
+   "take": "Exports of goods increased $8.5 billion to $219.3 billion in October, led by industrial supplies and materials (up $5.0 billion, including crude oil up $2.0 billion) and capital goods (up $2.5 billion). Pharmaceutical preparations rose $1.3 billion, while foods, feeds, and beverages fell $1.1 billion. Services exports rose $0.6 billion to $112.0 billion and services imports rose $1.8 billion to $82.1 billion.",
+   "source_name": "U.S. Census Bureau and Bureau of Economic Analysis (U.S. International Trade in Goods and Services, October 2026)",
+   "source_url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
+   "time": "2026-12-10T22:38:00Z",
+   "checked": "2026-12-10T21:38:31Z"
+  },
   {
    "id": "2026-12-10-fred-industrial-production-oct-102p24-down-0p4pct-on-month",
    "tag": "MACRO",
@@ -5038,66 +5098,6 @@
    "source_name": "Federal Reserve Bank of St. Louis (FRED, DGS2 and DGS3MO)",
    "source_url": "https://fred.stlouisfed.org/series/DGS2",
    "checked": "2026-12-03T01:39:43Z"
-  },
-  {
-   "id": "2026-12-02-bls-unemployment-4p1-oct-range-4p1-4p3-since-march-7p1m-unemployed",
-   "time": "2026-12-03T02:03:43Z",
-   "tag": "MACRO",
-   "headline": "BLS: Unemployment rate 4.1% in October, in a 4.1%-4.3% range since March; 7.1M unemployed",
-   "take": "BLS reported the unemployment rate at 4.1% and the number of unemployed people at 7.1 million in October, both little changed. The rate has stayed in a narrow range of 4.1% to 4.3% since March. AlphaGen read: the labor market has been steady on this measure even as payroll growth has moved around month to month.",
-   "source_name": "U.S. Bureau of Labor Statistics, Employment Situation",
-   "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
-   "checked": "2026-12-03T01:39:43Z"
-  },
-  {
-   "id": "2026-12-02-bls-nov-employment-situation-due-fri-dec-4-830-et-oct-165k-unemp-4p1",
-   "time": "2026-12-03T01:52:43Z",
-   "tag": "MACRO",
-   "headline": "BLS: November Employment Situation due Friday, Dec. 4, 8:30 a.m. ET; October was +165,000",
-   "take": "BLS scheduled the November 2026 Employment Situation for Friday, Dec. 4, 2026, at 8:30 a.m. ET. October payrolls rose 165,000 versus an average monthly gain of 48,000 over the prior 12 months, and the unemployment rate was 4.1%. AlphaGen read: that October print is the baseline the new report will be measured against.",
-   "source_name": "U.S. Bureau of Labor Statistics, Employment Situation",
-   "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
-   "checked": "2026-12-03T01:39:43Z"
-  },
-  {
-   "id": "2026-12-02-bls-oct-payrolls-aug-revised-186k-sep-60k-combined-84k-higher",
-   "time": "2026-12-03T01:41:43Z",
-   "tag": "MACRO",
-   "headline": "BLS: Aug. and Sept. payroll gains revised up by a combined 84,000 to +186,000 and +60,000",
-   "take": "BLS revised the August nonfarm payroll gain up 53,000, from +133,000 to +186,000, and September up 31,000, from +29,000 to +60,000. Together the two months are 84,000 higher than previously reported, alongside October's reported gain of 165,000. AlphaGen read: the revisions lift the recent run of payroll growth ahead of the November report.",
-   "source_name": "U.S. Bureau of Labor Statistics, Employment Situation",
-   "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
-   "checked": "2026-12-03T01:39:43Z"
-  },
-  {
-   "id": "2026-12-02-fred-10y-5p06-split-real-2p88-breakeven-2p18-dec1",
-   "time": "2026-12-03T01:16:10Z",
-   "tag": "RATES",
-   "headline": "FRED: 10-year yield 5.06% on Dec. 1 splits into 2.88% real and 2.18% breakeven",
-   "take": "The 10-year Treasury yield was 5.06% on Dec. 1, made up of a 2.88% inflation-indexed (real) yield and a 2.18% breakeven inflation rate. From Nov. 30, the nominal yield rose 13 basis points: the real yield accounted for 10 bp (from 2.78%) and breakeven inflation for 3 bp (from 2.15%). AlphaGen read: the move was mostly about real rates, not higher inflation expectations.",
-   "source_name": "Federal Reserve Bank of St. Louis (FRED, DGS10, DFII10, T10YIE)",
-   "source_url": "https://fred.stlouisfed.org/series/DFII10",
-   "checked": "2026-12-03T00:39:10Z"
-  },
-  {
-   "id": "2026-12-02-fred-10y2y-spread-0p21-dec2-vs-0p19-nov30-0p30-nov17",
-   "time": "2026-12-03T01:04:10Z",
-   "tag": "RATES",
-   "headline": "FRED: 10-year/2-year Treasury spread 0.21 pts on Dec. 2, from 0.19 on Nov. 30",
-   "take": "The 10-year minus 2-year Treasury constant-maturity spread was 0.21 percentage points on Dec. 2, after 0.22 on Dec. 1 and 0.19 on Nov. 30. That is 9 basis points below the 0.30 reading on Nov. 17. AlphaGen read: the curve has stayed positive but flatter than in mid-November, in line with the 2-year yield rising faster than the 10-year.",
-   "source_name": "Federal Reserve Bank of St. Louis (FRED, T10Y2Y)",
-   "source_url": "https://fred.stlouisfed.org/series/T10Y2Y",
-   "checked": "2026-12-03T00:39:10Z"
-  },
-  {
-   "id": "2026-12-02-fred-henry-hub-3p14-dec1-from-3p10-nov30-15c-below-nov27",
-   "time": "2026-12-03T00:52:10Z",
-   "tag": "ENERGY",
-   "headline": "FRED: Henry Hub gas $3.14 on Dec. 1, up 4 cents but 15 cents below Nov. 27",
-   "take": "Henry Hub natural gas spot was $3.14 per million Btu on Dec. 1, up $0.04 from $3.10 on Nov. 30. The Nov. 30 reading was a $0.19 drop from $3.29 on Nov. 27, and Dec. 1 remained $0.15 below that level. AlphaGen read: the late-November step down has been only partly retraced.",
-   "source_name": "Federal Reserve Bank of St. Louis (FRED, DHHNGSP)",
-   "source_url": "https://fred.stlouisfed.org/series/DHHNGSP",
-   "checked": "2026-12-03T00:39:10Z"
   }
  ]
 }
