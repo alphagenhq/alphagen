@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-10T18:39:05Z",
+ "updated": "2026-12-10T19:39:11Z",
  "items": [
+  {
+   "id": "2026-12-10-fred-uk-10y-gilt-yield-5p34-oct-up-77bp-on-year",
+   "tag": "GLOBAL",
+   "headline": "OECD via FRED: U.K. 10-year yield averaged 5.34% in October, up from 5.24%",
+   "take": "The OECD's U.K. long-term government bond yield, as published by FRED (IRLTLT01GBM156N), was 5.3393% in October, up 10bp from 5.2421% in September and 77bp above 4.5721% in October 2025. The series has risen in each of the last two months, from 4.9886% in August. The U.K. long end has repriced sharply higher over the past year.",
+   "source_name": "OECD via FRED, Federal Reserve Bank of St. Louis (IRLTLT01GBM156N)",
+   "source_url": "https://fred.stlouisfed.org/series/IRLTLT01GBM156N",
+   "time": "2026-12-10T19:42:00Z",
+   "checked": "2026-12-10T19:39:11Z"
+  },
+  {
+   "id": "2026-12-10-fred-japan-10y-yield-2p755-oct-from-3p05-sep",
+   "tag": "GLOBAL",
+   "headline": "OECD via FRED: Japan 10-year yield averaged 2.755% in October, down from 3.05%",
+   "take": "The OECD's Japanese long-term government bond yield, published by FRED (IRLTLT01JPM156N), averaged 2.755% in October, down 29bp from 3.05% in September, the highest monthly reading in the past 14 months. October was still 110bp above 1.655% a year earlier. The dip ended seven straight monthly increases that began in March.",
+   "source_name": "OECD via FRED, Federal Reserve Bank of St. Louis (IRLTLT01JPM156N)",
+   "source_url": "https://fred.stlouisfed.org/series/IRLTLT01JPM156N",
+   "time": "2026-12-10T19:53:00Z",
+   "checked": "2026-12-10T19:39:11Z"
+  },
+  {
+   "id": "2026-12-10-fred-dollar-per-pound-1p3006-dec4-yuan-6p6701",
+   "tag": "FX",
+   "headline": "FRED: Dollar-per-pound rate 1.3006 on Dec. 4, below 1.3114 on Nov. 24",
+   "take": "The Federal Reserve's H.10 rate for sterling (DEXUSUK) was $1.3006 per pound on Dec. 4, down from $1.3114 on Nov. 24. The yuan rate (DEXCHUS) was 6.6701 per dollar on Dec. 4, versus 6.6522 on Nov. 30. Both readings are consistent with the broader dollar strength the Bank of Canada cited in its Dec. 9 statement.",
+   "source_name": "Federal Reserve Board H.10 via FRED (DEXUSUK, DEXCHUS)",
+   "source_url": "https://fred.stlouisfed.org/series/DEXUSUK",
+   "time": "2026-12-10T20:04:00Z",
+   "checked": "2026-12-10T19:39:11Z"
+  },
+  {
+   "id": "2026-12-10-fred-5y-breakeven-2p14-dec9-from-2p20-dec1",
+   "tag": "RATES",
+   "headline": "FRED: 5-year breakeven inflation rate 2.14% on Dec. 9, from 2.20% on Dec. 1",
+   "take": "The 5-year breakeven inflation rate (T5YIE) was 2.14% on Dec. 9, up 3bp from 2.11% on Dec. 7 but 6bp below 2.20% on Dec. 1. The 10-year breakeven was 2.11% the same day, so the 5-year rate sat 3bp above it. The measure stayed between 2.11% and 2.20% over the last eight observations, including the sessions around the Fed's 25bp rate increase on Dec. 9.",
+   "source_name": "Federal Reserve Bank of St. Louis (FRED, T5YIE)",
+   "source_url": "https://fred.stlouisfed.org/series/T5YIE",
+   "time": "2026-12-10T20:15:00Z",
+   "checked": "2026-12-10T19:39:11Z"
+  },
   {
    "id": "2026-12-10-fred-initial-claims-193k-dec5-up-12k-4wk-avg-191p75k",
    "tag": "MACRO",
@@ -5060,46 +5100,6 @@
    "source_name": "European Central Bank (speech by Christine Lagarde, EMERGE Europe 2026)",
    "source_url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html",
    "checked": "2026-12-02T23:39:30Z"
-  },
-  {
-   "id": "2026-12-02-fred-breakevens-dec2-5y-2p19-10y-2p16-from-2p17-2p15-nov30",
-   "time": "2026-12-02T23:51:30Z",
-   "tag": "RATES",
-   "headline": "FRED: 5-year breakeven inflation 2.19% on Dec. 2, 10-year 2.16%",
-   "take": "FRED's 5-year breakeven inflation rate was 2.19% on Dec. 2, versus 2.20% on Dec. 1 and 2.17% on Nov. 30; the 10-year breakeven was 2.16%, versus 2.18% on Dec. 1 and 2.15% on Nov. 30. Over Nov. 30 to Dec. 2 the 5-year rose 2 bp and the 10-year 1 bp (our calculations). AlphaGen read: both measures stayed within 5 bp of their Nov. 30 readings over the period.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis (T5YIE, T10YIE)",
-   "source_url": "https://fred.stlouisfed.org/series/T5YIE",
-   "checked": "2026-12-02T23:39:30Z"
-  },
-  {
-   "id": "2026-12-02-fred-case-shiller-national-sep-335p754-up-2p1pct-yoy",
-   "time": "2026-12-02T23:17:14Z",
-   "tag": "HOUSING",
-   "headline": "FRED: Case-Shiller U.S. home price index 335.754 in September, up 2.1% on the year",
-   "take": "The S&P Case-Shiller U.S. National Home Price Index, as published by FRED, was 335.754 in September, down 0.3% from 336.779 in August and up 2.1% from 328.877 a year earlier (our calculations). AlphaGen read: the index was 337.204 in July, the 2026 high among the monthly readings shown.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis (S&P Case-Shiller U.S. National Home Price Index)",
-   "source_url": "https://fred.stlouisfed.org/series/CSUSHPINSA",
-   "checked": "2026-12-02T22:39:14Z"
-  },
-  {
-   "id": "2026-12-02-fred-reverse-repo-0p876b-dec2-up-from-0p570b",
-   "time": "2026-12-02T23:10:14Z",
-   "tag": "FED",
-   "headline": "FRED: Fed overnight reverse repo take-up $0.876 billion on Dec. 2, from $0.570 billion",
-   "take": "Take-up at the Federal Reserve's overnight reverse repo facility was $0.876 billion on Dec. 2, up from $0.570 billion on Dec. 1 and $0.242 billion on Nov. 30. AlphaGen read: it is the highest of the daily readings back to Nov. 16, when it was $0.182 billion.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis (overnight reverse repurchase agreements)",
-   "source_url": "https://fred.stlouisfed.org/series/RRPONTSYD",
-   "checked": "2026-12-02T22:39:14Z"
-  },
-  {
-   "id": "2026-12-02-fred-fed-range-3p75-4p00-ecb-dfr-2p50-dec2",
-   "time": "2026-12-02T23:03:14Z",
-   "tag": "GLOBAL",
-   "headline": "FRED: Fed target range 3.75%-4.00% and ECB deposit rate 2.50% on Dec. 2",
-   "take": "FRED shows the Federal Reserve's federal funds target range at 3.75% to 4.00% on Dec. 2, and the ECB deposit facility rate at 2.50%. AlphaGen read: the ECB's rate sits 1.25 to 1.50 points below the Fed's range, ahead of the FOMC decision on Dec. 9.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis (fed funds target range; ECB deposit facility rate)",
-   "source_url": "https://fred.stlouisfed.org/series/DFEDTARU",
-   "checked": "2026-12-02T22:39:14Z"
   }
  ]
 }
