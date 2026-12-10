@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-09T14:49:02Z",
+ "updated": "2026-12-10T05:20:47Z",
  "items": [
+  {
+   "id": "live-0001045810-26-000100-5.02",
+   "time": "2026-12-09T21:39:34Z",
+   "tag": "EQUITIES",
+   "live": true,
+   "headline": "NVIDIA reports an executive or board change",
+   "take": "NVIDIA reported a change among its officers or directors in an SEC filing (Form 8-K, Item 5.02). Filed 4:39 PM ET, Dec 9.",
+   "source_name": "SEC EDGAR, NVDA Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/0001045810-26-000100-index.htm",
+   "ticker": "NASDAQ:NVDA"
+  },
+  {
+   "id": "live-0001193125-26-492125-5.02",
+   "time": "2026-12-09T21:32:37Z",
+   "tag": "EQUITIES",
+   "live": true,
+   "headline": "AT&T reports an executive or board change",
+   "take": "AT&T reported a change among its officers or directors in an SEC filing (Form 8-K, Item 5.02). Filed 4:32 PM ET, Dec 9.",
+   "source_name": "SEC EDGAR, T Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/732717/000119312526492125/0001193125-26-492125-index.htm",
+   "ticker": "NYSE:T"
+  },
+  {
+   "id": "live-0001730168-26-000089-2.02",
+   "time": "2026-12-09T21:17:56Z",
+   "tag": "EARNINGS",
+   "live": true,
+   "headline": "Broadcom releases financial results",
+   "take": "Broadcom filed its results announcement with the SEC (Form 8-K, Item 2.02). Filed 4:17 PM ET, Dec 9.",
+   "source_name": "SEC EDGAR, AVGO Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/0001730168-26-000089-index.htm",
+   "ticker": "NASDAQ:AVGO"
+  },
+  {
+   "id": "live-0000796343-26-000177-2.02",
+   "time": "2026-12-09T21:05:50Z",
+   "tag": "EARNINGS",
+   "live": true,
+   "headline": "Adobe releases financial results",
+   "take": "Adobe filed its results announcement with the SEC (Form 8-K, Item 2.02). Filed 4:05 PM ET, Dec 9.",
+   "source_name": "SEC EDGAR, ADBE Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/0000796343-26-000177-index.htm",
+   "ticker": "NASDAQ:ADBE"
+  },
   {
    "id": "live-0001206774-26-000630-5.02",
    "time": "2026-12-09T12:30:30Z",
@@ -3256,50 +3300,6 @@
    "source_name": "SEC EDGAR, CHTR Form 8-K",
    "source_url": "https://www.sec.gov/Archives/edgar/data/1091667/000109166726000064/0001091667-26-000064-index.htm",
    "ticker": "NASDAQ:CHTR"
-  },
-  {
-   "id": "live-0001628280-26-067590-2.02",
-   "time": "2026-10-27T20:16:03Z",
-   "tag": "EARNINGS",
-   "live": true,
-   "headline": "LPL Financial releases financial results",
-   "take": "LPL Financial filed its results announcement with the SEC (Form 8-K, Item 2.02). Filed 4:16 PM ET, Oct 27. AlphaGen's breakdown follows on the Wire.",
-   "source_name": "SEC EDGAR, LPLA Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1397911/000162828026067590/0001628280-26-067590-index.htm",
-   "ticker": "NASDAQ:LPLA"
-  },
-  {
-   "id": "live-0001783879-26-000164-2.02",
-   "time": "2026-10-27T20:06:05Z",
-   "tag": "EARNINGS",
-   "live": true,
-   "headline": "Robinhood Markets releases financial results",
-   "take": "Robinhood Markets filed its results announcement with the SEC (Form 8-K, Item 2.02). Filed 4:06 PM ET, Oct 27. AlphaGen's breakdown follows on the Wire.",
-   "source_name": "SEC EDGAR, HOOD Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1783879/000178387926000164/0001783879-26-000164-index.htm",
-   "ticker": "NASDAQ:HOOD"
-  },
-  {
-   "id": "live-0001403161-26-000126-2.02",
-   "time": "2026-10-27T20:05:22Z",
-   "tag": "EARNINGS",
-   "live": true,
-   "headline": "Visa releases financial results",
-   "take": "Visa filed its results announcement with the SEC (Form 8-K, Item 2.02). Filed 4:05 PM ET, Oct 27. AlphaGen's breakdown follows on the Wire.",
-   "source_name": "SEC EDGAR, V Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000126/0001403161-26-000126-index.htm",
-   "ticker": "NYSE:V"
-  },
-  {
-   "id": "live-0000049826-26-000057-2.02",
-   "time": "2026-10-27T13:20:19Z",
-   "tag": "EARNINGS",
-   "live": true,
-   "headline": "Illinois Tool Works releases financial results",
-   "take": "Illinois Tool Works filed its results announcement with the SEC (Form 8-K, Item 2.02). Filed 9:20 AM ET, Oct 27. AlphaGen's breakdown follows on the Wire.",
-   "source_name": "SEC EDGAR, ITW Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/49826/000004982626000057/0000049826-26-000057-index.htm",
-   "ticker": "NYSE:ITW"
   }
  ]
 }
