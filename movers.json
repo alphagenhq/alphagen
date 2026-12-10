@@ -1,77 +1,77 @@
 {
-  "updated": "2026-12-09T17:39:28Z",
-  "items": [
-    {
-      "id": "2026-12-09-LULU",
-      "time": "2026-12-09T17:39:28Z",
-      "ticker": "LULU",
-      "name": "lululemon athletica",
-      "headline": "Plans footwear exit and updates 2026 outlook with Q3 results",
-      "catalyst": "Dec. 8 8-K (Items 2.02, 8.01) with Q3 fiscal 2026 results.",
-      "thesis": "lululemon reported third-quarter net revenue down 9% to $2.3 billion, comparable sales down 13% and diluted EPS of $1.74 versus $2.59. The company plans to exit footwear and said it intends to cease selling footwear products in the first half of 2027.",
-      "source_name": "lululemon athletica inc. (Form 8-K, Exhibit 99.1)",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1397187/000139718726000149/lulu-20261101xex991.htm",
-      "checked": "2026-12-09T17:39:28Z"
-    },
-    {
-      "id": "2026-12-09-SNPS",
-      "time": "2026-12-09T17:39:28Z",
-      "ticker": "SNPS",
-      "name": "Synopsys",
-      "headline": "Reports record Q4 revenue of $2.612B; backlog about $14B",
-      "catalyst": "Dec. 8 8-K (Item 2.02) with Q4 fiscal 2026 results.",
-      "thesis": "Synopsys reported fourth-quarter revenue of $2.612 billion versus $2.255 billion a year earlier and fiscal 2026 revenue of $9.774 billion. It cited backlog of approximately $14 billion and expects fiscal 2027 revenue of $11.150 billion at the midpoint.",
-      "source_name": "Synopsys, Inc. (Form 8-K, Exhibit 99.1)",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/883241/000119312526491035/d165275dex991.htm",
-      "checked": "2026-12-09T17:39:28Z"
-    },
-    {
-      "id": "2026-12-09-AMD",
-      "time": "2026-12-09T17:39:28Z",
-      "ticker": "AMD",
-      "name": "Advanced Micro Devices",
-      "headline": "Names Mark Papermaster president; Forrest Norrod to retire Sept. 16, 2027",
-      "catalyst": "Dec. 8 8-K (Item 5.02).",
-      "thesis": "AMD appointed Mark Papermaster President effective Dec. 8, 2026, and he will continue as Chief Technology Officer. Forrest Norrod, head of the Data Center Solutions Business Group, notified AMD on Dec. 2 of his intention to retire effective Sept. 16, 2027, and will serve in an advisory role until then.",
-      "source_name": "Advanced Micro Devices, Inc. (Form 8-K)",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000223/0000002488-26-000223.txt",
-      "checked": "2026-12-09T17:39:28Z"
-    },
-    {
-      "id": "2026-12-09-SYF",
-      "time": "2026-12-09T17:39:28Z",
-      "ticker": "SYF",
-      "name": "Synchrony Financial",
-      "headline": "To acquire Wayfair card portfolio; November credit statistics released",
-      "catalyst": "Dec. 8 8-Ks (Item 7.01).",
-      "thesis": "Synchrony said it has entered into agreements to acquire the Wayfair co-branded and private label credit card portfolio, with loan receivables of approximately $0.5 billion, and expects to record a reserve of approximately $70 million in the fourth quarter. Its separate monthly statistics show a November net charge-off rate of 5.7% and a 30+ delinquency rate of 4.5%.",
-      "source_name": "Synchrony Financial (Form 8-K)",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1601712/000160171226000049/0001601712-26-000049.txt",
-      "checked": "2026-12-09T17:39:28Z"
-    },
-    {
-      "id": "2026-12-09-TMUS",
-      "time": "2026-12-09T17:39:28Z",
-      "ticker": "TMUS",
-      "name": "T-Mobile US",
-      "headline": "Reiterates 2026 guidance at UBS conference",
-      "catalyst": "Dec. 7 8-K (Item 7.01) with Exhibit 99.1.",
-      "thesis": "T-Mobile said it reiterated 2026 guidance at the UBS Global Media and Communications Conference. It expects total device subsidies to increase further in 2027 and plans to increase spending on physical distribution in smaller markets and rural areas.",
-      "source_name": "T-Mobile US, Inc. (Form 8-K, Exhibit 99.1)",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1283699/000119312526490052/d188855dex991.htm",
-      "checked": "2026-12-09T17:39:28Z"
-    },
-    {
-      "id": "2026-12-09-META",
-      "time": "2026-12-09T17:39:28Z",
-      "ticker": "META",
-      "name": "Meta Platforms",
-      "headline": "Board says CTO Bosworth is no longer a designated officer under SEC rules",
-      "catalyst": "Dec. 8 8-K (Item 5.02).",
-      "thesis": "Meta disclosed that on Dec. 3, 2026 its Board determined Andrew Bosworth, Chief Technology Officer, is no longer required to be designated an officer under Rule 16a-1(f) and Rule 3b-7, effective immediately. The filing says he continues his responsibilities as Chief Technology Officer.",
-      "source_name": "Meta Platforms, Inc. (Form 8-K)",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026077948/0001628280-26-077948.txt",
-      "checked": "2026-12-09T17:39:28Z"
-    }
-  ]
+ "updated": "2026-12-10T14:39:33Z",
+ "items": [
+  {
+   "id": "2026-12-10-AVGO",
+   "time": "2026-12-10T14:39:33Z",
+   "ticker": "AVGO",
+   "name": "Broadcom",
+   "headline": "Q4 revenue up 97% and first-quarter guidance near $38.7B",
+   "catalyst": "Dec. 9 8-K (Items 2.02, 8.01) with Q4 fiscal 2026 results.",
+   "thesis": "Broadcom reported fourth-quarter revenue of $35.4 billion, up 97% from the prior-year period, with GAAP diluted EPS of $3.22. It guided first-quarter fiscal 2027 revenue to approximately $38.7 billion and raised its quarterly dividend 11% to $0.72 per share.",
+   "source_name": "Broadcom Inc. (Form 8-K, Exhibit 99.1)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+   "checked": "2026-12-10T14:39:33Z"
+  },
+  {
+   "id": "2026-12-10-ADBE",
+   "time": "2026-12-10T14:39:33Z",
+   "ticker": "ADBE",
+   "name": "Adobe",
+   "headline": "Closes fiscal 2026 with record revenue and targets about $11B operating cash flow",
+   "catalyst": "Dec. 9 8-K (Item 2.02) with Q4 fiscal 2026 results.",
+   "thesis": "Adobe reported record fourth-quarter revenue of $6.87 billion, 11% year-over-year growth, and said FY26 AI-first revenue more than tripled to over $450 million. Its interim CFO said FY27 targets approximately $11 billion in operating cash flow.",
+   "source_name": "Adobe Inc. (Form 8-K, Exhibit 99.1)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/adbeex991q426.htm",
+   "checked": "2026-12-10T14:39:33Z"
+  },
+  {
+   "id": "2026-12-10-NVDA",
+   "time": "2026-12-10T14:39:33Z",
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "headline": "8-K details executive pay changes after CEO resignation and reinstatement",
+   "catalyst": "Dec. 9 8-K (Item 5.02) on compensation actions approved Dec. 7.",
+   "thesis": "The filing says Jen-Hsun Huang resigned Nov. 11 over Code of Conduct violations, forfeiting about $189 million of unvested equity, and after reinstatement agreed to a $1 base salary through fiscal 2028. It also describes $15 million target retention RSUs for four executive officers and a $20 million target RSU grant plus $250,000 cash stipend for Colette Kress for her interim CEO tenure.",
+   "source_name": "SEC EDGAR, NVIDIA Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/0001045810-26-000100.txt",
+   "checked": "2026-12-10T14:39:33Z"
+  },
+  {
+   "id": "2026-12-10-SNPS",
+   "time": "2026-12-10T14:39:33Z",
+   "ticker": "SNPS",
+   "name": "Synopsys",
+   "headline": "Record Q4 revenue of $2.612B and fiscal 2027 revenue target of $11.1B-$11.2B",
+   "catalyst": "Dec. 8 8-K (Item 2.02) with Q4 fiscal 2026 results.",
+   "thesis": "Synopsys reported record fourth-quarter revenue of $2.612 billion and exited fiscal 2026 with record backlog of approximately $14 billion, up more than $3 billion from the prior quarter. Its fiscal 2027 revenue target is $11.100 billion to $11.200 billion.",
+   "source_name": "Synopsys (Form 8-K, Exhibit 99.1)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/883241/000119312526491035/d165275dex991.htm",
+   "checked": "2026-12-10T14:39:33Z"
+  },
+  {
+   "id": "2026-12-10-AMD",
+   "time": "2026-12-10T14:39:33Z",
+   "ticker": "AMD",
+   "name": "Advanced Micro Devices",
+   "headline": "Names Mark Papermaster president; data center chief Forrest Norrod to retire",
+   "catalyst": "Dec. 8 8-K (Item 5.02).",
+   "thesis": "AMD said Mark Papermaster was appointed President effective Dec. 8 and will continue as CTO. Forrest Norrod, EVP and GM of the Data Center Solutions Business Group, plans to retire effective Sept. 16, 2027 and will serve in an advisory role until then.",
+   "source_name": "SEC EDGAR, AMD Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000223/0000002488-26-000223.txt",
+   "checked": "2026-12-10T14:39:33Z"
+  },
+  {
+   "id": "2026-12-10-KKR",
+   "time": "2026-12-10T14:39:33Z",
+   "ticker": "KKR",
+   "name": "KKR & Co.",
+   "headline": "Amends buyback so $500M is added when $50M or less remains",
+   "catalyst": "Dec. 9 8-K (Item 8.01).",
+   "thesis": "KKR said it amended its repurchase program so that when the remaining available amount reaches $50 million or less, the total automatically increases by an additional $500 million. The program has no expiration date and does not require any specific repurchase.",
+   "source_name": "SEC EDGAR, KKR Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1404912/000114036126047536/0001140361-26-047536.txt",
+   "checked": "2026-12-10T14:39:33Z"
+  }
+ ]
 }
