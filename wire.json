@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-10T03:46:00Z",
+ "updated": "2026-12-10T11:38:41Z",
  "items": [
+  {
+   "id": "2026-12-10-ecb-elderson-ict-risk-second-after-credit-dora-almost-half-lag",
+   "time": "2026-12-10T11:46:00Z",
+   "tag": "GLOBAL",
+   "headline": "ECB's Elderson: ICT risk second only to credit; almost half of banks behind on DORA",
+   "take": "In an interview published Dec. 10, ECB Executive Board member Frank Elderson said operational and ICT risk is the second most significant category after credit risk in the ECB's supervisory assessments, and that the number of outstanding measures has increased. He said almost half of banks have made insufficient progress implementing the EU's DORA resilience rules, particularly on third-party providers and operational continuity. Technology resilience is now a core supervisory topic alongside credit quality.",
+   "source_name": "ECB, Interview with Frank Elderson (Milano Finanza)",
+   "source_url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
+   "checked": "2026-12-10T11:38:41Z"
+  },
+  {
+   "id": "2026-12-10-ecb-elderson-all-supervised-banks-submitted-ai-it-risk-action-plans",
+   "time": "2026-12-10T12:01:00Z",
+   "tag": "GLOBAL",
+   "headline": "ECB's Elderson: all supervised banks have submitted AI-related IT risk action plans",
+   "take": "Elderson said the ECB has received action plans from all the banks it supervises, covering cybersecurity, technology investment, staffing and measures to address AI-related IT risks, and is now assessing them bank by bank and across the sector. He said euro area banks' exposures to financing AI companies are relatively modest overall, though the ECB wants to understand how they develop. The ECB says the review is meant to identify common weaknesses and good practices that can be shared.",
+   "source_name": "ECB, Interview with Frank Elderson (Milano Finanza)",
+   "source_url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
+   "checked": "2026-12-10T11:38:41Z"
+  },
+  {
+   "id": "2026-12-10-ecb-elderson-closed-over-half-of-4500-low-severity-findings",
+   "time": "2026-12-10T12:16:00Z",
+   "tag": "GLOBAL",
+   "headline": "ECB's Elderson: more than half of 4,500 low-severity supervisory findings closed",
+   "take": "Elderson said the ECB has closed more than half of the 4,500 low-severity findings among its outstanding supervisory measures, leaving follow-up to banks, and will next focus on more severe measures. The interviewer cited about 12,000 outstanding measures, roughly 100 per bank; Elderson said the ECB has also shortened its SREP assessment process. Supervisory follow-up is being prioritised toward the more severe findings.",
+   "source_name": "ECB, Interview with Frank Elderson (Milano Finanza)",
+   "source_url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
+   "checked": "2026-12-10T11:38:41Z"
+  },
+  {
+   "id": "2026-12-10-ecb-elderson-sovereign-bank-nexus-dual-deposit-guarantee-step-forward",
+   "time": "2026-12-10T12:31:00Z",
+   "tag": "GLOBAL",
+   "headline": "ECB's Elderson: sovereign-bank link needs diversification; dual deposit scheme a step",
+   "take": "Elderson called the sovereign-bank nexus the main concern with banks' government bond holdings, and said any proposed limits on those purchases must be assessed carefully to avoid simplistic solutions with unintended consequences. He said a fully fledged European deposit insurance scheme remains the ECB's preferred solution, and that a dual system with adequate safeguards would be a step forward. Completing banking union is, in his view, the route to loosening the tie between banks and their home governments.",
+   "source_name": "ECB, Interview with Frank Elderson (Milano Finanza)",
+   "source_url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
+   "checked": "2026-12-10T11:38:41Z"
+  },
   {
    "id": "2026-12-09-adbe-fy26-ocf-10p45b-rpo-23p36b-buyback-34p2m-shares",
    "time": "2026-12-10T04:20:00Z",
@@ -5061,46 +5101,6 @@
    "source_name": "CFTC (Release 9332-26)",
    "source_url": "https://www.cftc.gov/PressRoom/PressReleases/9332-26",
    "checked": "2026-12-02T15:40:07Z"
-  },
-  {
-   "id": "2026-12-02-lagarde-final-hearing-real-income-7pct-above-2019-euro-support-82pct",
-   "time": "2026-12-02T14:47:44Z",
-   "tag": "GLOBAL",
-   "headline": "Lagarde's final EU Parliament hearing: euro area real income 7% above 2019",
-   "take": "In her Nov. 30 hearing before the European Parliament's Economic and Monetary Affairs Committee, which she called her final one, ECB President Christine Lagarde said the average euro area household's real income is now 7% higher than in 2019, public support for the euro has risen to 82%, and renewables have risen to 26% of total energy consumption. She said two more countries, Croatia and Bulgaria, have joined the euro area since then. AlphaGen read: the remarks were retrospective, and in the same speech she reiterated a data-dependent, meeting-by-meeting approach to rates.",
-   "source_name": "European Central Bank (Lagarde speech, Nov. 30, 2026)",
-   "source_url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html",
-   "checked": "2026-12-02T14:48:44Z"
-  },
-  {
-   "id": "2026-12-02-bls-oct-cpi-recreation-0p8-motor-vehicle-insurance-0p7",
-   "time": "2026-12-02T14:59:44Z",
-   "tag": "MACRO",
-   "headline": "BLS: October CPI recreation up 0.8%, motor vehicle insurance up 0.7%",
-   "take": "BLS reported that the CPI recreation index rose 0.8% in October after rising 0.5% in September, while the motor vehicle insurance index rose 0.7% and household furnishings and operations rose 0.2%. The education index rose 0.3%. AlphaGen read: BLS lists these within its discussion of the 0.3% rise in the index for all items less food and energy; the release text does not give their individual contributions.",
-   "source_name": "BLS, Consumer Price Index, October 2026",
-   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-   "checked": "2026-12-02T14:48:44Z"
-  },
-  {
-   "id": "2026-12-02-bls-oct-cpi-medical-care-0p3-hospital-services-0p8",
-   "time": "2026-12-02T15:11:44Z",
-   "tag": "MACRO",
-   "headline": "BLS: October CPI medical care up 0.3%, hospital services up 0.8%",
-   "take": "BLS reported that the CPI medical care index increased 0.3% in October after rising 0.1% in September. Within it, hospital services rose 0.8%, physicians' services increased 0.4% and prescription drugs rose 0.3%. AlphaGen read: of the three components BLS named, hospital services had the largest monthly increase (our comparison).",
-   "source_name": "BLS, Consumer Price Index, October 2026",
-   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-   "checked": "2026-12-02T14:48:44Z"
-  },
-  {
-   "id": "2026-12-02-bls-oct-cpi-oer-0p3-rent-0p2-shelter-0p3",
-   "time": "2026-12-02T15:23:44Z",
-   "tag": "HOUSING",
-   "headline": "BLS: October CPI owners' equivalent rent up 0.3%, rent up 0.2%",
-   "take": "BLS reported that the CPI shelter index increased 0.3% in October after rising 0.4% in September. Owners' equivalent rent rose 0.3% and rent increased 0.2%, while lodging away from home rose 0.6% after rising 2.0% the previous month. AlphaGen read: the monthly rise in owners' equivalent rent was 0.1 percentage point larger than in rent (our calculation).",
-   "source_name": "BLS, Consumer Price Index, October 2026",
-   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-   "checked": "2026-12-02T14:48:44Z"
   }
  ]
 }
