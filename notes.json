@@ -1,6 +1,105 @@
 {
- "updated": "2026-12-09T21:44:00Z",
+ "updated": "2026-12-10T12:45:36Z",
  "items": [
+  {
+   "id": "2026-12-10-morning-brief",
+   "time": "2026-12-10T12:45:36Z",
+   "tag": "MACRO",
+   "series": "morning-brief",
+   "title": "Morning Brief: November CPI due at 8:30 a.m. after the Fed's quarter-point hike",
+   "dek": "BLS publishes November CPI and real earnings this morning, a day after the FOMC raised its target range to 4% to 4¼% in a 12-0 vote.",
+   "key_points": [
+    "Today: BLS publishes November CPI and real earnings at 8:30 a.m. ET, and Census publishes its Quarterly Services Survey at 10:00 a.m. ET (official release schedules).",
+    "Federal Reserve (Dec. 9): the FOMC voted 12-0 to raise the target range for the federal funds rate by 1/4 point to 4 to 4¼ percent and said inflation \"remains elevated\".",
+    "BLS baseline: October CPI rose 0.4%, 0.3% excluding food and energy, with energy up 0.7%; November payrolls were -6,000 and the unemployment rate was 4.0%.",
+    "FRED (Dec. 8): 2-year Treasury yield 4.83%, 10-year 5.01%, 30-year 5.38%; Brent $101.36 and WTI $84.21 a barrel.",
+    "Bank of Canada (Dec. 9): raised its overnight rate target 25 basis points to 2.75%, with October CPI inflation at 3.1%."
+   ],
+   "talking_points": [
+    "Will today's CPI report change what the Fed does? Nobody can say before the 8:30 a.m. ET release. The Fed raised its target range by 1/4 point to 4% to 4¼% on Dec. 9 and said inflation \"remains elevated\"; BLS reported October CPI up 0.4%, with 0.3% excluding food and energy. For an everyday investor, the useful step is to read the November figures against that October baseline rather than react to the headline alone.",
+    "Are interest rates still going up? Yes, by a quarter point. The FOMC voted 12-0 on Dec. 9 to raise the federal funds target range to 4% to 4¼%, and FRED shows the 2-year Treasury yield at 4.83% and the 10-year at 5.01% on Dec. 8. Higher rates raise what cash and short-term Treasuries can pay, so it helps to compare those yields with the current inflation rate.",
+    "Are oil prices coming down? Not yet. FRED shows Brent crude at $101.36 a barrel on Dec. 8, up $6.17 from Dec. 7, with WTI at $84.21, and BLS reported the October CPI energy index up 0.7%. Fuel is one of the places inflation shows up first in a household budget, so it is worth tracking your own energy costs alongside the CPI headline."
+   ],
+   "body": [
+    "The Federal Reserve's FOMC voted 12-0 on Dec. 9 to raise the target range for the federal funds rate by 1/4 percentage point to 4 to 4¼ percent. Its statement said economic activity is expanding at a strong pace, that inflation remains elevated, and that the Committee will continue its policy of maintaining ample reserves in the banking system. The Fed also released its economic projections the same afternoon; this brief does not cite them because the figures were not available to AlphaGen at publication.",
+    {
+     "h": "What to watch today"
+    },
+    "BLS publishes the November Consumer Price Index and Real Earnings at 8:30 a.m. ET. The baseline is October: CPI rose 0.4% on a seasonally adjusted basis, the index for all items less food and energy rose 0.3%, and energy rose 0.7%. BLS said real average hourly earnings were unchanged in October because a 0.4% rise in pay matched the 0.4% rise in CPI. At 10:00 a.m. ET Census publishes its Quarterly Services Survey, per its economic indicators calendar.",
+    {
+     "h": "The labor and price backdrop"
+    },
+    "BLS reported on Dec. 4 that nonfarm payrolls were essentially unchanged in November (-6,000) and that the unemployment rate was 4.0%. BEA reported that October PCE prices were up 3.8% from a year earlier, 3.3% excluding food and energy, and that third-quarter real GDP growth was revised to 4.3% at an annual rate.",
+    {
+     "h": "Rates and oil"
+    },
+    "FRED shows the 2-year Treasury yield at 4.83% on Dec. 8, the 10-year at 5.01% and the 30-year at 5.38%, all a little lower than on Dec. 1 (4.84%, 5.06% and 5.41%). The 10-year breakeven inflation rate was 2.11% on Dec. 9. Brent crude was $101.36 a barrel on Dec. 8, up $6.17 from the prior day, and WTI was $84.21. Those Treasury observations pre-date the Fed's decision.",
+    {
+     "h": "Abroad"
+    },
+    "The Bank of Canada raised its overnight rate target by 25 basis points to 2.75% on Dec. 9, citing less slack after upward revisions to growth in the first half of 2026; it said CPI inflation was 3.1% in October. Its next scheduled rate announcement is Jan. 27, 2027.",
+    "Taken together, the official record into this morning shows a Fed that has just tightened into a labor market with flat payrolls and inflation measures still above its goal, which is why the November CPI print carries unusual weight today."
+   ],
+   "sources": [
+    {
+     "name": "Federal Reserve Board, FOMC statement, Dec. 9, 2026",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    {
+     "name": "BLS, Consumer Price Index, October 2026",
+     "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
+    },
+    {
+     "name": "BLS, Real Earnings, October 2026",
+     "url": "https://www.bls.gov/news.release/realer.nr0.htm"
+    },
+    {
+     "name": "BLS, Employment Situation, November 2026",
+     "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
+    },
+    {
+     "name": "BEA, Personal Income and Outlays, October 2026",
+     "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026"
+    },
+    {
+     "name": "BEA, GDP (Second Estimate), 3rd Quarter 2026",
+     "url": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026"
+    },
+    {
+     "name": "FRED, 2-year Treasury yield",
+     "url": "https://fred.stlouisfed.org/series/DGS2"
+    },
+    {
+     "name": "FRED, 10-year Treasury yield",
+     "url": "https://fred.stlouisfed.org/series/DGS10"
+    },
+    {
+     "name": "FRED, 30-year Treasury yield",
+     "url": "https://fred.stlouisfed.org/series/DGS30"
+    },
+    {
+     "name": "FRED, 10-year breakeven inflation rate",
+     "url": "https://fred.stlouisfed.org/series/T10YIE"
+    },
+    {
+     "name": "FRED, Brent crude",
+     "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
+    },
+    {
+     "name": "FRED, WTI crude",
+     "url": "https://fred.stlouisfed.org/series/DCOILWTICO"
+    },
+    {
+     "name": "Bank of Canada, policy rate announcement, Dec. 9, 2026",
+     "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/"
+    },
+    {
+     "name": "Census Bureau, economic indicators calendar",
+     "url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html"
+    }
+   ],
+   "checked": "2026-12-10T12:45:36Z"
+  },
   {
    "id": "2026-12-09-the-close",
    "time": "2026-12-09T21:44:00Z",

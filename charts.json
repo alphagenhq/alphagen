@@ -1,6 +1,35 @@
 {
- "updated": "2026-12-07T12:45:30Z",
+ "updated": "2026-12-10T12:45:36Z",
  "items": [
+  {
+   "id": "2026-12-10-treasury-curve-2y-10y-30y-dec8",
+   "time": "2026-12-10T12:45:36Z",
+   "title": "Treasury curve: 2-year 4.83%, 10-year 5.01%, 30-year 5.38% on Dec. 8",
+   "subtitle": "Constant-maturity Treasury yields for 2-, 10- and 30-year maturities, via FRED",
+   "series": [
+    {
+     "id": "DGS2",
+     "label": "2-year Treasury yield",
+     "t": "lvl"
+    },
+    {
+     "id": "DGS10",
+     "label": "10-year Treasury yield",
+     "t": "lvl"
+    },
+    {
+     "id": "DGS30",
+     "label": "30-year Treasury yield",
+     "t": "lvl"
+    }
+   ],
+   "start": "2025-12-01",
+   "units": "Percent",
+   "take": "FRED shows the 2-year Treasury yield at 4.83% on Dec. 8, from 4.84% on Dec. 1; the 10-year at 5.01%, from 5.06%; and the 30-year at 5.38%, from 5.41%. AlphaGen read: yields on all three maturities were slightly lower than a week earlier, and the 30-year yield sat 55 basis points above the 2-year, from 57 on Dec. 1 (our calculation). The Fed raised its target range to 4%-4¼% on Dec. 9, after these observations.",
+   "source": "FRED, Federal Reserve Bank of St. Louis (Board of Governors of the Federal Reserve System)",
+   "source_url": "https://fred.stlouisfed.org/series/DGS10",
+   "checked": "2026-12-10T12:45:36Z"
+  },
   {
    "id": "2026-12-07-wti-henry-hub-dec1",
    "time": "2026-12-07T12:45:30Z",
