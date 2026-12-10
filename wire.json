@@ -1,6 +1,57 @@
 {
- "updated": "2026-12-09T23:38:38Z",
+ "updated": "2026-12-10T00:44:00Z",
  "items": [
+  {
+   "id": "2026-12-09-t-8k-desroches-consulting-2-8m",
+   "time": "2026-12-10T00:46:00Z",
+   "tag": "EQUITIES",
+   "headline": "AT&T 8-K: outgoing CFO Desroches signs consulting deal worth up to $2.8M",
+   "take": "AT&T's Form 8-K (Item 5.02) says Pascal Desroches, retiring as CFO effective Dec. 31, 2026, entered a one-year consulting agreement on Dec. 8 paying up to $2,800,000: $1.4M on Dec. 31, 2027, $700,000 on completion of the Forged Fiber 37-Gigapower joint venture, and $700,000 if 2027 free cash flow exceeds 2026. Jennifer Biry becomes CFO on Jan. 1, 2027. The filing also says Global Marketing Officer Lori Lee's role will be eliminated in connection with the Mexico wireless divestiture and other reorganizational efforts. Tying part of the payout to the joint-venture closing and free cash flow keeps the outgoing CFO's pay linked to deal and cash targets.",
+   "source_name": "SEC EDGAR, AT&T Form 8-K (Item 5.02)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/732717/000119312526492125/0001193125-26-492125.txt",
+   "ticker": "NYSE:T",
+   "checked": "2026-12-10T00:50:00Z"
+  },
+  {
+   "id": "2026-12-09-fred-credit-spreads-dec8",
+   "time": "2026-12-10T00:56:00Z",
+   "tag": "CREDIT",
+   "headline": "FRED: high-yield spread 3.60% on Dec. 8, down 3bp; investment grade 0.95%",
+   "take": "FRED's ICE BofA US High Yield option-adjusted spread was 3.60% on Dec. 8, down 3bp from 3.63% on Dec. 7. The investment-grade index spread was 0.95%, down 1bp from 0.96%. By AlphaGen calculation the high-yield spread is about 3.8 times the investment-grade spread, so the premium for lower-quality credit stayed modest despite the Dec. 7 widening.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis (BAMLH0A0HYM2)",
+   "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
+   "checked": "2026-12-10T00:50:00Z"
+  },
+  {
+   "id": "2026-12-09-fred-2y-vs-sofr-dec8",
+   "time": "2026-12-10T01:06:00Z",
+   "tag": "RATES",
+   "headline": "FRED: 2-year Treasury yield 92bp above SOFR on Dec. 8, from 88bp on Dec. 7",
+   "take": "FRED shows the 2-year Treasury constant-maturity yield at 4.83% on Dec. 8, up from 4.79% on Dec. 7, while SOFR held at 3.91%. By AlphaGen calculation that puts the 2-year 92bp above SOFR, versus 88bp a day earlier. The gap widened because the 2-year yield rose while SOFR was unchanged, on the day before the FOMC's Dec. 9 decision.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis (DGS2)",
+   "source_url": "https://fred.stlouisfed.org/series/DGS2",
+   "checked": "2026-12-10T00:50:00Z"
+  },
+  {
+   "id": "2026-12-09-eia-arizona-no-refineries-fuel-pipelines",
+   "time": "2026-12-10T01:16:00Z",
+   "tag": "ENERGY",
+   "headline": "EIA: Arizona is the only PADD 5 state with no operating refinery",
+   "take": "EIA's Dec. 8 analysis says Arizona receives refined products by pipeline from Southern California, New Mexico and Texas, with more than half of its gasoline coming from PADD 3 refineries including Texas and New Mexico. It adds that most of Arizona's distillate and jet fuel comes from California refiners, leaving the state exposed to California refinery outages. EIA says proposed pipeline projects, including Western Gateway, could bring Midwest and Gulf Coast products.",
+   "source_name": "U.S. Energy Information Administration, Today in Energy",
+   "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68604",
+   "checked": "2026-12-10T00:50:00Z"
+  },
+  {
+   "id": "2026-12-09-eia-alaska-in-state-refineries-fuel",
+   "time": "2026-12-10T01:26:00Z",
+   "tag": "ENERGY",
+   "headline": "EIA: Alaska's transport fuel comes mainly from in-state refineries",
+   "take": "EIA's Dec. 9 analysis says Alaska's transportation fuel supply comes primarily from in-state refineries, supplemented by marine shipments from Washington and California and imports from Canada. Two refineries at Prudhoe Bay make diesel for field operations, while crude flows through the Trans-Alaska Pipeline System to the Fairbanks refinery and to Valdez. That in-state supply contrasts with Arizona, which has no operating refinery.",
+   "source_name": "U.S. Energy Information Administration, Today in Energy",
+   "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68605",
+   "checked": "2026-12-10T00:50:00Z"
+  },
   {
    "id": "2026-12-09-nvda-8k-kress-20m-rsu-retention-15m-four-officers-huang-1-salary",
    "time": "2026-12-09T23:41:00Z",
@@ -5049,59 +5100,6 @@
    "source_name": "Federal Reserve Board (press release, Dec. 1, 2026)",
    "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
    "checked": "2026-12-02T11:38:52Z"
-  },
-  {
-   "id": "2026-12-02-jnj-cuts-2026-adj-eps-guidance-0p90-ollin-asset-acquisition",
-   "time": "2026-12-02T11:56:52Z",
-   "tag": "EARNINGS",
-   "headline": "J&J lowers 2026 adjusted EPS guidance by $0.90 on pending Ollin deal",
-   "take": "Johnson & Johnson said in an 8-K that it expects its pending acquisition of Ollin Biosciences to close before the end of fiscal 2026 and to be accounted for as an asset acquisition, reducing adjusted EPS by approximately $0.90 in 2026 and $0.07 in 2027. Full-year 2026 adjusted EPS guidance is now $10.15-$10.25 (midpoint $10.20), versus $11.05-$11.15 (midpoint $11.10) issued Oct. 13, 2026; adjusted operational sales growth guidance of 6.4%-6.8% is maintained. AlphaGen read: the cut is the stated transaction impact, not a change to the sales outlook.",
-   "source_name": "Johnson & Johnson (Form 8-K, Item 7.01, Dec. 1, 2026)",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000201/0000200406-26-000201.txt",
-   "ticker": "NYSE:JNJ",
-   "checked": "2026-12-02T11:38:52Z"
-  },
-  {
-   "id": "2026-12-02-bsx-completes-3b-usd-4p25b-eur-notes-penumbra",
-   "time": "2026-12-02T12:04:52Z",
-   "tag": "CREDIT",
-   "headline": "Boston Scientific completes $3.0B and €4.25B note offerings for Penumbra deal",
-   "take": "Boston Scientific disclosed in an 8-K that on Dec. 1 it completed a $3.0 billion U.S. dollar senior notes offering (5.375% due 2029 through 5.875% due 2036), and its finance subsidiary AMS Europe completed a €4.25 billion euro offering across six series due 2028 to 2046. Net proceeds of approximately $2.97 billion and €4.21 billion, with short-term borrowings and cash on hand, are intended to fund the cash consideration for the previously announced Penumbra acquisition. AlphaGen read: all but the floating-rate notes carry a special mandatory redemption at 101% if the Penumbra deal is not completed by the outside date.",
-   "source_name": "Boston Scientific (Form 8-K, Item 8.01, Dec. 1, 2026)",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/885725/000088572526000079/0000885725-26-000079.txt",
-   "ticker": "NYSE:BSX",
-   "checked": "2026-12-02T11:38:52Z"
-  },
-  {
-   "id": "2026-12-02-cftc-24-7-trading-roundtable-dec-15-participants",
-   "time": "2026-12-02T12:12:52Z",
-   "tag": "COMMODITIES",
-   "headline": "CFTC names participants for Dec. 15 roundtable on 24/7 derivatives trading",
-   "take": "The CFTC released the participant list for an industry roundtable on the viability of derivatives markets moving to 24/7 trading, to be held Dec. 15 from 1 to 4 p.m. EST at CFTC headquarters and livestreamed. Three sessions cover which asset classes are ready, risk management for 24/7 clearing, and market structure, with topics including weekend trading, tokenization, margin and operational readiness. AlphaGen read: this is a discussion forum; the release announces no rule proposal.",
-   "source_name": "CFTC (press release 9332-26, Dec. 1, 2026)",
-   "source_url": "https://www.cftc.gov/PressRoom/PressReleases/9332-26",
-   "checked": "2026-12-02T11:38:52Z"
-  },
-  {
-   "id": "2026-12-02-eia-hawaii-par-hawaii-93500-bcd-60pct-gasoline-40pct-jet",
-   "time": "2026-12-02T12:20:52Z",
-   "tag": "ENERGY",
-   "headline": "EIA: Hawaii's lone refinery supplies about 40% of the state's jet fuel",
-   "take": "EIA said Par Hawaii, the state's only refinery, has atmospheric crude distillation capacity of 93,500 barrels per calendar day and supplies about 60% of Hawaii's gasoline demand, nearly all of its distillate demand and about 40% of its jet fuel demand. In 2024 it produced 19,000 barrels per day of jet fuel, more than gasoline or distillate, with jet imports coming primarily from South Korea. AlphaGen read: with more than two-thirds of utility-scale electricity from petroleum-fired plants, import logistics matter for both transport and power.",
-   "source_name": "U.S. Energy Information Administration (Today in Energy, Dec. 1, 2026)",
-   "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68545",
-   "checked": "2026-12-02T11:38:52Z"
-  },
-  {
-   "id": "2026-12-01-mdb-q3-fy27-revenue-781p7m-up-24pct-gaap-eps-0p74",
-   "time": "2026-12-02T03:47:35Z",
-   "tag": "EARNINGS",
-   "headline": "MongoDB Q3 FY2027 revenue of $781.7M rose 24% from a year earlier",
-   "take": "MongoDB reported total revenue of $781.7 million for the quarter ended Oct. 31, 2026, versus $628.3 million a year earlier, an increase of 24%. GAAP income from operations was $34.1 million and diluted GAAP net income per share was $0.74, against a $0.02 loss per share a year earlier. AlphaGen read: the figures are as reported by the company; AlphaGen has not adjusted them.",
-   "source_name": "MongoDB (Form 8-K, Exhibit 99.1 earnings release)",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/0001441816/000162828026076462/mdb-103126xex991xrelease.htm",
-   "ticker": "NASDAQ:MDB",
-   "checked": "2026-12-02T03:39:35Z"
   }
  ]
 }
