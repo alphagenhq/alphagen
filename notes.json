@@ -1,6 +1,77 @@
 {
-  "updated": "2026-12-10T17:44:37Z",
+  "updated": "2026-12-10T22:40:06Z",
   "items": [
+    {
+      "id": "2026-12-10-the-close",
+      "time": "2026-12-10T22:40:06Z",
+      "tag": "MACRO",
+      "series": "the-close",
+      "title": "The Close: Fed lifts its target range to 4%-4.25% as November CPI slips 0.1% on gasoline",
+      "dek": "The FOMC voted 12-0 on Dec. 9 to raise rates a quarter point, and BLS reported a 0.1% November CPI decline with core up 0.2%; Treasury yields fell on Dec. 9.",
+      "key_points": [
+        "Federal Reserve (Dec. 9): the FOMC voted 12-0 to raise the federal funds target range by 1/4 percentage point to 4 to 4-1/4 percent, and said inflation remains elevated.",
+        "BLS (Dec. 10): November CPI fell 0.1% seasonally adjusted and rose 3.7% over 12 months before seasonal adjustment; the index for all items less food and energy rose 0.2% and 2.9% over the year.",
+        "BLS: the gasoline index fell 8.6% in November, the largest contributor to the monthly decline; the energy index fell 4.6% and shelter rose 0.4%.",
+        "FRED: the 10-year Treasury yield was 4.92% on Dec. 9, from 5.01% on Dec. 8; the 2-year was 4.78%.",
+        "Freddie Mac (via FRED): the 30-year mortgage rate was 7.23% on Dec. 10, from 7.21% on Dec. 3."
+      ],
+      "talking_points": [
+        "Did the Fed just raise interest rates? Yes. The FOMC voted 12-0 on Dec. 9 to raise the target range for the federal funds rate by 1/4 percentage point to 4 to 4-1/4 percent, and its statement says inflation remains elevated. If you carry variable-rate debt, it is worth checking how much your payment could change.",
+        "Is inflation coming down? Not on the yearly measure. BLS reported that CPI fell 0.1% in November as the gasoline index dropped 8.6%, but prices were still 3.7% higher than a year earlier and core prices were up 2.9%. Because one month of lower gasoline prices can reverse, it helps to build your budget around the yearly trend.",
+        "Are mortgage rates falling? Not yet. Freddie Mac's 30-year rate was 7.23% on Dec. 10, up from 7.21% on Dec. 3, even though the 10-year Treasury yield eased to 4.92% on Dec. 9 from 5.01%. Mortgage rates move with more than one input, so comparing offers from several lenders matters more than guessing the next move."
+      ],
+      "body": [
+        "The Federal Reserve raised its policy rate and the latest inflation report showed a monthly decline driven by gasoline, while the year-over-year rate stayed high. Treasury yields eased on the day of the decision.",
+        {
+          "h": "The Fed"
+        },
+        "The Federal Open Market Committee approved its statement by a 12-0 vote on Dec. 9. It decided to raise the target range for the federal funds rate by 1/4 percentage point to 4 to 4-1/4 percent, and said it is continuing its policy of maintaining ample reserves in the banking system. The statement describes economic activity as expanding at a strong pace, says uncertainty remains elevated in part because of geopolitical developments, and says inflation remains elevated. It also says the Committee will deliver price stability. The Board released the Committee participants' economic projections at 2 p.m. the same day.",
+        {
+          "h": "November inflation"
+        },
+        "BLS reported on Dec. 10 that the Consumer Price Index for All Urban Consumers decreased 0.1% on a seasonally adjusted basis in November, after rising 0.4% in October and 0.6% in September. Over the last 12 months the all items index increased 3.7% before seasonal adjustment. The gasoline index fell 8.6% in November and was the largest contributor to the monthly decrease, and the energy index declined 4.6%. The food index rose 0.5%, with food at home up 0.6%, and the shelter index rose 0.4%. The index for all items less food and energy rose 0.2% after rising 0.3% in each of the preceding three months, and was up 2.9% over the year.",
+        "The pattern matters for how the report reads: the headline monthly decline comes from energy, while core and shelter continued to rise. That is a general observation about the composition of the report, not a forecast.",
+        {
+          "h": "Rates and funding"
+        },
+        "FRED shows the 10-year Treasury yield at 4.92% on Dec. 9, from 5.01% on Dec. 8, with the 2-year at 4.78% from 4.83% and the 30-year at 5.31% from 5.38%. The 10-year real yield was 2.81% and the 10-year minus 2-year spread 0.14 percentage points. Reserve balances were $2.992 trillion on Dec. 9, up $86.9 billion from Dec. 2, while the Treasury General Account fell $95.2 billion to $867.5 billion. Freddie Mac's 30-year fixed mortgage rate was 7.23% on Dec. 10.",
+        {
+          "h": "Labor market"
+        },
+        "Initial jobless claims were 193,000 in the week ended Dec. 5, up from 181,000 the week before, according to FRED's series of Labor Department data.",
+        {
+          "h": "What comes next"
+        },
+        "The next CPI release, for December, is scheduled by BLS for Wednesday, Jan. 13, 2027, at 8:30 a.m. ET. For everyday investors, the takeaways are that short-term rates were raised again, headline inflation eased only because of gasoline, and borrowing costs for long-term loans have not yet followed the drop in Treasury yields."
+      ],
+      "sources": [
+        {
+          "name": "Federal Reserve, FOMC statement, Dec. 9, 2026",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+        },
+        {
+          "name": "BLS, Consumer Price Index - November 2026",
+          "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
+        },
+        {
+          "name": "FRED, 10-year Treasury constant maturity (DGS10)",
+          "url": "https://fred.stlouisfed.org/series/DGS10"
+        },
+        {
+          "name": "FRED, initial claims (ICSA)",
+          "url": "https://fred.stlouisfed.org/series/ICSA"
+        },
+        {
+          "name": "FRED / Freddie Mac, 30-year mortgage rate (MORTGAGE30US)",
+          "url": "https://fred.stlouisfed.org/series/MORTGAGE30US"
+        },
+        {
+          "name": "FRED, reserve balances (WRESBAL)",
+          "url": "https://fred.stlouisfed.org/series/WRESBAL"
+        }
+      ],
+      "checked": "2026-12-10T22:40:06Z"
+    },
     {
       "id": "2026-12-10-november-cpi-gasoline-drop-core-shelter",
       "time": "2026-12-10T17:44:37Z",
