@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-10T05:20:47Z",
+ "updated": "2026-12-10T21:08:41Z",
  "items": [
+  {
+   "id": "live-0001193125-26-492836-5.02",
+   "time": "2026-12-10T16:00:15Z",
+   "tag": "EQUITIES",
+   "live": true,
+   "headline": "Paccar reports an executive or board change",
+   "take": "Paccar reported a change among its officers or directors in an SEC filing (Form 8-K, Item 5.02). Filed 11:00 AM ET, Dec 10.",
+   "source_name": "SEC EDGAR, PCAR Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/75362/000119312526492836/0001193125-26-492836-index.htm",
+   "ticker": "NASDAQ:PCAR"
+  },
+  {
+   "id": "live-0001193125-26-492721-5.02",
+   "time": "2026-12-10T14:00:06Z",
+   "tag": "EQUITIES",
+   "live": true,
+   "headline": "Palo Alto Networks reports an executive or board change",
+   "take": "Palo Alto Networks reported a change among its officers or directors in an SEC filing (Form 8-K, Item 5.02). Filed 9:00 AM ET, Dec 10.",
+   "source_name": "SEC EDGAR, PANW Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1327567/000119312526492721/0001193125-26-492721-index.htm",
+   "ticker": "NASDAQ:PANW"
+  },
   {
    "id": "live-0001045810-26-000100-5.02",
    "time": "2026-12-09T21:39:34Z",
@@ -3278,28 +3300,6 @@
    "source_name": "SEC EDGAR, NXPI Form 8-K",
    "source_url": "https://www.sec.gov/Archives/edgar/data/1413447/000141344726000057/0001413447-26-000057-index.htm",
    "ticker": "NASDAQ:NXPI"
-  },
-  {
-   "id": "live-0000079879-26-000315-2.02",
-   "time": "2026-10-27T20:22:56Z",
-   "tag": "EARNINGS",
-   "live": true,
-   "headline": "PPG Industries releases financial results",
-   "take": "PPG Industries filed its results announcement with the SEC (Form 8-K, Item 2.02). Filed 4:22 PM ET, Oct 27. AlphaGen's breakdown follows on the Wire.",
-   "source_name": "SEC EDGAR, PPG Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/79879/000007987926000315/0000079879-26-000315-index.htm",
-   "ticker": "NYSE:PPG"
-  },
-  {
-   "id": "live-0001091667-26-000064-5.02",
-   "time": "2026-10-27T20:16:44Z",
-   "tag": "EQUITIES",
-   "live": true,
-   "headline": "Charter Communications reports an executive or board change",
-   "take": "Charter Communications reported a change among its officers or directors in an SEC filing (Form 8-K, Item 5.02). Filed 4:16 PM ET, Oct 27. AlphaGen's breakdown follows on the Wire.",
-   "source_name": "SEC EDGAR, CHTR Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1091667/000109166726000064/0001091667-26-000064-index.htm",
-   "ticker": "NASDAQ:CHTR"
   }
  ]
 }
