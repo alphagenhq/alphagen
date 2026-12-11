@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-10T12:45:36Z",
+ "updated": "2026-12-11T12:39:01Z",
  "items": [
+  {
+   "id": "2026-12-11-hy-ig-spreads-dec9",
+   "time": "2026-12-11T12:39:01Z",
+   "title": "High-yield spread 3.65% and investment-grade 0.95% on Dec. 9",
+   "subtitle": "ICE BofA US high-yield and US corporate option-adjusted spreads over Treasuries, via FRED",
+   "series": [
+    {
+     "id": "BAMLH0A0HYM2",
+     "label": "High-yield OAS",
+     "t": "lvl"
+    },
+    {
+     "id": "BAMLC0A0CM",
+     "label": "Investment-grade OAS",
+     "t": "lvl"
+    }
+   ],
+   "start": "2025-12-01",
+   "units": "Percent",
+   "take": "FRED shows the ICE BofA US High Yield option-adjusted spread at 3.65% on Dec. 9, from 3.48% on Dec. 2, while the US Corporate index spread was 0.95%, from 0.94%. AlphaGen read: the high-yield spread rose 17 basis points over the week while investment grade rose 1, so the gap between the two widened to 2.70 points from 2.54 (our calculation).",
+   "source": "FRED, Federal Reserve Bank of St. Louis (ICE Data Indices, LLC)",
+   "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
+   "checked": "2026-12-11T12:39:01Z"
+  },
   {
    "id": "2026-12-10-treasury-curve-2y-10y-30y-dec8",
    "time": "2026-12-10T12:45:36Z",

@@ -1,6 +1,70 @@
 {
- "updated": "2026-12-11T11:38:33Z",
+ "updated": "2026-12-11T12:39:01Z",
  "items": [
+  {
+   "id": "2026-12-11-bls-nov-real-hourly-earnings-0p3-yoy-minus-0p7",
+   "time": "2026-12-11T12:41:01Z",
+   "tag": "MACRO",
+   "headline": "BLS: November real hourly earnings up 0.3% on the month, down 0.7% from a year earlier",
+   "take": "BLS reported that real average hourly earnings for all employees rose 0.3% from October to November, seasonally adjusted, as a 0.2% increase in average hourly earnings combined with a 0.1% decrease in CPI-U. From November 2025 to November 2026, real average hourly earnings fell 0.7%, and real average weekly earnings fell 0.4% after a 0.3% rise in the average workweek. AlphaGen read: the monthly gain came from falling consumer prices rather than faster pay growth, and the year-over-year figure is still negative.",
+   "source_name": "BLS, Real Earnings news release, November 2026",
+   "source_url": "https://www.bls.gov/news.release/realer.nr0.htm",
+   "checked": "2026-12-11T12:39:01Z"
+  },
+  {
+   "id": "2026-12-11-bls-nov-production-workers-real-hourly-0p6-weekly-0p5",
+   "time": "2026-12-11T12:50:01Z",
+   "tag": "MACRO",
+   "headline": "BLS: real hourly pay for production and nonsupervisory workers up 0.6% in November",
+   "take": "BLS reported that real average hourly earnings for production and nonsupervisory employees rose 0.6% from October to November, seasonally adjusted, as average hourly earnings rose 0.2% and CPI-W fell 0.3%; real average weekly earnings rose 0.5%. Over the 12 months, real hourly earnings for this group fell 0.2% and real weekly earnings fell 0.3%. AlphaGen read: this group's year-over-year decline is smaller than the 0.7% decline for all employees.",
+   "source_name": "BLS, Real Earnings news release, November 2026",
+   "source_url": "https://www.bls.gov/news.release/realer.nr0.htm",
+   "checked": "2026-12-11T12:39:01Z"
+  },
+  {
+   "id": "2026-12-11-hpq-names-george-davis-board-effective-jan-4",
+   "time": "2026-12-11T12:59:01Z",
+   "tag": "EQUITIES",
+   "headline": "HP Inc. names former Intel CFO George Davis to its board, effective Jan. 4, 2027",
+   "take": "HP Inc. announced on Dec. 10 the appointment of George Davis to its Board of Directors, effective January 4, 2027. The release describes Davis as the former Executive Vice President and Chief Financial Officer of Intel, who previously served as CFO of Qualcomm and Applied Materials, and says he currently serves on the board of W.W. Grainger. AlphaGen read: the filing is a governance change only and carries no financial results.",
+   "source_name": "HP Inc., Form 8-K Exhibit 99.1 (Dec. 10, 2026)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/47217/000114036126047696/ef20087471_ex99-1.htm",
+   "ticker": "NYSE:HPQ",
+   "checked": "2026-12-11T12:39:01Z"
+  },
+  {
+   "id": "2026-12-11-elv-chief-accounting-officer-penczek-stepping-down-odonnell-mar-1",
+   "time": "2026-12-11T13:08:01Z",
+   "tag": "EQUITIES",
+   "headline": "Elevance names Roger O'Donnell chief accounting officer, effective March 1, 2027",
+   "take": "Elevance Health disclosed in an 8-K that Chief Accounting Officer Ronald W. Penczek plans to retire in 2028 and step down from that role effective March 1, 2027, and that the board appointed Roger O'Donnell, who joined on November 9, 2026 and has served as Controller since, to succeed him. The filing says the transition is not the result of any disagreement on financial statements, internal controls or operations. AlphaGen read: the succession date is set well ahead of the 2028 retirement, with Penczek staying on to support the transition.",
+   "source_name": "Elevance Health, Inc., Form 8-K (Dec. 10, 2026)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603926000077/0001156039-26-000077.txt",
+   "ticker": "NYSE:ELV",
+   "checked": "2026-12-11T12:39:01Z"
+  },
+  {
+   "id": "2026-12-11-ppg-elects-beerman-director-jan-1-smith-retiring-audit-chair",
+   "time": "2026-12-11T13:17:01Z",
+   "tag": "EQUITIES",
+   "headline": "PPG elects Alcoa CFO Molly Beerman as a director; audit chair Smith to retire Dec. 31",
+   "take": "PPG Industries said its board elected Molly S. Beerman, Executive Vice President and Chief Financial Officer of Alcoa, as a director effective January 1, 2027, with seats on the Audit and the Sustainability and Innovation committees. Separately, Catherine R. Smith, who chairs the Audit Committee, plans to retire from the board effective December 31, 2026, and the filing says her decision was not due to any disagreement. AlphaGen read: the new director's start date follows the audit chair's departure by one day.",
+   "source_name": "PPG Industries, Inc., Form 8-K (Dec. 10, 2026)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/79879/000007987926000345/0000079879-26-000345.txt",
+   "ticker": "NYSE:PPG",
+   "checked": "2026-12-11T12:39:01Z"
+  },
+  {
+   "id": "2026-12-11-schw-board-14-directors-stephen-klar-elected-audit-committee",
+   "time": "2026-12-11T13:26:01Z",
+   "tag": "EQUITIES",
+   "headline": "Schwab adds former Wellington president Stephen Klar to a 14-member board",
+   "take": "Charles Schwab's board approved an increase in its size from 13 to 14 directors on Dec. 10 and elected Stephen Klar to fill the vacancy, effective immediately, according to an 8-K. Klar, president of Wellington Management from 2021 to June 2026, joins the Audit Committee and will also serve on the board and audit committee of Charles Schwab Bank, SSB; the board determined he is independent under NYSE standards. AlphaGen read: the seat is newly created rather than a replacement.",
+   "source_name": "The Charles Schwab Corporation, Form 8-K (Dec. 10, 2026)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/316709/000119312526493280/0001193125-26-493280.txt",
+   "ticker": "NYSE:SCHW",
+   "checked": "2026-12-11T12:39:01Z"
+  },
   {
    "id": "2026-12-11-cost-q1-fy27-total-revenue-75p77b-net-sales-up-12p7",
    "time": "2026-12-11T11:40:33Z",
@@ -5027,71 +5091,6 @@
    "source_name": "FRED, Federal Reserve Bank of St. Louis (U.S. Department of Labor, ICSA; averages by AlphaGen)",
    "source_url": "https://fred.stlouisfed.org/series/ICSA",
    "checked": "2026-12-03T17:39:49Z"
-  },
-  {
-   "id": "2026-12-03-bbw-q3-revenue-eps",
-   "time": "2026-12-03T16:44:43Z",
-   "tag": "EARNINGS",
-   "headline": "Build-A-Bear Q3: revenue $112.5M, down 8.3%; diluted EPS $0.23 vs $0.62",
-   "take": "Build-A-Bear Workshop reported total revenues of $112.5 million for the 13 weeks ended Oct. 31, 2026, down 8.3% from $122.7 million a year earlier. Diluted EPS was $0.23, compared with $0.62. AlphaGen read: the company itself said the quarter fell short of its expectations amid difficult consumer dynamics and company-specific challenges.",
-   "source_name": "Build-A-Bear Workshop (Business Wire release)",
-   "source_url": "https://www.businesswire.com/news/home/20261203715579/en/Build-A-Bear-Workshop-Reports-Fiscal-Third-Quarter-2026-Results",
-   "ticker": "NYSE:BBW",
-   "checked": "2026-12-03T16:52:43Z"
-  },
-  {
-   "id": "2026-12-03-bbw-lowers-fy26-outlook",
-   "time": "2026-12-03T16:54:43Z",
-   "tag": "EARNINGS",
-   "headline": "Build-A-Bear lowers FY2026 outlook to $475M-$490M revenue, $45M-$53M pre-tax",
-   "take": "Build-A-Bear updated its fiscal 2026 expectations, lowering its revenue outlook to $475 million to $490 million and its pre-tax income outlook to $45 million to $53 million. The pre-tax range includes an IEEPA tariff refund of approximately $13 million. AlphaGen read: the cut follows a quarter in which pre-tax income was $4.6 million versus $10.7 million a year earlier.",
-   "source_name": "Build-A-Bear Workshop (Business Wire release)",
-   "source_url": "https://www.businesswire.com/news/home/20261203715579/en/Build-A-Bear-Workshop-Reports-Fiscal-Third-Quarter-2026-Results",
-   "ticker": "NYSE:BBW",
-   "checked": "2026-12-03T16:52:43Z"
-  },
-  {
-   "id": "2026-12-03-le-q3-revenue-loss",
-   "time": "2026-12-03T17:04:43Z",
-   "tag": "EARNINGS",
-   "headline": "Lands' End Q3: net revenue $298.8M, down 5.9%; loss $0.88 a share vs $0.17 profit",
-   "take": "Lands' End reported net revenue of $298.8 million for the quarter ended Oct. 30, 2026, down $18.7 million, or 5.9%, from $317.5 million. It posted a net loss of $25.7 million, or $0.88 per diluted share, versus net income of $5.2 million, or $0.17 per diluted share, a year earlier. AlphaGen read: the swing from profit to loss came with a sharp drop in gross margin.",
-   "source_name": "Lands' End (GlobeNewswire release)",
-   "source_url": "https://www.globenewswire.com/news-release/2026/12/03/3414565/30720/en/lands-end-announces-third-quarter-fiscal-2026-results.html",
-   "ticker": "NASDAQ:LE",
-   "checked": "2026-12-03T16:52:43Z"
-  },
-  {
-   "id": "2026-12-03-le-q3-margin-ebitda",
-   "time": "2026-12-03T17:14:43Z",
-   "tag": "EARNINGS",
-   "headline": "Lands' End Q3 gross margin 41.7% vs 51.8%; adjusted EBITDA $0.5M vs $30.3M",
-   "take": "Lands' End said third-quarter gross profit was $124.5 million versus $164.5 million, a gross margin of 41.7% compared with 51.8% a year earlier. Adjusted EBITDA was $0.5 million, a decrease of 98% from $30.3 million. For the fourth quarter, the company guided net revenue of $440.0 million to $470.0 million. AlphaGen read: the margin drop explains most of the earnings swing.",
-   "source_name": "Lands' End (GlobeNewswire release)",
-   "source_url": "https://www.globenewswire.com/news-release/2026/12/03/3414565/30720/en/lands-end-announces-third-quarter-fiscal-2026-results.html",
-   "ticker": "NASDAQ:LE",
-   "checked": "2026-12-03T16:52:43Z"
-  },
-  {
-   "id": "2026-12-03-fred-sofr-dec2",
-   "time": "2026-12-03T17:24:43Z",
-   "tag": "RATES",
-   "headline": "FRED: SOFR 3.99% on Dec. 2, down from 4.03% on Nov. 30",
-   "take": "The Secured Overnight Financing Rate was 3.99% on Dec. 2, per FRED, after 4.02% on Dec. 1 and 4.03% on Nov. 30. That is a 4 bp decline over two sessions. AlphaGen read: overnight funding rates eased at the start of December after the month-end reading.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis",
-   "source_url": "https://fred.stlouisfed.org/series/SOFR",
-   "checked": "2026-12-03T16:52:43Z"
-  },
-  {
-   "id": "2026-12-03-safran-theon-70p1pct-eur47-block-then-tender-offer",
-   "time": "2026-12-03T15:46:21Z",
-   "tag": "DEALS",
-   "headline": "Safran to buy 70.1% of THEON at EUR 47.00 a share, then launch tender offer",
-   "take": "Safran and THEON said Dec. 3 that Safran will acquire a 70.1% stake from Venetus Limited and CHRE Investments Ltd, both controlled by founder and CEO Christian Hadjiminas, for total base consideration of about EUR 2.59B at EUR 47.00 per share (cum dividend). A mandatory cash tender offer for the remaining shares would follow at the same price once the block acquisition completes. AlphaGen read: this is a European defense-optronics consolidation priced on a multiple of forward EBITDA, not on current earnings.",
-   "source_name": "Safran and THEON (joint press release, GlobeNewswire)",
-   "source_url": "https://www.globenewswire.com/news-release/2026/12/03/3414447/0/en/safran-to-acquire-70-1-stake-in-theon-with-intention-to-acquire-full-ownership.html",
-   "ticker": "AMS:THEON",
-   "checked": "2026-12-03T15:45:21Z"
   }
  ]
 }
