@@ -1,6 +1,66 @@
 {
-  "updated": "2026-12-10T23:39:34Z",
+  "updated": "2026-12-11T00:44:24Z",
   "items": [
+    {
+      "id": "2026-12-11-fed-open-meeting-dec10-final-capital-rules-gsib-surcharge",
+      "time": "2026-12-11T00:46:24Z",
+      "tag": "FED",
+      "headline": "Fed's Dec. 10 open meeting took up final capital rules and GSIB surcharge",
+      "take": "The Federal Reserve Board's notice for its 10:00 a.m. ET open meeting on Dec. 10 lists one agenda item: discussion of final rules revising risk-based capital requirements for the largest, most internationally active banking organizations and other banks subject to the capital rule, plus adjustments to the surcharge for U.S. global systemically important banking organizations (GSIBs) and related reports. The page links a press release titled \"Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system\" and statements from seven Board members. The notice itself carries no ratios or effective dates, so those details sit in the linked fact sheet and rule texts.",
+      "source_name": "Federal Reserve Board (Notice of Open Board Meeting, Dec. 10, 2026)",
+      "source_url": "https://www.federalreserve.gov/aboutthefed/boardmeetings/20261210open.htm",
+      "checked": "2026-12-11T00:44:24Z"
+    },
+    {
+      "id": "2026-12-11-fred-10y-2y-spread-0p15-dec10-from-0p14",
+      "time": "2026-12-11T00:54:24Z",
+      "tag": "RATES",
+      "headline": "FRED: 10-year minus 2-year Treasury spread 0.15 pts on Dec. 10, from 0.14",
+      "take": "FRED's 10-year minus 2-year Treasury constant-maturity spread was 0.15 percentage points on Dec. 10, up from 0.14 on Dec. 9 and 0.18 on Dec. 8. It was 0.22 on Dec. 4 and Dec. 7. Even after the one-day uptick, the gap is 7 basis points narrower than on Dec. 7.",
+      "source_name": "Federal Reserve Bank of St. Louis (FRED, T10Y2Y)",
+      "source_url": "https://fred.stlouisfed.org/series/T10Y2Y",
+      "checked": "2026-12-11T00:44:24Z"
+    },
+    {
+      "id": "2026-12-11-fred-breakevens-dec10-10y-2p13-5y-2p14",
+      "time": "2026-12-11T01:02:24Z",
+      "tag": "RATES",
+      "headline": "FRED: 10-year breakeven inflation 2.13% on Dec. 10, up 2bp; 5-year 2.14%",
+      "take": "FRED shows the 10-year breakeven inflation rate at 2.13% on Dec. 10, up from 2.11% on Dec. 9, while the 5-year breakeven was unchanged at 2.14%. On Dec. 2 the 10-year read 2.16% and the 5-year 2.19%. Market-implied inflation compensation has stayed within 2.11%-2.16% on the 10-year so far in December.",
+      "source_name": "Federal Reserve Bank of St. Louis (FRED, T10YIE and T5YIE)",
+      "source_url": "https://fred.stlouisfed.org/series/T10YIE",
+      "checked": "2026-12-11T00:44:24Z"
+    },
+    {
+      "id": "2026-12-11-fred-ecb-deposit-rate-2p50-dec10-since-sep16",
+      "time": "2026-12-11T01:10:24Z",
+      "tag": "GLOBAL",
+      "headline": "FRED: ECB deposit facility rate 2.50% on Dec. 10, in place since Sept. 16",
+      "take": "FRED's series for the ECB deposit facility rate shows 2.50% on Dec. 10, the level in place since Sept. 16, when it rose from 2.25%. The series shows 2.25% from June 17 and 2.00% from June 11, 2025 before that. The rate is now 50 basis points above its 2.00% level of a year ago.",
+      "source_name": "Federal Reserve Bank of St. Louis (FRED, ECBDFR; European Central Bank data)",
+      "source_url": "https://fred.stlouisfed.org/series/ECBDFR",
+      "checked": "2026-12-11T00:44:24Z"
+    },
+    {
+      "id": "2026-12-11-fred-fed-total-assets-6p743t-dec9-up-5p3b",
+      "time": "2026-12-11T01:18:24Z",
+      "tag": "FED",
+      "headline": "FRED: Fed total assets $6.743T on Dec. 9, up $5.3B on the week",
+      "take": "The Federal Reserve's total assets were $6,743.1 billion on Dec. 9, up $5.3 billion from $6,737.8 billion on Dec. 2, according to FRED's weekly series. That is $11.1 billion above the Nov. 25 level of $6,732.0 billion. The balance sheet has stayed within a range of about $27 billion since Oct. 28.",
+      "source_name": "Federal Reserve Bank of St. Louis (FRED, WALCL; Fed H.4.1)",
+      "source_url": "https://fred.stlouisfed.org/series/WALCL",
+      "checked": "2026-12-11T00:44:24Z"
+    },
+    {
+      "id": "2026-12-11-fred-credit-spreads-dec9-bb-2p17-ccc-13p69-bbb-1p20",
+      "time": "2026-12-11T01:26:24Z",
+      "tag": "CREDIT",
+      "headline": "FRED: CCC spread 13.69 pts and BB 2.17 on Dec. 9; BBB unchanged at 1.20",
+      "take": "ICE BofA option-adjusted spreads on FRED for Dec. 9: CCC and lower at 13.69 percentage points, up 10 bp from 13.59 on Dec. 8 and 16 bp from 13.53 on Dec. 1; BB at 2.17, up 3 bp; BBB unchanged at 1.20. The lowest-rated tier moved most while BBB held steady.",
+      "source_name": "Federal Reserve Bank of St. Louis (FRED, ICE BofA indices)",
+      "source_url": "https://fred.stlouisfed.org/series/BAMLH0A3HYC",
+      "checked": "2026-12-11T00:44:24Z"
+    },
     {
       "id": "2026-12-10-ecb-elderson-credit-watchlist-cre-leveraged-borrowers",
       "time": "2026-12-10T23:44:34Z",
@@ -5035,66 +5095,6 @@
       "source_url": "https://www.sec.gov/Archives/edgar/data/927653/000092765326000295/0000927653-26-000295-index.htm",
       "ticker": "NYSE:MCK",
       "checked": "2026-12-03T13:44:00Z"
-    },
-    {
-      "id": "2026-12-03-ecb-lane-10y-ois-65bp-above-2024-average-term-premium-not-de-anchoring",
-      "time": "2026-12-03T14:21:00Z",
-      "tag": "GLOBAL",
-      "headline": "ECB's Lane: euro-area 10-year OIS rate about 65 bp above its 2024 average",
-      "take": "ECB Executive Board member Philip Lane said in a Dec. 2 Frankfurt lecture that the ten-year euro area OIS rate is now about 65 basis points above its 2024 average, with longer-term yields rising steadily since 2024 in what appears to be a global trend. He said the far-forward component does not appear to reflect de-anchored inflation expectations and mainly reflects a higher term premium. AlphaGen read: Lane said the policy implications depend on the persistence of these moves and their effect on the medium-term inflation outlook.",
-      "source_name": "European Central Bank, speech by Philip R. Lane (Dec. 2, 2026)",
-      "source_url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html",
-      "checked": "2026-12-03T13:44:00Z"
-    },
-    {
-      "id": "2026-12-03-fred-on-rrp-0p876b-dec2-from-0p570b-dec1-10y-breakeven-2p16",
-      "time": "2026-12-03T14:27:00Z",
-      "tag": "RATES",
-      "headline": "FRED: reverse repo $0.876B on Dec. 2, up from $0.570B; 10-year breakeven 2.16%",
-      "take": "FRED shows overnight reverse repo take-up of $0.876 billion on Dec. 2, up $0.306 billion from $0.570 billion on Dec. 1 and $0.242 billion on Nov. 30. The 10-year breakeven inflation rate was 2.16% on Dec. 2, down from 2.18% on Dec. 1, and SOFR was 3.99%. AlphaGen read: reverse repo usage remains under $1 billion on each of these dates.",
-      "source_name": "FRED, Federal Reserve Bank of St. Louis (RRPONTSYD, T10YIE, SOFR)",
-      "source_url": "https://fred.stlouisfed.org/series/RRPONTSYD",
-      "checked": "2026-12-03T13:44:00Z"
-    },
-    {
-      "id": "2026-12-03-beige-book-8-of-12-districts-slight-to-moderate-growth-4-no-change",
-      "time": "2026-12-03T12:40:47Z",
-      "tag": "FED",
-      "headline": "Beige Book: eight of 12 Districts report slight to moderate growth, four no change",
-      "take": "The Federal Reserve's November 2026 Beige Book says eight of the twelve Districts reported growth in the slight to moderate range, while four reported no change. Overall, the majority of Districts expected slight to moderate growth. AlphaGen read: with a third of Districts reporting no change, the report describes uneven activity ahead of the Dec. 9 FOMC decision.",
-      "source_name": "Federal Reserve Board, Beige Book (November 2026)",
-      "source_url": "https://www.federalreserve.gov/monetarypolicy/files/BeigeBook_20261125.pdf",
-      "checked": "2026-12-03T12:48:47Z"
-    },
-    {
-      "id": "2026-12-03-beige-book-consumer-spending-little-changed-construction-declined",
-      "time": "2026-12-03T12:54:47Z",
-      "tag": "MACRO",
-      "headline": "Beige Book: consumer spending little changed, construction down, factories up",
-      "take": "The Beige Book says consumer spending was little changed, as households remained price sensitive and were increasingly selective in discretionary purchases, and that auto sales softened. Construction activity declined amid higher borrowing costs and elevated construction costs, while manufacturing activity grew modestly overall. AlphaGen read: the report places the softness in discretionary spending and building rather than across the whole economy.",
-      "source_name": "Federal Reserve Board, Beige Book (November 2026)",
-      "source_url": "https://www.federalreserve.gov/monetarypolicy/files/BeigeBook_20261125.pdf",
-      "checked": "2026-12-03T12:48:47Z"
-    },
-    {
-      "id": "2026-12-03-beige-book-employment-rose-slightly-hiring-replace-attrition",
-      "time": "2026-12-03T13:08:47Z",
-      "tag": "MACRO",
-      "headline": "Beige Book: employment rose slightly, with hiring mostly to replace attrition",
-      "take": "The Beige Book says employment levels rose slightly on balance, with many firms reporting stable head counts and hiring primarily to replace attrition, and that labor supply generally remained stable. Hiring difficulties persisted for skilled and technical roles. AlphaGen read: the November jobs report is due Friday, Dec. 4 at 8:30 a.m. ET, the next official check on this description.",
-      "source_name": "Federal Reserve Board, Beige Book (November 2026)",
-      "source_url": "https://www.federalreserve.gov/monetarypolicy/files/BeigeBook_20261125.pdf",
-      "checked": "2026-12-03T12:48:47Z"
-    },
-    {
-      "id": "2026-12-03-beige-book-prices-rose-moderately-wages-benefits-uptick-input-costs-outpaced",
-      "time": "2026-12-03T13:22:47Z",
-      "tag": "MACRO",
-      "headline": "Beige Book: prices rose moderately; wages and benefits an uptick from modest",
-      "take": "The Beige Book says prices increased moderately overall, as in the prior reporting period, while wages and benefits rose moderately, an uptick from modest increases in the previous report. Input costs generally outpaced increases in selling prices, and contacts expected both expenses and prices to continue rising in the coming months. AlphaGen read: the report's mention of costs outpacing selling prices points to pressure on business margins.",
-      "source_name": "Federal Reserve Board, Beige Book (November 2026)",
-      "source_url": "https://www.federalreserve.gov/monetarypolicy/files/BeigeBook_20261125.pdf",
-      "checked": "2026-12-03T12:48:47Z"
     }
   ]
 }
