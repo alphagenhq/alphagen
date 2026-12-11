@@ -1,6 +1,78 @@
 {
- "updated": "2026-12-11T19:50:00Z",
+ "updated": "2026-12-11T20:38:00Z",
  "items": [
+  {
+   "id": "2026-12-11-fred-fed-total-assets-6p743t-dec9-up-5p3b-on-week",
+   "time": "2026-12-11T21:27:00Z",
+   "tag": "FED",
+   "headline": "FRED: Fed total assets $6.743 trillion on Dec. 9, up $5.3 billion on the week",
+   "take": "Federal Reserve total assets were $6,743,107 million on Dec. 9 versus $6,737,773 million on Dec. 2, a $5.3 billion increase. The level was $6,732,044 million on Nov. 25 and $6,748,145 million on Nov. 4, so the balance sheet has stayed in a narrow band over the period.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis",
+   "source_url": "https://fred.stlouisfed.org/series/WALCL",
+   "checked": "2026-12-11T20:38:00Z"
+  },
+  {
+   "id": "2026-12-11-fred-sofr-4p15-dec10-up-24bp-from-3p91",
+   "time": "2026-12-11T21:19:00Z",
+   "tag": "RATES",
+   "headline": "FRED: SOFR 4.15% on Dec. 10, up 24bp from 3.91% a day earlier",
+   "take": "The Secured Overnight Financing Rate was 4.15% on Dec. 10 versus 3.91% on Dec. 9, a 24 basis point rise, after holding at 3.91% on Dec. 7, 8 and 9. Overnight reverse repo take-up on Dec. 10 was also elevated at $2.645 billion. A one-day jump after a flat week is the kind of funding-market move worth watching for repeats.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis",
+   "source_url": "https://fred.stlouisfed.org/series/SOFR",
+   "checked": "2026-12-11T20:38:00Z"
+  },
+  {
+   "id": "2026-12-11-boe-pra-funded-reinsurance-rules-final-effective-jul-2027",
+   "time": "2026-12-11T21:11:00Z",
+   "tag": "GLOBAL",
+   "headline": "Bank of England's PRA finalises higher capital rules for funded reinsurance",
+   "take": "The Prudential Regulation Authority said on Dec. 11 it finalised rules that increase the capital UK life insurers must hold for funded reinsurance arrangements, taking effect from 1 July 2027. The final policy gives firms more ways to reduce the capital charge through specific contractual protections than originally proposed. The rules target a build-up of underestimated risk in annuity-backed reinsurance deals.",
+   "source_name": "Bank of England",
+   "source_url": "https://www.bankofengland.co.uk/news/2026/december/new-rules-ensure-safeguards-for-insurers-use-of-funded-reinsurance",
+   "checked": "2026-12-11T20:38:00Z"
+  },
+  {
+   "id": "2026-12-11-cigna-reaffirms-2026-adjusted-eps-at-least-30p60",
+   "time": "2026-12-11T21:03:00Z",
+   "tag": "EARNINGS",
+   "headline": "Cigna reaffirms 2026 adjusted EPS of at least $30.60 in Dec. 11 8-K",
+   "take": "Cigna Group said in an 8-K (Item 7.01) that officials expect to reaffirm full-year 2026 consolidated adjusted income from operations of at least $30.60 per share in investor meetings over the next several weeks. The company said the outlook was first given in its Nov. 5, 2026 press release and call. It is a reaffirmation, not a change in guidance.",
+   "source_name": "SEC EDGAR, CI Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1739940/000114036126047735/0001140361-26-047735.txt",
+   "ticker": "NYSE:CI",
+   "checked": "2026-12-11T20:38:00Z"
+  },
+  {
+   "id": "2026-12-11-nxp-guarantees-40pct-vsmc-singapore-loan-480m",
+   "time": "2026-12-11T20:55:00Z",
+   "tag": "EQUITIES",
+   "headline": "NXP guarantees 40% of VSMC Singapore loan, max principal exposure about $480M",
+   "take": "In an 8-K filed Dec. 11, NXP Semiconductors said its subsidiary NXP B.V. signed a guarantee on Dec. 7 in favor of Singapore's Economic Development Board covering 40% of VisionPower Semiconductor Manufacturing Company's payment obligations under a ten-year term loan facility. Maximum principal exposure is approximately $480 million plus its proportionate share of interest and fees; NXP holds an indirect 40% stake in the unconsolidated joint venture. The guarantee is contingent, so it matters only if VSMC fails to meet its obligations.",
+   "source_name": "SEC EDGAR, NXPI Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1413447/000141344726000066/0001413447-26-000066.txt",
+   "ticker": "NASDAQ:NXPI",
+   "checked": "2026-12-11T20:38:00Z"
+  },
+  {
+   "id": "2026-12-11-cook-fsr-ai-top-cited-risk-private-credit-commitments",
+   "time": "2026-12-11T20:47:00Z",
+   "tag": "FED",
+   "headline": "Cook: AI was the top risk cited in latest Financial Stability Report survey",
+   "take": "Cook said AI was the top-cited risk among participants in the New York Fed market-contacts survey behind the latest Financial Stability Report, with respondents pointing to equity valuations and corrections, cybersecurity, and complex financing. She added that the November report showed bank commitments to private equity, business development companies and private credit continued to grow rapidly through the second quarter. The Fed is pairing its vulnerability framework with more scenario-based analysis, so AI-linked financing is likely to stay a focus of its stability work.",
+   "source_name": "Federal Reserve Board",
+   "source_url": "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm",
+   "checked": "2026-12-11T20:38:00Z"
+  },
+  {
+   "id": "2026-12-11-cook-financial-stability-conference-may-21-2027",
+   "time": "2026-12-11T20:39:00Z",
+   "tag": "FED",
+   "headline": "Fed's Cook announces new annual financial stability conference for May 21, 2027",
+   "take": "Governor Lisa Cook said in a Dec. 11 speech to the New York Association for Business Economics that the Board will hold a new annual financial stability conference on May 21, 2027, to be livestreamed for the public. She said that while the system is in a period of elevated volatility, it \"remains resilient,\" citing strong household and business balance sheets and high bank capital. The conference signals a bigger outside-research role in how the Fed monitors financial-system risk.",
+   "source_name": "Federal Reserve Board",
+   "source_url": "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm",
+   "checked": "2026-12-11T20:38:00Z"
+  },
   {
    "id": "2026-12-11-treasury-operation-economic-outcast-oil-network-dec8",
    "time": "2026-12-11T20:35:00Z",
@@ -5019,79 +5091,6 @@
    "source_name": "BLS, The Employment Situation - October 2026",
    "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
    "checked": "2026-12-04T02:39:23Z"
-  },
-  {
-   "id": "2026-12-03-bls-ppi-oct-final-demand-goods-12mo-10p2-largest-since-oct-2022-10p5",
-   "time": "2026-12-04T03:29:00Z",
-   "tag": "MACRO",
-   "headline": "BLS PPI: final demand goods up 10.2% over 12 months to October, largest since Oct 2022",
-   "take": "BLS reports the index for final demand goods increased 10.2 percent for the 12 months ended in October, the largest 12-month rise since a 10.5 percent advance in October 2022. In October alone final demand goods rose 0.5 percent after a 2.5 percent rise in September, while overall final demand rose 0.3 percent. AlphaGen read: the 12-month goods figure sits above the 6.5 percent rise for all final demand, so goods are driving producer-price inflation.",
-   "source_name": "BLS, Producer Price Index - October 2026",
-   "source_url": "https://www.bls.gov/news.release/ppi.nr0.htm",
-   "checked": "2026-12-04T02:39:23Z"
-  },
-  {
-   "id": "2026-12-03-bea-q3-gdp-revision-software-goods-health-care",
-   "time": "2026-12-04T01:55:00Z",
-   "tag": "MACRO",
-   "headline": "BEA: Q3 GDP revision led by software investment and goods; health care revised down",
-   "take": "BEA's Nov. 25 second estimate raised Q3 real GDP growth to 4.3% from 3.4%, a 0.9-point upward revision that it attributes primarily to investment and consumer spending. The investment revision was led by intellectual property products, notably software, based primarily on revisions to BLS's Producer Price Index for system and application software publishing. Within consumer spending, goods were revised up while services were revised down, with health care the largest downward contributor. AlphaGen read: part of the investment upgrade traces to a price-index input, so the third estimate due Dec. 23 is worth watching.",
-   "source_name": "BEA, GDP (Second Estimate) and Corporate Profits, 3rd Quarter 2026",
-   "source_url": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026",
-   "checked": "2026-12-04T01:45:10Z"
-  },
-  {
-   "id": "2026-12-03-bea-q3-pce-prices-2p1-core-2p5-third-estimate-dec-23",
-   "time": "2026-12-04T02:05:00Z",
-   "tag": "MACRO",
-   "headline": "BEA: Q3 PCE price index unrevised at 2.1%, core 2.5%; third GDP estimate Dec. 23",
-   "take": "BEA's second estimate leaves the third-quarter PCE price index up 2.1% at an annual rate and the index excluding food and energy up 2.5%, both unchanged from the advance estimate. The price index for gross domestic purchases was revised down 0.3 point to 2.7%. BEA's next GDP release, the third estimate with industries, corporate profits and state GDP, is scheduled for Dec. 23 at 8:30 a.m. EST. AlphaGen read: these are quarterly annualized rates, a different measure from the 12-month October PCE rates of 3.8% and 3.3%.",
-   "source_name": "BEA, GDP (Second Estimate) and Corporate Profits, 3rd Quarter 2026",
-   "source_url": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026",
-   "checked": "2026-12-04T01:45:10Z"
-  },
-  {
-   "id": "2026-12-03-bls-oct-real-earnings-production-workers-weekly-down-0p3",
-   "time": "2026-12-04T02:15:00Z",
-   "tag": "MACRO",
-   "headline": "BLS: October real weekly earnings for production workers fell 0.3% on a shorter workweek",
-   "take": "In BLS's real earnings release of Nov. 10, real average hourly earnings for production and nonsupervisory employees rose 0.1% from September to October, seasonally adjusted, on a 0.4% gain in hourly earnings and a 0.3% rise in CPI-W. Real average weekly earnings for that group decreased 0.3%, with the average workweek down 0.3%. For all employees, real hourly and weekly earnings were unchanged. AlphaGen read: the shorter workweek, not hourly pay, accounts for the weekly drop; the November release is due Dec. 10 at 8:30 a.m. ET.",
-   "source_name": "BLS, Real Earnings Summary, October 2026",
-   "source_url": "https://www.bls.gov/news.release/realer.nr0.htm",
-   "checked": "2026-12-04T01:45:10Z"
-  },
-  {
-   "id": "2026-12-03-mck-delayed-draw-loan-ticking-fee-prepayment-terms",
-   "time": "2026-12-04T02:25:00Z",
-   "tag": "CREDIT",
-   "headline": "McKesson's $3.0B term loan: 0.07% ticking fee, bond proceeds must cut commitments",
-   "take": "McKesson's Nov. 30 credit agreement for a $3.0 billion senior unsecured delayed draw term loan carries a ticking fee of 0.07% per annum on undrawn commitments, accruing from 120 days after closing. Under the agreement, 100% of net proceeds from any bond or note issuance, other than up to $1.2 billion of senior notes, must first reduce undrawn commitments and then prepay borrowings. AlphaGen read: a later bond deal beyond that $1.2 billion carve-out would shrink or repay the loan, so the facility is tied to the company's capital-markets activity.",
-   "source_name": "SEC EDGAR, MCK Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/927653/000092765326000295/0000927653-26-000295.txt",
-   "ticker": "NYSE:MCK",
-   "checked": "2026-12-04T01:45:10Z"
-  },
-  {
-   "id": "2026-12-03-hsy-built-outside-date-may-31-2027-aug-31-no-financing-condition",
-   "time": "2026-12-04T00:40:00Z",
-   "tag": "DEALS",
-   "headline": "Hershey-Built Brands deal: outside date May 31, 2027, no financing condition",
-   "take": "Hershey's Nov. 30 merger agreement with Built Brands, LLC lets either side terminate if the deal has not closed by May 31, 2027, a date that extends automatically to Aug. 31, 2027 if only HSR Act clearance is outstanding. Hershey's obligation to close is not subject to a financing condition, and its recovery for breaches of Built's representations after closing is limited to a buyer-side representations and warranties insurance policy, except in the case of fraud. AlphaGen read: the filing expects a first-quarter 2027 close, so the extended outside date is a backstop for antitrust review rather than the base case.",
-   "source_name": "SEC EDGAR, HSY Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/47111/000162828026076897/0001628280-26-076897.txt",
-   "ticker": "NYSE:HSY",
-   "checked": "2026-12-04T00:38:55Z"
-  },
-  {
-   "id": "2026-12-03-dg-q3-repurchased-300m-2p3m-shares-1p1b-remaining-100-new-stores",
-   "time": "2026-12-04T00:47:00Z",
-   "tag": "EARNINGS",
-   "headline": "Dollar General Q3: $300M buyback, 100 new U.S. stores, $1.1B authorization left",
-   "take": "Dollar General said it repurchased approximately $300 million of its common stock, or 2.3 million shares, in the third quarter of fiscal 2026, leaving $1.1 billion of remaining authorization. It opened 100 new stores in the United States and one in Mexico, remodeled 641 stores through Project Renovate and 667 through Project Elevate, and relocated 5. AlphaGen read: the release now guides fiscal 2026 share repurchases of up to $700 million and net sales growth of about 4.1% to 4.3%, versus 4.0% to 4.3% before.",
-   "source_name": "Dollar General Corporation (SEC 8-K Exhibit 99)",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/29534/000110465926134075/tm2630604d1_ex99.htm",
-   "ticker": "NYSE:DG",
-   "checked": "2026-12-04T00:38:55Z"
   }
  ]
 }
