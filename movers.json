@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-10T17:44:37Z",
+  "updated": "2026-12-11T14:44:36Z",
   "items": [
+    {
+      "id": "2026-12-11-COST",
+      "time": "2026-12-11T14:45:36Z",
+      "ticker": "COST",
+      "name": "Costco Wholesale",
+      "headline": "Q1 net sales up 12.7% with total-company comps up 11.0%",
+      "catalyst": "Dec. 10 8-K (Item 2.02) with Q1 fiscal 2027 results.",
+      "thesis": "Costco reported first-quarter net sales of $74.36 billion, up 12.7% from $65.98 billion a year earlier, and diluted EPS of $5.66 versus $4.50. The release cites a $0.26 per share benefit from IEEPA tariff refunds, net of partial reinvestment in member values, plus tax benefits in the quarter.",
+      "source_name": "Costco Wholesale Corp. (Form 8-K, Exhibit 99.1)",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/costex9918-k121026.htm",
+      "checked": "2026-12-11T14:44:36Z"
+    },
     {
       "id": "2026-12-10-AVGO",
       "time": "2026-12-10T17:44:37Z",

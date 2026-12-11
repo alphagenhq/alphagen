@@ -1,6 +1,68 @@
 {
-  "updated": "2026-12-11T13:44:11Z",
+  "updated": "2026-12-11T14:44:36Z",
   "items": [
+    {
+      "id": "2026-12-11-fred-treasury-curve-week-dec2-dec9-2y-minus8-10y-minus15-30y-minus11",
+      "time": "2026-12-11T14:46:36Z",
+      "tag": "RATES",
+      "headline": "FRED: Dec. 2 to Dec. 9, 2-year yield fell 8bp, 10-year 15bp, 30-year 11bp",
+      "take": "Daily Treasury constant-maturity yields on Dec. 9 were 4.78% (2-year), 4.92% (10-year) and 5.31% (30-year), versus 4.86%, 5.07% and 5.42% on Dec. 2. AlphaGen read: the 10-year fell the most of the three, so the 10-year minus 2-year gap narrowed over the week.",
+      "source_name": "FRED, Federal Reserve Bank of St. Louis (DGS10)",
+      "source_url": "https://fred.stlouisfed.org/series/DGS10",
+      "checked": "2026-12-11T14:44:36Z"
+    },
+    {
+      "id": "2026-12-11-fred-10y-real-yield-fell-10bp-dec2-dec9-breakeven-2p11",
+      "time": "2026-12-11T14:55:36Z",
+      "tag": "RATES",
+      "headline": "FRED: 10-year real yield down 10bp to 2.81% from Dec. 2 to Dec. 9; breakeven 2.11%",
+      "take": "The 10-year TIPS real yield was 2.81% on Dec. 9 against 2.91% on Dec. 2, while the 10-year breakeven was 2.11% on Dec. 9. The 10-year nominal yield fell 15bp over the same span, so about 10bp of the drop came through the real-yield component by simple subtraction. AlphaGen read: most of the week's decline in long yields was in real rates rather than inflation compensation.",
+      "source_name": "FRED, Federal Reserve Bank of St. Louis (DFII10)",
+      "source_url": "https://fred.stlouisfed.org/series/DFII10",
+      "checked": "2026-12-11T14:44:36Z"
+    },
+    {
+      "id": "2026-12-11-fred-jobless-claims-four-week-average-191750-week-dec5",
+      "time": "2026-12-11T15:04:36Z",
+      "tag": "MACRO",
+      "headline": "FRED: jobless claims four-week average 191,750 in week ended Dec. 5, from 194,000",
+      "take": "Initial claims were 193,000 in the week ended Dec. 5, after 181,000, 191,000 and 202,000 in the three prior weeks. AlphaGen's four-week average of 191,750 compares with 194,000 for the four weeks ended Nov. 28. AlphaGen read: the weekly bounce did not lift the smoothed figure.",
+      "source_name": "FRED, Federal Reserve Bank of St. Louis (ICSA)",
+      "source_url": "https://fred.stlouisfed.org/series/ICSA",
+      "checked": "2026-12-11T14:44:36Z"
+    },
+    {
+      "id": "2026-12-11-cost-q1-fy27-comps-us-12p2-canada-5p9-other-intl-9p9-digital-19p6",
+      "time": "2026-12-11T15:13:36Z",
+      "tag": "EARNINGS",
+      "headline": "Costco Q1 comps: U.S. 12.2%, Canada 5.9%, other international 9.9%",
+      "take": "Costco's first-quarter fiscal 2027 release reports comparable sales of 12.2% in the U.S., 5.9% in Canada and 9.9% in other international. Excluding gasoline prices and foreign exchange the figures were 8.3%, 4.8% and 7.3%. Digitally enabled sales rose 19.6%, and Costco operated 951 warehouses. AlphaGen read: the U.S. showed the widest gap between reported and underlying comps, 3.9 points.",
+      "source_name": "Costco Wholesale Corp., Form 8-K Exhibit 99.1 (Dec. 10, 2026)",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/costex9918-k121026.htm",
+      "ticker": "NASDAQ:COST",
+      "checked": "2026-12-11T14:44:36Z"
+    },
+    {
+      "id": "2026-12-11-c-8k-item-502-dec10-officer-director-change",
+      "time": "2026-12-11T15:22:36Z",
+      "tag": "EQUITIES",
+      "headline": "Citigroup files 8-K Item 5.02 on Dec. 10 reporting an officer or director change",
+      "take": "Citigroup reported a change among its officers or directors in a Form 8-K (Item 5.02) filed at 5:16 p.m. ET on Dec. 10. AlphaGen read: Item 5.02 covers departures, appointments and compensation arrangements, so the filing itself is the place to read the specifics.",
+      "source_name": "SEC EDGAR, Citigroup Form 8-K",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/831001/000110465926136290/0001104659-26-136290-index.htm",
+      "ticker": "NYSE:C",
+      "checked": "2026-12-11T14:44:36Z"
+    },
+    {
+      "id": "2026-12-11-census-qss-q3-2026-seasonally-adjusted-estimates-revised",
+      "time": "2026-12-11T15:31:36Z",
+      "tag": "MACRO",
+      "headline": "Census: Quarterly Services Survey revises seasonally adjusted estimates with Q3 2026",
+      "take": "Census says seasonally adjusted quarterly services estimates were revised with the December 2026 release for the third quarter of 2026, reflecting historical corrections, new seasonal factors and results of the 2023 and 2024 Annual Integrated Economic Survey. Not seasonally adjusted estimates were revised with the November advance release. AlphaGen read: BEA uses this survey in its GDP estimates, so revisions can matter for later GDP vintages.",
+      "source_name": "Census Bureau, Quarterly Services Survey",
+      "source_url": "https://www.census.gov/services/index.html",
+      "checked": "2026-12-11T14:44:36Z"
+    },
     {
       "id": "2026-12-11-cbo-nov-deficit-184b-fytd-588b-vs-458b",
       "time": "2026-12-11T13:46:11Z",
@@ -5031,66 +5093,6 @@
       "source_name": "ECB",
       "source_url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html",
       "checked": "2026-12-03T19:44:41Z"
-    },
-    {
-      "id": "2026-12-03-ecb-lane-2019-vs-2026-policy-rates-main-instrument-balance-sheet-long-yields",
-      "time": "2026-12-03T20:22:41Z",
-      "tag": "GLOBAL",
-      "headline": "ECB's Lane: policy rates again main tool; outside forces matter more for long yields",
-      "take": "Philip Lane contrasted 2019, when negative rates and forward guidance shaped expectations of short-term rates and asset purchases compressed term premia, with today, when policy rates are again the ECB's main active instrument. He said the ECB's influence on the yield curve is most direct at short and medium-term maturities, and that balance sheet normalisation continues to influence long-term yields but forces beyond domestic monetary policy are currently more important. AlphaGen read: the remarks were made in a Dec. 2 lecture at the Frankfurt School of Finance & Management.",
-      "source_name": "ECB",
-      "source_url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html",
-      "checked": "2026-12-03T19:44:41Z"
-    },
-    {
-      "id": "2026-12-03-fred-euro-1p0894-nov23-lowest-since-apr-2025",
-      "time": "2026-12-03T18:47:27Z",
-      "tag": "FX",
-      "headline": "FRED: dollar-per-euro rate 1.0894 on Nov. 23, lowest since April 2, 2025",
-      "take": "The euro bought $1.0894 on Nov. 23, down from $1.1217 on Nov. 4 (2.9% lower) and $1.1506 on Nov. 21, 2025 (5.3% lower), according to the Federal Reserve's H.10 rate carried on FRED series DEXUSEU. It is the lowest reading since $1.0868 on April 2, 2025. AlphaGen read: the rate was lower at each of the Nov. 4, 12, 16 and 23 readings (1.1217, 1.1056, 1.1004, 1.0894).",
-      "source_name": "FRED, Federal Reserve Bank of St. Louis (Board of Governors H.10, DEXUSEU)",
-      "source_url": "https://fred.stlouisfed.org/series/DEXUSEU",
-      "checked": "2026-12-03T18:44:27Z"
-    },
-    {
-      "id": "2026-12-03-fred-new-home-months-supply-oct-8p0-sep-9p3",
-      "time": "2026-12-03T18:58:27Z",
-      "tag": "HOUSING",
-      "headline": "FRED: new-home months' supply 8.0 in October, down from 9.3 in September",
-      "take": "The monthly supply of new houses was 8.0 in October, down from 9.3 in September and 8.5 in August, according to FRED series MSACSR (U.S. Census Bureau and HUD). A year earlier, October 2025 was 9.0. AlphaGen read: the series swings by a full month or more from one report to the next, so one reading is not a trend.",
-      "source_name": "FRED, Federal Reserve Bank of St. Louis (Census Bureau/HUD, MSACSR)",
-      "source_url": "https://fred.stlouisfed.org/series/MSACSR",
-      "checked": "2026-12-03T18:44:27Z"
-    },
-    {
-      "id": "2026-12-03-ecb-lagarde-1pt-higher-return-pension-50pct-larger-life-expectancy-12-years",
-      "time": "2026-12-03T19:09:27Z",
-      "tag": "GLOBAL",
-      "headline": "ECB's Lagarde: 1-point higher return would leave a 65-year-old's pension pot about 50% larger",
-      "take": "In a Dec. 2 speech at EMERGE Europe in Amsterdam, ECB President Christine Lagarde said someone retiring today at 65 who invested a lump sum at 22 would have a pot roughly 50% larger had it earned an annual return one percentage point higher. She noted a child born in the EU today has a life expectancy more than 12 years longer than one born in 1960, and that EU households hold around EUR 10 trillion in low-yield bank deposits. AlphaGen read: small return gaps compound over decades, which is why fees and cash drag matter to long-term savers.",
-      "source_name": "European Central Bank",
-      "source_url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html",
-      "checked": "2026-12-03T18:44:27Z"
-    },
-    {
-      "id": "2026-12-03-bea-q3-gdp-second-estimate-4p3-up-from-3p4-final-sales-5p8",
-      "time": "2026-12-03T19:22:27Z",
-      "tag": "MACRO",
-      "headline": "BEA (Nov. 25 release): Q3 real GDP revised to 4.3% from 3.4%; private final sales 5.8%",
-      "take": "BEA's second estimate, released Nov. 25, put third-quarter real GDP growth at an annual rate of 4.3%, up 0.9 percentage point from the 3.4% advance estimate and from 2.2% in the second quarter. Real final sales to private domestic purchasers rose 5.8%, and the Q3 PCE price index rose 2.1% (2.5% excluding food and energy), unchanged from the prior estimate. AlphaGen read: BEA attributes the upward revision to investment and consumer spending.",
-      "source_name": "U.S. Bureau of Economic Analysis",
-      "source_url": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026",
-      "checked": "2026-12-03T18:44:27Z"
-    },
-    {
-      "id": "2026-12-03-fred-icsa-181k",
-      "time": "2026-12-03T17:42:49Z",
-      "tag": "MACRO",
-      "headline": "FRED: initial jobless claims 181,000 in week ended Nov. 28, lowest reading of 2026",
-      "take": "Initial claims were 181,000 in the week ended Nov. 28, down 10,000 from a revised 191,000 the week before, according to FRED's ICSA series. The reading is below every other weekly figure in the series for 2026 (48 weeks) and compares with 216,000 in the week ended Nov. 29, 2025, a 16.2% decline. AlphaGen read: layoffs stayed scarce going into Friday's November jobs report.",
-      "source_name": "FRED, Federal Reserve Bank of St. Louis (U.S. Department of Labor, ICSA)",
-      "source_url": "https://fred.stlouisfed.org/series/ICSA",
-      "checked": "2026-12-03T17:39:49Z"
     }
   ]
 }
