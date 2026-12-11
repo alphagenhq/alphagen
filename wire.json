@@ -1,6 +1,50 @@
 {
-  "updated": "2026-12-11T02:44:36Z",
+  "updated": "2026-12-11T03:43:57Z",
   "items": [
+    {
+      "id": "2026-12-11-adbe-fy26-ai-first-450m-triple-gaap-eps-18p27-ocf-10p45b",
+      "time": "2026-12-11T03:46:57Z",
+      "tag": "EARNINGS",
+      "headline": "Adobe FY26 AI-first revenue tops $450M, more than triple; GAAP EPS $18.27",
+      "take": "Adobe's release says FY26 AI-first revenue more than tripled to over $450 million, within FY2026 revenue of $26.64 billion, up 12% as reported. Diluted EPS for the year was $18.27 GAAP and $24.52 non-GAAP, and operating cash flow was $10.45 billion. AlphaGen read: at that $450 million floor, AI-first revenue is roughly 1.7% of FY26 revenue by AlphaGen calculation, so it is still small next to the subscription base.",
+      "source_name": "Adobe Inc., Form 8-K Exhibit 99.1 (Dec. 9, 2026)",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/adbeex991q426.htm",
+      "ticker": "NASDAQ:ADBE",
+      "checked": "2026-12-11T03:43:57Z"
+    },
+    {
+      "id": "2026-12-11-adbe-q1-fy27-targets-53rd-week-520m-creativity-flat",
+      "time": "2026-12-11T03:57:57Z",
+      "tag": "EARNINGS",
+      "headline": "Adobe Q1 FY27 revenue target $7.30B-$7.35B includes a 53rd week worth ~$520M",
+      "take": "Adobe targets Q1 FY2027 revenue of $7.30 billion to $7.35 billion and non-GAAP EPS of $7.30 to $7.35, noting FY2027 is a 53-week year whose extra week falls in Q1 and adds approximately $520 million. For the full year it expects ending ARR to grow about 3% and Creativity subscription revenue to be relatively flat, with Productivity up high single digits and CXO up low double digits. AlphaGen read: removing the extra week's ~$520 million leaves a Q1 range of about $6.78 billion to $6.83 billion on a 52-week basis, by AlphaGen calculation.",
+      "source_name": "Adobe Inc., Form 8-K Exhibit 99.1 (Dec. 9, 2026)",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/adbeex991q426.htm",
+      "ticker": "NASDAQ:ADBE",
+      "checked": "2026-12-11T03:43:57Z"
+    },
+    {
+      "id": "2026-12-11-avgo-q4-nongaap-op-income-23p55b-up-98-gaap-ni-15p72b",
+      "time": "2026-12-11T04:08:57Z",
+      "tag": "EARNINGS",
+      "headline": "Broadcom Q4 non-GAAP operating income $23.55B, up 98%; GAAP net income $15.72B",
+      "take": "Broadcom's release shows fourth-quarter fiscal 2026 non-GAAP operating income of $23,551 million against $11,921 million a year earlier, up 98%, and GAAP net income of $15,719 million, up 85% from $8,518 million. Revenue was $35,442 million, so non-GAAP operating margin works out to 66.4% versus 66.2% a year ago by AlphaGen calculation. AlphaGen read: profit grew in line with revenue rather than faster, consistent with the company's stated aim of holding a 66% non-GAAP operating margin in Q1 fiscal 2027.",
+      "source_name": "Broadcom Inc., Form 8-K Exhibit 99.1 (Dec. 9, 2026)",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+      "ticker": "NASDAQ:AVGO",
+      "checked": "2026-12-11T03:43:57Z"
+    },
+    {
+      "id": "2026-12-11-snps-q1-fy27-targets-rev-2p825-2p875b-nongaap-eps-5p24-5p30",
+      "time": "2026-12-11T04:19:57Z",
+      "tag": "EARNINGS",
+      "headline": "Synopsys targets Q1 FY27 revenue $2.825B-$2.875B and non-GAAP EPS $5.24-$5.30",
+      "take": "Synopsys' release gives first-quarter fiscal 2027 targets of $2,825 million to $2,875 million in revenue and non-GAAP EPS of $5.24 to $5.30, against a Q1 revenue target midpoint of $2,850 million by AlphaGen calculation. Fourth-quarter GAAP net income was $162.0 million versus $448.7 million a year earlier, a 63.9% decline by AlphaGen calculation, while non-GAAP net income rose to $850.1 million from $543.1 million. AlphaGen read: the quarterly targets carry the same export-control assumptions the company states for its full-year outlook.",
+      "source_name": "Synopsys, Inc., Form 8-K Exhibit 99.1 (Dec. 8, 2026)",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/883241/000119312526491035/d165275dex991.htm",
+      "ticker": "NASDAQ:SNPS",
+      "checked": "2026-12-11T03:43:57Z"
+    },
     {
       "id": "2026-12-11-eia-gas-storage-3811-bcf-wk-dec4",
       "time": "2026-12-11T02:50:00Z",
@@ -5049,46 +5093,6 @@
       "source_name": "Cleveland-Cliffs Inc. (Form 8-K, Item 5.02)",
       "source_url": "https://www.sec.gov/Archives/edgar/data/764065/000076406526000119/0000764065-26-000119.txt",
       "ticker": "NYSE:CLF",
-      "checked": "2026-12-03T14:39:45Z"
-    },
-    {
-      "id": "2026-12-03-bea-county-gdp-2025-2131-counties-up-947-down-37-unchanged",
-      "time": "2026-12-03T15:05:45Z",
-      "tag": "MACRO",
-      "headline": "BEA: real GDP rose in 2,131 U.S. counties in 2025, fell in 947",
-      "take": "BEA's county release of Dec. 2 shows real GDP increased in 2,131 counties, decreased in 947 and was unchanged in 37 in 2025. Changes ranged from a 127.2% increase in Esmeralda County, NV to a 32.4% decline in Haskell County, KS, and New York County, NY had the largest level at $873.6 billion in 2017 chained dollars. AlphaGen read: the update also revised annual county GDP estimates for 2013 through 2024.",
-      "source_name": "U.S. Bureau of Economic Analysis",
-      "source_url": "https://www.bea.gov/news/2026/gdp-county-and-personal-income-county-2025",
-      "checked": "2026-12-03T14:39:45Z"
-    },
-    {
-      "id": "2026-12-03-bea-county-personal-income-2025-3087-counties-up-28-down-la-853p2b",
-      "time": "2026-12-03T15:11:45Z",
-      "tag": "MACRO",
-      "headline": "BEA: personal income rose in 3,087 counties in 2025; Los Angeles largest",
-      "take": "Personal income in current dollars increased in 3,087 counties and decreased in 28 in 2025, BEA said Dec. 2. Changes ranged from a 49.5% increase in Cochran County, TX to a 16.9% decline in Haskell County, KS, and Los Angeles County, CA had the highest level at $853.2 billion. AlphaGen read: county personal income estimates from 2009 to 2024 were revised in the same annual update.",
-      "source_name": "U.S. Bureau of Economic Analysis",
-      "source_url": "https://www.bea.gov/news/2026/gdp-county-and-personal-income-county-2025",
-      "checked": "2026-12-03T14:39:45Z"
-    },
-    {
-      "id": "2026-12-03-ecb-vujcic-keep-releasable-buffers-top-up-powers-never-used-ai-repricing-risk",
-      "time": "2026-12-03T15:17:45Z",
-      "tag": "GLOBAL",
-      "headline": "ECB's Vujčić: keep releasable bank buffers; top-up powers never used",
-      "take": "In a Dec. 2 Frankfurt speech, ECB Vice-President Boris Vujčić said euro area banks are safer, more profitable and more resilient than a decade ago, while financial stability risks remain elevated, citing stretched valuations and the risk of sudden repricing of AI-related assets, growing fiscal vulnerabilities and geopolitical uncertainty. He said the ECB has never used its macroprudential top-up powers, and cited research that for every one percentage point cut in buffer requirements, capital-constrained banks raised credit growth by about five percentage points. AlphaGen read: he said a financial-cycle downturn does not automatically call for releasing buffers, a strategy of keeping powder dry.",
-      "source_name": "European Central Bank (Speech by Boris Vujčić)",
-      "source_url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html",
-      "checked": "2026-12-03T14:39:45Z"
-    },
-    {
-      "id": "2026-12-03-ecb-lane-zeit-wages-lag-inflation-2026-living-standards-not-regained-2027",
-      "time": "2026-12-03T15:23:45Z",
-      "tag": "MACRO",
-      "headline": "ECB's Lane: euro-area wages lag inflation in 2026; living standards recover by 2028",
-      "take": "Lane said wages this year will not rise as strongly as inflation, so the typical worker sees lower living standards, but next year inflation should be lower than average euro-area wage increases. He does not expect pre-shock living standards to be fully regained by 2027, but hopes for that in the course of 2028. AlphaGen read: he attributed the squeeze to the shock in the Middle East.",
-      "source_name": "European Central Bank (Interview with Philip R. Lane, Die Zeit)",
-      "source_url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html",
       "checked": "2026-12-03T14:39:45Z"
     }
   ]
