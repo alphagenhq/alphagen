@@ -1,6 +1,43 @@
 {
- "updated": "2026-12-11T12:39:01Z",
+ "updated": "2026-12-11T17:45:07Z",
  "items": [
+  {
+   "id": "2026-12-11-november-cpi-food-groceries-vs-restaurants",
+   "time": "2026-12-11T17:45:07Z",
+   "tag": "MACRO",
+   "title": "November CPI food: groceries up 3.1% on the year, restaurants 3.9%",
+   "dek": "Food rose 0.5% in November and 3.4% over twelve months; produce is up 6.7% while meats are up 1.0%.",
+   "key_points": [
+    "Food index +0.5% in November and +3.4% over 12 months (BLS).",
+    "Food at home +0.6% on the month, +3.1% on the year; food away from home +0.3% and +3.9%.",
+    "Fruits and vegetables +6.7% on the year vs. meats, poultry, fish and eggs +1.0%.",
+    "Full-service meals +4.2% and limited-service meals +3.6% over 12 months."
+   ],
+   "body": [
+    "BLS reported that the food index rose 0.5% in November, as it did in October, and 3.4% over the 12 months ending in November. Underneath that, the food at home index rose 0.6% on the month and 3.1% on the year, while food away from home rose 0.3% on the month and 3.9% on the year.",
+    {
+     "h": "Groceries: produce leads, protein lags"
+    },
+    "Five of the six major grocery groups increased in November. Other food at home rose 1.0%, helped by soups (+2.6%), and fruits and vegetables rose 1.5% on the month as tomatoes jumped 11.5%. Meats, poultry, fish and eggs rose 0.4%, nonalcoholic beverages 0.6% and cereals and bakery 0.5%. The one decline was dairy, down 0.7%, as cheese fell 2.6%.",
+    "Over twelve months the spread across groups is wide. Fruits and vegetables are up 6.7%, other food at home and nonalcoholic beverages are each up 3.5%, cereals and bakery are up 2.4%, dairy is up 1.1% and meats, poultry, fish and eggs are up 1.0%. The gap between the top and bottom groups is 5.7 percentage points, so a household's own grocery inflation depends heavily on what is in the cart.",
+    {
+     "h": "Restaurants: still running above groceries"
+    },
+    "Food away from home rose 3.9% over the last year, with full-service meals up 4.2% and limited-service meals up 3.6%. Both rose 0.3% in November. At 3.9% against 3.1% for groceries, restaurant prices are rising 0.8 points faster than grocery prices over twelve months.",
+    {
+     "h": "Where food sits in the broader picture"
+    },
+    "Food is not the main driver of the headline. The all items index fell 0.1% in November on a seasonally adjusted basis because the energy index declined 4.6%, led by an 8.6% drop in gasoline, but over twelve months the all items index is up 3.7% and the energy index is up 13.9%. The all items less food and energy index rose 0.2% on the month and 2.9% on the year. Food's 3.4% annual gain sits between the core and headline readings.",
+    "What this means for households: food prices rose 0.5% in November even as gasoline pulled the headline lower, so lower pump prices may be offsetting, not erasing, pressure on the grocery and restaurant budget. This is general education, not a forecast; the next CPI release, for December, is scheduled for Wednesday, January 13, 2027, at 8:30 a.m. ET."
+   ],
+   "sources": [
+    {
+     "name": "U.S. Bureau of Labor Statistics, Consumer Price Index news release (November 2026)",
+     "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
+    }
+   ],
+   "checked": "2026-12-11T17:45:07Z"
+  },
   {
    "id": "2026-12-11-morning-brief",
    "time": "2026-12-11T12:39:01Z",
