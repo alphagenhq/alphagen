@@ -1,7 +1,9 @@
 [build]
   publish = "."
   # Skip deploys when a push only touches GitHub automation files.
-  ignore = "git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- . ':(exclude).github'"
+  # Skip only when we can prove nothing outside .github changed. If Netlify has no
+  # cached commit (cache miss sets it equal to COMMIT_REF) or the ref is missing, build.
+  ignore = "[ -n \"$CACHED_COMMIT_REF\" ] && [ \"$CACHED_COMMIT_REF\" != \"$COMMIT_REF\" ] && git cat-file -e $CACHED_COMMIT_REF 2>/dev/null && git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- . ':(exclude).github'"
 
 # ---- Same-origin proxies to official data ----
 [[redirects]]
