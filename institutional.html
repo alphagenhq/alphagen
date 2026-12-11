@@ -24,7 +24,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500;62..125,600;62..125,700;62..125,800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="/assets/ag.css?v=19">
+<link rel="stylesheet" href="/assets/ag.css?v=20">
 </head>
 <body>
 <div class="statusbar"><div class="wrap"><span class="mkt" id="mkt"><i></i><b>NYSE</b></span><div class="crawl" id="crawl" aria-live="off"></div><span class="clock" id="clock"></span></div></div>
@@ -49,7 +49,7 @@
       <div class="eyebrow">AlphaGen Advisor Intelligence · For wealth managers and their advisors</div>
       <h1>Every advisor, ahead of <em>every client question.</em></h1>
       <p class="lede">Daily briefings built around your firm's own book, sent firm-wide so every advisor shares the same view and understands the why behind every move. Plus a research desk your team can email for any deep dive, research or client communication, with answers back in about 20 minutes on average.</p>
-      <div class="cta-row"><a class="btn" href="#pilot">Start a free two-week trial</a><a class="btn ghost" href="#sample">Read a sample briefing</a></div>
+      <div class="cta-row"><a class="btn big" href="#pilot">Start a free two-week trial →</a><a class="btn ghost" href="#sample">Read a sample briefing</a></div><p class="hero-fine">Free for two weeks · No card · Set up in one 15-minute call</p>
       <ul class="ai-trust"><li>Up to four briefings a day</li><li>Built on your firm's book</li><li>Research desk on call</li><li>No recommendations or price targets</li></ul>
     </div>
     <div class="ai-video" id="video">
@@ -66,6 +66,36 @@
   <div class="deskstats" data-deskstats="pieces,coverage,sources,companies,earnings,deals" style="margin-top:14px"></div>
   <p class="levels-note">Live counts from the AlphaGen research desk that powers every briefing.</p>
 </div>
+
+<section id="pilot" class="pilot-top">
+  <div class="wrap">
+    <div class="pilot">
+      <div>
+        <div class="eyebrow">Free two-week trial · No cost to try</div>
+        <h2 class="sec">Start your free trial in under a minute.</h2>
+        <p style="color:var(--steel)">Tell us who you are and we'll reach out to book a 15-minute intro call. Your team is live within days, tailored to your book.</p>
+        <ol class="pilot-steps"><li><b>Send this form</b><span>Takes under a minute</span></li><li><b>15-minute intro call</b><span>We learn your firm and your book</span></li><li><b>Briefings go live</b><span>Within days, research desk included</span></li></ol>
+        <ul class="ai-trust col"><li>No card, no contract, nothing to cancel</li><li>Every edition plus the research desk, ~20-minute average turnaround</li></ul>
+        <p class="fine">Prefer email? Reach the desk at <b style="color:var(--paper)">desk@alphagenresearch.com</b>.</p>
+      </div>
+      <form id="pilot-form" name="pilot" method="POST" data-netlify="true" netlify-honeypot="company_url">
+        <input type="hidden" name="form-name" value="pilot">
+        <p hidden><label>Leave blank <input name="company_url"></label></p>
+        <label>Name<input name="name" autocomplete="name" required></label>
+        <label>Work email<input type="email" name="email" autocomplete="email" required></label>
+        <label>Firm<input name="firm" autocomplete="organization" required></label>
+        <label>Phone (optional)<input type="tel" name="phone" autocomplete="tel" inputmode="tel" pattern="(.*[0-9]){7,}.*" title="Please enter a valid phone number" placeholder="(555) 555-0123"></label>
+        <label>Number of advisors<select name="size"><option>1–10</option><option>11–50</option><option>51–250</option><option>250+</option></select></label>
+        <label>Firm type<select name="firm_type"><option>Wealth management firm</option><option>Registered investment adviser</option><option>Broker-dealer</option><option>Family office</option><option>Bank or credit union</option><option>Other</option></select></label>
+        <label class="full">Plan<select name="tier"><option>Not sure yet</option><option>Base (2 briefings / day)</option><option>Moderate (3 briefings / day)</option><option>Most (4 briefings / day)</option></select></label>
+        <label class="full">Anything we should know? (optional)<textarea name="notes" rows="2"></textarea></label>
+        <div class="form-err" hidden>That didn't go through. Please email desk@alphagenresearch.com instead.</div>
+        <button class="btn big" type="submit">Start my free two-week trial →</button>
+        <p class="pilot-fine">No card required. We'll reply within one business day to book your intro call.</p>
+      </form>
+    </div>
+  </div>
+</section>
 
 <section>
   <div class="wrap">
@@ -186,6 +216,7 @@
   </div>
 </section>
 
+<section class="cta-band-sec"><div class="wrap"><div class="cta-band"><div><b>Want this in your advisors' inboxes tomorrow?</b><span>Free for two weeks. Every edition plus the research desk. No card, no contract.</span></div><a class="btn big" href="#pilot">Start my free trial →</a></div></div></section>
 <section id="roi">
   <div class="wrap">
     <div class="sec-head"><div><div class="eyebrow">Time back</div><h2 class="sec">What your team gets back</h2></div><p>Set the sliders to match your firm. The math runs live.</p></div>
@@ -236,6 +267,7 @@
   </div>
 </section>
 
+<section class="cta-band-sec"><div class="wrap"><div class="cta-band"><div><b>Not sure which plan fits?</b><span>Start the free trial and we'll help you pick on the intro call.</span></div><a class="btn big" href="#pilot">Start my free trial →</a></div></div></section>
 <section>
   <div class="wrap">
     <div class="sec-head"><div><div class="eyebrow">Questions firms ask</div><h2 class="sec">Built to fit how your firm works</h2></div></div>
@@ -262,34 +294,13 @@
     </div>
   </div>
 </section>
+<section class="cta-band-sec"><div class="wrap"><div class="cta-band"><div><b>Live in days. Free for two weeks.</b><span>One short form, one 15-minute call, and your advisors are briefed.</span></div><a class="btn big" href="#pilot">Start my free trial →</a></div></div></section>
 
-<section id="pilot">
-  <div class="wrap">
-    <div class="pilot">
-      <div>
-        <div class="eyebrow">Free two-week trial</div>
-        <h2 class="sec">Try Advisor Intelligence free with your team for two weeks.</h2>
-        <p style="color:var(--steel)">Tell us about your firm and we'll set up your team, tailored to your book. No card, no contract, nothing to cancel.</p>
-        <ul class="ai-trust col"><li>Every edition, tailored to your firm</li><li>Research desk included, ~20-minute average turnaround</li><li>No card, no contract</li></ul>
-        <p class="fine">Prefer email? Reach the desk at <b style="color:var(--paper)">desk@alphagenresearch.com</b>.</p>
-      </div>
-      <form id="pilot-form" name="pilot" method="POST" data-netlify="true" netlify-honeypot="company_url">
-        <input type="hidden" name="form-name" value="pilot">
-        <p hidden><label>Leave blank <input name="company_url"></label></p>
-        <label>Name<input name="name" autocomplete="name" required></label>
-        <label>Firm<input name="firm" autocomplete="organization" required></label>
-        <label>Work email<input type="email" name="email" autocomplete="email" required></label>
-        <label>Phone<input type="tel" name="phone" autocomplete="tel" inputmode="tel" pattern="(.*[0-9]){7,}.*" title="Please enter a valid phone number" placeholder="(555) 555-0123" required></label>
-        <label>Firm type<select name="firm_type"><option>Registered investment adviser</option><option>Broker-dealer</option><option>Wealth management team</option><option>Family office</option><option>Bank or credit union</option><option>Other</option></select></label>
-        <label>Number of advisors<select name="size"><option>1–10</option><option>11–50</option><option>51–250</option><option>250+</option></select></label>
-        <label class="full">Plan<select name="tier"><option>Moderate (3 briefings / day)</option><option>Base (2 briefings / day)</option><option>Most (4 briefings / day)</option><option>Not sure yet</option></select></label>
-        <label class="full">Anything we should know?<textarea name="notes" rows="3"></textarea></label>
-        <div class="form-err" hidden>That didn't go through. Please email desk@alphagenresearch.com instead.</div>
-        <button class="btn" type="submit">Start my free trial</button>
-      </form>
-    </div>
-  </div>
-</section>
+
+<div class="trial-bar" id="trial-bar" hidden><div class="wrap"><span><b>Free two-week trial</b><span class="x"> · Every edition + the research desk · No card</span></span><a class="btn" href="#pilot">Start free trial →</a></div></div>
+<script>
+(function(){var bar=document.getElementById("trial-bar"),hero=document.querySelector(".inst-hero"),pilot=document.getElementById("pilot");if(!bar||!hero||!pilot||!("IntersectionObserver" in window))return;var hv=true,pv=false;function up(){var show=!hv&&!pv;bar.hidden=false;bar.classList.toggle("on",show)}new IntersectionObserver(function(e){hv=e[0].isIntersecting;up()}).observe(hero);new IntersectionObserver(function(e){pv=e[0].isIntersecting;up()},{rootMargin:"0px 0px -20% 0px"}).observe(pilot);document.querySelectorAll('a[href="#pilot"]').forEach(function(a){a.addEventListener("click",function(){setTimeout(function(){var i=document.querySelector('#pilot-form input[name=name]');if(i)i.focus({preventScroll:true})},450)})});})();
+</script>
 <script>
 (function(){var v=document.getElementById("video");if(!v)return;var el=v.querySelector("video"),b=v.querySelector(".play");b.addEventListener("click",function(){v.classList.add("on");el.controls=true;el.preload="auto";el.play().catch(function(){});});el.addEventListener("play",function(){v.classList.add("on");el.controls=true});})();
 </script>
@@ -322,8 +333,8 @@
     <button class="later" type="button" data-close-sub>No thanks, maybe later</button>
   </div>
 </div>
-<script src="/assets/ag.js?v=19"></script>
-<script src="/assets/ag-data.js?v=19"></script>
+<script src="/assets/ag.js?v=20"></script>
+<script src="/assets/ag-data.js?v=20"></script>
 
 </body>
 </html>
