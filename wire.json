@@ -1,6 +1,37 @@
 {
-  "updated": "2026-12-11T01:38:41Z",
+  "updated": "2026-12-11T02:44:36Z",
   "items": [
+    {
+      "id": "2026-12-11-eia-gas-storage-3811-bcf-wk-dec4",
+      "time": "2026-12-11T02:50:00Z",
+      "tag": "ENERGY",
+      "headline": "EIA: lower-48 gas storage 3,811 Bcf in week ended Dec. 4, down 23 Bcf on the week",
+      "take": "EIA's weekly table, released Dec. 10, put lower-48 working gas in underground storage at 3,811 Bcf for the week ending Dec. 4, against 3,834 Bcf the week before, a 23 Bcf drop by AlphaGen calculation. The comparable week a year earlier, ending Dec. 5, 2025, was 3,735 Bcf, so stocks are 76 Bcf, or 2.0%, higher. AlphaGen read: stocks are drawing as heating demand builds, but inventories sit modestly above last year's level.",
+      "source_name": "U.S. Energy Information Administration, Weekly Natural Gas Storage Report",
+      "source_url": "https://www.eia.gov/dnav/ng/hist/nw2_epg0_swo_r48_bcfw.htm",
+      "checked": "2026-12-11T02:44:36Z"
+    },
+    {
+      "id": "2026-12-11-aep-100b-capex-2027-2031-footprint",
+      "time": "2026-12-11T03:02:00Z",
+      "tag": "ENERGY",
+      "headline": "AEP says it plans to invest $100 billion from 2027 through 2031",
+      "take": "American Electric Power's Dec. 8 release on finance leadership changes states the company plans to invest $100 billion from 2027 through 2031 to enhance service for customers and support growing energy needs in its communities. AEP describes the nation's largest electric transmission system, with approximately 40,000 line miles, and 5.6 million customers in 11 states. AlphaGen read: the figure is the company's stated plan, not a result, and it frames the executive changes around growth execution.",
+      "source_name": "American Electric Power (Form 8-K Ex. 99.1, Dec. 8, 2026)",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/4904/000000490426000074/ex991-aep8k12x2026.htm",
+      "ticker": "NASDAQ:AEP",
+      "checked": "2026-12-11T02:44:36Z"
+    },
+    {
+      "id": "2026-12-11-imf-aluminum-wheat-oct-mom",
+      "time": "2026-12-11T03:14:00Z",
+      "tag": "COMMODITIES",
+      "headline": "IMF via FRED: aluminum fell 6.6% in October to $3,061 a tonne; wheat down 11.9%",
+      "take": "IMF global price series on FRED show aluminum averaging $3,060.88 a tonne in October, down from $3,277.43 in September, a 6.6% monthly decline by AlphaGen calculation. Global wheat averaged $217.49 a tonne, down from $246.85, an 11.9% drop. AlphaGen read: both fell sharply in the same month, a step back for two inputs tied to industrial and food costs.",
+      "source_name": "International Monetary Fund via FRED (PALUMUSDM, PWHEAMTUSDM)",
+      "source_url": "https://fred.stlouisfed.org/series/PALUMUSDM",
+      "checked": "2026-12-11T02:44:36Z"
+    },
     {
       "id": "2026-12-11-fred-yuan-6-67-dec4",
       "time": "2026-12-11T01:41:41Z",
@@ -5059,38 +5090,6 @@
       "source_name": "European Central Bank (Interview with Philip R. Lane, Die Zeit)",
       "source_url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html",
       "checked": "2026-12-03T14:39:45Z"
-    },
-    {
-      "id": "2026-12-03-eia-nevada-only-refinery-2000-bcd-asphalt-fuels-piped-from-california",
-      "time": "2026-12-03T15:29:45Z",
-      "tag": "ENERGY",
-      "headline": "EIA: Nevada's only refinery makes asphalt; transport fuels come by pipeline",
-      "take": "EIA said Nevada's only operating refinery has a capacity of 2,000 barrels per calendar day and primarily produces asphalt and small volumes of heavy fuel oil. Most transportation fuels arrive by pipeline from California, with some supplied from Salt Lake City, Utah, via the UNEV pipeline. AlphaGen read: EIA notes the reliance on California can leave Nevada susceptible to supply disruptions and price spikes as California refinery capacity has decreased.",
-      "source_name": "U.S. Energy Information Administration (Today in Energy)",
-      "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68546",
-      "checked": "2026-12-03T14:39:45Z"
-    },
-    {
-      "id": "2026-12-03-hsy-built-brands-2p8b-ev-merger-400m-earnout-close-q1-2027",
-      "time": "2026-12-03T13:45:00Z",
-      "tag": "DEALS",
-      "headline": "Hershey agrees to buy Built Brands at $2.8B enterprise value, up to $400M earnout",
-      "take": "Hershey's Nov. 30 merger agreement with Built Brands, LLC sets an aggregate closing payment based on an enterprise value of $2.8 billion, in cash, plus contingent earnout payments of up to $400 million. Hershey expects to fund it with cash on hand and commercial paper, and the close is expected in the first quarter of 2027, subject to HSR clearance. AlphaGen read: the filing includes a $98 million Hershey-payable termination fee if antitrust clearance fails.",
-      "source_name": "The Hershey Company (Form 8-K, Item 1.01)",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/47111/000162828026076897/0001628280-26-076897-index.htm",
-      "ticker": "NYSE:HSY",
-      "checked": "2026-12-03T13:44:00Z"
-    },
-    {
-      "id": "2026-12-03-kr-q3-2026-sales-34p9b-adj-eps-1p23-vs-1p05-id-sales-0p1pct",
-      "time": "2026-12-03T13:51:00Z",
-      "tag": "EARNINGS",
-      "headline": "Kroger Q3: sales $34.9B, adjusted EPS $1.23 vs $1.05; identical sales ex-fuel up 0.1%",
-      "take": "Kroger reported Q3 2026 total sales of $34.9 billion versus $33.9 billion a year earlier, with EPS of $1.11 versus a loss of $2.02 and adjusted EPS of $1.23 versus $1.05. Identical sales without fuel rose 0.1%, including a 143 basis point unfavorable impact from the Inflation Reduction Act. AlphaGen read: the release separately reports sales growth of 0.5% excluding fuel, the Vitacost sale and fulfillment center exits.",
-      "source_name": "The Kroger Co. (Form 8-K, Exhibit 99.1)",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/tm2630942d1_ex99-1.htm",
-      "ticker": "NYSE:KR",
-      "checked": "2026-12-03T13:44:00Z"
     }
   ]
 }
