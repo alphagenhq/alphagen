@@ -1,326 +1,336 @@
 {
- "updated": "2026-11-27T13:39:08Z",
- "note": "Times are ET. Blank time means the agency schedule lists no time.",
- "items": [
-  {
-   "id": "2026-11-20-fedgovernorwallerwelcomingrema",
-   "date": "2026-11-20",
-   "time": "08:25",
-   "name": "Fed Governor Waller welcoming remarks (College Fed Challenge Finals)",
-   "agency": "Federal Reserve",
-   "category": "Fed",
-   "importance": 1,
-   "source_url": "https://www.federalreserve.gov/newsevents/2026-November.htm"
-  },
-  {
-   "date": "2026-11-20",
-   "time": "10:00",
-   "name": "State Employment & Unemployment (Oct)",
-   "agency": "BLS",
-   "category": "Labor",
-   "importance": 1,
-   "source_url": "https://www.bls.gov/schedule/2026/11_sched_list.htm",
-   "id": "2026-11-20-stateemploymentunemploymentoct"
-  },
-  {
-   "id": "2026-11-20-fedgovernorcookspeechtheusecon",
-   "date": "2026-11-20",
-   "time": "",
-   "name": "Fed Governor Cook speech: The U.S. Economy in Global Context (Santiago, Chile)",
-   "agency": "Federal Reserve",
-   "category": "Fed",
-   "importance": 1,
-   "source_url": "https://www.federalreserve.gov/newsevents/2026-November.htm"
-  },
-  {
-   "id": "2026-11-24-ip-annual-revision",
-   "date": "2026-11-24",
-   "time": "12:00",
-   "name": "Industrial Production Annual Revision",
-   "agency": "Federal Reserve",
-   "category": "Growth",
-   "importance": 1,
-   "source_url": "https://www.federalreserve.gov/RELEASES/g17/"
-  },
-  {
-   "date": "2026-11-25",
-   "time": "08:30",
-   "name": "GDP, Second Estimate & Corporate Profits (Q3)",
-   "agency": "BEA",
-   "category": "Growth",
-   "importance": 2,
-   "source_url": "https://www.bea.gov/news/schedule/full",
-   "id": "2026-11-25-gdpsecondestimatecorporateprof"
-  },
-  {
-   "date": "2026-11-25",
-   "time": "08:30",
-   "name": "Personal Income & Outlays incl. PCE (Oct)",
-   "agency": "BEA",
-   "category": "Inflation",
-   "importance": 3,
-   "source_url": "https://www.bea.gov/news/schedule/full",
-   "id": "2026-11-25-personalincomeoutlaysinclpceoc"
-  },
-  {
-   "date": "2026-11-25",
-   "time": "08:30",
-   "name": "Durable Goods Orders (Oct)",
-   "agency": "Census",
-   "category": "Growth",
-   "importance": 2,
-   "source_url": "https://www.census.gov/manufacturing/m3/release_schedule.html",
-   "id": "2026-11-25-durablegoodsordersoct"
-  },
-  {
-   "date": "2026-11-25",
-   "time": "10:00",
-   "name": "New Home Sales (Oct)",
-   "agency": "Census",
-   "category": "Housing",
-   "importance": 2,
-   "source_url": "https://www.census.gov/construction/soc/schedule.html",
-   "id": "2026-11-25-newhomesalesoct"
-  },
-  {
-   "id": "2026-11-25-beige-book",
-   "date": "2026-11-25",
-   "time": "14:00",
-   "name": "Beige Book",
-   "agency": "Federal Reserve",
-   "category": "Fed",
-   "importance": 2,
-   "source_url": "https://www.federalreserve.gov/newsevents/2026-November.htm"
-  },
-  {
-   "id": "2026-11-27-advanceeconomicindicatorsrepor",
-   "date": "2026-11-27",
-   "time": "08:30",
-   "name": "Advance Economic Indicators Report",
-   "agency": "Census",
-   "category": "Growth",
-   "importance": 1,
-   "source_url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html"
-  },
-  {
-   "id": "2026-12-01-jolts",
-   "date": "2026-12-01",
-   "time": "10:00",
-   "name": "JOLTS Job Openings (Oct)",
-   "agency": "BLS",
-   "category": "Labor",
-   "importance": 2,
-   "source_url": "https://www.bls.gov/schedule/news_release/current_year.asp"
-  },
-  {
-   "id": "2026-12-01-construction-spending",
-   "date": "2026-12-01",
-   "time": "10:00",
-   "name": "Construction Spending (Oct)",
-   "agency": "Census",
-   "category": "Growth",
-   "importance": 1,
-   "source_url": "https://www.census.gov/construction/c30/release.html"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "10:00",
-   "name": "Manufacturers' Shipments, Inventories & Orders, Full Report",
-   "agency": "Census",
-   "category": "Manufacturing",
-   "importance": 1,
-   "source_url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html",
-   "id": "2026-12-03-manufacturersshipmentsinventor"
-  },
-  {
-   "id": "2026-12-04-jobs-report",
-   "date": "2026-12-04",
-   "time": "08:30",
-   "name": "Employment Situation / Jobs Report (Nov)",
-   "agency": "BLS",
-   "category": "Labor",
-   "importance": 3,
-   "source_url": "https://www.bls.gov/schedule/news_release/current_year.asp"
-  },
-  {
-   "id": "2026-12-08-usinternationaltradeingoodsand",
-   "date": "2026-12-08",
-   "time": "08:30",
-   "name": "U.S. International Trade in Goods and Services (Oct)",
-   "agency": "Census",
-   "category": "Growth",
-   "importance": 2,
-   "source_url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html"
-  },
-  {
-   "id": "2026-12-08-productivityandcostsrevisedq3",
-   "date": "2026-12-08",
-   "time": "08:30",
-   "name": "Productivity and Costs, revised (Q3)",
-   "agency": "BLS",
-   "category": "Growth",
-   "importance": 1,
-   "source_url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
-  },
-  {
-   "id": "2026-12-09-boc-decision",
-   "date": "2026-12-09",
-   "time": "09:45",
-   "name": "Bank of Canada rate decision",
-   "agency": "Bank of Canada",
-   "category": "Fed",
-   "importance": 2,
-   "source_url": "https://www.bankofcanada.ca/2025/08/bank-canada-publishes-2026-schedule-policy-interest-rate-announcements-other-major-publications/"
-  },
-  {
-   "date": "2026-12-09",
-   "time": "10:00",
-   "name": "Monthly Wholesale Trade: Sales & Inventories",
-   "agency": "Census",
-   "category": "Business",
-   "importance": 1,
-   "source_url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html",
-   "id": "2026-12-09-monthlywholesaletradesalesinve"
-  },
-  {
-   "date": "2026-12-09",
-   "time": "",
-   "name": "FOMC rate decision (with projections)",
-   "agency": "Federal Reserve",
-   "category": "Fed",
-   "importance": 3,
-   "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-   "id": "2026-12-09-fomcratedecisionwithprojection"
-  },
-  {
-   "id": "2026-12-10-cpi-nov",
-   "date": "2026-12-10",
-   "time": "08:30",
-   "name": "Consumer Price Index (Nov)",
-   "agency": "BLS",
-   "category": "Inflation",
-   "importance": 3,
-   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm"
-  },
-  {
-   "date": "2026-12-10",
-   "time": "10:00",
-   "name": "Quarterly Services Survey",
-   "agency": "Census",
-   "category": "Business",
-   "importance": 1,
-   "source_url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html",
-   "id": "2026-12-10-quarterlyservicessurveyq3"
-  },
-  {
-   "date": "2026-12-11",
-   "time": "10:00",
-   "name": "Business Formation Statistics",
-   "agency": "Census",
-   "category": "Business",
-   "importance": 1,
-   "source_url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html",
-   "id": "2026-12-11-businessformationstatisticsnov"
-  },
-  {
-   "id": "2026-12-15-producerpriceindexnov",
-   "date": "2026-12-15",
-   "time": "08:30",
-   "name": "Producer Price Index (Nov)",
-   "agency": "BLS",
-   "category": "Inflation",
-   "importance": 2,
-   "source_url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
-  },
-  {
-   "id": "2026-12-16-advanceretailsalesnov",
-   "date": "2026-12-16",
-   "time": "08:30",
-   "name": "Advance Retail Sales (Nov)",
-   "agency": "Census",
-   "category": "Growth",
-   "importance": 3,
-   "source_url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html"
-  },
-  {
-   "id": "2026-12-16-industrial-production",
-   "date": "2026-12-16",
-   "time": "09:15",
-   "name": "Industrial Production & Capacity Utilization (Nov)",
-   "agency": "Federal Reserve",
-   "category": "Growth",
-   "importance": 2,
-   "source_url": "https://www.federalreserve.gov/RELEASES/g17/"
-  },
-  {
-   "id": "2026-12-16-employercostsforemployeecompen",
-   "date": "2026-12-16",
-   "time": "10:00",
-   "name": "Employer Costs for Employee Compensation (Sep)",
-   "agency": "BLS",
-   "category": "Labor",
-   "importance": 1,
-   "source_url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
-  },
-  {
-   "id": "2026-12-17-housingstartspermitsnov",
-   "date": "2026-12-17",
-   "time": "08:30",
-   "name": "Housing Starts & Permits (Nov)",
-   "agency": "Census",
-   "category": "Housing",
-   "importance": 2,
-   "source_url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html"
-  },
-  {
-   "id": "2026-12-17-importexportpricesnov",
-   "date": "2026-12-17",
-   "time": "08:30",
-   "name": "Import & Export Prices (Nov)",
-   "agency": "BLS",
-   "category": "Inflation",
-   "importance": 1,
-   "source_url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
-  },
-  {
-   "id": "2026-12-18-stateemploymentunemploymentnov",
-   "date": "2026-12-18",
-   "time": "10:00",
-   "name": "State Employment & Unemployment (Nov)",
-   "agency": "BLS",
-   "category": "Labor",
-   "importance": 1,
-   "source_url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
-  },
-  {
-   "id": "2026-12-23-durablegoodsordersnov",
-   "date": "2026-12-23",
-   "time": "08:30",
-   "name": "Durable Goods Orders (Nov)",
-   "agency": "Census",
-   "category": "Growth",
-   "importance": 2,
-   "source_url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html"
-  },
-  {
-   "id": "2026-12-23-newhomesalesnov",
-   "date": "2026-12-23",
-   "time": "10:00",
-   "name": "New Home Sales (Nov)",
-   "agency": "Census",
-   "category": "Housing",
-   "importance": 2,
-   "source_url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html"
-  },
-  {
-   "date": "2026-12-28",
-   "time": "08:30",
-   "name": "Advance Economic Indicators Report",
-   "agency": "Census",
-   "category": "Trade",
-   "importance": 1,
-   "source_url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html",
-   "id": "2026-12-28-advanceeconomicindicatorsrepor"
-  }
- ]
+  "updated": "2026-12-11T13:44:11Z",
+  "note": "Times are ET. Blank time means the agency schedule lists no time.",
+  "items": [
+    {
+      "id": "2026-11-20-fedgovernorcookspeechtheusecon",
+      "date": "2026-11-20",
+      "time": "",
+      "name": "Fed Governor Cook speech: The U.S. Economy in Global Context (Santiago, Chile)",
+      "agency": "Federal Reserve",
+      "category": "Fed",
+      "importance": 1,
+      "source_url": "https://www.federalreserve.gov/newsevents/2026-November.htm"
+    },
+    {
+      "id": "2026-11-20-fedgovernorwallerwelcomingrema",
+      "date": "2026-11-20",
+      "time": "08:25",
+      "name": "Fed Governor Waller welcoming remarks (College Fed Challenge Finals)",
+      "agency": "Federal Reserve",
+      "category": "Fed",
+      "importance": 1,
+      "source_url": "https://www.federalreserve.gov/newsevents/2026-November.htm"
+    },
+    {
+      "date": "2026-11-20",
+      "time": "10:00",
+      "name": "State Employment & Unemployment (Oct)",
+      "agency": "BLS",
+      "category": "Labor",
+      "importance": 1,
+      "source_url": "https://www.bls.gov/schedule/2026/11_sched_list.htm",
+      "id": "2026-11-20-stateemploymentunemploymentoct"
+    },
+    {
+      "id": "2026-11-24-ip-annual-revision",
+      "date": "2026-11-24",
+      "time": "12:00",
+      "name": "Industrial Production Annual Revision",
+      "agency": "Federal Reserve",
+      "category": "Growth",
+      "importance": 1,
+      "source_url": "https://www.federalreserve.gov/RELEASES/g17/"
+    },
+    {
+      "date": "2026-11-25",
+      "time": "08:30",
+      "name": "GDP, Second Estimate & Corporate Profits (Q3)",
+      "agency": "BEA",
+      "category": "Growth",
+      "importance": 2,
+      "source_url": "https://www.bea.gov/news/schedule/full",
+      "id": "2026-11-25-gdpsecondestimatecorporateprof"
+    },
+    {
+      "date": "2026-11-25",
+      "time": "08:30",
+      "name": "Personal Income & Outlays incl. PCE (Oct)",
+      "agency": "BEA",
+      "category": "Inflation",
+      "importance": 3,
+      "source_url": "https://www.bea.gov/news/schedule/full",
+      "id": "2026-11-25-personalincomeoutlaysinclpceoc"
+    },
+    {
+      "date": "2026-11-25",
+      "time": "08:30",
+      "name": "Durable Goods Orders (Oct)",
+      "agency": "Census",
+      "category": "Growth",
+      "importance": 2,
+      "source_url": "https://www.census.gov/manufacturing/m3/release_schedule.html",
+      "id": "2026-11-25-durablegoodsordersoct"
+    },
+    {
+      "date": "2026-11-25",
+      "time": "10:00",
+      "name": "New Home Sales (Oct)",
+      "agency": "Census",
+      "category": "Housing",
+      "importance": 2,
+      "source_url": "https://www.census.gov/construction/soc/schedule.html",
+      "id": "2026-11-25-newhomesalesoct"
+    },
+    {
+      "id": "2026-11-25-beige-book",
+      "date": "2026-11-25",
+      "time": "14:00",
+      "name": "Beige Book",
+      "agency": "Federal Reserve",
+      "category": "Fed",
+      "importance": 2,
+      "source_url": "https://www.federalreserve.gov/newsevents/2026-November.htm"
+    },
+    {
+      "id": "2026-11-27-advanceeconomicindicatorsrepor",
+      "date": "2026-11-27",
+      "time": "08:30",
+      "name": "Advance Economic Indicators Report",
+      "agency": "Census",
+      "category": "Growth",
+      "importance": 1,
+      "source_url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html"
+    },
+    {
+      "id": "2026-12-01-jolts",
+      "date": "2026-12-01",
+      "time": "10:00",
+      "name": "JOLTS Job Openings (Oct)",
+      "agency": "BLS",
+      "category": "Labor",
+      "importance": 2,
+      "source_url": "https://www.bls.gov/schedule/news_release/current_year.asp"
+    },
+    {
+      "id": "2026-12-01-construction-spending",
+      "date": "2026-12-01",
+      "time": "10:00",
+      "name": "Construction Spending (Oct)",
+      "agency": "Census",
+      "category": "Growth",
+      "importance": 1,
+      "source_url": "https://www.census.gov/construction/c30/release.html"
+    },
+    {
+      "date": "2026-12-03",
+      "time": "10:00",
+      "name": "Manufacturers' Shipments, Inventories & Orders, Full Report",
+      "agency": "Census",
+      "category": "Manufacturing",
+      "importance": 1,
+      "source_url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html",
+      "id": "2026-12-03-manufacturersshipmentsinventor"
+    },
+    {
+      "id": "2026-12-04-jobs-report",
+      "date": "2026-12-04",
+      "time": "08:30",
+      "name": "Employment Situation / Jobs Report (Nov)",
+      "agency": "BLS",
+      "category": "Labor",
+      "importance": 3,
+      "source_url": "https://www.bls.gov/schedule/news_release/current_year.asp"
+    },
+    {
+      "id": "2026-12-08-usinternationaltradeingoodsand",
+      "date": "2026-12-08",
+      "time": "08:30",
+      "name": "U.S. International Trade in Goods and Services (Oct)",
+      "agency": "Census",
+      "category": "Growth",
+      "importance": 2,
+      "source_url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html"
+    },
+    {
+      "id": "2026-12-08-productivityandcostsrevisedq3",
+      "date": "2026-12-08",
+      "time": "08:30",
+      "name": "Productivity and Costs, revised (Q3)",
+      "agency": "BLS",
+      "category": "Growth",
+      "importance": 1,
+      "source_url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+    },
+    {
+      "date": "2026-12-09",
+      "time": "",
+      "name": "FOMC rate decision (with projections)",
+      "agency": "Federal Reserve",
+      "category": "Fed",
+      "importance": 3,
+      "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "id": "2026-12-09-fomcratedecisionwithprojection"
+    },
+    {
+      "id": "2026-12-09-boc-decision",
+      "date": "2026-12-09",
+      "time": "09:45",
+      "name": "Bank of Canada rate decision",
+      "agency": "Bank of Canada",
+      "category": "Fed",
+      "importance": 2,
+      "source_url": "https://www.bankofcanada.ca/2025/08/bank-canada-publishes-2026-schedule-policy-interest-rate-announcements-other-major-publications/"
+    },
+    {
+      "date": "2026-12-09",
+      "time": "10:00",
+      "name": "Monthly Wholesale Trade: Sales & Inventories",
+      "agency": "Census",
+      "category": "Business",
+      "importance": 1,
+      "source_url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html",
+      "id": "2026-12-09-monthlywholesaletradesalesinve"
+    },
+    {
+      "id": "2026-12-10-cpi-nov",
+      "date": "2026-12-10",
+      "time": "08:30",
+      "name": "Consumer Price Index (Nov)",
+      "agency": "BLS",
+      "category": "Inflation",
+      "importance": 3,
+      "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm"
+    },
+    {
+      "date": "2026-12-10",
+      "time": "10:00",
+      "name": "Quarterly Services Survey",
+      "agency": "Census",
+      "category": "Business",
+      "importance": 1,
+      "source_url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html",
+      "id": "2026-12-10-quarterlyservicessurveyq3"
+    },
+    {
+      "date": "2026-12-11",
+      "time": "10:00",
+      "name": "Business Formation Statistics",
+      "agency": "Census",
+      "category": "Business",
+      "importance": 1,
+      "source_url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html",
+      "id": "2026-12-11-businessformationstatisticsnov"
+    },
+    {
+      "id": "2026-12-15-producerpriceindexnov",
+      "date": "2026-12-15",
+      "time": "08:30",
+      "name": "Producer Price Index (Nov)",
+      "agency": "BLS",
+      "category": "Inflation",
+      "importance": 2,
+      "source_url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+    },
+    {
+      "id": "2026-12-16-advanceretailsalesnov",
+      "date": "2026-12-16",
+      "time": "08:30",
+      "name": "Advance Retail Sales (Nov)",
+      "agency": "Census",
+      "category": "Growth",
+      "importance": 3,
+      "source_url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html"
+    },
+    {
+      "id": "2026-12-16-industrial-production",
+      "date": "2026-12-16",
+      "time": "09:15",
+      "name": "Industrial Production & Capacity Utilization (Nov)",
+      "agency": "Federal Reserve",
+      "category": "Growth",
+      "importance": 2,
+      "source_url": "https://www.federalreserve.gov/RELEASES/g17/"
+    },
+    {
+      "id": "2026-12-16-employercostsforemployeecompen",
+      "date": "2026-12-16",
+      "time": "10:00",
+      "name": "Employer Costs for Employee Compensation (Sep)",
+      "agency": "BLS",
+      "category": "Labor",
+      "importance": 1,
+      "source_url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+    },
+    {
+      "id": "2026-12-17-housingstartspermitsnov",
+      "date": "2026-12-17",
+      "time": "08:30",
+      "name": "Housing Starts & Permits (Nov)",
+      "agency": "Census",
+      "category": "Housing",
+      "importance": 2,
+      "source_url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html"
+    },
+    {
+      "id": "2026-12-17-importexportpricesnov",
+      "date": "2026-12-17",
+      "time": "08:30",
+      "name": "Import & Export Prices (Nov)",
+      "agency": "BLS",
+      "category": "Inflation",
+      "importance": 1,
+      "source_url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+    },
+    {
+      "id": "2026-12-18-stateemploymentunemploymentnov",
+      "date": "2026-12-18",
+      "time": "10:00",
+      "name": "State Employment & Unemployment (Nov)",
+      "agency": "BLS",
+      "category": "Labor",
+      "importance": 1,
+      "source_url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+    },
+    {
+      "id": "2026-12-23-durablegoodsordersnov",
+      "date": "2026-12-23",
+      "time": "08:30",
+      "name": "Durable Goods Orders (Nov)",
+      "agency": "Census",
+      "category": "Growth",
+      "importance": 2,
+      "source_url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html"
+    },
+    {
+      "id": "2026-12-23-newhomesalesnov",
+      "date": "2026-12-23",
+      "time": "10:00",
+      "name": "New Home Sales (Nov)",
+      "agency": "Census",
+      "category": "Housing",
+      "importance": 2,
+      "source_url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "08:30",
+      "name": "Advance Economic Indicators Report",
+      "agency": "Census",
+      "category": "Trade",
+      "importance": 1,
+      "source_url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html",
+      "id": "2026-12-28-advanceeconomicindicatorsrepor"
+    },
+    {
+      "id": "2026-12-30-metropolitanareaemploymentandunemploymentnov",
+      "date": "2026-12-30",
+      "time": "10:00",
+      "name": "Metropolitan Area Employment & Unemployment (Nov)",
+      "agency": "BLS",
+      "category": "Labor",
+      "importance": 1,
+      "source_url": "https://www.bls.gov/schedule/news_release/"
+    }
+  ]
 }
