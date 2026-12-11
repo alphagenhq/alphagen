@@ -1,6 +1,46 @@
 {
-  "updated": "2026-12-11T00:44:24Z",
+  "updated": "2026-12-11T01:38:41Z",
   "items": [
+    {
+      "id": "2026-12-11-fred-yuan-6-67-dec4",
+      "time": "2026-12-11T01:41:41Z",
+      "tag": "FX",
+      "headline": "FRED: yuan 6.6701 per dollar on Dec. 4, 5.7% stronger than a year earlier",
+      "take": "The Federal Reserve's G.5 series on FRED (DEXCHUS) showed 6.6701 Chinese yuan per U.S. dollar on Dec. 4, up from 6.6633 on Dec. 1 and below 7.0714 on Dec. 4, 2025, a 5.7% lower yuan-per-dollar figure by AlphaGen calculation. AlphaGen read: a lower number means fewer yuan buy a dollar, so the yuan is stronger against the dollar than a year ago even with the slight uptick this week.",
+      "source_name": "Board of Governors of the Federal Reserve System via FRED (G.5, DEXCHUS)",
+      "source_url": "https://fred.stlouisfed.org/series/DEXCHUS",
+      "checked": "2026-12-11T01:38:41Z"
+    },
+    {
+      "id": "2026-12-11-imf-corn-oct-216-92",
+      "time": "2026-12-11T01:51:41Z",
+      "tag": "COMMODITIES",
+      "headline": "IMF via FRED: corn averaged $216.92 a tonne in October, down 8.4% from September",
+      "take": "The IMF's global maize price, published on FRED (PMAIZMTUSDM), averaged $216.92 per metric ton in October 2026, versus $236.92 in September, an 8.4% monthly decline by AlphaGen calculation. It was still 9.5% above the $198.02 of October 2025. AlphaGen read: the October pullback follows a September high but leaves corn above year-ago levels.",
+      "source_name": "International Monetary Fund via FRED (PMAIZMTUSDM)",
+      "source_url": "https://fred.stlouisfed.org/series/PMAIZMTUSDM",
+      "checked": "2026-12-11T01:38:41Z"
+    },
+    {
+      "id": "2026-12-11-oecd-germany-10y-oct",
+      "time": "2026-12-11T02:01:41Z",
+      "tag": "GLOBAL",
+      "headline": "OECD via FRED: German 10-year yield averaged 3.42% in October, down 6bp",
+      "take": "The OECD's German long-term government bond yield, as published by FRED (IRLTLT01DEM156N), averaged 3.4159% in October, down from 3.4741% in September and up from 2.6178% in October 2025, a rise of about 80bp by AlphaGen calculation. AlphaGen read: the German long end eased slightly in October but remains far above year-ago levels, similar to the direction of the U.K. series.",
+      "source_name": "OECD via FRED (IRLTLT01DEM156N)",
+      "source_url": "https://fred.stlouisfed.org/series/IRLTLT01DEM156N",
+      "checked": "2026-12-11T01:38:41Z"
+    },
+    {
+      "id": "2026-12-11-census-new-home-supply-oct-8-0",
+      "time": "2026-12-11T02:11:41Z",
+      "tag": "HOUSING",
+      "headline": "Census/HUD via FRED: new-home supply 8.0 months in October, from 9.3 in September",
+      "take": "The monthly supply of new houses in the U.S., published on FRED (MSACSR) from Census Bureau and HUD data, was 8.0 months in October 2026, down from 9.3 months in September and from 9.0 months in October 2025. AlphaGen read: the supply measure fell by 1.3 months in a single month, though the series has moved between 7.7 and 9.9 months over the past 13 months.",
+      "source_name": "U.S. Census Bureau and HUD via FRED (MSACSR)",
+      "source_url": "https://fred.stlouisfed.org/series/MSACSR",
+      "checked": "2026-12-11T01:38:41Z"
+    },
     {
       "id": "2026-12-11-fed-open-meeting-dec10-final-capital-rules-gsib-surcharge",
       "time": "2026-12-11T00:46:24Z",
@@ -5050,50 +5090,6 @@
       "source_name": "The Kroger Co. (Form 8-K, Exhibit 99.1)",
       "source_url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/tm2630942d1_ex99-1.htm",
       "ticker": "NYSE:KR",
-      "checked": "2026-12-03T13:44:00Z"
-    },
-    {
-      "id": "2026-12-03-kr-raises-fy26-adj-eps-guide-5p20-5p35-new-2b-buyback",
-      "time": "2026-12-03T13:57:00Z",
-      "tag": "EARNINGS",
-      "headline": "Kroger raises FY26 adjusted EPS guidance to $5.20-$5.35; adds $2B buyback",
-      "take": "Kroger lifted full-year 2026 adjusted EPS guidance to $5.20 to $5.35 from $5.10 to $5.30, which the CFO attributed primarily to lower LIFO expectations, and approved a new $2 billion repurchase authorization it expects to complete by the end of fiscal 2027. Identical sales without fuel guidance of 0.2% to 0.8% was reaffirmed, though the company now expects it and adjusted FIFO operating profit toward the low end of their ranges. AlphaGen read: net debt to adjusted EBITDA was 2.06 versus a 2.30 to 2.50 target range.",
-      "source_name": "The Kroger Co. (Form 8-K, Exhibit 99.1)",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/tm2630942d1_ex99-1.htm",
-      "ticker": "NYSE:KR",
-      "checked": "2026-12-03T13:44:00Z"
-    },
-    {
-      "id": "2026-12-03-dg-q3-fy26-sales-11p1b-up-4p5pct-eps-1p49-up-16p4pct-comps-3p1pct",
-      "time": "2026-12-03T14:03:00Z",
-      "tag": "EARNINGS",
-      "headline": "Dollar General Q3: net sales up 4.5% to $11.1B, diluted EPS $1.49 vs $1.28",
-      "take": "Dollar General reported third-quarter fiscal 2026 net sales up 4.5% to $11.1 billion and same-store sales up 3.1%, built from a 1.6% rise in average transaction amount and 1.4% in customer traffic. Operating profit rose 11.9% to $476.5 million and diluted EPS rose 16.4% to $1.49 from $1.28. AlphaGen read: gross margin was 30.6% versus 29.9%, helped in part by a lower LIFO provision and tariff refunds, which the company said were about 9 basis points of benefit after reinvestments.",
-      "source_name": "Dollar General Corporation (Form 8-K, Exhibit 99)",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/29534/000110465926134075/tm2630604d1_ex99.htm",
-      "ticker": "NYSE:DG",
-      "checked": "2026-12-03T13:44:00Z"
-    },
-    {
-      "id": "2026-12-03-dg-narrows-fy26-eps-guide-7p90-8p00-fy27-4725-real-estate-projects",
-      "time": "2026-12-03T14:09:00Z",
-      "tag": "EARNINGS",
-      "headline": "Dollar General narrows FY26 EPS guide to $7.90-$8.00; plans ~4,725 projects in FY27",
-      "take": "Dollar General now expects fiscal 2026 diluted EPS of about $7.90 to $8.00, versus $7.80 to $8.00 before, and same-store sales growth of about 2.6% to 2.9%, versus 2.5% to 2.9%. It also declared a $0.59 quarterly dividend and announced a fiscal 2027 plan of approximately 4,725 real estate projects. AlphaGen read: the raised low ends of both ranges are the only changes to the EPS and same-store sales guidance.",
-      "source_name": "Dollar General Corporation (Form 8-K, Exhibit 99)",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/29534/000110465926134075/tm2630604d1_ex99.htm",
-      "ticker": "NYSE:DG",
-      "checked": "2026-12-03T13:44:00Z"
-    },
-    {
-      "id": "2026-12-03-mck-3p0b-delayed-draw-term-loan-matures-nov-2028-bofa-agent",
-      "time": "2026-12-03T14:15:00Z",
-      "tag": "CREDIT",
-      "headline": "McKesson signs $3.0B delayed-draw term loan maturing Nov. 30, 2028",
-      "take": "McKesson entered a Credit Agreement on Nov. 30 providing a $3.0 billion senior unsecured delayed draw term loan, drawable in up to three drawings through June 30, 2027, with Bank of America as administrative agent. Proceeds may fund acquisitions and the repayment of senior notes or other debt, and Term SOFR loans carry a margin of 0.70% to 1.00% on a ratings-based grid. AlphaGen read: the filing says its $5.0 billion revolving credit facility from April 24, 2026 remains in effect.",
-      "source_name": "McKesson Corporation (Form 8-K, Item 1.01)",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/927653/000092765326000295/0000927653-26-000295-index.htm",
-      "ticker": "NYSE:MCK",
       "checked": "2026-12-03T13:44:00Z"
     }
   ]
