@@ -6,12 +6,12 @@ Run from anywhere:  python3 _build/build.py
 """
 import os, json, html, re, datetime, glob, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from ai_sample import preview_html as AI_PREVIEW, sample_json as AI_SAMPLE_JSON
+from ai_sample import preview_html as AI_PREVIEW, sample_json as AI_SAMPLE_JSON, DATE as AI_SAMPLE_DATE
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FONTS = os.path.join(ROOT, "_build", "fonts")
 E = html.escape
 SITE = "https://alphagenresearch.com"
-V = "18"  # asset version
+V = "19"  # asset version
 
 def load(name):
     try:
@@ -147,7 +147,7 @@ SLIP = f'''<section>
 
 def footer(extra="", cta=True):
     def col(title, links): return f'<div><h4>{title}</h4><ul>' + "".join(f'<li><a href="{h}">{n}</a></li>' for h, n in links) + '</ul></div>'
-    cta_html = '''<div class="ai-foot-cta"><div><span class="eyebrow">Advisor Intelligence</span><b>Daily briefings and client talking points for advisory firms.</b></div><div class="cta-row"><a class="btn" href="/institutional#pilot">Start a free trial</a><a class="btn ghost" href="/institutional">Learn more →</a></div></div>''' if cta else ""
+    cta_html = '''<div class="ai-foot-cta"><div><span class="eyebrow">Advisor Intelligence</span><b>Daily briefings built on your firm's book, plus a research desk on call.</b></div><div class="cta-row"><a class="btn" href="/institutional#pilot">Start a free trial</a><a class="btn ghost" href="/institutional">Learn more →</a></div></div>''' if cta else ""
     return f'''<footer>
   <div class="wrap">
     {cta_html}
@@ -340,18 +340,18 @@ def og_image(rel, eyebrow, title, footer_l):
     d.text((W - 70 - d.textlength("alphagenresearch.com", font=mono), H - 66), "alphagenresearch.com", font=mono, fill=(147, 167, 196))
     im.save(out, "PNG", optimize=True)
 
-og_image("og/default.png", "AlphaGen Research", "Market insights built to generate alpha.", "Debt · Equities · Macro")
+og_image("og/default.png", "AlphaGen Research", "Market intelligence for advisors and the firms they build.", "Debt · Equities · Macro")
 
 # ---------- home ----------
 home = f'''<div class="wrap">
   <div class="hero">
     <div>
       <div class="eyebrow">AlphaGen Research · New York</div>
-      <h1>Market insights built to <em>generate alpha.</em></h1>
+      <h1>Market intelligence for advisors <em>and the firms they build.</em></h1>
       <p class="lede">The AlphaGen Wire, mover theses, a live macro dashboard, Treasury auction tracking, and daily research across debt, equities, and macro. Built from official data.</p>
       <div class="cta-row"><button class="btn" type="button" data-open-sub>Get the daily thesis free →</button><a class="btn ghost" href="/wire">Read the Wire</a></div>
-      <a class="hero-ai" href="/institutional"><span>For advisory firms</span>Advisor Intelligence: daily briefings and client talking points for your advisors →</a>
-      <div class="pulse-row" data-fomc><span><b data-wire-count>0</b> Wire pieces today</span><span>Next FOMC <b data-fomc-date>Oct 27–28</b></span><span>Sources: <b>Fed · Treasury · BLS · SEC</b></span></div>
+      <a class="hero-ai" href="/institutional"><span>For wealth managers</span>Advisor Intelligence: daily briefings built on your firm's book, plus a research desk on call →</a>
+      <div class="pulse-row" data-fomc><span><b data-wire-count>0</b> Wire pieces today</span><span>Next FOMC <b data-fomc-date>Jan 26–27</b></span><span>Sources: <b>Fed · Treasury · BLS · SEC</b></span></div>
     </div>
     <a class="feature" id="feature" href="/research">
       <div class="img" id="feature-img"><div class="ph"><img src="/logo-192.png" alt=""></div></div>
@@ -370,11 +370,11 @@ home = f'''<div class="wrap">
   <div class="wrap">
     <div class="ai-feature">
       <div>
-        <div class="eyebrow">AlphaGen Advisor Intelligence · For advisory firms</div>
-        <h2 class="sec">Your advisors, ahead of every client question.</h2>
-        <p>A short daily briefing on macro, policy, markets, earnings and debt, plus the client questions your advisors will get that day, answered in plain English. They walk into every call prepared and spend their time bringing in new money, not catching up.</p>
-        <ul class="ai-trust"><li>Every market day</li><li>Client Q&amp;A in every edition</li><li>Your brand or ours</li></ul>
-        <div class="cta-row"><a class="btn" href="/institutional#pilot">Start a free two-week trial</a><a class="btn ghost" href="/institutional">Explore Advisor Intelligence →</a></div>
+        <div class="eyebrow">AlphaGen Advisor Intelligence · For wealth managers and their advisors</div>
+        <h2 class="sec">Every advisor, ahead of every client question.</h2>
+        <p>Up to four briefings a day, built around your firm's own book and sent firm-wide, with deep dives on what moved, why, and what it means. Plus a research desk your advisors can email for any deep dive, research or client communication, with answers back in about 20 minutes on average.</p>
+        <ul class="ai-trust"><li>Built on your firm's book</li><li>Client talking points in every edition</li><li>Research desk on call</li></ul>
+        <div class="cta-row"><a class="btn" href="/institutional#pilot">Start a free two-week trial</a><a class="btn ghost" href="/institutional#video">Watch the overview →</a></div>
       </div>
       {AI_PREVIEW("pm")}
     </div>
@@ -576,69 +576,121 @@ page("search.html", "/search", "Search", "Search the AlphaGen Wire, notes, brief
 
 
 # ---------- Institutional resources ----------
-inst = f'''<div class="wrap">
+inst = ("""<div class="wrap">
   <div class="inst-hero">
     <div>
-      <div class="eyebrow">AlphaGen Advisor Intelligence</div>
-      <h1>Your advisors, ahead of <em>every client question.</em></h1>
-      <p class="lede">Advisor Intelligence turns every market day into a short, plain-English briefing on macro, policy, equity and capital markets, earnings, and debt. Each edition answers the questions clients will ask that day, answer first, with the number to cite, so your advisors stay current in minutes and spend the rest of the day on what grows the firm: new clients and new assets.</p>
-      <div class="cta-row"><a class="btn" href="#pilot">Start a free two-week trial</a><a class="btn ghost" href="#sample">See a sample briefing</a></div>
-      <ul class="ai-trust"><li>Every market day</li><li>Every figure sourced</li><li>No recommendations or price targets</li><li>Your brand or ours</li></ul>
+      <div class="eyebrow">AlphaGen Advisor Intelligence · For wealth managers and their advisors</div>
+      <h1>Every advisor, ahead of <em>every client question.</em></h1>
+      <p class="lede">Daily briefings built around your firm's own book, sent firm-wide so every advisor shares the same view and understands the why behind every move. Plus a research desk your team can email for any deep dive, research or client communication, with answers back in about 20 minutes on average.</p>
+      <div class="cta-row"><a class="btn" href="#pilot">Start a free two-week trial</a><a class="btn ghost" href="#sample">Read a sample briefing</a></div>
+      <ul class="ai-trust"><li>Up to four briefings a day</li><li>Built on your firm's book</li><li>Research desk on call</li><li>No recommendations or price targets</li></ul>
     </div>
-    {AI_PREVIEW("pm")}
+    <div class="ai-video" id="video">
+      <video preload="none" playsinline poster="/media/advisor-intelligence-poster.jpg"><source src="/media/advisor-intelligence.mp4" type="video/mp4"></video>
+      <button class="play" type="button" aria-label="Play the Advisor Intelligence overview"><i></i><span>Watch the overview · 1:13</span></button>
+    </div>
   </div>
-  <div class="deskstats" data-deskstats="pieces,coverage,sources,companies,earnings,deals"></div>
+  <div class="ai-proof">
+    <div><b>100%</b><span>client satisfaction</span></div>
+    <div><b>~20 min</b><span>average research desk turnaround</span></div>
+    <div><b>~20</b><span>research subscriptions replaced</span></div>
+    <div><b>Every figure</b><span>sourced and cross-checked before it sends</span></div>
+  </div>
+  <div class="deskstats" data-deskstats="pieces,coverage,sources,companies,earnings,deals" style="margin-top:14px"></div>
   <p class="levels-note">Live counts from the AlphaGen research desk that powers every briefing.</p>
 </div>
 
 <section>
   <div class="wrap">
-    <div class="sec-head"><div><div class="eyebrow">Why firms use it</div><h2 class="sec">Less catch-up. More new money.</h2></div><p>Clients expect their advisor to know what is happening in markets. Keeping up means reading Fed statements, economic releases, earnings reports, and deal filings every day. That is time not spent prospecting, onboarding, or meeting clients. Advisor Intelligence does the reading for them.</p></div>
-    <div class="ai-why">
-      <div class="card"><span class="k">Time back</span><h3>The research is done for you</h3><p>One briefing replaces the daily scramble across news sites, government releases, earnings reports, and filings. Advisors start the day informed instead of behind.</p></div>
-      <div class="card"><span class="k">Better meetings</span><h3>Ready for any client question</h3><p>When a client asks about rates, inflation, the Fed, or a company in their portfolio, your advisor already has a clear, accurate answer.</p></div>
-      <div class="card"><span class="k">Client trust</span><h3>Advisors who educate, win</h3><p>Clients stay with, and refer, the advisor who can explain what moved markets and why it matters to them. Advisor Intelligence makes every advisor that advisor.</p></div>
+    <div class="sec-head"><div><div class="eyebrow">Why firms use it</div><h2 class="sec">The research desk your firm never had to hire.</h2></div><p>Clients expect their advisor to know what moved markets, why, and what it means for them. Keeping up means reading Fed statements, economic releases, earnings reports and filings every day, then translating all of it. Advisor Intelligence does that work for your whole firm.</p></div>
+    <div class="ai-why four">
+      <div class="card"><span class="k">01 · Educated advisors</span><h3>Every move, explained</h3><p>Not a recap of headlines. Each briefing explains what moved, why it moved and what it means, so every advisor understands the why.</p></div>
+      <div class="card"><span class="k">02 · A step ahead</span><h3>Ready before the phone rings</h3><p>Client talking points in every edition, answer first, with the number to cite. Your advisors have the answer before clients ask.</p></div>
+      <div class="card"><span class="k">03 · Built on your book</span><h3>Tailored to your firm</h3><p>Research sent firm-wide, built around your firm's own book: the sectors, asset classes and client questions that matter to you.</p></div>
+      <div class="card"><span class="k">04 · One firm, one voice</span><h3>Every advisor, same view</h3><p>Every advisor is briefed on the same research every day, so your firm tells one consistent story in every client meeting.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head"><div><div class="eyebrow">The daily rhythm</div><h2 class="sec">Up to four briefings. Every market day.</h2></div><p>Base starts with Pre-Market and At the Close. Every edition ends with client talking points, and delivery times are set to fit your firm.</p></div>
+    <div class="ai-reads times">
+      <div><span class="tm">Before the open</span><b>Pre-Market</b><p>Overnight news, today's calendar and what to watch at the open.</p><span class="pl">Every plan</span></div>
+      <div><span class="tm">Midday</span><b>Midday</b><p>What has moved since the open, and the news behind it.</p><span class="pl">Moderate &amp; Most</span></div>
+      <div><span class="tm">After the bell</span><b>At the Close</b><p>The session in depth: what moved, why, and what it means for your book.</p><span class="pl">Every plan</span></div>
+      <div><span class="tm">Evening</span><b>Before Bed</b><p>After-hours earnings, overnight risks and tomorrow's watch list.</p><span class="pl">Most</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="desk">
+  <div class="wrap desk">
+    <div>
+      <div class="eyebrow">Research desk · Included on every plan</div>
+      <h2 class="sec">Your firm's own research desk.</h2>
+      <p style="color:var(--steel)">Any question, about any client, any day. Your advisors email <b style="color:var(--paper)">desk@alphagenresearch.com</b> and get an in-depth answer back in about 20 minutes on average.</p>
+      <div class="desk-types">
+        <div><b>Client deep dives</b><p>A concentrated or pre-IPO position, a holding under pressure, a complex situation.</p></div>
+        <div><b>Research &amp; analysis</b><p>A company, a sector, a theme or a policy change, explained for your book.</p></div>
+        <div><b>Meeting prep</b><p>Background and talking points before a big client or prospect meeting.</p></div>
+        <div><b>Client communications</b><p>Help framing a market event for your clients, reviewed and sent by your advisors.</p></div>
+      </div>
+      <div class="cta-row" style="margin-top:20px"><a class="btn" href="#pilot">Try the desk free for two weeks</a></div>
+    </div>
+    <div class="desk-ex" aria-label="Illustrative research desk request and response">
+      <div class="dx-req"><span class="dx-to">To desk@alphagenresearch.com · 4:12 PM</span><b>Deep dive: James Park / Northvane IPO.</b> Northvane prices next week. James holds 180k shares plus ISOs. What does this mean for him once it's public? Valuation, lockup, taxes and his options. Meeting him tomorrow at 9am.</div>
+      <div class="dx-head"><b>Client deep dive · Northvane IPO</b><span class="ok">Delivered in 18 min</span></div>
+      <div class="dx-kp"><div><span>Value at IPO range</span><b>$6.1–6.8M</b></div><div><span>Share of net worth</span><b>71%</b></div><div><span>Lockup ends</span><b>Jun 14, 2027</b></div></div>
+      <ul>
+        <li><b>Valuation vs. six listed peers:</b> priced about 31% above the peer median, and what justifies part of that premium.</li>
+        <li><b>What happens once it's public:</b> first trade, analyst coverage, first earnings and the day-180 lockup.</li>
+        <li><b>His tax picture:</b> ISOs, AMT exposure, and staged sales versus selling in a single year.</li>
+        <li><b>Planning considerations to discuss:</b> a 10b5-1 plan, staged sales, a collar on the core position, gifting.</li>
+        <li><b>Talking points</b> for tomorrow's 9am meeting.</li>
+      </ul>
+      <div class="dx-foot">Illustrative sample; names and figures are hypothetical. Considerations for the advisor's review, not investment or tax advice.</div>
     </div>
   </div>
 </section>
 
 <section id="inside">
   <div class="wrap">
-    <div class="sec-head"><div><div class="eyebrow">Inside every briefing</div><h2 class="sec">Everything a client might ask about</h2></div><p>Eight areas, covered every market day, always at the level a client conversation needs.</p></div>
+    <div class="sec-head"><div><div class="eyebrow">Inside every briefing</div><h2 class="sec">Balanced coverage of everything that moves markets</h2></div><p>Eight areas, covered every market day at the depth a client conversation needs.</p></div>
     <div class="ai-topics">
-      <div class="ai-topic"><span class="n">01</span><b>Macro</b><p>Inflation, jobs, and growth, and what the data means for portfolios.</p></div>
-      <div class="ai-topic"><span class="n">02</span><b>Fed &amp; policy</b><p>Fed, Treasury, and fiscal decisions that move rates and markets.</p></div>
+      <div class="ai-topic"><span class="n">01</span><b>Macro</b><p>Inflation, jobs and growth, and what the data means for portfolios.</p></div>
+      <div class="ai-topic"><span class="n">02</span><b>Fed &amp; policy</b><p>Fed, Treasury and fiscal decisions that move rates and markets.</p></div>
       <div class="ai-topic"><span class="n">03</span><b>Equity markets</b><p>The sectors and companies driving the market, and the news behind the moves.</p></div>
-      <div class="ai-topic"><span class="n">04</span><b>Capital markets</b><p>IPOs, M&amp;A, and debt issuance: where capital is moving and why.</p></div>
-      <div class="ai-topic"><span class="n">05</span><b>Earnings</b><p>What major companies reported and what changed in their outlook.</p></div>
-      <div class="ai-topic"><span class="n">06</span><b>Debt &amp; rates</b><p>Treasury yields, auctions, credit, and the national debt.</p></div>
-      <div class="ai-topic"><span class="n">07</span><b>Global &amp; geopolitics</b><p>Central banks, energy, and world events, through their market impact.</p></div>
-      <div class="ai-topic"><span class="n">08</span><b>Client questions, answered</b><p>The questions clients will ask that day, answered first in plain English, with the number to cite.</p></div>
+      <div class="ai-topic"><span class="n">04</span><b>Capital markets</b><p>IPOs, M&amp;A and debt issuance: where capital is moving and why.</p></div>
+      <div class="ai-topic"><span class="n">05</span><b>Earnings</b><p>What major companies reported, what changed in their outlook, and the read-through.</p></div>
+      <div class="ai-topic"><span class="n">06</span><b>Debt &amp; rates</b><p>Treasury yields, auctions, credit, liquidity and the national debt.</p></div>
+      <div class="ai-topic"><span class="n">07</span><b>Global &amp; geopolitics</b><p>Central banks, energy and world events, through their market impact.</p></div>
+      <div class="ai-topic"><span class="n">08</span><b>Client talking points</b><p>The questions clients will ask, answered first in plain English, with the number to cite.</p></div>
     </div>
   </div>
 </section>
 
 <section id="example">
   <div class="wrap">
-    <div class="sec-head"><div><div class="eyebrow">See it in action</div><h2 class="sec">A client asks. Your advisor is ready.</h2></div><p>Three real examples from recent AlphaGen briefings. Every number comes straight from the original source.</p></div>
+    <div class="sec-head"><div><div class="eyebrow">This week's briefings</div><h2 class="sec">A client asks. Your advisor is ready.</h2></div><p>Three talking points from this week's AlphaGen briefings. Every number comes straight from the original source.</p></div>
     <div class="ai-convo three">
       <div class="ai-qa">
         <div class="tagrow"><span class="tag">Fed &amp; policy</span></div>
-        <div class="q"><span>Client</span>"What did the Fed just do, and why does it matter?"</div>
-        <div class="a"><span>Advisor, from the latest briefing</span>"The Fed held its target range at 3.75% to 4% on October 28, but the vote was 10 to 2, and both dissenters wanted to raise rates by a quarter point. A split like that shows some policymakers are still more focused on inflation, which is worth keeping in mind for anything tied to borrowing costs."</div>
-        <div class="src">Source: Federal Reserve FOMC statement, Oct. 28, 2026</div>
+        <div class="q"><span>Client</span>"Did the Fed just raise interest rates?"</div>
+        <div class="a"><span>Advisor, from this week's briefing</span>"Yes, by a quarter point. The Fed voted 12 to 0 on December 9 to raise its target range to 4% to 4.25%, and said inflation remains elevated. If you carry variable-rate debt, it's worth checking your payment. The flip side is that cash and short-term Treasuries now pay more."</div>
+        <div class="src">Source: Federal Reserve FOMC statement, Dec. 9, 2026</div>
       </div>
       <div class="ai-qa">
-        <div class="tagrow"><span class="tag">Earnings</span></div>
-        <div class="q"><span>Client</span>"Is the big tech story still holding up?"</div>
-        <div class="a"><span>Advisor, from the latest briefing</span>"The latest reports were strong. Apple posted September-quarter record revenue of $114.5 billion, up 12% from a year ago, with a September-quarter record for iPhone and an all-time high in Services. Palantir's revenue rose 96% to $2.31 billion, and for the first time its U.S. commercial revenue, $984 million, was larger than its U.S. government revenue."</div>
-        <div class="src">Sources: Apple Q4 FY2026 results release · Palantir Q3 2026 results (SEC Form 8-K), Nov. 2, 2026</div>
+        <div class="tagrow"><span class="tag">Macro</span></div>
+        <div class="q"><span>Client</span>"I heard prices fell last month. Is inflation over?"</div>
+        <div class="a"><span>Advisor, from this week's briefing</span>"Not on the yearly measure, but it is cooling. Prices dipped 0.1% in November because gasoline fell 8.6%, yet they're still 3.7% higher than a year ago. Core inflation slowed to 0.2% a month from 0.3%, and that gradual cooling is the trend that matters."</div>
+        <div class="src">Source: BLS Consumer Price Index, November 2026 (released Dec. 10)</div>
       </div>
       <div class="ai-qa">
-        <div class="tagrow"><span class="tag">Capital markets</span></div>
-        <div class="q"><span>Client</span>"I own Lumentum and saw it's being bought by Marvell. What happens to my shares?"</div>
-        <div class="a"><span>Advisor, from the latest briefing</span>"It's an all-stock deal, so there's no cash payout. If it closes, each Lumentum share you own becomes 4.5 Marvell shares. Marvell valued the deal at about $115 billion, but it still needs approval from both companies' shareholders and regulators, and they expect it to close in the first half of 2028. Until then, nothing changes in your account."</div>
-        <div class="src">Source: Marvell and Lumentum merger announcement, Nov. 2, 2026</div>
+        <div class="tagrow"><span class="tag">Debt &amp; rates</span></div>
+        <div class="q"><span>Client</span>"Treasury yields dropped. Should I wait to refinance?"</div>
+        <div class="a"><span>Advisor, from this week's briefing</span>"Mortgage rates haven't followed yet. The 10-year Treasury eased to 4.92% on December 9, but Freddie Mac's 30-year rate was 7.23% on December 10, up slightly from the week before. Comparing offers from several lenders will do more for you than waiting for the perfect week."</div>
+        <div class="src">Sources: FRED (DGS10), Dec. 9 · Freddie Mac PMMS via FRED, Dec. 10, 2026</div>
       </div>
     </div>
   </div>
@@ -646,22 +698,22 @@ inst = f'''<div class="wrap">
 
 <section id="sample">
   <div class="wrap">
-    <div class="sec-head"><div><div class="eyebrow">Sample briefing · Monday, Nov 9, 2026</div><h2 class="sec">What lands in your advisors' inbox</h2></div><p>A full sample from a high-impact market day. Switch between the morning and closing editions, then switch the branding to see it under your firm's name.</p></div>
-    <script type="application/json" id="ai-sample-data">{AI_SAMPLE_JSON()}</script>
+    <div class="sec-head"><div><div class="eyebrow">Sample briefing · """ + E(AI_SAMPLE_DATE) + """</div><h2 class="sec">What lands in your advisors' inbox</h2></div><p>A full sample from this week: the Fed's unanimous hike and November CPI. Switch between the morning and closing editions and scroll through the deep dives.</p></div>
+    <script type="application/json" id="ai-sample-data">""" + AI_SAMPLE_JSON() + """</script>
     <div class="sample" id="sample-edition">
       <div>
         <div class="toggles">
           <div class="toggle" role="group" aria-label="Edition"><button type="button" data-ed="am" aria-pressed="false">Pre-Market</button><button type="button" data-ed="pm" aria-pressed="true">At the Close</button></div>
-          <div class="toggle" role="group" aria-label="Branding"><button type="button" data-brand="alphagen" aria-pressed="true">AlphaGen</button><button type="button" data-brand="firm" aria-pressed="false">Your brand</button></div>
         </div>
         <div class="mail"><div class="chart-load">Loading the sample briefing…</div></div>
       </div>
       <div class="sample-side">
-        <div class="card-h"><span>Client note</span><span>Ready to send</span></div><div class="ai-note"></div>
         <div class="ai-extras">
-          <div><b>Inside every edition</b><p>Today in one line · the numbers that matter · what happened and what it means · the client questions of the day, answered · a client note ready to send.</p></div><div><b>A research desk on call</b><p>On Moderate and Most, your advisors send us their own questions, like meeting prep, a client&#39;s holding or a new policy, and get a one-to-two-page brief back the same day, or within 2 hours on Most.</p></div>
+          <div><b>Inside every edition</b><p>Today in one line · the numbers that matter · what happened and what it means · deep dives on the lead story, rates, earnings, policy and global markets · what it means for client portfolios · client talking points · what's next.</p></div>
+          <div><b>Built on your firm's book</b><p>At setup we learn your sectors, asset classes, client base and timing. Every edition your advisors receive is built around that. This sample shows the standard edition.</p></div>
+          <div><b>A research desk on call</b><p>On every plan, your advisors can email the desk for client deep dives, research, meeting prep or help with client communications, and get an in-depth answer back in about 20 minutes on average.</p></div>
+          <div><b>Internal by design</b><p>Briefings go from AlphaGen to your firm and your advisors. They keep your team informed and ready; they aren't written for distribution to clients.</p></div>
         </div>
-        <p class="levels-note" style="margin-top:12px">"Example Wealth Partners" is a placeholder to illustrate private-label branding. Partner editions carry your firm's own disclosures.</p>
       </div>
     </div>
   </div>
@@ -682,7 +734,7 @@ inst = f'''<div class="wrap">
           <div class="roi-top"><span>Minutes each advisor spends keeping up with markets, per day</span><b data-roi-out="now">45</b></div>
           <input type="range" min="15" max="120" step="5" value="45" data-roi="now" aria-label="Minutes per day keeping up with markets">
           <div class="roi-ends"><span>15 min</span><span>2 hours</span></div>
-          <p>Reading releases, earnings, and market news before and between meetings. The briefing takes about 10.</p>
+          <p>Reading releases, earnings and market news before and between meetings. The briefing takes about 10.</p>
         </div>
         <div class="roi-in">
           <div class="roi-top"><span>Length of a typical client meeting</span><b data-roi-out="mtg">60</b></div>
@@ -708,17 +760,11 @@ inst = f'''<div class="wrap">
 
 <section>
   <div class="wrap">
-    <div class="sec-head"><div><div class="eyebrow">Plans</div><h2 class="sec">Choose how often your advisors are briefed</h2></div><p>Every plan covers all eight areas and is available under the AlphaGen name or fully private label, with your firm's branding and disclosures.</p></div>
-    <div class="ai-reads">
-      <div><b>Pre-Market</b><p>Overnight earnings, today's calendar, and what to watch at the open.</p></div>
-      <div><b>Midday</b><p>What has moved since the open, and the news behind it.</p></div>
-      <div><b>At the Close</b><p>The session wrapped: movers, deals, data, and Fed or Treasury news.</p></div>
-      <div><b>Before Bed</b><p>After-hours earnings and what to watch tomorrow.</p></div>
-    </div>
+    <div class="sec-head"><div><div class="eyebrow">Plans</div><h2 class="sec">Choose how often your advisors are briefed</h2></div><p>Every plan covers all eight areas, is tailored to your firm's book, and includes the research desk with answers back in about 20 minutes on average.</p></div>
     <div class="tiers">
-      <div class="tier"><span class="tn">Base</span><div class="tp">2 reads<small> / day</small></div><p class="td">Open prepared, close informed.</p><div class="tq"><b>+</b><span>Custom research requests available as an add-on</span></div><ul><li>Pre-Market and At the Close, every market day</li><li>Client Q&amp;A and a ready-to-send client note in every edition</li><li>All eight areas: macro, policy, equity and capital markets, earnings, debt</li><li>Email delivery to your whole team</li></ul><a class="btn ghost" href="#pilot">Request pricing</a></div>
-      <div class="tier feat"><span class="ribbon">Most popular</span><span class="tn">Moderate</span><div class="tp">3 reads<small> / day</small></div><p class="td">Current through the trading day.</p><div class="tq"><b>3</b><span>custom research requests a month for your firm</span></div><ul><li>Everything in Base</li><li>Adds the Midday edition</li><li>Your firm&#39;s branding and disclosures included</li><li>Briefs back the same business day</li></ul><a class="btn" href="#pilot">Request pricing</a></div>
-      <div class="tier"><span class="tn">Most</span><div class="tp">4 reads<small> / day</small></div><p class="td">A research desk on call, all day.</p><div class="tq"><b>10</b><span>custom research requests a month for your firm</span></div><ul><li>Everything in Moderate</li><li>Adds Before Bed and after-hours earnings coverage</li><li>Priority turnaround: briefs back within 2 hours</li></ul><a class="btn ghost" href="#pilot">Request pricing</a></div>
+      <div class="tier"><span class="tn">Base</span><div class="tp">2 briefings<small> / day</small></div><p class="td">Open prepared, close informed.</p><div class="tq"><b>~20</b><span>min average research desk turnaround</span></div><ul><li>Pre-Market and At the Close, every market day</li><li>Client talking points in every edition</li><li>All eight areas, tailored to your firm's book</li><li>Delivered to every advisor at your firm</li></ul><a class="btn ghost" href="#pilot">Request pricing</a></div>
+      <div class="tier feat"><span class="ribbon">Most popular</span><span class="tn">Moderate</span><div class="tp">3 briefings<small> / day</small></div><p class="td">Current through the trading day.</p><div class="tq"><b>~20</b><span>min average research desk turnaround</span></div><ul><li>Everything in Base</li><li>Adds the Midday edition</li><li>Deep dives on the day's biggest moves</li></ul><a class="btn" href="#pilot">Request pricing</a></div>
+      <div class="tier"><span class="tn">Most</span><div class="tp">4 briefings<small> / day</small></div><p class="td">Covered from the open to after hours.</p><div class="tq"><b>~20</b><span>min average research desk turnaround</span></div><ul><li>Everything in Moderate</li><li>Adds Before Bed</li><li>After-hours earnings and tomorrow's watch list</li></ul><a class="btn ghost" href="#pilot">Request pricing</a></div>
     </div>
   </div>
 </section>
@@ -727,11 +773,13 @@ inst = f'''<div class="wrap">
   <div class="wrap">
     <div class="sec-head"><div><div class="eyebrow">Questions firms ask</div><h2 class="sec">Built to fit how your firm works</h2></div></div>
     <div class="ai-faq">
-      <div><b>What does it cover?</b><p>Macro data, Fed and fiscal policy, equity and capital markets, earnings, Treasury yields and credit, and global events, at the level a client conversation needs.</p></div>
-      <div><b>Is this investment advice?</b><p>No. Briefings are general market education and commentary. They contain no recommendations, price targets, or personalized advice, so advisors can share the ideas within your firm's existing policies.</p></div>
-      <div><b>Can our compliance team review it?</b><p>Yes. Briefings arrive on a fixed schedule in a consistent format, and every figure is sourced, with no recommendations or price targets, which makes review fast.</p></div>
-      <div><b>Can it carry our brand?</b><p>Yes. Private-label editions use your firm's name, logo, colors, and disclosures. Your advisors and clients see your brand, not ours.</p></div>
-      <div><b>Where does the information come from?</b><p>Primary sources only: company earnings releases and SEC filings, the Federal Reserve, U.S. Treasury, Bureau of Labor Statistics, Bureau of Economic Analysis, and Census Bureau.</p></div>
+      <div><b>What does it cover?</b><p>Macro data, Fed and fiscal policy, equity and capital markets, earnings, Treasury yields, credit and liquidity, and global events, at the depth a client conversation needs.</p></div>
+      <div><b>How is it tailored to our firm?</b><p>At setup we learn your book: the sectors, asset classes and client questions that matter most to your advisors. Every edition is built around that, and updated as your firm changes.</p></div>
+      <div><b>Who receives the briefings?</b><p>Your firm and its advisors. Briefings come from AlphaGen to your team by email, for internal use. They're written to keep advisors informed and ready, not for distribution to clients.</p></div>
+      <div><b>What can we send the research desk?</b><p>Anything your advisors need: client deep dives, research on a company, sector or policy change, meeting prep, or help framing client communications. Answers come back in about 20 minutes on average.</p></div>
+      <div><b>Is this investment advice?</b><p>No. Briefings and desk responses are general market research and education, with no recommendations or price targets. Your advisors apply their own judgment within your firm's policies.</p></div>
+      <div><b>Can our compliance team review it?</b><p>Yes. Briefings arrive on a fixed schedule in a consistent format, every figure is sourced, and there are no recommendations or price targets, which makes review fast.</p></div>
+      <div><b>Where does the information come from?</b><p>Primary sources: company releases and SEC filings, the Federal Reserve, U.S. Treasury, BLS, BEA, Census Bureau and FRED. Every figure is cross-checked before it sends.</p></div>
       <div><b>How is pricing set?</b><p>Simple monthly pricing by plan and firm size, with no setup fee. Start a free two-week trial and we'll send pricing for your team before it ends.</p></div>
     </div>
   </div>
@@ -739,11 +787,11 @@ inst = f'''<div class="wrap">
 
 <section>
   <div class="wrap">
-    <div class="sec-head"><div><div class="eyebrow">How it works</div><h2 class="sec">Live in days, not months</h2></div></div>
+    <div class="sec-head"><div><div class="eyebrow">How it works</div><h2 class="sec">Live in days. Free for two weeks.</h2></div></div>
     <div class="steps">
-      <div class="step"><h3>Tell us about your firm</h3><p>Your advisors, client base, branding, and compliance workflow.</p></div>
-      <div class="step"><h3>Try it free for two weeks</h3><p>Your team receives every edition, under your brand if you like, with no contract and nothing to install.</p></div>
-      <div class="step"><h3>Go live</h3><p>Briefings land in your advisors' inboxes on schedule, every market day.</p></div>
+      <div class="step"><h3>Quick intro call</h3><p>Fifteen minutes. We learn your firm, your book and the questions your clients ask most.</p></div>
+      <div class="step"><h3>We tailor it</h3><p>Same week. Your sectors, asset classes and timing, built around how your advisors work.</p></div>
+      <div class="step"><h3>Briefings go live</h3><p>Within days. Every advisor briefed, plus a research desk on call for deep dives, research, client communications and more.</p></div>
     </div>
   </div>
 </section>
@@ -754,8 +802,8 @@ inst = f'''<div class="wrap">
       <div>
         <div class="eyebrow">Free two-week trial</div>
         <h2 class="sec">Try Advisor Intelligence free with your team for two weeks.</h2>
-        <p style="color:var(--steel)">Tell us about your firm and we'll set up your team, tailored to your advisors and clients. No card, no contract, nothing to cancel.</p>
-        <ul class="ai-trust col"><li>Every edition, under your brand if you like</li><li>Research requests included</li><li>No card, no contract</li></ul>
+        <p style="color:var(--steel)">Tell us about your firm and we'll set up your team, tailored to your book. No card, no contract, nothing to cancel.</p>
+        <ul class="ai-trust col"><li>Every edition, tailored to your firm</li><li>Research desk included, ~20-minute average turnaround</li><li>No card, no contract</li></ul>
         <p class="fine">Prefer email? Reach the desk at <b style="color:var(--paper)">desk@alphagenresearch.com</b>.</p>
       </div>
       <form id="pilot-form" name="pilot" method="POST" data-netlify="true" netlify-honeypot="company_url">
@@ -764,18 +812,21 @@ inst = f'''<div class="wrap">
         <label>Name<input name="name" autocomplete="name" required></label>
         <label>Firm<input name="firm" autocomplete="organization" required></label>
         <label>Work email<input type="email" name="email" autocomplete="email" required></label>
-        <label>Phone<input type="tel" name="phone" autocomplete="tel" inputmode="tel" pattern="(.*[0-9]){{7,}}.*" title="Please enter a valid phone number" placeholder="(555) 555-0123" required></label>
+        <label>Phone<input type="tel" name="phone" autocomplete="tel" inputmode="tel" pattern="(.*[0-9]){7,}.*" title="Please enter a valid phone number" placeholder="(555) 555-0123" required></label>
         <label>Firm type<select name="firm_type"><option>Registered investment adviser</option><option>Broker-dealer</option><option>Wealth management team</option><option>Family office</option><option>Bank or credit union</option><option>Other</option></select></label>
         <label>Number of advisors<select name="size"><option>1–10</option><option>11–50</option><option>51–250</option><option>250+</option></select></label>
-        <label class="full">Plan<select name="tier"><option>Moderate (3 reads / day)</option><option>Base (2 reads / day)</option><option>Most (4 reads / day)</option><option>Not sure yet</option></select></label>
+        <label class="full">Plan<select name="tier"><option>Moderate (3 briefings / day)</option><option>Base (2 briefings / day)</option><option>Most (4 briefings / day)</option><option>Not sure yet</option></select></label>
         <label class="full">Anything we should know?<textarea name="notes" rows="3"></textarea></label>
         <div class="form-err" hidden>That didn't go through. Please email desk@alphagenresearch.com instead.</div>
         <button class="btn" type="submit">Start my free trial</button>
       </form>
     </div>
   </div>
-</section>'''
-page("institutional.html", "/institutional", "Advisor Intelligence", "AlphaGen Advisor Intelligence: daily market briefings with client talking points for financial advisors, covering macro, policy, equity and capital markets, earnings, and debt.", "institutional", inst, slip=False)
+</section>
+<script>
+(function(){var v=document.getElementById("video");if(!v)return;var el=v.querySelector("video"),b=v.querySelector(".play");b.addEventListener("click",function(){v.classList.add("on");el.controls=true;el.preload="auto";el.play().catch(function(){});});el.addEventListener("play",function(){v.classList.add("on");el.controls=true});})();
+</script>""")
+page("institutional.html", "/institutional", "Advisor Intelligence", "AlphaGen Advisor Intelligence: daily briefings built on your firm's book, plus a research desk with about a 20-minute average turnaround, for wealth managers and their advisors.", "institutional", inst, slip=False)
 
 # ---------- research + notes ----------
 page("research.html", "/research", "Research", "AlphaGen Notes, the Morning Brief, The Close, The Week Ahead, and the AlphaGen newsletter.", "research",

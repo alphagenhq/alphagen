@@ -490,33 +490,29 @@ const dealVal=x=>x.value!=null?money(x.value):(x.value_text&&x.value_text.length
   const root=document.getElementById("sample-edition"), src=document.getElementById("ai-sample-data"); if(!root||!src) return;
   let S; try{S=JSON.parse(src.textContent)}catch(e){return}
   const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-  const brands={alphagen:{accent:"#4c8dff",logo:'<img src="/logo-192.png" alt="" width="34" height="34" style="border-radius:50%">',word:'Alpha<span style="color:#4c8dff">Gen</span>',from:"AlphaGen Research",foot:"Research by AlphaGen. Sources: company releases and filings, exchange and index data, CME FedWatch, AAA. For informational purposes only; not investment advice."},
-    firm:{accent:"#c9a24b",logo:'<span class="mock-mark">EF</span>',word:'Example <span style="color:#c9a24b">Wealth Partners</span>',from:"Example Wealth Partners",foot:"Research prepared for Example Wealth Partners clients. For informational purposes only; not investment advice. [Your firm's disclosures appear here.]"}};
-  let mode="alphagen", ed="pm";
-  const copy=(txt,btn)=>{const done=()=>{const o=btn.textContent;btn.textContent="Copied";btn.classList.add("ok");setTimeout(()=>{btn.textContent=o;btn.classList.remove("ok")},1400)};
-    (navigator.clipboard&&navigator.clipboard.writeText?navigator.clipboard.writeText(txt):Promise.reject()).then(done).catch(()=>{const t=document.createElement("textarea");t.value=txt;document.body.appendChild(t);t.select();try{document.execCommand("copy");done()}catch(e){}t.remove()})};
-  const draw=()=>{const b=brands[mode], E=S[ed];
-    root.style.setProperty("--brand",b.accent);
-    const isAH=ed==="pm";
-    const tbl=isAH?`<table class="mx-tbl"><tr><th>Ticker</th><th>After hours</th><th>Why</th></tr>${E.table.map(r=>`<tr><td><span class="mtk">${esc(r[0])}</span></td><td class="${/^[−-]/.test(r[1])?"down":"up"} mx-mv">${esc(r[1])}</td><td>${esc(r[2])}</td></tr>`).join("")}</table><p class="mx-fine">After-hours moves as of about 4:30 p.m. ET.</p>`
-      :`<div class="mx-cal">${E.table.map(r=>`<div><span>${esc(r[0])}</span><b>${esc(r[1])}</b><p>${esc(r[2])}</p></div>`).join("")}</div>`;
-    root.querySelector(".mail").innerHTML=`<div class="mail-meta"><span><b>From:</b> ${esc(b.from)} Advisor Intelligence</span><span><b>Subject:</b> ${esc(E.edition)}: ${esc(E.subject)}</span></div>
-    <div class="mail-head"><div class="mail-brand">${b.logo}<span class="mail-word">${b.word}</span></div><span class="mail-date">${esc(E.edition)} · ${esc(S.date)} · 3-min read</span></div>
+  let ed="pm";
+  const chart=c=>{const mx=Math.max(...c.rows.map(r=>Math.abs(r[1])))||1;
+    return `<div class="mx-chart"><div class="mx-ct">${esc(c.t)}</div>${c.rows.map(r=>{const v=r[1],w=Math.abs(v)/mx*50;return `<div class="mx-cr"><span>${esc(r[0])}</span><div class="mx-ctr"><i class="${v<0?"neg":"pos"}" style="${v<0?`right:50%;width:${w}%`:`left:50%;width:${w}%`}"></i></div><b class="${v<0?"down":"up"}">${v>0?"+":""}${v.toFixed(1)}%</b></div>`}).join("")}</div>`};
+  const deep=d=>`<div class="mail-sec mx-deep"><div class="mail-kick">${esc(d.kick)}</div><h4>${esc(d.h)}</h4>
+    ${d.tiles?`<div class="mx-tiles">${d.tiles.map(t=>`<div><span>${esc(t[0])}</span><b>${esc(t[1])}</b><i>${esc(t[2])}</i></div>`).join("")}</div>`:""}
+    ${d.p.map((x,i)=>`<p>${x}</p>${i===0&&d.chart?chart(d.chart):""}`).join("")}
+    ${d.quote?`<blockquote class="mx-pq">${esc(d.quote)}</blockquote>`:""}
+    ${d.bottom?`<div class="mx-btm"><span>Bottom line</span>${esc(d.bottom)}</div>`:""}</div>`;
+  const draw=()=>{const E=S[ed];
+    const tag=t=>`<span class="mx-tag t-${esc(t.toLowerCase())}">${esc(t)}</span>`;
+    root.querySelector(".mail").innerHTML=`<div class="mail-meta"><span><b>From:</b> AlphaGen Advisor Intelligence</span><span><b>To:</b> Advisors at your firm</span><span><b>Subject:</b> ${esc(E.edition)}: ${esc(E.subject)}</span></div>
+    <div class="mail-head"><div class="mail-brand"><img src="/logo-192.png" alt="" width="34" height="34" style="border-radius:50%"><span class="mail-word">Alpha<span style="color:#4c8dff">Gen</span></span></div><span class="mail-date">${esc(E.edition)} · ${esc(S.date)}</span></div>
     <div class="mx-one"><div class="mail-kick">Today in one line</div><p>${esc(E.oneline)}</p></div>
     <div class="mx-stats ${E.stats.length>4?"six":"four"}">${E.stats.map(x=>`<div><span>${esc(x.k)}</span><b>${esc(x.v)}</b><i class="${x.d==="up"?"up":x.d==="dn"?"down":""}">${esc(x.c)}</i></div>`).join("")}</div>
     <div class="mail-sec"><div class="mail-kick">What happened</div><ol class="mx-list">${E.happened.map(h=>`<li>${h}</li>`).join("")}</ol>
-      <div class="mx-means"><span>What it means for clients</span><p>${esc(E.means)}</p></div></div>
-    <div class="mail-sec"><div class="mail-kick">Questions your clients will ask ${isAH?"tonight":"today"}</div><div class="mx-qa">${E.qa.map((x,i)=>`<div class="mx-q"><div class="mx-qh"><b>“${esc(x.q)}”</b><button type="button" class="mx-copy" data-qa="${i}">Copy</button></div><p><strong>${esc(x.a)}</strong> ${esc(x.b)}</p><small><span>Cite</span>${esc(x.n)}</small></div>`).join("")}</div></div>
-    <div class="mail-sec"><div class="mail-kick">${esc(E.table_title)}</div>${tbl}</div>
-    <div class="mail-foot">${esc(b.foot)}</div>`;
-    root.querySelectorAll(".mx-copy").forEach(btn=>btn.addEventListener("click",()=>{const x=E.qa[+btn.dataset.qa];copy(`${x.q}\n${x.a} ${x.b}\nThe number: ${x.n}`,btn)}));
-    const note=root.querySelector(".ai-note");
-    if(note){const sig=mode==="firm"?"\n\n— Sent on behalf of Example Wealth Partners":"";
-      note.innerHTML=`<div class="an-sub"><span>Subject</span><b>${esc(E.note_subject)}</b></div><div class="an-body">${esc(E.note).replace(/\n/g,"<br>")}</div><button type="button" class="btn an-copy">Copy client note</button><p class="an-fine">Written in the advisor's voice. Edit the bracketed fields, then send.</p>`;
-      note.querySelector(".an-copy").addEventListener("click",e=>copy(`Subject: ${E.note_subject}\n\n${E.note}${sig}`,e.currentTarget))}
+      <div class="mx-means"><span>What it means</span><p>${esc(E.means)}</p></div></div>
+    ${(E.deep||[]).map(deep).join("")}
+    ${E.book?`<div class="mail-sec"><div class="mail-kick">${esc(E.book_title)}</div><div class="mx-book">${E.book.map(r=>`<div><b>${esc(r[0])}</b><p>${esc(r[1])}</p>${tag(r[2])}</div>`).join("")}</div></div>`:""}
+    <div class="mail-sec"><div class="mail-kick">Client talking points</div><div class="mx-qa">${E.qa.map(x=>`<div class="mx-q"><div class="mx-qh"><b>“${esc(x.q)}”</b></div><p><strong>${esc(x.a)}</strong> ${esc(x.b)}</p><small><span>Cite</span>${esc(x.n)}</small></div>`).join("")}</div></div>
+    <div class="mail-sec"><div class="mail-kick">${esc(E.table_title)}</div><div class="mx-cal">${E.table.map(r=>`<div><span>${esc(r[0])}</span><b>${esc(r[1])}</b><p>${esc(r[2])}</p></div>`).join("")}</div></div>
+    <div class="mail-foot">Prepared by AlphaGen Research for your firm's advisors. Internal use; not for distribution to clients. Every figure is sourced to the Federal Reserve, BLS, BEA, FRED, Freddie Mac, central banks or company releases and cross-checked before it sends. For informational purposes only; not investment advice.</div>`;
   };
-  root.querySelectorAll("[data-brand]").forEach(btn=>btn.addEventListener("click",()=>{mode=btn.dataset.brand;root.querySelectorAll("[data-brand]").forEach(x=>x.setAttribute("aria-pressed",x===btn?"true":"false"));draw()}));
-  root.querySelectorAll("[data-ed]").forEach(btn=>btn.addEventListener("click",()=>{ed=btn.dataset.ed;root.querySelectorAll("[data-ed]").forEach(x=>x.setAttribute("aria-pressed",x===btn?"true":"false"));draw()}));
+  root.querySelectorAll("[data-ed]").forEach(btn=>btn.addEventListener("click",()=>{ed=btn.dataset.ed;root.querySelectorAll("[data-ed]").forEach(x=>x.setAttribute("aria-pressed",x===btn?"true":"false"));draw();const m=root.querySelector(".mail");if(m)m.scrollTop=0}));
   draw();
 })();
 
