@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-11T18:39:00Z",
+ "updated": "2026-12-11T19:50:00Z",
  "items": [
+  {
+   "id": "2026-12-11-treasury-operation-economic-outcast-oil-network-dec8",
+   "time": "2026-12-11T20:35:00Z",
+   "tag": "ENERGY",
+   "headline": "Treasury: \"Operation Economic Outcast\" targets major oil network, Dec. 8 release",
+   "take": "The U.S. Treasury listed a Dec. 8 press release titled \"Operation Economic Outcast Targets Major Oil Network,\" and a separate Dec. 2 release titled \"100 Days of Operation Economic Outcast: The Dominoes Are Falling for the Iranian Regime.\" The listing shows titles only; the release text was not opened in this run. Sanctions actions aimed at oil networks are one of the official policy factors traders of energy and shipping watch.",
+   "source_name": "U.S. Department of the Treasury",
+   "source_url": "https://home.treasury.gov/news/press-releases",
+   "checked": "2026-12-11T19:48:00Z"
+  },
+  {
+   "id": "2026-12-11-fred-30y-minus-10y-spread-39bp-dec9-from-37bp",
+   "time": "2026-12-11T20:20:00Z",
+   "tag": "RATES",
+   "headline": "FRED: 30-year yield 39bp above 10-year on Dec. 9, from 37bp on Dec. 8",
+   "take": "The 30-year Treasury yield was 5.31% on Dec. 9 and the 10-year 4.92%, a 39bp gap versus 37bp on Dec. 8 (5.38% and 5.01%). Both yields fell, the 10-year by 9bp and the 30-year by 7bp, so the long end of the curve steepened slightly. A wider 30s-10s gap means investors are asking a little more extra yield for the longest maturity.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis",
+   "source_url": "https://fred.stlouisfed.org/series/DGS30",
+   "checked": "2026-12-11T19:48:00Z"
+  },
+  {
+   "id": "2026-12-11-fred-2y-87bp-10y-101bp-above-sofr-dec9",
+   "time": "2026-12-11T20:05:00Z",
+   "tag": "RATES",
+   "headline": "FRED: 2-year yield 87bp and 10-year 101bp above SOFR on Dec. 9, from 92bp and 110bp",
+   "take": "On Dec. 9 the 2-year Treasury yield was 4.78% and the 10-year 4.92%, against SOFR at 3.91%, putting them 87bp and 101bp above the overnight rate. On Dec. 8 the gaps were 92bp (2-year 4.83%) and 110bp (10-year 5.01%). The 10-year gap narrowed by 9bp in a day as long yields fell while SOFR was unchanged.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis",
+   "source_url": "https://fred.stlouisfed.org/series/DGS10",
+   "checked": "2026-12-11T19:48:00Z"
+  },
+  {
+   "id": "2026-12-11-treasury-fsoc-nonbank-designation-guidance-2026-annual-report",
+   "time": "2026-12-11T19:52:00Z",
+   "tag": "CREDIT",
+   "headline": "Treasury: FSOC issues nonbank designation guidance, releases 2026 annual report",
+   "take": "The U.S. Treasury listed a Dec. 10 press release titled \"Financial Stability Oversight Council Issues Guidance on Nonbank Financial Company Designations and Releases 2026 Annual Report.\" The Treasury listing shows the title only; the release text was not opened in this run. Designation guidance sets how the council would decide whether a nonbank firm could face Federal Reserve supervision, which matters to asset managers, insurers and other non-bank lenders.",
+   "source_name": "U.S. Department of the Treasury",
+   "source_url": "https://home.treasury.gov/news/press-releases",
+   "checked": "2026-12-11T19:48:00Z"
+  },
   {
    "id": "2026-12-11-bea-real-personal-income-2025-us-2p5-wv-5p7-iowa-minus-0p6",
    "time": "2026-12-11T18:41:00Z",
@@ -5052,48 +5092,6 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/29534/000110465926134075/tm2630604d1_ex99.htm",
    "ticker": "NYSE:DG",
    "checked": "2026-12-04T00:38:55Z"
-  },
-  {
-   "id": "2026-12-03-kr-q3-adj-fifo-op-profit-1p121b-vs-1p089b-ecommerce-16pct-retail-media-27pct",
-   "time": "2026-12-04T00:54:00Z",
-   "tag": "EARNINGS",
-   "headline": "Kroger Q3: adjusted FIFO operating profit $1.121B vs $1.089B; retail media +27%",
-   "take": "Kroger reported third-quarter adjusted FIFO operating profit of $1,121 million versus $1,089 million a year earlier, up 2.9%, and GAAP operating profit of $996 million versus a loss of $1,541 million. Adjusted eCommerce sales grew 16% and Retail Media revenue grew 27%. AlphaGen read: net total debt to adjusted EBITDA rose to 2.06 from 1.73 a year ago, per the release's Table 5.",
-   "source_name": "The Kroger Co. (SEC 8-K Exhibit 99.1)",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/tm2630942d1_ex99-1.htm",
-   "ticker": "NYSE:KR",
-   "checked": "2026-12-04T00:38:55Z"
-  },
-  {
-   "id": "2026-12-03-jnj-ollin-guide-adj-pretax-margin-down-280bps-reported-sales-101p0-101p4b",
-   "time": "2026-12-04T01:01:00Z",
-   "tag": "EQUITIES",
-   "headline": "J&J: Ollin deal cuts 2026 adj. pre-tax margin outlook by 220 bps to ~280 bps decline",
-   "take": "Johnson & Johnson's Dec. 1 8-K says its pending acquisition of Ollin Biosciences, accounted for as an asset acquisition, lowers its adjusted pre-tax operating margin outlook to a decrease of about 280 bps versus the prior year, from about 60 bps in the Oct. 13 guidance. Estimated reported 2026 sales are $101.0 billion to $101.4 billion, up 7.2% to 7.6%, and adjusted operational sales growth of 6.4% to 6.8% is maintained. AlphaGen read: the filing attributes the $0.90 cut to the asset acquisition, so the sales outlook is little changed while adjusted operational EPS and adjusted EPS midpoints fall to $10.10 and $10.20.",
-   "source_name": "SEC EDGAR, JNJ Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000201/0000200406-26-000201.txt",
-   "ticker": "NYSE:JNJ",
-   "checked": "2026-12-04T00:38:55Z"
-  },
-  {
-   "id": "2026-12-03-fred-reserves-tga-dec2",
-   "time": "2026-12-03T23:43:00Z",
-   "tag": "FED",
-   "headline": "FRED: bank reserves fall $58.2B to $2.905T as Treasury General Account rises to $962.7B",
-   "take": "Fed H.4.1 data on FRED show reserve balances at $2,905.4 billion on Dec. 2, down $58.2 billion from $2,963.7 billion on Nov. 25. The Treasury General Account rose $60.7 billion to $962.7 billion over the same week. AlphaGen read: the two moves are nearly equal and opposite, which is what a build in the Treasury's cash balance looks like in the Fed's weekly balance sheet.",
-   "source_name": "Board of Governors of the Federal Reserve System via FRED",
-   "source_url": "https://fred.stlouisfed.org/series/WRESBAL",
-   "checked": "2026-12-03T23:38:57Z"
-  },
-  {
-   "id": "2026-12-03-fred-breakevens-dec3",
-   "time": "2026-12-03T23:53:00Z",
-   "tag": "RATES",
-   "headline": "FRED: 10-year breakeven inflation 2.13% on Dec. 3, 5-year 2.15%, both lower on the day",
-   "take": "FRED shows the 10-year breakeven inflation rate at 2.13% on Dec. 3, down from 2.16% on Dec. 2 and 2.18% on Dec. 1. The 5-year breakeven was 2.15%, down from 2.19% on Dec. 2 and 2.20% on Dec. 1. AlphaGen read: the 5-year sits 2 bp above the 10-year, so near-term inflation compensation in Treasuries is still slightly greater than the longer-run rate.",
-   "source_name": "Federal Reserve Bank of St. Louis (FRED)",
-   "source_url": "https://fred.stlouisfed.org/series/T10YIE",
-   "checked": "2026-12-03T23:38:57Z"
   }
  ]
 }
