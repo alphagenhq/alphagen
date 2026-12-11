@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-11T17:45:07Z",
+ "updated": "2026-12-11T18:39:00Z",
  "items": [
+  {
+   "id": "2026-12-11-bea-real-personal-income-2025-us-2p5-wv-5p7-iowa-minus-0p6",
+   "time": "2026-12-11T18:41:00Z",
+   "tag": "MACRO",
+   "headline": "BEA: real personal income rose 2.5% in 2025; West Virginia led at 5.7%, Iowa fell 0.6%",
+   "take": "BEA reported real personal income for the nation increased 2.5% in 2025, with current-dollar personal income up 5.2% and the national PCE price index up 2.6%. Real income rose in 47 states and D.C., from 5.7% in West Virginia (second: North Carolina, 5.5%) to -0.6% in Iowa, where current-dollar income rose 4.0% against a 4.6% increase in its implicit regional price deflator. The spread shows that regional price growth, not just nominal income, separated the best and worst states.",
+   "source_name": "U.S. Bureau of Economic Analysis",
+   "source_url": "https://www.bea.gov/news/2026/real-personal-consumption-expenditures-state-and-real-personal-income-state-2025",
+   "checked": "2026-12-11T18:39:00Z"
+  },
+  {
+   "id": "2026-12-11-fred-eur-jpy-implied-174p05-dec4-from-174p50-nov27",
+   "time": "2026-12-11T18:49:00Z",
+   "tag": "FX",
+   "headline": "FRED: implied euro-yen rate 174.05 on Dec. 4, from 174.50 on Nov. 27",
+   "take": "FRED shows the euro at $1.0841 and the yen at 160.55 per dollar on Dec. 4, versus $1.0939 and 159.52 on Nov. 27. Multiplying the two gives an implied euro-yen rate of about 174.05, from 174.50. The euro's slip against the dollar was largely offset by a weaker yen.",
+   "source_name": "Federal Reserve Bank of St. Louis (FRED)",
+   "source_url": "https://fred.stlouisfed.org/series/DEXUSEU",
+   "checked": "2026-12-11T18:39:00Z"
+  },
+  {
+   "id": "2026-12-11-fred-30y-minus-2y-spread-53bp-dec9-from-55bp",
+   "time": "2026-12-11T18:57:00Z",
+   "tag": "RATES",
+   "headline": "FRED: 30-year yield 53bp above 2-year on Dec. 9, from 55bp on Dec. 8",
+   "take": "FRED shows the 30-year Treasury yield at 5.31% and the 2-year at 4.78% on Dec. 9, a 53bp gap versus 55bp on Dec. 8 (5.38% and 4.83%). The 30-year fell 7bp on the day and the 2-year 5bp. Long-end yields fell slightly more than short-end yields, narrowing the gap by 2bp.",
+   "source_name": "Federal Reserve Bank of St. Louis (FRED)",
+   "source_url": "https://fred.stlouisfed.org/series/DGS30",
+   "checked": "2026-12-11T18:39:00Z"
+  },
+  {
+   "id": "2026-12-11-fred-hy-minus-ig-spread-2p70-dec9-from-2p65",
+   "time": "2026-12-11T19:05:00Z",
+   "tag": "CREDIT",
+   "headline": "FRED: high-yield premium over investment grade 2.70 pts on Dec. 9, from 2.65",
+   "take": "FRED shows the high-yield spread at 3.65 points and the investment-grade spread at 0.95 on Dec. 9, a 2.70-point gap versus 2.65 on Dec. 8 (3.60 and 0.95). High yield widened 5bp while investment grade was unchanged. Risk repricing on the day was confined to the lower-rated part of the market.",
+   "source_name": "Federal Reserve Bank of St. Louis (FRED)",
+   "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
+   "checked": "2026-12-11T18:39:00Z"
+  },
+  {
+   "id": "2026-12-11-fred-wti-27p3-times-henry-hub-dec8-from-27p6-dec1",
+   "time": "2026-12-11T19:13:00Z",
+   "tag": "COMMODITIES",
+   "headline": "FRED: WTI crude was 27.3 times Henry Hub gas on Dec. 8, from 27.6 on Dec. 1",
+   "take": "FRED shows WTI at $84.21 per barrel and Henry Hub gas at $3.09 per MMBtu on Dec. 8, a ratio of about 27.3, versus $86.72 and $3.14 on Dec. 1 (27.6). Both prices moved lower over the week, with crude down more in proportion. Oil remains priced at a high multiple of gas.",
+   "source_name": "Federal Reserve Bank of St. Louis (FRED)",
+   "source_url": "https://fred.stlouisfed.org/series/DCOILWTICO",
+   "checked": "2026-12-11T18:39:00Z"
+  },
+  {
+   "id": "2026-12-11-fred-mortgage-rate-7p23-2p31-pts-above-10y-dec10",
+   "time": "2026-12-11T19:21:00Z",
+   "tag": "HOUSING",
+   "headline": "FRED: 30-year mortgage rate 7.23% on Dec. 10 sits 2.31 pts above the Dec. 9 10-year yield",
+   "take": "Freddie Mac's 30-year mortgage rate, published via FRED, was 7.23% in the week to Dec. 10. The 10-year Treasury yield was 4.92% on Dec. 9, the latest observation in the same data, leaving a gap of 2.31 points versus 2.13 points at 7.21% and 5.08% on Dec. 3. The wider gap reflects a lower Treasury yield alongside a higher mortgage rate.",
+   "source_name": "Federal Reserve Bank of St. Louis (FRED)",
+   "source_url": "https://fred.stlouisfed.org/series/MORTGAGE30US",
+   "checked": "2026-12-11T18:39:00Z"
+  },
   {
    "id": "2026-12-11-bls-nov-cpi-recreation-4p3-education-3p8-medical-care-1p6-yoy",
    "time": "2026-12-11T17:47:07Z",
@@ -2804,7 +2864,7 @@
    "time": "2026-12-06T23:21:00Z",
    "tag": "CREDIT",
    "headline": "FRED: high-yield spread is 3.7 times the investment-grade spread, 3.57 a year ago",
-   "take": "On Dec. 3 the ICE BofA high-yield option-adjusted spread was 3.48 points and the investment-grade spread 0.93, a ratio of 3.74 (computed by AlphaGen). A year earlier the figures were 2.89 and 0.81, a ratio of 3.57; on Nov. 26 it was 3.81. The 2026 range of the daily ratio is 3.27 on Sept. 1 to 3.91 on Feb. 5. AlphaGen read: junk spreads are wide relative to safer credit but have narrowed from their November level.",
+   "take": "On Dec. 3 the high-yield spread was 3.48 points and the investment-grade spread 0.93, a ratio of 3.74 (computed by AlphaGen). A year earlier the figures were 2.89 and 0.81, a ratio of 3.57; on Nov. 26 it was 3.81. The 2026 range of the daily ratio is 3.27 on Sept. 1 to 3.91 on Feb. 5. AlphaGen read: junk spreads are wide relative to safer credit but have narrowed from their November level.",
    "source_name": "FRED, Federal Reserve Bank of St. Louis",
    "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
    "checked": "2026-12-06T22:39:24Z"
@@ -4253,7 +4313,7 @@
    "time": "2026-12-04T22:44:53Z",
    "tag": "CREDIT",
    "headline": "FRED: junk-over-investment-grade gap 2.55 pts on Dec. 3, from 2.78 on Nov. 26",
-   "take": "FRED shows the ICE BofA high-yield option-adjusted spread at 3.48 points and the investment-grade spread at 0.93 on Dec. 3, versus 3.77 and 0.99 on Nov. 26. The gap between the two is 2.55 points, down from 2.78 (AlphaGen calculation), with the high-yield spread down 29 basis points and the investment-grade spread down 6. AlphaGen read: over these dates the extra spread demanded for high-yield debt narrowed more than for investment-grade debt.",
+   "take": "FRED shows the high-yield spread at 3.48 points and the investment-grade spread at 0.93 on Dec. 3, versus 3.77 and 0.99 on Nov. 26. The gap between the two is 2.55 points, down from 2.78 (AlphaGen calculation), with the high-yield spread down 29 basis points and the investment-grade spread down 6. AlphaGen read: over these dates the extra spread demanded for high-yield debt narrowed more than for investment-grade debt.",
    "source_name": "FRED, Federal Reserve Bank of St. Louis (ICE BofA US High Yield Index OAS)",
    "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
    "checked": "2026-12-04T22:39:53Z"
@@ -5034,66 +5094,6 @@
    "source_name": "Federal Reserve Bank of St. Louis (FRED)",
    "source_url": "https://fred.stlouisfed.org/series/T10YIE",
    "checked": "2026-12-03T23:38:57Z"
-  },
-  {
-   "id": "2026-12-03-fred-sterling-nov23",
-   "time": "2026-12-04T00:03:00Z",
-   "tag": "FX",
-   "headline": "FRED: dollar-per-pound rate 1.3023 on Nov. 23, lowest reading since April 2025",
-   "take": "The Federal Reserve's H.10 series on FRED shows 1.3023 U.S. dollars per British pound on Nov. 23, down from 1.3104 on Nov. 20 and from 1.3644 on Aug. 21. The last earlier reading at or below 1.3023 was April 10, 2025. AlphaGen read: the pound has lost about 6 cents against the dollar since August on this series, though H.10 data arrive with a lag.",
-   "source_name": "Board of Governors of the Federal Reserve System (H.10) via FRED",
-   "source_url": "https://fred.stlouisfed.org/series/DEXUSUK",
-   "checked": "2026-12-03T23:38:57Z"
-  },
-  {
-   "id": "2026-12-03-fred-yen-nov23",
-   "time": "2026-12-04T00:13:00Z",
-   "tag": "FX",
-   "headline": "FRED: yen at 159.28 per dollar on Nov. 23, up from 153.50 on Sept. 9",
-   "take": "The Federal Reserve's H.10 series on FRED shows 159.28 Japanese yen per U.S. dollar on Nov. 23, up from 158.76 on Nov. 20 and 153.50 on Sept. 9. It remains below the 163.86 reading on July 29. AlphaGen read: a higher number means a weaker yen, and the series has recovered only part of the move from the July reading.",
-   "source_name": "Board of Governors of the Federal Reserve System (H.10) via FRED",
-   "source_url": "https://fred.stlouisfed.org/series/DEXJPUS",
-   "checked": "2026-12-03T23:38:57Z"
-  },
-  {
-   "id": "2026-12-03-fred-10s2s-dec3",
-   "time": "2026-12-04T00:23:00Z",
-   "tag": "RATES",
-   "headline": "FRED: 10-year/2-year Treasury spread 22 bp on Dec. 3, from 28 bp on Nov. 24",
-   "take": "FRED's 10-year minus 2-year constant-maturity spread was 0.22 percentage points on Dec. 3, up from 0.21 on Dec. 2 and down from 0.28 on Nov. 24. The Nov. 30 reading was 0.19. AlphaGen read: the curve has stayed positive but narrower than at the Nov. 24 start of this window, with the Dec. 9 FOMC meeting still ahead.",
-   "source_name": "Federal Reserve Bank of St. Louis (FRED)",
-   "source_url": "https://fred.stlouisfed.org/series/T10Y2Y",
-   "checked": "2026-12-03T23:38:57Z"
-  },
-  {
-   "id": "2026-12-03-fred-housing-starts-oct-1309k-permits-1297k",
-   "time": "2026-12-03T22:41:00Z",
-   "tag": "HOUSING",
-   "headline": "FRED: October housing starts 1.309M, up from 1.191M; permits fall to 1.297M",
-   "take": "Census Bureau data on FRED show housing starts at a 1,309 thousand annual rate in October, up 118 thousand (9.9%) from 1,191 thousand in September. Building permits were 1,297 thousand, down 101 thousand (7.2%) from 1,398 thousand. AlphaGen read: starts rebounded while permits, which lead starts, fell to the lowest of the six months from May to October.",
-   "source_name": "U.S. Census Bureau and HUD via FRED",
-   "source_url": "https://fred.stlouisfed.org/series/HOUST",
-   "checked": "2026-12-03T22:38:58Z"
-  },
-  {
-   "id": "2026-12-03-fred-yields-dec2-10y-5p07-2y-4p86-30y-5p42",
-   "time": "2026-12-03T22:51:00Z",
-   "tag": "RATES",
-   "headline": "FRED: 10-year yield 5.07% on Dec. 2; 2-year 4.86%, 30-year 5.42%",
-   "take": "Treasury constant-maturity yields on FRED were 4.86% at 2 years, 5.07% at 10 years and 5.42% at 30 years on Dec. 2, each up 1 to 2 basis points from Dec. 1. Since Nov. 25 the 2-year is up 25 bp, the 10-year 22 bp and the 30-year 18 bp. AlphaGen read: the move has been largest at the short end of the curve.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis",
-   "source_url": "https://fred.stlouisfed.org/series/DGS10",
-   "checked": "2026-12-03T22:38:58Z"
-  },
-  {
-   "id": "2026-12-03-fred-10y-real-yield-2p91-dec2-from-2p73-nov25",
-   "time": "2026-12-03T23:01:00Z",
-   "tag": "RATES",
-   "headline": "FRED: 10-year real yield 2.91% on Dec. 2, up 18 bp from Nov. 25",
-   "take": "The 10-year Treasury inflation-indexed yield on FRED was 2.91% on Dec. 2 versus 2.73% on Nov. 25, while the 10-year nominal yield rose from 4.85% to 5.07%. The 10-year breakeven rate, the gap between the two, went from 2.12% to 2.16%. AlphaGen read: 18 of the 22 basis points of the rise in the 10-year yield came from the real component.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis",
-   "source_url": "https://fred.stlouisfed.org/series/DFII10",
-   "checked": "2026-12-03T22:38:58Z"
   }
  ]
 }
