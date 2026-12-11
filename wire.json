@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-11T15:44:22Z",
+ "updated": "2026-12-11T16:38:57Z",
  "items": [
+  {
+   "id": "2026-12-11-fred-bb-and-ccc-spreads-dec10-ccc-above-13-bbb-1p21",
+   "time": "2026-12-11T17:12:57Z",
+   "tag": "DEBT",
+   "headline": "FRED: CCC-and-lower spread 13.81 on Dec 10; BB 2.27, BBB 1.21",
+   "take": "The ICE BofA CCC and lower option-adjusted spread was 13.81 percentage points on Dec 10, up from 13.69 on Dec 9 and 13.58 on Dec 4. The BB spread was 2.27 versus 2.17 on Dec 9, and the BBB spread was 1.21 versus 1.20. AlphaGen read: the BB-to-BBB gap is 1.06 points and the CCC-to-BB gap is 11.54 points, so the widest spread levels remain in the lowest-rated bonds.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis (ICE BofA indexes)",
+   "source_url": "https://fred.stlouisfed.org/series/BAMLH0A3HYC",
+   "checked": "2026-12-11T16:38:57Z"
+  },
+  {
+   "id": "2026-12-11-bls-nov-cpi-core-goods-0p7-yoy-vs-core-services-3p6-apparel-3p8",
+   "time": "2026-12-11T17:04:57Z",
+   "tag": "MACRO",
+   "headline": "BLS: November CPI core goods up 0.7% on year vs core services 3.6%",
+   "take": "The CPI index for commodities less food and energy commodities fell 0.1% in November and is up 0.7% over 12 months, while services less energy services rose 0.3% and are up 3.6%. Apparel fell 0.1% in November and is up 3.8% over 12 months; new vehicles rose 0.2% and are up 0.8%. AlphaGen read: the 2.9-point gap between services and core goods inflation shows the core CPI is being driven by services rather than goods.",
+   "source_name": "Bureau of Labor Statistics (CPI)",
+   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+   "checked": "2026-12-11T16:38:57Z"
+  },
+  {
+   "id": "2026-12-11-bls-nov-cpi-food-away-from-home-0p3-3p9-yoy-food-0p5-3p4",
+   "time": "2026-12-11T16:56:57Z",
+   "tag": "MACRO",
+   "headline": "BLS: November CPI food away from home up 0.3%, 3.9% over 12 months",
+   "take": "The CPI food away from home index rose 0.3% in November after 0.5% in October and is up 3.9% over 12 months (not seasonally adjusted). The overall food index rose 0.5% on the month and is up 3.4% over the year, with food at home up 3.1%. AlphaGen read: food-away-from-home prices are rising faster than grocery prices on a 12-month basis, which is a firmer read than the headline CPI decline of 0.1% suggests.",
+   "source_name": "Bureau of Labor Statistics (CPI)",
+   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+   "checked": "2026-12-11T16:38:57Z"
+  },
+  {
+   "id": "2026-12-11-bls-nov-cpi-medical-care-services-minus-0p1-2p5-yoy-commodities-0p4",
+   "time": "2026-12-11T16:48:57Z",
+   "tag": "MACRO",
+   "headline": "BLS: November CPI medical care services fell 0.1%; up 2.5% over 12 months",
+   "take": "The CPI index for medical care services fell 0.1% in November after rising 0.3% in October and is up 2.5% over the 12 months ending November. Medical care commodities rose 0.4% on the month but are down 2.6% over 12 months (not seasonally adjusted). Services less energy services overall are up 3.6% over 12 months. AlphaGen read: medical services are running below the broader services rate, which helps keep core CPI at 2.9% over the year.",
+   "source_name": "Bureau of Labor Statistics (CPI)",
+   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+   "checked": "2026-12-11T16:38:57Z"
+  },
+  {
+   "id": "2026-12-11-fred-hy-spread-3p76-dec10-up-11bp-ccc-13p81-bb-2p27",
+   "time": "2026-12-11T16:40:57Z",
+   "tag": "CREDIT",
+   "headline": "FRED: high-yield spread 3.76 pts on Dec 10, up 11bp in a day; CCC 13.81",
+   "take": "The ICE BofA US High Yield option-adjusted spread was 3.76 percentage points on Dec 10, up from 3.65 on Dec 9 and 3.48 on Dec 3. The BB spread was 2.27 (2.04 on Dec 3), CCC and lower was 13.81 (13.50) and the BBB spread was 1.21, while the investment-grade index spread was 0.97 (0.93). AlphaGen read: the high-yield spread has widened about 28bp in a week while investment grade moved only 4bp, so the stress is concentrated in lower-rated credit.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis (ICE BofA indexes)",
+   "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
+   "checked": "2026-12-11T16:38:57Z"
+  },
   {
    "id": "2026-12-11-bls-nov-cpi-transport-services-4p3-yoy-vehicle-insurance-0p8",
    "time": "2026-12-11T16:31:22Z",
@@ -5044,56 +5094,6 @@
    "source_name": "FRED, Federal Reserve Bank of St. Louis (ICE BofA)",
    "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
    "checked": "2026-12-03T21:45:00Z"
-  },
-  {
-   "id": "2026-12-03-fred-brent-98p28-dec1-6p48-above-nov24-1p63-below-nov27",
-   "time": "2026-12-03T22:10:00Z",
-   "tag": "COMMODITIES",
-   "headline": "FRED: Brent $98.28 on Dec. 1, $6.48 above Nov. 24 and $1.63 below the Nov. 27 reading",
-   "take": "Brent crude was $98.28 a barrel on Dec. 1 in FRED's EIA-sourced series, up from $91.80 on Nov. 24 and below the $99.91 recorded on Nov. 27, the highest of the six readings from Nov. 24 to Dec. 1. AlphaGen read: Brent rose in each of the three sessions to Nov. 27 and has since stayed within $2 of that reading.",
-   "source_name": "U.S. Energy Information Administration via FRED",
-   "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
-   "checked": "2026-12-03T21:45:00Z"
-  },
-  {
-   "id": "2026-12-03-fred-wti-86p72-dec1-5p30-above-nov23",
-   "time": "2026-12-03T22:20:00Z",
-   "tag": "ENERGY",
-   "headline": "FRED: WTI $86.72 on Dec. 1, $5.30 above Nov. 23 and highest of the seven readings since",
-   "take": "West Texas Intermediate was $86.72 a barrel on Dec. 1 in FRED's EIA-sourced series, compared with $81.42 on Nov. 23 and $82.77 on Nov. 30. It is the highest of the seven daily readings from Nov. 23 to Dec. 1. AlphaGen read: most of the gain came in the final session of the window, a $3.95 rise from Nov. 30.",
-   "source_name": "U.S. Energy Information Administration via FRED",
-   "source_url": "https://fred.stlouisfed.org/series/DCOILWTICO",
-   "checked": "2026-12-03T21:45:00Z"
-  },
-  {
-   "id": "2026-12-03-mortgage-7p21-dec3",
-   "time": "2026-12-03T20:40:00Z",
-   "tag": "HOUSING",
-   "headline": "FRED: 30-year mortgage rate 7.21% on Dec. 3, unchanged on week, 102 bp above year ago",
-   "take": "Freddie Mac's 30-year fixed mortgage rate, as published on FRED, was 7.21% on Dec. 3, the same as on Nov. 25. It compares with 6.19% on Dec. 4, 2025, a gap of 102 basis points, and sits 19 bp below the 2026 high of 7.40%, recorded on Oct. 8 and Oct. 15. AlphaGen read: the last five weekly readings have stayed between 7.11% and 7.28%, even as the 10-year Treasury yield reached 5.06% on Dec. 1.",
-   "source_name": "Freddie Mac via FRED",
-   "source_url": "https://fred.stlouisfed.org/series/MORTGAGE30US",
-   "checked": "2026-12-03T20:39:00Z"
-  },
-  {
-   "id": "2026-12-03-rrp-0p940-dec3",
-   "time": "2026-12-03T20:50:00Z",
-   "tag": "FED",
-   "headline": "FRED: overnight reverse repo take-up $0.940B on Dec. 3, third straight daily rise",
-   "take": "Take-up at the Fed's overnight reverse repo facility was $0.940 billion on Dec. 3, up from $0.876 billion on Dec. 2, $0.570 billion on Dec. 1 and $0.242 billion on Nov. 30, according to the New York Fed series on FRED. That is a third consecutive daily increase. AlphaGen read: the balance is still below $1 billion.",
-   "source_name": "Federal Reserve Bank of New York via FRED",
-   "source_url": "https://fred.stlouisfed.org/series/RRPONTSYD",
-   "checked": "2026-12-03T20:39:00Z"
-  },
-  {
-   "id": "2026-12-03-gasoline-yoy-nov30",
-   "time": "2026-12-03T21:00:00Z",
-   "tag": "ENERGY",
-   "headline": "EIA via FRED: regular gasoline $3.505 on Nov. 30, 52 cents above a year earlier",
-   "take": "The U.S. regular gasoline retail average was $3.505 a gallon in the week of Nov. 30, against $2.985 in the week of Dec. 1, 2025, a difference of 52.0 cents, according to EIA data on FRED. The price is down from $3.642 a week earlier. AlphaGen read: the weekly pullback has not yet closed the gap with last year's level.",
-   "source_name": "EIA via FRED",
-   "source_url": "https://fred.stlouisfed.org/series/GASREGW",
-   "checked": "2026-12-03T20:39:00Z"
   }
  ]
 }
