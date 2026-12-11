@@ -1,6 +1,72 @@
 {
- "updated": "2026-12-10T21:08:41Z",
+ "updated": "2026-12-11T10:54:44Z",
  "items": [
+  {
+   "id": "live-0001104659-26-136290-5.02",
+   "time": "2026-12-10T22:16:07Z",
+   "tag": "EQUITIES",
+   "live": true,
+   "headline": "Citigroup reports an executive or board change",
+   "take": "Citigroup reported a change among its officers or directors in an SEC filing (Form 8-K, Item 5.02). Filed 5:16 PM ET, Dec 10.",
+   "source_name": "SEC EDGAR, C Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/831001/000110465926136290/0001104659-26-136290-index.htm",
+   "ticker": "NYSE:C"
+  },
+  {
+   "id": "live-0001140361-26-047696-5.02",
+   "time": "2026-12-10T21:45:20Z",
+   "tag": "EQUITIES",
+   "live": true,
+   "headline": "HP reports an executive or board change",
+   "take": "HP reported a change among its officers or directors in an SEC filing (Form 8-K, Item 5.02). Filed 4:45 PM ET, Dec 10.",
+   "source_name": "SEC EDGAR, HPQ Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/47217/000114036126047696/0001140361-26-047696-index.htm",
+   "ticker": "NYSE:HPQ"
+  },
+  {
+   "id": "live-0001156039-26-000077-5.02",
+   "time": "2026-12-10T21:40:13Z",
+   "tag": "EQUITIES",
+   "live": true,
+   "headline": "Elevance Health reports an executive or board change",
+   "take": "Elevance Health reported a change among its officers or directors in an SEC filing (Form 8-K, Item 5.02). Filed 4:40 PM ET, Dec 10.",
+   "source_name": "SEC EDGAR, ELV Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603926000077/0001156039-26-000077-index.htm",
+   "ticker": "NYSE:ELV"
+  },
+  {
+   "id": "live-0000079879-26-000345-5.02",
+   "time": "2026-12-10T21:31:32Z",
+   "tag": "EQUITIES",
+   "live": true,
+   "headline": "PPG Industries reports an executive or board change",
+   "take": "PPG Industries reported a change among its officers or directors in an SEC filing (Form 8-K, Item 5.02). Filed 4:31 PM ET, Dec 10.",
+   "source_name": "SEC EDGAR, PPG Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/79879/000007987926000345/0000079879-26-000345-index.htm",
+   "ticker": "NYSE:PPG"
+  },
+  {
+   "id": "live-0001193125-26-493280-5.02",
+   "time": "2026-12-10T21:30:16Z",
+   "tag": "EQUITIES",
+   "live": true,
+   "headline": "Schwab Charles reports an executive or board change",
+   "take": "Schwab Charles reported a change among its officers or directors in an SEC filing (Form 8-K, Item 5.02). Filed 4:30 PM ET, Dec 10.",
+   "source_name": "SEC EDGAR, SCHW Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/316709/000119312526493280/0001193125-26-493280-index.htm",
+   "ticker": "NYSE:SCHW"
+  },
+  {
+   "id": "live-0000909832-26-000181-2.02",
+   "time": "2026-12-10T21:20:01Z",
+   "tag": "EARNINGS",
+   "live": true,
+   "headline": "Costco Wholesale Corp /New releases financial results",
+   "take": "Costco Wholesale Corp /New filed its results announcement with the SEC (Form 8-K, Item 2.02). Filed 4:20 PM ET, Dec 10.",
+   "source_name": "SEC EDGAR, COST Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/0000909832-26-000181-index.htm",
+   "ticker": "NASDAQ:COST"
+  },
   {
    "id": "live-0001193125-26-492836-5.02",
    "time": "2026-12-10T16:00:15Z",
@@ -3234,72 +3300,6 @@
    "source_name": "SEC EDGAR, BIIB Form 8-K",
    "source_url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000094/0000875045-26-000094-index.htm",
    "ticker": "NASDAQ:BIIB"
-  },
-  {
-   "id": "live-0001781335-26-000124-2.02",
-   "time": "2026-10-28T10:04:26Z",
-   "tag": "EARNINGS",
-   "live": true,
-   "headline": "Otis Worldwide releases financial results",
-   "take": "Otis Worldwide filed its results announcement with the SEC (Form 8-K, Item 2.02). Filed 6:04 AM ET, Oct 28. AlphaGen's breakdown follows on the Wire.",
-   "source_name": "SEC EDGAR, OTIS Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1781335/000178133526000124/0001781335-26-000124-index.htm",
-   "ticker": "NYSE:OTIS"
-  },
-  {
-   "id": "live-0001701605-26-000033-2.02",
-   "time": "2026-10-27T21:05:54Z",
-   "tag": "EARNINGS",
-   "live": true,
-   "headline": "Baker Hughes releases financial results",
-   "take": "Baker Hughes filed its results announcement with the SEC (Form 8-K, Item 2.02). Filed 5:05 PM ET, Oct 27. AlphaGen's breakdown follows on the Wire.",
-   "source_name": "SEC EDGAR, BKR Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1701605/000170160526000033/0001701605-26-000033-index.htm",
-   "ticker": "NASDAQ:BKR"
-  },
-  {
-   "id": "live-0001193125-26-434414-2.02",
-   "time": "2026-10-27T21:03:44Z",
-   "tag": "EARNINGS",
-   "live": true,
-   "headline": "Universal Health Services releases financial results",
-   "take": "Universal Health Services filed its results announcement with the SEC (Form 8-K, Item 2.02). Filed 5:03 PM ET, Oct 27. AlphaGen's breakdown follows on the Wire.",
-   "source_name": "SEC EDGAR, UHS Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/352915/000119312526434414/0001193125-26-434414-index.htm",
-   "ticker": "NYSE:UHS"
-  },
-  {
-   "id": "live-0001104659-26-119188-2.02",
-   "time": "2026-10-27T20:38:40Z",
-   "tag": "EARNINGS",
-   "live": true,
-   "headline": "Waste Management releases financial results",
-   "take": "Waste Management filed its results announcement with the SEC (Form 8-K, Item 2.02). Filed 4:38 PM ET, Oct 27. AlphaGen's breakdown follows on the Wire.",
-   "source_name": "SEC EDGAR, WM Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/823768/000110465926119188/0001104659-26-119188-index.htm",
-   "ticker": "NYSE:WM"
-  },
-  {
-   "id": "live-0001039684-26-000036-2.02",
-   "time": "2026-10-27T20:27:53Z",
-   "tag": "EARNINGS",
-   "live": true,
-   "headline": "Oneok Inc /New/ releases financial results",
-   "take": "Oneok Inc /New/ filed its results announcement with the SEC (Form 8-K, Item 2.02). Filed 4:27 PM ET, Oct 27. AlphaGen's breakdown follows on the Wire.",
-   "source_name": "SEC EDGAR, OKE Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1039684/000103968426000036/0001039684-26-000036-index.htm",
-   "ticker": "NYSE:OKE"
-  },
-  {
-   "id": "live-0001413447-26-000057-2.02",
-   "time": "2026-10-27T20:23:37Z",
-   "tag": "EARNINGS",
-   "live": true,
-   "headline": "NXP Semiconductors releases financial results",
-   "take": "NXP Semiconductors filed its results announcement with the SEC (Form 8-K, Item 2.02). Filed 4:23 PM ET, Oct 27. AlphaGen's breakdown follows on the Wire.",
-   "source_name": "SEC EDGAR, NXPI Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1413447/000141344726000057/0001413447-26-000057-index.htm",
-   "ticker": "NASDAQ:NXPI"
   }
  ]
 }
