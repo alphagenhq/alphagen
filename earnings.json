@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-09T22:38:23Z",
+ "updated": "2026-12-11T11:38:33Z",
  "items": [
+  {
+   "id": "2026-12-10-COST-Q1FY27",
+   "time": "2026-12-11T11:41:33Z",
+   "ticker": "NASDAQ:COST",
+   "name": "Costco Wholesale",
+   "period": "Q1 fiscal 2027 (ended Nov. 22, 2026)",
+   "report_date": "2026-12-10",
+   "revenue": 75.77,
+   "revenue_yoy": 12.6,
+   "eps_yoy": 25.8,
+   "eps": 5.66,
+   "take": "Total revenue was $75.77 billion including $1.41 billion of membership fees; net sales were $74.36 billion, up 12.7%. Diluted EPS was $5.66 versus $4.50, with the release noting tax benefits and a $0.26 per share benefit from IEEPA tariff refunds in the quarter.",
+   "source_name": "Costco Wholesale Corp. (Form 8-K, Exhibit 99.1 earnings release)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/costex9918-k121026.htm",
+   "checked": "2026-12-11T11:38:33Z"
+  },
   {
    "id": "2026-12-09-AVGO-Q4FY26",
    "time": "2026-12-09T22:56:00Z",
