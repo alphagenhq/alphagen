@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-12T14:44:41Z",
+ "updated": "2026-12-12T15:38:28Z",
  "items": [
+  {
+   "id": "2026-12-12-bls-nov-jobs-sept-revised-to-3k-oct-144k-78k-lower",
+   "time": "2026-12-12T15:40:28Z",
+   "tag": "MACRO",
+   "headline": "BLS: Sept payrolls revised to +3,000, Oct to +144,000; two months 78,000 lower",
+   "take": "BLS revised September nonfarm payroll growth down by 57,000, from +60,000 to +3,000, and October down by 21,000, from +165,000 to +144,000. With those revisions, September and October combined are 78,000 lower than previously reported. November's first estimate is -6,000. AlphaGen read: most of the downward revision came from September.",
+   "source_name": "BLS, Employment Situation (Nov 2026)",
+   "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+   "checked": "2026-12-12T15:38:28Z"
+  },
+  {
+   "id": "2026-12-12-bls-nov-financial-activities-down-129k-since-may-2025-peak",
+   "time": "2026-12-12T15:48:28Z",
+   "tag": "MACRO",
+   "headline": "BLS: Financial activities jobs down 129,000 since May 2025 peak; credit -6,000 in Nov",
+   "take": "BLS says employment in financial activities changed little in November (-5,000), with credit intermediation and related activities losing 6,000 jobs. Employment in financial activities is down 129,000 since reaching a peak in May 2025. AlphaGen read: the decline in finance jobs spans more than a single month.",
+   "source_name": "BLS, Employment Situation (Nov 2026)",
+   "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+   "checked": "2026-12-12T15:38:28Z"
+  },
+  {
+   "id": "2026-12-12-bls-nov-discouraged-workers-down-120k-to-328k-black-6p4-teens-13p5",
+   "time": "2026-12-12T15:56:28Z",
+   "tag": "MACRO",
+   "headline": "BLS: Discouraged workers fell 120,000 to 328,000; Black jobless rate 6.4%, teens 13.5%",
+   "take": "BLS says the number of discouraged workers, a subset of the marginally attached who believed no jobs were available for them, decreased by 120,000 in November to 328,000. Jobless rates were 6.4% for Black workers, 13.5% for teenagers and 3.5% for Asian workers; the rate for White workers (3.5%) edged down, and the overall rate was 4.0%. AlphaGen read: the drop in discouraged workers came in a month when total payrolls were essentially unchanged.",
+   "source_name": "BLS, Employment Situation (Nov 2026)",
+   "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+   "checked": "2026-12-12T15:38:28Z"
+  },
+  {
+   "id": "2026-12-12-bls-next-jobs-report-jan-8-2027-household-survey-revisions",
+   "time": "2026-12-12T16:04:28Z",
+   "tag": "MACRO",
+   "headline": "BLS: December jobs report due Jan. 8, 2027, with annual household-survey revisions",
+   "take": "BLS says the Employment Situation for December 2026 is scheduled to be published Friday, Jan. 8, 2027, at 8:30 a.m. ET. That release will incorporate annual revisions to seasonally adjusted household survey data, and seasonally adjusted data for the most recent five years are subject to revision. AlphaGen read: the January report will update the household-survey history as well as adding a new month.",
+   "source_name": "BLS, Employment Situation (Nov 2026)",
+   "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+   "checked": "2026-12-12T15:38:28Z"
+  },
+  {
+   "id": "2026-12-12-fred-30y-treasury-5p30-dec10-down-12bp-from-dec3",
+   "time": "2026-12-12T16:12:28Z",
+   "tag": "RATES",
+   "headline": "FRED: 30-year Treasury yield 5.30% on Dec. 10, down 12bp from 5.42% on Dec. 3",
+   "take": "The 30-year constant-maturity Treasury yield was 5.30% on Dec. 10, versus 5.42% on Dec. 3 and 5.37% on Dec. 4, per FRED series DGS30. The 12-basis-point decline was computed from the Dec. 3 and Dec. 10 observations. AlphaGen read: the long end moved lower along with the 10-year, which was 4.93% on Dec. 10.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis (DGS30)",
+   "source_url": "https://fred.stlouisfed.org/series/DGS30",
+   "checked": "2026-12-12T15:38:28Z"
+  },
   {
    "id": "2026-12-12-bls-nov-cpi-fuel-oil-minus-12p0-after-gains-51p9-yoy",
    "time": "2026-12-12T14:44:32Z",
@@ -5034,57 +5084,6 @@
    "source_name": "Federal Reserve Bank of St. Louis (FRED)",
    "source_url": "https://fred.stlouisfed.org/series/PAYEMS",
    "checked": "2026-12-04T20:44:22Z"
-  },
-  {
-   "id": "2026-12-04-clf-celso-goncalves-ceo-lourenco-exec-chairman-jan-1-2027",
-   "time": "2026-12-04T21:25:22Z",
-   "tag": "EQUITIES",
-   "headline": "Cleveland-Cliffs names Celso Goncalves CEO, Lourenco Goncalves Executive Chairman Jan. 1",
-   "take": "In a Form 8-K filed Dec. 2, Cleveland-Cliffs said its board adopted a leadership succession program under which Lourenco Goncalves moves from Chairman and CEO to Executive Chairman, and Celso Goncalves, currently President and CFO, becomes President and CEO, both effective Jan. 1, 2027. Paul Finan, now EVP, Strategic Development, becomes EVP and CFO on the same date. AlphaGen read: the filing says Lourenco Goncalves is expected to remain a significant leader after the transition and to sign a formal transition agreement.",
-   "source_name": "SEC EDGAR, CLF Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/764065/000076406526000119/0000764065-26-000119-index.htm",
-   "ticker": "NYSE:CLF",
-   "checked": "2026-12-04T20:44:22Z"
-  },
-  {
-   "id": "2026-12-04-bls-oct-cpi-food-0p5-beef-0p9-snacks-1p0",
-   "time": "2026-12-04T19:40:46Z",
-   "tag": "MACRO",
-   "headline": "BLS: October CPI food up 0.5%; beef +0.9%, snacks +1.0%, produce +0.6%",
-   "take": "BLS reported the October food index rose 0.5% after being unchanged in September, with food at home up 0.4% and food away from home up 0.5%. Within groceries, other food at home rose 0.7% as snacks gained 1.0%; meats, poultry, fish and eggs rose 0.5% as beef rose 0.9%; fruits and vegetables and dairy each rose 0.6%; nonalcoholic beverages fell 0.3%. AlphaGen read: the food gain was broad across most grocery categories and restaurant prices.",
-   "source_name": "U.S. Bureau of Labor Statistics",
-   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-   "checked": "2026-12-04T19:38:46Z"
-  },
-  {
-   "id": "2026-12-04-bls-oct-cpi-energy-0p7-gasoline-1p0-sa-unadjusted-minus-0p7",
-   "time": "2026-12-04T19:50:46Z",
-   "tag": "ENERGY",
-   "headline": "BLS: October CPI energy +0.7%; gasoline +1.0% seasonally adjusted, -0.7% before",
-   "take": "BLS reported the October CPI energy index rose 0.7% after a 5.2% increase in September. The gasoline index rose 1.0% seasonally adjusted after a 9.1% gain the prior month; before seasonal adjustment, gasoline prices decreased 0.7%. The electricity index rose 0.9% and the natural gas index fell 0.8%. AlphaGen read: seasonal adjustment turned a small unadjusted gasoline decline into a monthly gain, so the basis matters when reading the energy figure.",
-   "source_name": "U.S. Bureau of Labor Statistics",
-   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-   "checked": "2026-12-04T19:38:46Z"
-  },
-  {
-   "id": "2026-12-04-bls-nov-manufacturing-semis-3000-metals-2000-furniture-minus-3000",
-   "time": "2026-12-04T20:00:46Z",
-   "tag": "MACRO",
-   "headline": "BLS: November manufacturing +13,000; semiconductors +3,000, furniture -3,000",
-   "take": "BLS reported manufacturing employment rose 13,000 in November and has increased by 117,000 since a recent low in December 2025. Semiconductor and other electronic component manufacturing added 3,000 jobs, primary metal manufacturing 2,000 and machinery manufacturing 2,000, while furniture and related product manufacturing lost 3,000. AlphaGen read: the monthly gain was led by electronics, metals and machinery, against a headline payroll change of -6,000.",
-   "source_name": "U.S. Bureau of Labor Statistics",
-   "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
-   "checked": "2026-12-04T19:38:46Z"
-  },
-  {
-   "id": "2026-12-04-bls-nov-retail-sporting-goods-minus-17000-couriers-minus-22000",
-   "time": "2026-12-04T20:10:46Z",
-   "tag": "MACRO",
-   "headline": "BLS: November retail -6,000 with sporting goods/books -17,000; couriers -22,000",
-   "take": "BLS reported retail trade employment changed little in November (-6,000): a 17,000 job loss in sporting goods, hobby, musical instrument, book and miscellaneous retailers was mostly offset by gains of 10,000 in general merchandise retailers and 5,000 in electronics and appliance retailers. Transportation and warehousing changed little (-13,000), with couriers and messengers losing 22,000 jobs after an 18,000 increase in October. AlphaGen read: the largest swings sat in single industries rather than across all of retail and logistics.",
-   "source_name": "U.S. Bureau of Labor Statistics",
-   "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
-   "checked": "2026-12-04T19:38:46Z"
   }
  ]
 }
