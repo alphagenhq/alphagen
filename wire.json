@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-12T11:38:27Z",
+ "updated": "2026-12-12T12:38:42Z",
  "items": [
+  {
+   "id": "2026-12-12-fred-10y-4p93-dec10-down-15bp-from-dec3-2y-4p78",
+   "time": "2026-12-12T12:40:42Z",
+   "tag": "RATES",
+   "headline": "FRED: 10-year yield 4.93% on Dec. 10, down 15bp from Dec. 3; 2-year 4.78%",
+   "take": "FRED constant-maturity Treasury data show the 10-year yield at 4.93% on Dec. 10 versus 5.08% on Dec. 3, a 15bp decline. The 2-year went from 4.86% to 4.78% (-8bp) and the 30-year from 5.42% to 5.30% (-12bp) over the same window. AlphaGen read: the long end fell more than the short end, which left the 10-year minus 2-year spread at 0.15 points on Dec. 10.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis (DGS10, DGS2, DGS30)",
+   "source_url": "https://fred.stlouisfed.org/series/DGS10",
+   "checked": "2026-12-12T12:38:42Z"
+  },
+  {
+   "id": "2026-12-12-fred-10y-real-yield-2p80-dec10-breakeven-2p09-dec11",
+   "time": "2026-12-12T12:52:42Z",
+   "tag": "RATES",
+   "headline": "FRED: 10-year real yield 2.80% Dec. 10, down 10bp from Dec. 4; breakeven 2.09% Dec. 11",
+   "take": "FRED shows the 10-year TIPS real yield at 2.80% on Dec. 10, down from 2.90% on Dec. 4, while the 10-year breakeven inflation rate was 2.13% on Dec. 10 versus 2.11% on Dec. 4, and 2.09% on Dec. 11. The nominal 10-year fell 8bp over Dec. 4-10 (5.01% to 4.93%). AlphaGen read: over that span the move in the nominal yield came from the real component, not from a rise in market-implied inflation.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis (DFII10, T10YIE)",
+   "source_url": "https://fred.stlouisfed.org/series/DFII10",
+   "checked": "2026-12-12T12:38:42Z"
+  },
+  {
+   "id": "2026-12-12-bls-nov-unemployment-4p0-vs-4p5-year-ago-6p9m",
+   "time": "2026-12-12T13:04:42Z",
+   "tag": "MACRO",
+   "headline": "BLS: November unemployment rate 4.0% vs 4.5% a year earlier; 6.9M unemployed",
+   "take": "In its Dec. 4 Employment Situation release, BLS reported the November unemployment rate at 4.0%, with 6.9 million unemployed; a year earlier the rate was 4.5% and the count 7.8 million. The labor force participation rate was 61.8% and the employment-population ratio 59.3%, both little changed. AlphaGen read: a lower jobless rate alongside payrolls of -6,000 points to a labor market with little hiring and little shedding.",
+   "source_name": "BLS, Employment Situation (November 2026)",
+   "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+   "checked": "2026-12-12T12:38:42Z"
+  },
+  {
+   "id": "2026-12-12-bls-nov-health-care-17k-vs-30k-avg-financial-minus-5k",
+   "time": "2026-12-12T13:16:42Z",
+   "tag": "MACRO",
+   "headline": "BLS: November health care +17,000 vs 30,000 average; financial activities -5,000",
+   "take": "BLS reported health care employment rose 17,000 in November versus an average monthly gain of 30,000 over the prior 12 months, with hospitals adding 8,000. Financial activities employment fell 5,000 and is down 129,000 since its May 2025 peak. AlphaGen read: health care grew more slowly than its recent average in the same month total payrolls slipped by 6,000.",
+   "source_name": "BLS, Employment Situation (November 2026)",
+   "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+   "checked": "2026-12-12T12:38:42Z"
+  },
   {
    "id": "2026-12-12-well-new-7p5b-atm-program-replaces-july-agreement",
    "time": "2026-12-12T11:40:27Z",
@@ -5047,47 +5087,6 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/1053507/000105350726000175/0001053507-26-000175.txt",
    "ticker": "NYSE:AMT",
    "checked": "2026-12-04T17:41:59Z"
-  },
-  {
-   "id": "2026-12-04-boe-benjamin-reappointed-fpc-through-dec-3-2029",
-   "time": "2026-12-04T18:16:59Z",
-   "tag": "GLOBAL",
-   "headline": "Bank of England reappoints Nathanael Benjamin to Financial Policy Committee",
-   "take": "The Bank of England said the Governor, after consultation with the Chancellor, reappointed Nathanael Benjamin to the Financial Policy Committee. He was first appointed Dec. 4, 2023 for a term ending Dec. 3, 2026, and will now hold the post until Dec. 3, 2029. AlphaGen read: the reappointment extends his term on the committee by three years.",
-   "source_name": "Bank of England",
-   "source_url": "https://www.bankofengland.co.uk/news/2026/december/nathanael-benjamin-reappointed-to-the-financial-policy-committee",
-   "checked": "2026-12-04T17:41:59Z"
-  },
-  {
-   "id": "2026-12-04-kmi-wells-fargo-energy-power-symposium-dec-9-8am-et",
-   "time": "2026-12-04T18:26:59Z",
-   "tag": "EQUITIES",
-   "headline": "Kinder Morgan to present at Wells Fargo Energy & Power Symposium on Dec. 9",
-   "take": "Kinder Morgan said in an 8-K that representatives will take part in the Wells Fargo Energy & Power Symposium on Dec. 9, with the live presentation scheduled for 8:00 a.m. ET and materials posted before 6:00 a.m. Central Time that day on its investor website. An archived webcast will stay available for 90 days. AlphaGen read: the presentation lands on the same day as the Fed decision.",
-   "source_name": "Kinder Morgan, Inc. (SEC 8-K, Item 7.01)",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1506307/000150630726000149/0001506307-26-000149.txt",
-   "ticker": "NYSE:KMI",
-   "checked": "2026-12-04T17:41:59Z"
-  },
-  {
-   "id": "2026-12-04-fred-hy-spread-dec3-flat",
-   "time": "2026-12-04T16:41:50Z",
-   "tag": "CREDIT",
-   "headline": "FRED: high-yield spread 3.48 pts on Dec. 3, unchanged; investment grade 0.93",
-   "take": "The ICE BofA US High Yield option-adjusted spread was 3.48 percentage points on Dec. 3, unchanged from Dec. 2 and down 29 bp from 3.77 on Nov. 25. The investment-grade index spread was 0.93 points, from 0.94 a day earlier and 0.99 on Nov. 25. AlphaGen read: the gap between the two was 2.55 points, and the day's pause follows four straight daily declines in the high-yield spread from Nov. 27 to Dec. 2.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis (ICE Data Indices, BAMLH0A0HYM2)",
-   "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-   "checked": "2026-12-04T16:38:50Z"
-  },
-  {
-   "id": "2026-12-04-fred-ccc-bb-spreads-dec3",
-   "time": "2026-12-04T16:49:50Z",
-   "tag": "CREDIT",
-   "headline": "FRED: CCC spread 13.50 pts on Dec. 3, up 4 bp on the day; BB unchanged at 2.04",
-   "take": "The ICE BofA CCC & lower spread was 13.50 percentage points on Dec. 3, up from 13.46 on Dec. 2 but 67 bp below 14.17 on Nov. 25. The BB spread was 2.04 points for a second day, 24 bp below 2.28 on Nov. 25. AlphaGen read: the CCC spread edged up on the day but stays well below its late-November level.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis (ICE Data Indices, BAMLH0A3HYC)",
-   "source_url": "https://fred.stlouisfed.org/series/BAMLH0A3HYC",
-   "checked": "2026-12-04T16:38:50Z"
   }
  ]
 }
