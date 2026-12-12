@@ -1,6 +1,46 @@
 {
-  "updated": "2026-12-12T20:38:40Z",
+  "updated": "2026-12-12T21:44:29Z",
   "items": [
+    {
+      "id": "2026-12-12-cftc-gold-managed-money-net-long-92294-dec1-down-9117",
+      "time": "2026-12-12T21:46:29Z",
+      "tag": "COMMODITIES",
+      "headline": "CFTC: gold managed-money net long 92,294 contracts on Dec. 1, down 9,117 in a week",
+      "take": "In the CFTC's Dec. 1 report, managed-money traders held 120,824 long and 28,530 short COMEX gold contracts (100 troy oz), changes of -2,058 and +7,059 from Nov. 24; open interest was 349,733. AlphaGen computes net long at 92,294 versus 101,411 a week earlier. The shift came mostly from added shorts rather than long liquidation.",
+      "source_name": "CFTC",
+      "source_url": "https://www.cftc.gov/files/dea/cotarchives/2026/futures/other_sf120126.htm",
+      "checked": "2026-12-12T21:44:29Z"
+    },
+    {
+      "id": "2026-12-12-cftc-copper-managed-money-net-long-18341-dec1-down-5240",
+      "time": "2026-12-12T21:58:29Z",
+      "tag": "COMMODITIES",
+      "headline": "CFTC: copper managed-money net long 18,341 contracts on Dec. 1, down 5,240",
+      "take": "CFTC data as of Dec. 1 show managed-money traders with 43,281 long (-4,179) and 24,940 short (+1,061) COMEX copper contracts (25,000 lb); open interest was 287,487 and managed-money spreading 40,973 (+3,521). AlphaGen computes net long at 18,341 versus 23,581 on Nov. 24. Both fewer longs and more shorts drove the decline.",
+      "source_name": "CFTC",
+      "source_url": "https://www.cftc.gov/files/dea/cotarchives/2026/futures/other_sf120126.htm",
+      "checked": "2026-12-12T21:44:29Z"
+    },
+    {
+      "id": "2026-12-12-cftc-platinum-palladium-managed-money-net-short-dec1",
+      "time": "2026-12-12T22:10:29Z",
+      "tag": "COMMODITIES",
+      "headline": "CFTC: managed money net short in platinum (6,011) and palladium (17,458) on Dec. 1",
+      "take": "CFTC data as of Dec. 1 show managed money at 18,168 long (-1,913) and 24,179 short (+1,044) in NYMEX platinum, and 4,595 long (-612) and 22,053 short (+432) in palladium. AlphaGen computes net short positions of 6,011 in platinum, from 3,054 a week earlier, and 17,458 in palladium, from 16,414. Platinum open interest was 108,726 contracts and palladium 28,620.",
+      "source_name": "CFTC",
+      "source_url": "https://www.cftc.gov/files/dea/cotarchives/2026/futures/other_sf120126.htm",
+      "checked": "2026-12-12T21:44:29Z"
+    },
+    {
+      "id": "2026-12-12-cftc-silver-managed-money-net-short-1137-dec1",
+      "time": "2026-12-12T22:22:29Z",
+      "tag": "COMMODITIES",
+      "headline": "CFTC: silver managed-money net short 1,137 contracts on Dec. 1, from 915",
+      "take": "CFTC data as of Dec. 1 show managed money at 16,514 long (+939) and 17,651 short (+1,161) in COMEX silver (5,000 troy oz), with open interest of 107,794 contracts. AlphaGen computes a net short of 1,137 versus 915 on Nov. 24, so shorts were already ahead a week earlier. Managed-money spreading fell 344 to 12,577.",
+      "source_name": "CFTC",
+      "source_url": "https://www.cftc.gov/files/dea/cotarchives/2026/futures/other_sf120126.htm",
+      "checked": "2026-12-12T21:44:29Z"
+    },
     {
       "id": "2026-12-12-ppi-nov-due-oct-final-demand-65",
       "time": "2026-12-12T20:43:40Z",
@@ -5044,46 +5084,6 @@
       "source_name": "European Central Bank (speech by Vice-President Boris Vujčić)",
       "source_url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
       "checked": "2026-12-05T03:38:00Z"
-    },
-    {
-      "id": "2026-12-04-fred-treasury-yields-dec3-vs-year-ago-2y-plus-137bp-10y-plus-102bp",
-      "time": "2026-12-05T02:44:41Z",
-      "tag": "RATES",
-      "headline": "FRED: 2-year yield 4.86% Dec. 3, 137 bp above a year earlier; 10-year +102 bp",
-      "take": "FRED's constant-maturity Treasury series show the 2-year yield at 4.86% on Dec. 3, 2026, versus 3.49% on Dec. 3, 2025 (+137 bp). The 10-year was 5.08% versus 4.06% (+102 bp), the 30-year 5.42% versus 4.73% (+69 bp) and the 3-month 4.34% versus 3.72% (+62 bp), all AlphaGen calculations. AlphaGen read: the biggest year-over-year rise is at the short end, which is why the curve is flatter than a year ago.",
-      "source_name": "Federal Reserve Bank of St. Louis (FRED), Treasury constant-maturity series",
-      "source_url": "https://fred.stlouisfed.org/series/DGS2",
-      "checked": "2026-12-05T02:39:41Z"
-    },
-    {
-      "id": "2026-12-04-fred-mortgage-rate-10y-spread-2p13-dec3-from-2p36-nov25",
-      "time": "2026-12-05T02:57:41Z",
-      "tag": "HOUSING",
-      "headline": "FRED: mortgage rate 7.21%, 2.13 pts over 10-year Treasury, from 2.36 on Nov. 25",
-      "take": "Freddie Mac's 30-year fixed mortgage rate was 7.21% on Dec. 3, unchanged from Nov. 25, while the 10-year Treasury yield rose from 4.85% to 5.08%, per FRED. That narrows the gap to 2.13 percentage points from 2.36; a year earlier (Dec. 4, 2025) it was 2.08 points (6.19% versus 4.11%), all AlphaGen calculations. AlphaGen read: the spread absorbed the whole rise in Treasury yields over the period.",
-      "source_name": "Freddie Mac via FRED; U.S. Treasury via FRED",
-      "source_url": "https://fred.stlouisfed.org/series/MORTGAGE30US",
-      "checked": "2026-12-05T02:39:41Z"
-    },
-    {
-      "id": "2026-12-04-eia-gasoline-8-straight-weekly-declines-3p505-nov30-from-4p354-oct5",
-      "time": "2026-12-05T03:10:41Z",
-      "tag": "ENERGY",
-      "headline": "EIA: regular gasoline $3.505 on Nov. 30, eight straight weekly declines",
-      "take": "EIA's weekly U.S. regular gasoline retail price, published on FRED, was $3.505 a gallon in the week of Nov. 30, down 13.7 cents from $3.642 on Nov. 23 and 84.9 cents below $4.354 on Oct. 5. The series has fallen in each of the last eight weeks, per AlphaGen's calculation. AlphaGen read: the weekly declines were largest in November, from 15.8 to 19.0 cents a week through Nov. 23, before easing to 13.7 cents.",
-      "source_name": "U.S. Energy Information Administration via FRED",
-      "source_url": "https://fred.stlouisfed.org/series/GASREGW",
-      "checked": "2026-12-05T02:39:41Z"
-    },
-    {
-      "id": "2026-12-04-fred-10y-5p08-30y-5p42-dec3-below-2026-highs-5p31-oct5-5p67-oct7",
-      "time": "2026-12-05T03:23:41Z",
-      "tag": "DEBT",
-      "headline": "FRED: 10-year 5.08% Dec. 3, 23 bp below its 2026 high of 5.31% on Oct. 5",
-      "take": "FRED's Treasury constant-maturity series show the 10-year yield at 5.08% on Dec. 3, versus a 2026 high of 5.31% on Oct. 5 (23 bp lower). The 30-year was 5.42% versus its 2026 high of 5.67% on Oct. 7 (25 bp lower), and the 2-year 4.86% versus 4.92% on Sept. 28 (6 bp lower), all AlphaGen calculations from daily data since Jan. 1. AlphaGen read: yields are nearer their 2026 highs at the short end than at the long end.",
-      "source_name": "Federal Reserve Bank of St. Louis (FRED), Treasury constant-maturity series",
-      "source_url": "https://fred.stlouisfed.org/series/DGS10",
-      "checked": "2026-12-05T02:39:41Z"
     }
   ]
 }
