@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-12T03:38:06Z",
+  "updated": "2026-12-12T03:43:55Z",
   "items": [
+    {
+      "id": "2026-12-12-boc-next-decision-jan-27-2027-guidance-data-dependent",
+      "time": "2026-12-12T03:46:55Z",
+      "tag": "GLOBAL",
+      "headline": "BoC: next rate decision Jan. 27, 2027, with Monetary Policy Report",
+      "take": "The Bank of Canada, after raising its overnight target 25bp to 2.75% on Dec. 9, said the future path of the policy rate will be guided by incoming data on growth and inflation and its assessment of the risks. Its next scheduled decision is Jan. 27, 2027, released with the Monetary Policy Report. The Bank listed trade, developments in the Middle East and business responses to higher costs as the main uncertainties. AlphaGen read: the statement sets no path, so January data and the new MPR carry the weight.",
+      "source_name": "Bank of Canada",
+      "source_url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+      "checked": "2026-12-12T03:43:55Z"
+    },
+    {
+      "id": "2026-12-12-boc-macklem-businesses-largely-absorbed-input-costs-passthrough-ahead",
+      "time": "2026-12-12T03:58:55Z",
+      "tag": "GLOBAL",
+      "headline": "BoC's Macklem: firms largely absorbed input costs so far; more pass-through ahead",
+      "take": "In his Dec. 9 opening statement Governor Tiff Macklem said businesses have largely absorbed higher input costs so far, while past experience and Bank surveys suggest more cost pass-through over the next year, with timing and extent uncertain. He named elevated energy prices, trade restrictions, the AI buildout and a weaker Canadian dollar among cost pressures. AlphaGen read: the Bank is justifying its hike by pass-through risk rather than by current core readings, which it called little changed.",
+      "source_name": "Bank of Canada",
+      "source_url": "https://www.bankofcanada.ca/2026/12/opening-statement-2026-12-09/",
+      "checked": "2026-12-12T03:43:55Z"
+    },
     {
       "id": "2026-12-12-ecb-elderson-dora-almost-half-banks-insufficient-progress",
       "time": "2026-12-12T02:40:38Z",
