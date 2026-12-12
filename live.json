@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-11T10:54:44Z",
+ "updated": "2026-12-12T03:59:27Z",
  "items": [
+  {
+   "id": "live-0001437749-26-039534-1.01",
+   "time": "2026-12-11T22:20:25Z",
+   "tag": "DEALS",
+   "live": true,
+   "headline": "Parabolic Technologies discloses a material agreement",
+   "take": "Parabolic Technologies reported entering a material definitive agreement in an SEC filing (Form 8-K, Item 1.01). Filed 5:20 PM ET, Dec 11.",
+   "source_name": "SEC EDGAR, PARA Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1826011/000143774926039534/0001437749-26-039534-index.htm",
+   "ticker": "NASDAQ:PARA"
+  },
+  {
+   "id": "live-0000833444-26-000141-5.02",
+   "time": "2026-12-11T21:39:51Z",
+   "tag": "EQUITIES",
+   "live": true,
+   "headline": "Johnson Controls International reports an executive or board change",
+   "take": "Johnson Controls International reported a change among its officers or directors in an SEC filing (Form 8-K, Item 5.02). Filed 4:39 PM ET, Dec 11.",
+   "source_name": "SEC EDGAR, JCI Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/833444/000083344426000141/0000833444-26-000141-index.htm",
+   "ticker": "NYSE:JCI"
+  },
   {
    "id": "live-0001104659-26-136290-5.02",
    "time": "2026-12-10T22:16:07Z",
@@ -3278,28 +3300,6 @@
    "source_name": "SEC EDGAR, AON Form 8-K",
    "source_url": "https://www.sec.gov/Archives/edgar/data/315293/000162828026067714/0001628280-26-067714-index.htm",
    "ticker": "NYSE:AON"
-  },
-  {
-   "id": "live-0000885725-26-000066-2.02",
-   "time": "2026-10-28T10:34:29Z",
-   "tag": "EARNINGS",
-   "live": true,
-   "headline": "Boston Scientific releases financial results",
-   "take": "Boston Scientific filed its results announcement with the SEC (Form 8-K, Item 2.02). Filed 6:34 AM ET, Oct 28. AlphaGen's breakdown follows on the Wire.",
-   "source_name": "SEC EDGAR, BSX Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/885725/000088572526000066/0000885725-26-000066-index.htm",
-   "ticker": "NYSE:BSX"
-  },
-  {
-   "id": "live-0000875045-26-000094-2.02",
-   "time": "2026-10-28T10:07:33Z",
-   "tag": "EARNINGS",
-   "live": true,
-   "headline": "Biogen releases financial results",
-   "take": "Biogen filed its results announcement with the SEC (Form 8-K, Item 2.02). Filed 6:07 AM ET, Oct 28. AlphaGen's breakdown follows on the Wire.",
-   "source_name": "SEC EDGAR, BIIB Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000094/0000875045-26-000094-index.htm",
-   "ticker": "NASDAQ:BIIB"
   }
  ]
 }
