@@ -1,6 +1,47 @@
 {
-  "updated": "2026-12-12T02:38:38Z",
+  "updated": "2026-12-12T03:38:06Z",
   "items": [
+    {
+      "id": "2026-12-12-bea-2025-real-pce-by-state-florida-5p6-nebraska-utah-minus-0p1",
+      "time": "2026-12-12T03:40:06Z",
+      "tag": "MACRO",
+      "headline": "BEA: 2025 real consumer spending rose in 47 states; Florida led at 5.6%",
+      "take": "BEA reported (Dec. 10) that real personal consumption expenditures rose in 47 states and the District of Columbia in 2025, with changes ranging from 5.6% in Florida to -0.1% in Nebraska and Utah; South Carolina and North Carolina rose 5.5%. Nationally, real PCE grew 2.6% as current-dollar PCE rose 5.3% and the PCE price index rose 2.6%. AlphaGen read: the spread between Florida and the two decliners shows how much state-level price deflators, not only nominal spending, shaped 2025 real consumption.",
+      "source_name": "BEA",
+      "source_url": "https://www.bea.gov/news/2026/real-personal-consumption-expenditures-state-and-real-personal-income-state-2025",
+      "checked": "2026-12-12T03:38:06Z"
+    },
+    {
+      "id": "2026-12-12-bea-2025-real-personal-income-west-virginia-5p7-iowa-minus-0p6",
+      "time": "2026-12-12T03:52:06Z",
+      "tag": "MACRO",
+      "headline": "BEA: 2025 real personal income up 2.5% nationally; W.Va. +5.7%, Iowa -0.6%",
+      "take": "BEA said real personal income rose in 47 states and the District of Columbia in 2025, from 5.7% in West Virginia to -0.6% in Iowa, against 2.5% for the nation. Iowa's current-dollar personal income rose 4.0% while its implicit regional price deflator rose 4.6%; West Virginia's rose 5.8% against a 0.2% deflator increase. AlphaGen read: the gap between nominal and real income in these two states came almost entirely from the regional price adjustment.",
+      "source_name": "BEA",
+      "source_url": "https://www.bea.gov/news/2026/real-personal-consumption-expenditures-state-and-real-personal-income-state-2025",
+      "checked": "2026-12-12T03:38:06Z"
+    },
+    {
+      "id": "2026-12-12-bea-2025-regional-price-parities-california-111p3-arkansas-86p1",
+      "time": "2026-12-12T04:04:06Z",
+      "tag": "HOUSING",
+      "headline": "BEA: California price level 111.3, Arkansas 86.1; housing rents drive the gap",
+      "take": "BEA's 2025 regional price parities, expressed as a percentage of the national price level, were highest in California (111.3), New Jersey (109.9) and Hawaii (109.8), and lowest in Arkansas (86.1), Oklahoma (87.2) and West Virginia (87.4). BEA noted housing rents are often the main driver of the differences: the housing-rents RPP was 153.8 in California and 58.2 in Arkansas. AlphaGen read: cost-of-living differences across states are largely a rent story, which matters when comparing incomes across regions.",
+      "source_name": "BEA",
+      "source_url": "https://www.bea.gov/news/2026/real-personal-consumption-expenditures-state-and-real-personal-income-state-2025",
+      "checked": "2026-12-12T03:38:06Z"
+    },
+    {
+      "id": "2026-12-12-schw-elects-stephen-klar-14th-director-audit-committee",
+      "time": "2026-12-12T04:16:06Z",
+      "tag": "EQUITIES",
+      "headline": "Schwab adds Stephen Klar as 14th director, audit committee member",
+      "take": "In a Form 8-K (Item 5.02) dated Dec. 10, Charles Schwab's board increased its size from 13 to 14 directors and elected Stephen Klar, effective immediately, to a term expiring at the 2027 annual meeting. He will serve on the Audit Committee and on the board and audit committee of Charles Schwab Bank, SSB, and the board deemed him independent under NYSE standards. AlphaGen read: a board expansion adds a seat rather than replacing a director.",
+      "source_name": "SEC EDGAR, SCHW Form 8-K",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/316709/000119312526493280/0001193125-26-493280.txt",
+      "ticker": "NYSE:SCHW",
+      "checked": "2026-12-12T03:38:06Z"
+    },
     {
       "id": "2026-12-12-ecb-elderson-dora-almost-half-banks-insufficient-progress",
       "time": "2026-12-12T02:40:38Z",
@@ -5044,46 +5085,6 @@
       "source_name": "European Central Bank (Interview with Philip R. Lane, Die Zeit)",
       "source_url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html",
       "checked": "2026-12-04T16:38:50Z"
-    },
-    {
-      "id": "2026-12-04-ecb-lane-not-a-euro-crisis",
-      "time": "2026-12-04T17:21:50Z",
-      "tag": "GLOBAL",
-      "headline": "ECB's Lane: 'euro crisis' label doesn't fit; growth steady, banks in good shape",
-      "take": "Philip Lane said countries with deficits of 4 or even 5 per cent of GDP, France among them, need a plan to bring deficits down, but that the phrase euro crisis recalls a time 15 years ago. He said the European economy has been growing steadily for a long time, the banking system is in good shape, and countries under fiscal pressure do not also face property-market problems as they did then. AlphaGen read: the comparison matters for how the ECB frames risk to sovereign bond markets as it weighs a December hike.",
-      "source_name": "European Central Bank (Interview with Philip R. Lane, Die Zeit)",
-      "source_url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html",
-      "checked": "2026-12-04T16:38:50Z"
-    },
-    {
-      "id": "2026-12-04-ecb-lane-energy-21pct-spillover-hormuz",
-      "time": "2026-12-04T17:29:50Z",
-      "tag": "GLOBAL",
-      "headline": "ECB's Lane: energy prices up 21% in October; spillover to other prices still limited",
-      "take": "Philip Lane said energy prices were up 21% in October from a year earlier and that so far inflation has been mostly energy, with not too much spillover to food, goods or services inflation. He said non-energy components will go up next year, that oil has started to flow again through the Strait of Hormuz, and that gas storage levels are not particularly high, including in Germany. AlphaGen read: his baseline, stated in the interview, is that euro-area inflation peaks in early 2027.",
-      "source_name": "European Central Bank (Interview with Philip R. Lane, Die Zeit)",
-      "source_url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html",
-      "checked": "2026-12-04T16:38:50Z"
-    },
-    {
-      "id": "2026-12-04-bls-nov-payrolls-minus-6000-unemployment-4p0",
-      "time": "2026-12-04T15:46:47Z",
-      "tag": "MACRO",
-      "headline": "BLS: November payrolls -6,000; unemployment rate 4.0%",
-      "take": "BLS reported total nonfarm payroll employment was essentially unchanged in November (-6,000), against a 12-month average gain of 67,000, and the unemployment rate changed little at 4.0%. BLS said employment in all major industries showed little or no change. AlphaGen read: a flat month after the 165,000 first reported for October, though revisions in the same release lower that figure.",
-      "source_name": "BLS (Employment Situation, November 2026)",
-      "source_url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
-      "checked": "2026-12-04T15:44:47Z"
-    },
-    {
-      "id": "2026-12-04-bls-nov-jobs-revisions-sep-3000-oct-144000",
-      "time": "2026-12-04T15:55:47Z",
-      "tag": "MACRO",
-      "headline": "BLS revises Sept. payrolls to +3,000 and Oct. to +144,000, a combined 78,000 lower",
-      "take": "September's payroll change was revised down by 57,000, from +60,000 to +3,000, and October's down by 21,000, from +165,000 to +144,000, BLS said in its November report. Together the two months are 78,000 lower than previously reported. AlphaGen read: the revisions leave the recent trend weaker than the October release showed.",
-      "source_name": "BLS (Employment Situation, November 2026)",
-      "source_url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
-      "checked": "2026-12-04T15:44:47Z"
     }
   ]
 }
