@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-12T18:44:14Z",
+ "updated": "2026-12-12T19:43:59Z",
  "items": [
+  {
+   "id": "2026-12-12-powell-supports-both-final-bank-capital-rules-basel-iii-afs",
+   "time": "2026-12-12T19:46:59Z",
+   "tag": "FED",
+   "headline": "Fed Governor Powell: \"I support both final rules\" on bank capital",
+   "take": "In a Dec. 10 statement, Governor Jerome H. Powell said one final rule would implement the last piece of the Basel III capital standards in the United States, including requiring large regional banks to reflect the current value of their available-for-sale securities in capital levels. He said the second rule would improve how the Fed measures capital surcharges for the largest and most complex banks, and that capital requirements on large banks more than doubled following the global financial crisis. AlphaGen read: the statement frames the package as recalibration of risk sensitivity rather than a retreat from capital strength.",
+   "source_name": "Federal Reserve Board",
+   "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/powell-statement-20261210.htm",
+   "checked": "2026-12-12T19:43:59Z"
+  },
+  {
+   "id": "2026-12-12-fed-fednow-final-rule-intermediaries-effective-30-days-after-publication",
+   "time": "2026-12-12T19:55:59Z",
+   "tag": "FED",
+   "headline": "Fed finalizes FedNow rule letting banks and credit unions use intermediaries",
+   "take": "The Federal Reserve Board said Dec. 1 it finalized a rule allowing U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow Service. Before the amendments, a FedNow transfer could include only two U.S. banks; the final rule is consistent with the April 2026 proposal and becomes effective 30 days after Federal Register publication. AlphaGen read: the change widens the ways private-sector firms can plug into the instant-payments rail.",
+   "source_name": "Federal Reserve Board",
+   "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+   "checked": "2026-12-12T19:43:59Z"
+  },
+  {
+   "id": "2026-12-12-bea-oct-goods-surpluses-netherlands-7p8b-s-central-america-5p3b-uk-3p4b",
+   "time": "2026-12-12T20:04:59Z",
+   "tag": "MACRO",
+   "headline": "BEA/Census: October goods surpluses with Netherlands $7.8B, UK $3.4B",
+   "take": "BEA and Census reported October goods surpluses, in billions of dollars, with the Netherlands (7.8), South and Central America (5.3), United Kingdom (3.4), Hong Kong (2.9), Australia (1.9), Brazil (1.6), Belgium (1.1) and Saudi Arabia (0.3). The overall goods and services deficit was $120.3 billion in October. AlphaGen read: the list of surplus partners is short next to the deficit partners, led by Vietnam at $33.7 billion.",
+   "source_name": "U.S. Bureau of Economic Analysis",
+   "source_url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
+   "checked": "2026-12-12T19:43:59Z"
+  },
+  {
+   "id": "2026-12-12-bea-q3-trade-surpluses-netherlands-28p0b-s-central-america-19p8b-uk-13p4b",
+   "time": "2026-12-12T20:13:59Z",
+   "tag": "GLOBAL",
+   "headline": "BEA: Q3 goods-and-services surpluses led by Netherlands $28.0B, Latin America $19.8B",
+   "take": "BEA and Census said third-quarter goods and services surpluses, in billions of dollars, were with the Netherlands (28.0), South and Central America (19.8), the United Kingdom (13.4), Ireland (13.2), Brazil (12.6) and Singapore (11.0). The release says country figures for goods and services are available only quarterly, with a one-month lag. AlphaGen read: the largest U.S. surpluses are with a handful of European and Latin American partners.",
+   "source_name": "U.S. Bureau of Economic Analysis",
+   "source_url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
+   "checked": "2026-12-12T19:43:59Z"
+  },
+  {
+   "id": "2026-12-12-bea-oct-services-surplus-30p0b-down-1p2b-exports-112p0b",
+   "time": "2026-12-12T20:22:59Z",
+   "tag": "MACRO",
+   "headline": "BEA: October services surplus narrowed $1.2B to $30.0B; services exports $112.0B",
+   "take": "The services surplus decreased $1.2 billion to $30.0 billion in October, BEA and Census reported. Exports of services rose $0.6 billion to $112.0 billion, led by a $0.2 billion increase in charges for intellectual property use, while imports of services rose $1.8 billion to $82.1 billion. AlphaGen read: services imports grew faster than exports, trimming the surplus that partly offsets the goods deficit of $150.3 billion.",
+   "source_name": "U.S. Bureau of Economic Analysis",
+   "source_url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
+   "checked": "2026-12-12T19:43:59Z"
+  },
+  {
+   "id": "2026-12-12-bls-nov-payrolls-minus-6k-vs-67k-average-monthly-gain-prior-12-months",
+   "time": "2026-12-12T20:31:59Z",
+   "tag": "MACRO",
+   "headline": "BLS: November payrolls -6,000 versus 67,000 average monthly gain over prior year",
+   "take": "BLS reported total nonfarm payroll employment was essentially unchanged in November at -6,000, following an average monthly gain of 67,000 over the prior 12 months. Employment in all major industries showed little or no change over the month. AlphaGen read: November broke from the year's trend, though BLS also revised September and October down by a combined 78,000.",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+   "checked": "2026-12-12T19:43:59Z"
+  },
   {
    "id": "2026-12-12-bls-nov-real-weekly-earnings-plus-0p3-month-minus-0p4-yoy",
    "time": "2026-12-12T18:47:14Z",
@@ -5024,71 +5084,6 @@
    "source_name": "Federal Reserve Bank of St. Louis (FRED, DGS10)",
    "source_url": "https://fred.stlouisfed.org/series/DGS10",
    "checked": "2026-12-05T01:43:52Z"
-  },
-  {
-   "id": "2026-12-04-amzn-13b-convertible-notes-due-2030-proposed-2b-option",
-   "time": "2026-12-05T00:40:31Z",
-   "tag": "DEBT",
-   "headline": "Amazon announces proposed $13.0B convertible senior notes due 2030",
-   "take": "In a release dated Dec. 1 and furnished with an 8-K on Dec. 4, Amazon said it intends to offer $13.0 billion of Convertible Senior Notes due 2030 in a private offering to qualified institutional buyers, with an option for initial purchasers to take up to $2.0 billion more. The notes are expected to mature Jan. 15, 2030, and Amazon plans capped call transactions and general corporate purposes for the proceeds. AlphaGen read: the release describes the offering as proposed and gives no conversion rate or pricing.",
-   "source_name": "Amazon.com, Inc. (Form 8-K, Exhibit 99.1)",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_ex99-1.htm",
-   "ticker": "NASDAQ:AMZN",
-   "checked": "2026-12-05T00:38:31Z"
-  },
-  {
-   "id": "2026-12-04-oxy-tender-offers-caps-raised-746p6m-1p253b-early-results",
-   "time": "2026-12-05T00:47:31Z",
-   "tag": "CREDIT",
-   "headline": "Occidental raises tender-offer caps to $746.6M and $1.25B after early results",
-   "take": "Occidental said it raised the Pool 1 cap from $500 million to $746.561 million and the Pool 2 cap from $500 million to $1.253439 billion, after tenders as of the Dec. 2 early tender time exceeded both caps. The offers expire Dec. 17 unless extended, and early settlement is expected on or about Dec. 4. AlphaGen read: the two raised caps add up to $2.0 billion of notes accepted for purchase.",
-   "source_name": "Occidental Petroleum (Form 8-K, Exhibit 99.1)",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/797468/000095015726001314/ex99-1.htm",
-   "ticker": "NYSE:OXY",
-   "checked": "2026-12-05T00:38:31Z"
-  },
-  {
-   "id": "2026-12-04-oxy-tender-6p625-2030-notes-707m-accepted-6p200-2040-prorated-10p7pct",
-   "time": "2026-12-05T00:54:31Z",
-   "tag": "DEBT",
-   "headline": "Occidental accepts $707.3M of 6.625% 2030 notes; 6.200% 2040 notes prorated at 10.7%",
-   "take": "Occidental said it accepted $707.338 million of the 6.625% Senior Notes due 2030 in full, while only 10.7% of tenders of the 6.200% Senior Notes due 2040 were accepted, or $39.388 million of $370.429 million tendered. It accepted none of the 7.950% 2029 debentures, 8.450% 2029 notes, 8.875% 2030 notes or 6.600% 2046 notes. AlphaGen read: acceptance priority levels, not tender size alone, decided which series were taken.",
-   "source_name": "Occidental Petroleum (Form 8-K, Exhibit 99.1)",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/797468/000095015726001314/ex99-1.htm",
-   "ticker": "NYSE:OXY",
-   "checked": "2026-12-05T00:38:31Z"
-  },
-  {
-   "id": "2026-12-04-fdx-redeem-eur1p25b-1p625pct-notes-due-2027-jan-6",
-   "time": "2026-12-05T01:01:31Z",
-   "tag": "DEBT",
-   "headline": "FedEx gives notice to redeem all €1.25B of 1.625% notes due 2027 on Jan. 6",
-   "take": "FedEx said on Dec. 4 it gave notice of its intention to redeem all €1,250,000,000 aggregate principal amount of its 1.625% notes due 2027, with a redemption date of Jan. 6, 2027. The 8-K notes it is not itself a notice of redemption. AlphaGen read: the filing does not say how the redemption will be funded.",
-   "source_name": "FedEx Corporation (Form 8-K, Item 8.01)",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1048911/000110465926134827/0001104659-26-134827-index.htm",
-   "ticker": "NYSE:FDX",
-   "checked": "2026-12-05T00:38:31Z"
-  },
-  {
-   "id": "2026-12-04-bmy-massacesi-rd-chief-medical-officer-base-1p4m-ltip-5p5m-jan-1",
-   "time": "2026-12-05T01:08:31Z",
-   "tag": "EQUITIES",
-   "headline": "Bristol Myers sets Massacesi pay at $1.4M base for R&D chief role from Jan. 1",
-   "take": "Bristol-Myers Squibb said its compensation committee approved, on Dec. 4, an annual base salary of $1,400,000, a target cash incentive of 100% of base salary and a target long-term incentive award of $5,500,000 for Cristian Massacesi, effective Jan. 1, 2027. He becomes Executive Vice President, Research & Development and Chief Medical Officer, as previously announced. AlphaGen read: the long-term award is expected to come with ordinary-course 2027 equity grants.",
-   "source_name": "Bristol-Myers Squibb (Form 8-K, Item 5.02)",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/14272/000114036126047053/0001140361-26-047053.txt",
-   "ticker": "NYSE:BMY",
-   "checked": "2026-12-05T00:38:31Z"
-  },
-  {
-   "id": "2026-12-04-fed-approves-first-bancorp-first-carolina-bancshares-merger",
-   "time": "2026-12-05T01:15:31Z",
-   "tag": "FED",
-   "headline": "Fed Board approves First Bancorp merger with First Carolina Bancshares",
-   "take": "The Federal Reserve Board announced on Dec. 4 its approval of First Bancorp, of Southern Pines, North Carolina, to merge with First Carolina Bancshares Corporation, of Florence, South Carolina, and indirectly acquire Carolina Bank & Trust. The Board also approved First Bank's merger with Carolina Bank & Trust and the establishment of branches at the latter's locations. AlphaGen read: the release lists no financial terms.",
-   "source_name": "Federal Reserve Board",
-   "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
-   "checked": "2026-12-05T00:38:31Z"
   }
  ]
 }
