@@ -1,6 +1,56 @@
 {
-  "updated": "2026-12-12T01:39:10Z",
+  "updated": "2026-12-12T02:38:38Z",
   "items": [
+    {
+      "id": "2026-12-12-ecb-elderson-dora-almost-half-banks-insufficient-progress",
+      "time": "2026-12-12T02:40:38Z",
+      "tag": "GLOBAL",
+      "headline": "ECB's Elderson: almost half of banks made insufficient DORA progress",
+      "take": "ECB Executive Board member Frank Elderson said in a Milano Finanza interview (conducted Dec. 2, published Dec. 10) that in the ECB's annual SREP assessments operational and ICT risk is the second most significant category after credit risk, and that the number of outstanding measures has increased. He added that \"almost half of banks have made insufficient progress\" on implementing the EU's Digital Operational Resilience Act, particularly on third-party providers and operational continuity. AlphaGen read: the ECB is treating technology resilience as a supervisory backlog, not only a future risk.",
+      "source_name": "ECB",
+      "source_url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
+      "checked": "2026-12-12T02:38:38Z"
+    },
+    {
+      "id": "2026-12-12-ecb-elderson-all-banks-submitted-ai-it-action-plans",
+      "time": "2026-12-12T02:51:38Z",
+      "tag": "GLOBAL",
+      "headline": "ECB: all supervised banks submitted action plans on AI-related IT risks",
+      "take": "Elderson said the ECB has received action plans from all the banks it supervises, covering cybersecurity, technology investment, staffing and measures to address AI-related IT risks, and is now assessing them bank by bank and across the sector. He said the aim is to identify common weaknesses and good practices, and that banks must also be able to restore operations after an attack. AlphaGen read: supervisors are moving from raising awareness to comparing banks' plans against one another.",
+      "source_name": "ECB",
+      "source_url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
+      "checked": "2026-12-12T02:38:38Z"
+    },
+    {
+      "id": "2026-12-12-ecb-elderson-closing-over-half-of-4500-low-severity-findings",
+      "time": "2026-12-12T03:02:38Z",
+      "tag": "GLOBAL",
+      "headline": "ECB: closing more than half of 4,500 low-severity findings; ~12,000 measures open",
+      "take": "Elderson said the ECB has around 12,000 outstanding supervisory measures, averaging about 100 per bank, and has started taking stock by closing more than half of 4,500 low-severity findings, in many cases leaving follow-up to the banks. The next phase will focus on more severe measures, with escalation where necessary. AlphaGen read: the ECB is trimming the low-severity backlog while keeping pressure on the serious items.",
+      "source_name": "ECB",
+      "source_url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
+      "checked": "2026-12-12T02:38:38Z"
+    },
+    {
+      "id": "2026-12-12-ecb-elderson-deposit-guarantee-dual-system-welcome-with-safeguards",
+      "time": "2026-12-12T03:13:38Z",
+      "tag": "GLOBAL",
+      "headline": "ECB's Elderson: dual deposit-guarantee system would be a step forward with safeguards",
+      "take": "Asked about EU deposit guarantee reform, Elderson said a fully fledged European system remains the ECB's preferred solution, but that a dual system differentiating small and large banks, if accompanied by adequate safeguards, \"would represent a step forward that we would welcome.\" He said completing banking union would also help weaken the sovereign-bank nexus. AlphaGen read: the ECB is signalling flexibility on structure while keeping the full scheme as the end goal.",
+      "source_name": "ECB",
+      "source_url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
+      "checked": "2026-12-12T02:38:38Z"
+    },
+    {
+      "id": "2026-12-12-cook-bank-commitments-to-private-credit-grew-rapidly-through-q2",
+      "time": "2026-12-12T03:24:38Z",
+      "tag": "CREDIT",
+      "headline": "Cook: bank commitments to private equity, BDC and private credit grew rapidly through Q2",
+      "take": "In a Dec. 11 speech, Fed Governor Lisa Cook said the Board's November Financial Stability Report showed bank lending commitments to the private equity, business development company and private credit category continued to grow rapidly through the second quarter. She said this suggested trouble in some private credit vehicles had not constrained growth of the sector overall. AlphaGen read: the Fed is highlighting bank-to-nonbank links as a monitored channel, which is consistent with its added data on that category.",
+      "source_name": "Federal Reserve Board",
+      "source_url": "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm",
+      "checked": "2026-12-12T02:38:38Z"
+    },
     {
       "id": "2026-12-11-bls-nov-core-cpi-0p2-after-three-0p3s-2p9-yoy-core-3m-annualized-3p2",
       "time": "2026-12-12T02:30:00Z",
@@ -5034,56 +5084,6 @@
       "source_name": "BLS (Employment Situation, November 2026)",
       "source_url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
       "checked": "2026-12-04T15:44:47Z"
-    },
-    {
-      "id": "2026-12-04-bls-nov-average-hourly-earnings-3p0pct",
-      "time": "2026-12-04T16:04:47Z",
-      "tag": "MACRO",
-      "headline": "BLS: November average hourly earnings up 8 cents to $38.10, 3.0% on the year",
-      "take": "Average hourly earnings for all private nonfarm employees rose 8 cents, or 0.2%, to $38.10 in November and were up 3.0% over the past 12 months, BLS reported. For production and nonsupervisory employees the average rose 8 cents, or 0.2%, to $32.86, and the average private workweek was unchanged at 34.4 hours. AlphaGen read: wage growth held near 3% while hiring stalled.",
-      "source_name": "BLS (Employment Situation, November 2026)",
-      "source_url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
-      "checked": "2026-12-04T15:44:47Z"
-    },
-    {
-      "id": "2026-12-04-bls-nov-health-care-17000-manufacturing-13000",
-      "time": "2026-12-04T16:13:47Z",
-      "tag": "MACRO",
-      "headline": "BLS: November health care +17,000, manufacturing +13,000; retail -6,000",
-      "take": "Health care added 17,000 jobs in November versus a prior 12-month average of 30,000, and manufacturing added 13,000, leaving it up 117,000 since a December 2025 low, according to BLS. Transportation and warehousing fell 13,000, retail trade 6,000 and financial activities 5,000. AlphaGen read: the gains were confined to a few sectors, with small losses elsewhere offsetting them.",
-      "source_name": "BLS (Employment Situation, November 2026)",
-      "source_url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
-      "checked": "2026-12-04T15:44:47Z"
-    },
-    {
-      "id": "2026-12-04-bls-nov-participation-61p8-unemployed-6p9m",
-      "time": "2026-12-04T16:22:47Z",
-      "tag": "MACRO",
-      "headline": "BLS: unemployed 6.9M in November vs 7.8M a year ago; participation 61.8%",
-      "take": "The number of unemployed people was 6.9 million in November, BLS said, down from 7.8 million a year earlier, when the unemployment rate was 4.5%. The labor force participation rate was 61.8% and the employment-population ratio 59.3%. AlphaGen read: the unemployment rate has fallen even with payroll growth near zero.",
-      "source_name": "BLS (Employment Situation, November 2026)",
-      "source_url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
-      "checked": "2026-12-04T15:44:47Z"
-    },
-    {
-      "id": "2026-12-04-fred-sofr-3p93-dec3-down-6bp",
-      "time": "2026-12-04T16:31:47Z",
-      "tag": "RATES",
-      "headline": "FRED: SOFR 3.93% on Dec. 3, down 6 bp on the day, inside the 3.75%-4.00% range",
-      "take": "The secured overnight financing rate was 3.93% on Dec. 3, down from 3.99% on Dec. 2 and 4.03% on Nov. 30, according to FRED. The Fed's target range is 3.75% to 4.00%. AlphaGen read: the rate has moved back from the top of the range after touching 4.03% at month-end.",
-      "source_name": "FRED, Federal Reserve Bank of St. Louis (SOFR)",
-      "source_url": "https://fred.stlouisfed.org/series/SOFR",
-      "checked": "2026-12-04T15:44:47Z"
-    },
-    {
-      "id": "2026-12-04-ecb-vujcic-top-up-powers-raise-only-inaction-bias",
-      "time": "2026-12-04T14:46:17Z",
-      "tag": "GLOBAL",
-      "headline": "ECB's Vujčić: top-up powers can only tighten, to counter national inaction bias",
-      "take": "In a Dec. 2 Frankfurt speech, ECB Vice-President Boris Vujčić said the ECB can impose stricter macroprudential requirements than national authorities but cannot lower them, an asymmetry meant to counter any possible inaction bias at the national level. He said the ECB works through regular dialogue with national authorities and that if they act as a result, \"that is the best possible outcome\"; the ECB has never used its top-up powers and he expects that to remain the case. AlphaGen read: he framed the powers as a backstop whose mere existence prompts national action.",
-      "source_name": "ECB (speech by Boris Vujčić, Dec. 2, 2026)",
-      "source_url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html",
-      "checked": "2026-12-04T14:44:17Z"
     }
   ]
 }
