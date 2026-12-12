@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-11T23:46:00Z",
+ "updated": "2026-12-12T00:44:37Z",
  "items": [
+  {
+   "id": "2026-12-11-bls-nov-cpi-owners-equivalent-rent-0p3-rent-0p2-lodging-4p3",
+   "time": "2026-12-12T00:49:00Z",
+   "tag": "MACRO",
+   "headline": "BLS: Nov CPI owners' equivalent rent +0.3%, rent +0.2%, lodging away from home +4.3%",
+   "take": "BLS said the shelter index rose 0.4% in November after 0.3% in October, with owners' equivalent rent up 0.3% and rent up 0.2%. Lodging away from home rose 4.3% in the month after a 0.6% gain in October. Lodging was the fastest-rising of the three components, while the two rent measures moved 0.2%-0.3%.",
+   "source_name": "BLS",
+   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+   "checked": "2026-12-12T00:44:37Z"
+  },
+  {
+   "id": "2026-12-11-bea-oct-goods-deficit-mexico-27p7b-china-18p5b-south-korea-15p0b",
+   "time": "2026-12-12T01:01:00Z",
+   "tag": "GLOBAL",
+   "headline": "BEA/Census: Oct goods deficit with Mexico $27.7B, China $18.5B, S. Korea $15.0B",
+   "take": "The October trade release lists monthly goods deficits of $33.7 billion with Vietnam, $27.7 billion with Mexico, $25.3 billion with Taiwan, $18.5 billion with China and $15.0 billion with South Korea. Surpluses were recorded with the Netherlands ($7.8 billion), South and Central America ($5.3 billion) and the United Kingdom ($3.4 billion). The overall goods deficit was $150.3 billion.",
+   "source_name": "BEA / U.S. Census Bureau",
+   "source_url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
+   "checked": "2026-12-12T00:44:37Z"
+  },
+  {
+   "id": "2026-12-11-bls-nov-cpi-all-items-compounded-may-nov-1p5-energy-swings",
+   "time": "2026-12-12T01:13:00Z",
+   "tag": "MACRO",
+   "headline": "BLS: monthly CPI changes since May compound to about 1.5% through November",
+   "take": "BLS's seasonally adjusted all-items CPI changes were +0.5% in May, -0.4% in June, +0.1% in July, +0.4% in August, +0.6% in September, +0.4% in October and -0.1% in November. Compounding those published monthly rates gives roughly +1.5% over the seven months (AlphaGen calculation from rounded figures). The path was uneven because the energy index moved from +5.2% in September to -4.6% in November, while core rose 0.2% in November after 0.3% in each of the three preceding months.",
+   "source_name": "BLS",
+   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+   "checked": "2026-12-12T00:44:37Z"
+  },
+  {
+   "id": "2026-12-11-bls-nov-jobs-workweek-34p4-manufacturing-40p5-overtime-3p2",
+   "time": "2026-12-12T01:25:00Z",
+   "tag": "MACRO",
+   "headline": "BLS: Nov workweek held at 34.4 hours; manufacturing 40.5 hours, overtime 3.2",
+   "take": "BLS reported the average workweek for all private nonfarm employees stayed at 34.4 hours in November. In manufacturing the workweek was unchanged at 40.5 hours and overtime edged up 0.1 hour to 3.2 hours. Production and nonsupervisory employees' workweek was unchanged at 33.8 hours. Steady hours alongside essentially flat payrolls (-6,000) point to little change in hours worked in November.",
+   "source_name": "BLS",
+   "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+   "checked": "2026-12-12T00:44:37Z"
+  },
+  {
+   "id": "2026-12-11-bls-nov-cpi-other-food-at-home-1p0-soups-2p6-dairy-minus-0p7",
+   "time": "2026-12-12T01:36:00Z",
+   "tag": "MACRO",
+   "headline": "BLS: Nov grocery CPI — other food at home +1.0%, soups +2.6%, dairy -0.7%",
+   "take": "BLS said five of six major grocery food groups rose in November: other food at home +1.0% (soups +2.6%), nonalcoholic beverages +0.6%, cereals and bakery +0.5% and meats, poultry, fish and eggs +0.4%. Dairy and related products fell 0.7%. The food at home index rose 0.6% in the month.",
+   "source_name": "BLS",
+   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+   "checked": "2026-12-12T00:44:37Z"
+  },
   {
    "id": "2026-12-11-fred-wti-84p21-dec8-down-2p51-from-dec1",
    "time": "2026-12-12T00:33:00Z",
@@ -5037,59 +5087,6 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/874716/000087471626000154/ex991-2026idxxsharerepurch.htm",
    "ticker": "NASDAQ:IDXX",
    "checked": "2026-12-04T12:47:07Z"
-  },
-  {
-   "id": "2026-12-04-dis-mcmillon-board-feb-2-2027",
-   "time": "2026-12-04T12:57:07Z",
-   "tag": "EQUITIES",
-   "headline": "Disney appoints former Walmart CEO Doug McMillon to its board, effective Feb. 2, 2027",
-   "take": "The Walt Disney Company said its board appointed Doug McMillon, who led Walmart as President and CEO from February 2014 through his retirement on Jan. 31, 2026, as a new director effective Feb. 2, 2027. Chairman James Gorman said McMillon's judgment and experience will be invaluable as Disney continues to innovate and grow. AlphaGen read: the appointment takes effect about two months out, so the board's composition does not change until February.",
-   "source_name": "Walt Disney Co. press release, Dec. 3, 2026 (SEC Form 8-K Exhibit 99.1)",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000073/fy2027_q1x8kxbodxdmxex991.htm",
-   "ticker": "NYSE:DIS",
-   "checked": "2026-12-04T12:47:07Z"
-  },
-  {
-   "id": "2026-12-04-bro-hearn-agreement-base-salary-990k-1p089m",
-   "time": "2026-12-04T13:05:07Z",
-   "tag": "EQUITIES",
-   "headline": "Brown & Brown COO Hearn signs new agreement; base salary rises to $1.089M from $990,000",
-   "take": "Brown & Brown disclosed that Stephen P. Hearn, Executive Vice President, Chief Operating Officer and President of its Retail Segment, entered into a new employment agreement on Dec. 1. His annual base salary rises from $990,000 to $1,089,000 in connection with his relocation from the United Kingdom to the United States, and his pension allowance ceases. AlphaGen read: the increase is 10.0% by our calculation and is tied to the relocation.",
-   "source_name": "SEC EDGAR, BRO Form 8-K (Item 5.02)",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/79282/000119312526487151/0001193125-26-487151.txt",
-   "ticker": "NYSE:BRO",
-   "checked": "2026-12-04T12:47:07Z"
-  },
-  {
-   "id": "2026-12-04-cftc-retail-protection-nprm-60-day-comment",
-   "time": "2026-12-04T13:13:07Z",
-   "tag": "COMMODITIES",
-   "headline": "CFTC proposes retail-protection rules for clearing, marketing; 60-day comment period",
-   "take": "The CFTC published a notice of proposed rulemaking on Dec. 3 that would add requirements for derivatives clearing organizations that clear directly for market participants that are not futures commission merchants. It also proposes marketing regulations and standards for incentive programs at designated contract markets, clearing organizations and swap execution facilities. Comments are due within 60 days of Federal Register publication. AlphaGen read: the agency ties the proposal to growth in retail participation through smaller-denominated contracts.",
-   "source_name": "CFTC, Release 9333-26",
-   "source_url": "https://www.cftc.gov/PressRoom/PressReleases/9333-26",
-   "checked": "2026-12-04T12:47:07Z"
-  },
-  {
-   "id": "2026-12-04-bls-nov-jobs-report-830-et-oct-165k-4p1",
-   "time": "2026-12-04T13:21:07Z",
-   "tag": "MACRO",
-   "headline": "Jobs report due 8:30 a.m. ET today; October payrolls rose 165,000, unemployment 4.1%",
-   "take": "The official BLS and AlphaGen calendars list the November Employment Situation for 8:30 a.m. ET today, Dec. 4. For October, BLS reported total nonfarm payroll employment up 165,000 and an unemployment rate of 4.1%, with gains in professional and business services, health care, and transportation and warehousing. AlphaGen read: today's report is the last major labor reading before the Fed's Dec. 9 decision.",
-   "source_name": "BLS, Employment Situation (October 2026) and release schedule",
-   "source_url": "https://www.bls.gov/schedule/news_release/current_year.asp",
-   "checked": "2026-12-04T12:47:07Z"
-  },
-  {
-   "id": "2026-12-04-ulta-q3-sales-3p08b-up-7p8pct-comps-5p8-eps-5p90",
-   "time": "2026-12-04T11:43:00Z",
-   "tag": "EARNINGS",
-   "headline": "Ulta Q3 net sales $3.08B, up 7.8%; diluted EPS $5.90 vs $5.14",
-   "take": "Ulta Beauty reported third-quarter net sales of $3,081.5 million versus $2,857.6 million a year earlier, a 7.8% increase, with comparable sales up 5.8% on a 4.0% rise in transactions. Operating income increased 11.7% to $345.6 million and diluted EPS rose 14.8% to $5.90 from $5.14. AlphaGen read: diluted weighted average shares fell 5.1% to 42.6 million, so buybacks contributed to EPS growing faster than net income (+9.0%).",
-   "source_name": "Ulta Beauty (Form 8-K, Exhibit 99.1 earnings release)",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1403568/000110465926134325/ulta-ex99d1.htm",
-   "ticker": "NASDAQ:ULTA",
-   "checked": "2026-12-04T11:38:49Z"
   }
  ]
 }
