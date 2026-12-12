@@ -1,6 +1,68 @@
 {
-  "updated": "2026-12-12T16:38:36Z",
+  "updated": "2026-12-12T17:38:52Z",
   "items": [
+    {
+      "id": "2026-12-12-bea-rpp-2025-ca-111p3-nj-109p9-hi-109p8-ar-86p1",
+      "time": "2026-12-12T17:44:00Z",
+      "tag": "MACRO",
+      "headline": "BEA: 2025 price levels highest in California (111.3), lowest in Arkansas (86.1)",
+      "take": "BEA's regional price parities, where 100 is the national price level, put California at 111.3, New Jersey at 109.9 and Hawaii at 109.8 in 2025, with D.C. at 108.6. The lowest were Arkansas (86.1), Oklahoma (87.2) and West Virginia (87.4), a 25.2-point gap between the top and bottom states. A dollar of income buys noticeably different baskets across states, which is why BEA adjusts regional income and spending for local prices.",
+      "source_name": "U.S. Bureau of Economic Analysis",
+      "source_url": "https://www.bea.gov/news/2026/real-personal-consumption-expenditures-state-and-real-personal-income-state-2025",
+      "checked": "2026-12-12T17:38:52Z"
+    },
+    {
+      "id": "2026-12-12-bea-rpp-rents-ca-153p8-vs-ar-58p2",
+      "time": "2026-12-12T17:53:00Z",
+      "tag": "HOUSING",
+      "headline": "BEA: California housing-rent price parity 153.8 vs Arkansas 58.2 in 2025",
+      "take": "BEA's 2025 regional price parity for housing rents was 153.8 in California and 58.2 in Arkansas, against a national level of 100. That is a ratio of about 2.6 to 1, and BEA notes that housing rents are often the main driver of differences in overall regional price levels. Rent, more than goods prices, explains most of the cost-of-living gap between states.",
+      "source_name": "U.S. Bureau of Economic Analysis",
+      "source_url": "https://www.bea.gov/news/2026/real-personal-consumption-expenditures-state-and-real-personal-income-state-2025",
+      "checked": "2026-12-12T17:38:52Z"
+    },
+    {
+      "id": "2026-12-12-bls-nov-retail-trade-minus-6k-sporting-goods-minus-17k-general-merch-plus-10k",
+      "time": "2026-12-12T18:02:00Z",
+      "tag": "MACRO",
+      "headline": "BLS: Retail jobs -6,000 in November; sporting goods/hobby/books -17,000, general merchandise +10,000",
+      "take": "Employment in retail trade changed little in November (-6,000), BLS said. A loss in sporting goods, hobby, musical instrument, book and miscellaneous retailers (-17,000) was mostly offset by gains in general merchandise retailers (+10,000) and electronics and appliance retailers (+5,000). Those three groups net to -2,000, so the rest of retail accounts for roughly another 4,000 lost jobs.",
+      "source_name": "U.S. Bureau of Labor Statistics",
+      "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+      "checked": "2026-12-12T17:38:52Z"
+    },
+    {
+      "id": "2026-12-12-fred-30y-10y-spread-37bp-dec10-from-34bp-dec3",
+      "time": "2026-12-12T18:11:00Z",
+      "tag": "RATES",
+      "headline": "FRED: 30-year minus 10-year Treasury spread 0.37 pt on Dec. 10, from 0.34 on Dec. 3",
+      "take": "The 30-year Treasury yield was 5.30% on Dec. 10 and the 10-year was 4.93%, a 0.37-point gap versus 0.34 on Dec. 3 (5.42% and 5.08%). The 10-year fell 15bp over the week and the 30-year fell 12bp, so the long end rallied slightly less. That left the 10s-30s curve about 3bp steeper over the period.",
+      "source_name": "FRED, Federal Reserve Bank of St. Louis",
+      "source_url": "https://fred.stlouisfed.org/series/DGS30",
+      "checked": "2026-12-12T17:38:52Z"
+    },
+    {
+      "id": "2026-12-12-amd-8k-item-5p02-dec-8-officer-director-change",
+      "time": "2026-12-12T18:20:00Z",
+      "tag": "EQUITIES",
+      "headline": "AMD files 8-K Item 5.02 on Dec. 8 reporting an officer or director change",
+      "take": "Advanced Micro Devices filed a Form 8-K under Item 5.02 at 4:09 p.m. ET on Dec. 8, the item used to report changes among directors and certain officers. AlphaGen has not read the filing body in this run, so the specifics are not summarized here.",
+      "source_name": "SEC EDGAR, AMD Form 8-K",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000223/0000002488-26-000223-index.htm",
+      "ticker": "NASDAQ:AMD",
+      "checked": "2026-12-12T17:38:52Z"
+    },
+    {
+      "id": "2026-12-12-lpla-8k-item-5p02-dec-8-officer-director-change",
+      "time": "2026-12-12T18:29:00Z",
+      "tag": "EQUITIES",
+      "headline": "LPL Financial files 8-K Item 5.02 on Dec. 8 reporting an officer or director change",
+      "take": "LPL Financial filed a Form 8-K under Item 5.02 at 8:16 a.m. ET on Dec. 8, the item used to report changes among directors and certain officers. AlphaGen has not read the filing body in this run, so the specifics are not summarized here.",
+      "source_name": "SEC EDGAR, LPLA Form 8-K",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1397911/000162828026077816/0001628280-26-077816-index.htm",
+      "ticker": "NASDAQ:LPLA",
+      "checked": "2026-12-12T17:38:52Z"
+    },
     {
       "id": "2026-12-12-zts-q1-2027-dividend-0p55-up-3p8pct-payable-mar-2",
       "time": "2026-12-12T16:39:36Z",
@@ -5027,66 +5089,6 @@
       "source_name": "U.S. Bureau of Labor Statistics",
       "source_url": "https://www.bls.gov/news.release/realer.nr0.htm",
       "checked": "2026-12-04T23:38:39Z"
-    },
-    {
-      "id": "2026-12-04-bls-real-earnings-oct-production-workers-hourly-0p1-weekly-minus-0p3",
-      "time": "2026-12-04T23:41:39Z",
-      "tag": "MACRO",
-      "headline": "BLS: October real hourly pay for production workers +0.1%, weekly -0.3%",
-      "take": "For production and nonsupervisory employees, BLS reported real average hourly earnings up 0.1% from September to October, seasonally adjusted, as a 0.4% rise in average hourly earnings outpaced a 0.3% rise in CPI-W. Real average weekly earnings fell 0.3% because the average workweek decreased 0.3%. AlphaGen read: for this group, a shorter workweek rather than prices drove the weekly decline.",
-      "source_name": "U.S. Bureau of Labor Statistics",
-      "source_url": "https://www.bls.gov/news.release/realer.nr0.htm",
-      "checked": "2026-12-04T23:38:39Z"
-    },
-    {
-      "id": "2026-12-04-fred-hy-ig-gap-2p55-dec3-from-2p78-nov26",
-      "time": "2026-12-04T22:44:53Z",
-      "tag": "CREDIT",
-      "headline": "FRED: junk-over-investment-grade gap 2.55 pts on Dec. 3, from 2.78 on Nov. 26",
-      "take": "FRED shows the high-yield spread at 3.48 points and the investment-grade spread at 0.93 on Dec. 3, versus 3.77 and 0.99 on Nov. 26. The gap between the two is 2.55 points, down from 2.78 (AlphaGen calculation), with the high-yield spread down 29 basis points and the investment-grade spread down 6. AlphaGen read: over these dates the extra spread demanded for high-yield debt narrowed more than for investment-grade debt.",
-      "source_name": "FRED, Federal Reserve Bank of St. Louis (ICE BofA US High Yield Index OAS)",
-      "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-      "checked": "2026-12-04T22:39:53Z"
-    },
-    {
-      "id": "2026-12-04-fred-fed-total-assets-4wk-down-10p4b-dec2-vs-nov4",
-      "time": "2026-12-04T23:09:53Z",
-      "tag": "FED",
-      "headline": "FRED: Fed total assets $6.738T on Dec. 2, $10.4B below Nov. 4",
-      "take": "FRED shows Federal Reserve total assets of $6,737,773 million on Dec. 2, versus $6,748,145 million on Nov. 4, a decline of $10.4 billion over four weeks (AlphaGen calculation). The Dec. 2 level was $7.9 billion below the $6,745,635 million reported for Oct. 28. AlphaGen read: the balance sheet has moved within a narrow range across these Wednesday readings, ahead of the Fed's Dec. 8-9 meeting.",
-      "source_name": "FRED, Federal Reserve Bank of St. Louis (WALCL)",
-      "source_url": "https://fred.stlouisfed.org/series/WALCL",
-      "checked": "2026-12-04T22:39:53Z"
-    },
-    {
-      "id": "2026-12-04-bls-sep-oct-nov-payrolls-141000-combined-avg-47000",
-      "time": "2026-12-04T21:42:00Z",
-      "tag": "MACRO",
-      "headline": "BLS: September–November payrolls total 141,000, about 47,000 a month",
-      "take": "With BLS's revised figures of +3,000 for September and +144,000 for October and -6,000 for November, nonfarm payrolls rose by a combined 141,000 over the three months, an average of 47,000 a month (AlphaGen calculation). BLS put the average monthly gain over the 12 months before November at 67,000. AlphaGen read: the three-month pace sits below that 12-month average, with October's gain doing most of the work.",
-      "source_name": "U.S. Bureau of Labor Statistics",
-      "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
-      "checked": "2026-12-04T21:39:20Z"
-    },
-    {
-      "id": "2026-12-04-bls-nov-transport-warehousing-minus-13000-other-industries-little-changed",
-      "time": "2026-12-04T21:53:00Z",
-      "tag": "MACRO",
-      "headline": "BLS: November transportation and warehousing -13,000; most other industries little changed",
-      "take": "BLS said transportation and warehousing employment was little changed in November (-13,000), with couriers and messengers losing 22,000 jobs after an 18,000 gain in October. It listed mining and oil and gas extraction, construction, wholesale trade, information, professional and business services, social assistance, leisure and hospitality, other services and government as showing little or no change over the month. AlphaGen read: with health care (+17,000) and manufacturing (+13,000) the visible gains, the November print was a broad stall rather than a sector-specific drop.",
-      "source_name": "U.S. Bureau of Labor Statistics",
-      "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
-      "checked": "2026-12-04T21:39:20Z"
-    },
-    {
-      "id": "2026-12-04-bea-oct-personal-outlays-69p3b-pce-63p8b-remainder-5p5b",
-      "time": "2026-12-04T22:04:00Z",
-      "tag": "MACRO",
-      "headline": "BEA: October personal outlays rose $69.3B, of which PCE was $63.8B",
-      "take": "BEA said personal outlays, the sum of PCE, personal interest payments and personal current transfer payments, increased $69.3 billion in October, while PCE increased $63.8 billion. The remaining $5.5 billion came from interest payments and transfer payments combined (AlphaGen calculation). AlphaGen read: consumer spending, not interest or transfers, accounts for about 92% of the rise in outlays; BEA's next release, covering November, is due Dec. 23.",
-      "source_name": "U.S. Bureau of Economic Analysis",
-      "source_url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
-      "checked": "2026-12-04T21:39:20Z"
     }
   ]
 }
