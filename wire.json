@@ -1,6 +1,46 @@
 {
-  "updated": "2026-12-13T11:44:07Z",
+  "updated": "2026-12-13T12:38:48Z",
   "items": [
+    {
+      "id": "2026-12-13-bls-ppi-unprocessed-intermediate-goods-down-3p1",
+      "time": "2026-12-13T12:51:00Z",
+      "tag": "MACRO",
+      "headline": "BLS: October PPI unprocessed intermediate goods fell 3.1%, most since June",
+      "take": "BLS reported prices for unprocessed goods for intermediate demand fell 3.1% in October, the largest decline since a 6.6% drop in June, with energy materials down 7.7%. Crude petroleum prices fell 10.3% in the month, and the index was still up 16.9% over the 12 months ended in October. AlphaGen's read: the monthly drop was led by crude, but the year-over-year gain remains large.",
+      "source_name": "U.S. Bureau of Labor Statistics",
+      "source_url": "https://www.bls.gov/news.release/ppi.nr0.htm",
+      "checked": "2026-12-13T12:38:48Z"
+    },
+    {
+      "id": "2026-12-13-bls-ppi-final-demand-6p5-highest-of-13-months",
+      "time": "2026-12-13T12:58:00Z",
+      "tag": "MACRO",
+      "headline": "BLS: PPI final demand 12-month rate 6.5% in October, from 3.1% in January",
+      "take": "BLS's Table A shows the 12-month change in final demand prices at 6.5% in October, up from 6.3% in September (revised) and 3.1% in January. Final demand less foods, energy, and trade was 4.9% over 12 months, down from 5.0% in September. AlphaGen's read: headline PPI inflation is the highest of the 13 monthly readings in the table (October 2025 to October 2026), while the core-style measure edged lower.",
+      "source_name": "U.S. Bureau of Labor Statistics",
+      "source_url": "https://www.bls.gov/news.release/ppi.nr0.htm",
+      "checked": "2026-12-13T12:38:48Z"
+    },
+    {
+      "id": "2026-12-13-bls-ppi-processed-intermediate-goods-materials-up-0p9",
+      "time": "2026-12-13T13:05:00Z",
+      "tag": "MACRO",
+      "headline": "BLS: October processed intermediate goods up 0.4%, third straight rise",
+      "take": "BLS said prices for processed goods for intermediate demand rose 0.4% in October, the third consecutive increase. Processed materials less foods and energy rose 0.9% and processed foods and feeds rose 1.0%, while processed energy goods fell 1.6%. AlphaGen's read: non-energy inputs drove the gain, offset in part by lower energy.",
+      "source_name": "U.S. Bureau of Labor Statistics",
+      "source_url": "https://www.bls.gov/news.release/ppi.nr0.htm",
+      "checked": "2026-12-13T12:38:48Z"
+    },
+    {
+      "id": "2026-12-13-bls-ppi-unprocessed-nonfood-down-0p9-raw-milk-up-8p2",
+      "time": "2026-12-13T13:12:00Z",
+      "tag": "COMMODITIES",
+      "headline": "BLS: October PPI raw milk up 8.2% as unprocessed nonfood materials fall 0.9%",
+      "take": "BLS reported that within unprocessed intermediate goods in October, nonfood materials less energy fell 0.9% and foodstuffs and feedstuffs fell 0.2%. Prices for raw milk advanced 8.2%, while the indexes for corn, slaughter hogs and wheat moved down. AlphaGen's read: farm-level prices were mixed, with dairy the notable exception.",
+      "source_name": "U.S. Bureau of Labor Statistics",
+      "source_url": "https://www.bls.gov/news.release/ppi.nr0.htm",
+      "checked": "2026-12-13T12:38:48Z"
+    },
     {
       "id": "2026-12-13-bls-payrolls-three-month-average-47k-after-revisions",
       "time": "2026-12-13T11:47:00Z",
@@ -5036,46 +5076,6 @@
       "source_name": "U.S. Bureau of Labor Statistics, Employment Situation (November 2026)",
       "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
       "checked": "2026-12-05T17:38:56Z"
-    },
-    {
-      "id": "2026-12-05-bls-oct-cpi-headline-0p4-core-0p3-ahead-of-dec-10",
-      "time": "2026-12-05T16:40:33Z",
-      "tag": "MACRO",
-      "headline": "BLS: October CPI-U up 0.4% after 0.6% in September; core up 0.3% for third month",
-      "take": "BLS reported the seasonally adjusted CPI-U rose 0.4% in October after 0.6% in September, and the index for all items less food and energy rose 0.3% in October, as it did in September and August. BLS did not collect October 2025 survey data because of a lapse in appropriations, so it cannot publish 12-month changes for most October 2026 indexes. The November CPI is scheduled for Dec. 10 at 8:30 a.m. ET; the same-pace core readings give that release a steady baseline to be compared against.",
-      "source_name": "U.S. Bureau of Labor Statistics, CPI Summary (October 2026)",
-      "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-      "checked": "2026-12-05T16:38:33Z"
-    },
-    {
-      "id": "2026-12-05-fred-henry-hub-3p14-dec1-from-3p29-nov25",
-      "time": "2026-12-05T16:52:33Z",
-      "tag": "ENERGY",
-      "headline": "FRED: Henry Hub natural gas spot $3.14/MMBtu on Dec. 1, from $3.29 on Nov. 25",
-      "take": "FRED's Henry Hub spot series (DHHNGSP) shows $3.14 on Dec. 1, down $0.15 from $3.29 on Nov. 25; it was $3.10 on Nov. 30 and $3.29 on Nov. 27. Over Nov. 25 to Dec. 1 the Brent and WTI crude series on FRED rose, so gas and oil spot readings moved in opposite directions in this window.",
-      "source_name": "FRED, Federal Reserve Bank of St. Louis (Henry Hub Natural Gas Spot Price)",
-      "source_url": "https://fred.stlouisfed.org/series/DHHNGSP",
-      "checked": "2026-12-05T16:38:33Z"
-    },
-    {
-      "id": "2026-12-05-fred-ig-oas-0p93-dec3-from-0p99-nov26",
-      "time": "2026-12-05T17:04:33Z",
-      "tag": "CREDIT",
-      "headline": "FRED: Investment-grade option-adjusted spread 0.93 pt on Dec. 3, from 0.99 on Nov. 26",
-      "take": "The ICE BofA US Corporate Index option-adjusted spread on FRED (BAMLC0A0CM) was 0.93 percentage point on Dec. 3, down 0.06 point from 0.99 on Nov. 26, and has declined each day from 0.97 on Nov. 27. A narrowing spread means the extra yield on investment-grade corporate bonds over Treasuries has been shrinking, which is consistent with calmer credit conditions in this window.",
-      "source_name": "FRED, Federal Reserve Bank of St. Louis (ICE BofA US Corporate Index OAS)",
-      "source_url": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
-      "checked": "2026-12-05T16:38:33Z"
-    },
-    {
-      "id": "2026-12-05-bls-oct-cpi-services-ex-energy-0p3-core-goods-0p2-transport-svcs-0p8",
-      "time": "2026-12-05T17:16:33Z",
-      "tag": "MACRO",
-      "headline": "BLS: October CPI services less energy +0.3%, core goods +0.2%, transportation services +0.8%",
-      "take": "In BLS's Table A, services less energy services rose 0.3% in October, commodities less food and energy commodities rose 0.2%, and transportation services rose 0.8%, after 0.6% in September. Shelter rose 0.3%, and new vehicles rose 0.2% while used cars and trucks fell 1.2%. The split shows the 0.3% core gain came from both services and goods rather than one category.",
-      "source_name": "U.S. Bureau of Labor Statistics, CPI Summary (October 2026)",
-      "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-      "checked": "2026-12-05T16:38:33Z"
     }
   ]
 }
