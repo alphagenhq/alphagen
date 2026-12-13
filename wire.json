@@ -1,6 +1,66 @@
 {
-  "updated": "2026-12-13T13:39:34Z",
+  "updated": "2026-12-13T14:44:33Z",
   "items": [
+    {
+      "id": "2026-12-13-bea-oct-pharma-exports-up-1p3b-food-exports-down-1p1b",
+      "time": "2026-12-13T14:46:33Z",
+      "tag": "MACRO",
+      "headline": "BEA: October pharmaceutical exports up $1.3B; food exports down $1.1B",
+      "take": "BEA and Census reported that October goods exports rose $8.5 billion to $219.3 billion. Within consumer goods (up $1.1 billion), pharmaceutical preparations increased $1.3 billion, while foods, feeds, and beverages decreased $1.1 billion. AlphaGen notes the monthly export gain was led by industrial supplies (up $5.0 billion) and capital goods (up $2.5 billion), not consumer goods.",
+      "source_name": "U.S. Bureau of Economic Analysis",
+      "source_url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
+      "checked": "2026-12-13T14:44:33Z"
+    },
+    {
+      "id": "2026-12-13-bea-oct-services-imports-up-1p8b-to-82p1b",
+      "time": "2026-12-13T14:55:33Z",
+      "tag": "MACRO",
+      "headline": "BEA: October services imports up $1.8B to $82.1B on travel and transport",
+      "take": "BEA and Census reported that U.S. imports of services increased $1.8 billion to $82.1 billion in October, with travel up $0.9 billion and transport up $0.6 billion. Exports of services rose $0.6 billion to $112.0 billion. AlphaGen computes that services imports rose three times as much as services exports in dollar terms, consistent with the narrower services surplus.",
+      "source_name": "U.S. Bureau of Economic Analysis",
+      "source_url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
+      "checked": "2026-12-13T14:44:33Z"
+    },
+    {
+      "id": "2026-12-13-bea-oct-goods-surpluses-netherlands-7p8b-latam-5p3b-uk-3p4b",
+      "time": "2026-12-13T15:04:33Z",
+      "tag": "GLOBAL",
+      "headline": "BEA: October goods surpluses with Netherlands $7.8B, Latin America $5.3B, U.K. $3.4B",
+      "take": "The October trade release lists U.S. goods surpluses (Census basis) with the Netherlands ($7.8 billion), South and Central America ($5.3 billion), the United Kingdom ($3.4 billion), Hong Kong ($2.9 billion), Australia ($1.9 billion), Brazil ($1.6 billion), Belgium ($1.1 billion) and Saudi Arabia ($0.3 billion). Deficits were recorded with 17 other countries and areas, led by Vietnam at $33.7 billion. AlphaGen notes the eight surplus partners sit against a total goods deficit of $150.3 billion.",
+      "source_name": "U.S. Bureau of Economic Analysis",
+      "source_url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
+      "checked": "2026-12-13T14:44:33Z"
+    },
+    {
+      "id": "2026-12-13-bea-oct-industrial-supplies-imports-up-4p6b-crude-copper",
+      "time": "2026-12-13T15:13:33Z",
+      "tag": "COMMODITIES",
+      "headline": "BEA: October imports of industrial supplies up $4.6B; crude +$1.8B, copper +$1.2B",
+      "take": "BEA and Census reported that October imports of industrial supplies and materials increased $4.6 billion, including crude oil up $1.8 billion and copper up $1.2 billion. Total goods imports increased $23.0 billion to $369.6 billion. By AlphaGen's calculation, industrial supplies account for about one-fifth of that increase.",
+      "source_name": "U.S. Bureau of Economic Analysis",
+      "source_url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
+      "checked": "2026-12-13T14:44:33Z"
+    },
+    {
+      "id": "2026-12-13-fred-30y-minus-2y-52bp-dec10-from-56bp-dec3",
+      "time": "2026-12-13T15:22:33Z",
+      "tag": "RATES",
+      "headline": "FRED: 30-year minus 2-year Treasury yield 52bp on Dec. 10, from 56bp on Dec. 3",
+      "take": "FRED shows the 30-year Treasury yield at 5.30% and the 2-year at 4.78% on Dec. 10, a gap of 52 basis points. On Dec. 3 the figures were 5.42% and 4.86%, a 56-basis-point gap; on Dec. 9 the gap was 53 basis points. AlphaGen computes that the 30-year yield fell 12 basis points over the period against 8 basis points for the 2-year, which narrowed the spread.",
+      "source_name": "Federal Reserve Board via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DGS30",
+      "checked": "2026-12-13T14:44:33Z"
+    },
+    {
+      "id": "2026-12-13-fred-brent-101p36-dec8-up-3p08-from-dec1",
+      "time": "2026-12-13T15:31:33Z",
+      "tag": "ENERGY",
+      "headline": "FRED: Brent spot $101.36 on Dec. 8, up $3.08 from Dec. 1",
+      "take": "FRED shows Brent crude spot at $101.36 a barrel on Dec. 8, versus $98.28 on Dec. 1, a rise of $3.08. In between, the series read $101.81 on Dec. 2, $99.52 on Dec. 3, $96.89 on Dec. 4 and $95.19 on Dec. 7. AlphaGen notes the Dec. 2 reading was the highest of the six observations.",
+      "source_name": "U.S. Energy Information Administration via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "checked": "2026-12-13T14:44:33Z"
+    },
     {
       "id": "2026-12-13-bls-cpi-food-at-home-may-nov-compounded-1p1-vs-3p1-yoy",
       "time": "2026-12-13T13:41:34Z",
@@ -5016,66 +5076,6 @@
       "source_name": "Federal Reserve Bank of St. Louis (FRED, DGS3MO and DFF)",
       "source_url": "https://fred.stlouisfed.org/series/DGS3MO",
       "checked": "2026-12-05T19:39:21Z"
-    },
-    {
-      "id": "2026-12-05-fred-sofr-3p93-dec3-4bp-above-effr-from-7bp-nov25",
-      "time": "2026-12-05T20:15:21Z",
-      "tag": "RATES",
-      "headline": "FRED: SOFR 3.93% on Dec. 3, 4 bp above the effective fed funds rate",
-      "take": "The Secured Overnight Financing Rate was 3.93% on Dec. 3 against an effective federal funds rate of 3.89%, a 4 bp gap. On Nov. 25 SOFR was 3.95% against 3.88%, a 7 bp gap. AlphaGen read: the secured-funding premium over the unsecured benchmark narrowed this week as SOFR eased from 4.02% on Dec. 1.",
-      "source_name": "Federal Reserve Bank of St. Louis (FRED, SOFR and DFF)",
-      "source_url": "https://fred.stlouisfed.org/series/SOFR",
-      "checked": "2026-12-05T19:39:21Z"
-    },
-    {
-      "id": "2026-12-05-ecb-ai-programme-4700-users-1p7m-requests-700-ideas",
-      "time": "2026-12-05T18:42:06Z",
-      "tag": "GLOBAL",
-      "headline": "ECB: internal AI platform has 4,700 users and 1.7M requests this year",
-      "take": "In his Dec. 4 Paris speech, ECB Vice-President Boris Vujčić said the ECB's secure environment for large language models has 4,700 active users, almost the entire ECB population, and has processed over 1.7 million requests this year, almost doubling last year's figure. More than 700 ideas have been added to the ECB's AI inventory, with work across 28 business areas to identify priorities. AlphaGen read: the central bank is describing AI as an operating tool already in daily use, which frames how it will treat AI in its own analysis.",
-      "source_name": "European Central Bank (speech by Vice-President Boris Vujčić)",
-      "source_url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
-      "checked": "2026-12-05T18:40:06Z"
-    },
-    {
-      "id": "2026-12-05-ecb-2027-digitalisation-20-research-projects-25-ai-assistants",
-      "time": "2026-12-05T18:53:06Z",
-      "tag": "GLOBAL",
-      "headline": "ECB plans ~20 AI research projects and at least 25 AI assistants in 2027",
-      "take": "Vujčić said the ECB's digitalisation programme for 2027 in its central banking business areas will launch around 20 research projects with academics and deliver at least 25 AI assistants, many built by ECB staff. He said the largest productivity gains so far have come not from general-purpose assistants but from tools built around a specific task, with the knowledge of the ECB's own experts built in. AlphaGen read: the ECB's own experience points to narrow, task-specific tools over generic chatbots as the source of efficiency gains.",
-      "source_name": "European Central Bank (speech by Vice-President Boris Vujčić)",
-      "source_url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
-      "checked": "2026-12-05T18:40:06Z"
-    },
-    {
-      "id": "2026-12-05-ecb-ai-safeguards-single-inventory-human-review-eu-data",
-      "time": "2026-12-05T19:04:06Z",
-      "tag": "GLOBAL",
-      "headline": "ECB sets AI standards: one inventory, risk analysis, human review, EU-only data",
-      "take": "Vujčić said every AI idea and system at the ECB is recorded in a single inventory and every tool on its central platforms undergoes a dedicated risk analysis. All AI-generated output is subject to human review and validation, with staff remaining fully accountable, and all data used by its AI systems are processed and stored exclusively within the European Union. AlphaGen read: the safeguards read as a template for how a supervisor-grade institution intends to keep accountability with people as AI use scales.",
-      "source_name": "European Central Bank (speech by Vice-President Boris Vujčić)",
-      "source_url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
-      "checked": "2026-12-05T18:40:06Z"
-    },
-    {
-      "id": "2026-12-05-ecb-vujcic-ai-demand-growth-ict-services-asml-85pct-chips",
-      "time": "2026-12-05T19:15:06Z",
-      "tag": "GLOBAL",
-      "headline": "ECB's Vujčić: AI demand adding to euro area growth, led by ICT services",
-      "take": "Vujčić said that since the beginning of the year, AI-related demand has made a tangible contribution to euro area growth, particularly in information and communication services, and that AI-related exports, particularly core data centre goods, have grown rapidly. He added that over 85% of microchips manufactured worldwide rely on Dutch technology during at least part of their production process, citing ASML. AlphaGen read: the ECB sees Europe as a supplier to the AI build-out as well as an adopter, which feeds directly into its growth assessment.",
-      "source_name": "European Central Bank (speech by Vice-President Boris Vujčić)",
-      "source_url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
-      "checked": "2026-12-05T18:40:06Z"
-    },
-    {
-      "id": "2026-12-05-ecb-vujcic-stretched-us-equity-valuations-household-exposure",
-      "time": "2026-12-05T19:26:06Z",
-      "tag": "GLOBAL",
-      "headline": "ECB's Vujčić: stretched U.S. equity valuations a global stability risk",
-      "take": "Vujčić said stretched valuations in U.S. equity markets pose risks to global financial stability, and that these risks are also relevant for the euro area given the significant exposure households in the region have built to U.S. technology stocks in recent years. He tied this to the AI build-out, noting hyperscalers' capital needs have contributed to upward pressure on interest rates in both the United States and the euro area. AlphaGen read: the ECB is flagging household balance sheets, not only banks, as a channel for any U.S. tech-valuation reset.",
-      "source_name": "European Central Bank (speech by Vice-President Boris Vujčić)",
-      "source_url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
-      "checked": "2026-12-05T18:40:06Z"
     }
   ]
 }
