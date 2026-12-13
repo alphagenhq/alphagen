@@ -1,6 +1,56 @@
 {
-  "updated": "2026-12-13T01:44:30Z",
+  "updated": "2026-12-13T02:39:11Z",
   "items": [
+    {
+      "id": "2026-12-12-fred-germany-10y-yield-3p42-oct-up-51bp-since-march",
+      "time": "2026-12-13T02:43:11Z",
+      "tag": "GLOBAL",
+      "headline": "OECD: German long-term yield 3.42% in October, up 51bp since March",
+      "take": "The OECD's German long-term government bond yield, published by FRED (IRLTLT01DEM156N), averaged 3.42% in October, versus 3.47% in September and 2.91% in March. That is 6bp lower on the month but 51bp higher than in March. AlphaGen read: even after the October dip, euro-area long-term borrowing costs sit well above where they started the spring.",
+      "source_name": "OECD via FRED, Federal Reserve Bank of St. Louis (IRLTLT01DEM156N)",
+      "source_url": "https://fred.stlouisfed.org/series/IRLTLT01DEM156N",
+      "checked": "2026-12-13T02:39:11Z"
+    },
+    {
+      "id": "2026-12-12-fred-uk-germany-10y-gap-1p92-oct-from-1p77-sep",
+      "time": "2026-12-13T02:54:11Z",
+      "tag": "RATES",
+      "headline": "OECD: U.K. long yield 1.92 points above Germany's in October, from 1.77 in September",
+      "take": "Using OECD monthly long-term government bond yields on FRED, the U.K. yield of 5.34% in October was 1.92 percentage points above Germany's 3.42%, versus a gap of 1.77 points in September (5.24% vs. 3.47%). The U.K. yield rose 10bp while Germany's fell 6bp. AlphaGen read: the gap widened because the two moved in opposite directions in the same month.",
+      "source_name": "OECD via FRED, Federal Reserve Bank of St. Louis (IRLTLT01GBM156N, IRLTLT01DEM156N)",
+      "source_url": "https://fred.stlouisfed.org/series/IRLTLT01GBM156N",
+      "checked": "2026-12-13T02:39:11Z"
+    },
+    {
+      "id": "2026-12-12-fred-new-home-months-supply-8p0-oct-from-9p3-sep",
+      "time": "2026-12-13T03:05:11Z",
+      "tag": "HOUSING",
+      "headline": "FRED: months' supply of new houses 8.0 in October, down from 9.3 in September",
+      "take": "FRED's series for the monthly supply of new houses in the U.S. (MSACSR) read 8.0 months in October, versus 9.3 in September, 8.5 in August and 8.5 in June. October was the lowest of the last five readings shown. AlphaGen read: a lower months' supply figure means new homes for sale would take less time to sell at the current pace, though one month's reading can swing.",
+      "source_name": "Federal Reserve Bank of St. Louis (FRED), MSACSR",
+      "source_url": "https://fred.stlouisfed.org/series/MSACSR",
+      "checked": "2026-12-13T02:39:11Z"
+    },
+    {
+      "id": "2026-12-12-fred-housing-starts-1p309m-oct-up-118k-permits-1p297m-down-101k",
+      "time": "2026-12-13T03:16:11Z",
+      "tag": "HOUSING",
+      "headline": "FRED: October housing starts rose 118k to 1.309M while permits fell 101k to 1.297M",
+      "take": "FRED's housing starts series (HOUST) was 1,309 thousand at a seasonally adjusted annual rate in October, up 118 thousand (9.9%) from 1,191 thousand in September. Building permits (PERMIT) fell 101 thousand (7.2%) to 1,297 thousand from 1,398 thousand. Starts exceeded permits by 12 thousand in October, after running 207 thousand below them in September. AlphaGen read: permits are the forward-looking piece, so the drop is worth watching in the Dec. 17 starts release.",
+      "source_name": "Federal Reserve Bank of St. Louis (FRED), HOUST and PERMIT",
+      "source_url": "https://fred.stlouisfed.org/series/HOUST",
+      "checked": "2026-12-13T02:39:11Z"
+    },
+    {
+      "id": "2026-12-12-fred-fed-funds-4p14-vs-ecb-deposit-2p50-gap-1p64-pts",
+      "time": "2026-12-13T03:27:11Z",
+      "tag": "FX",
+      "headline": "FRED: effective fed funds 4.14% is 1.64 points above the ECB deposit rate of 2.50%",
+      "take": "The effective federal funds rate was 4.14% on Dec. 10, while the ECB deposit facility rate was 2.50%, per FRED (DFF and ECBDFR). That is a policy-rate gap of 1.64 percentage points. AlphaGen read: the wide gap is one reason the dollar-euro rate is closely watched around central-bank meetings.",
+      "source_name": "Federal Reserve Bank of St. Louis (FRED), DFF and ECBDFR",
+      "source_url": "https://fred.stlouisfed.org/series/DFF",
+      "checked": "2026-12-13T02:39:11Z"
+    },
     {
       "id": "2026-12-12-fred-30y-mortgage-7p23-1p93-pts-above-30y-treasury-5p30-dec10",
       "time": "2026-12-13T01:46:30Z",
@@ -5026,56 +5076,6 @@
       "source_name": "U.S. Bureau of Economic Analysis",
       "source_url": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026",
       "checked": "2026-12-05T14:38:30Z"
-    },
-    {
-      "id": "2026-12-05-fred-fed-balance-sheet-6p738t-dec2-up-5p7b-from-nov25",
-      "time": "2026-12-05T13:41:21Z",
-      "tag": "FED",
-      "headline": "FRED: Fed total assets $6.738T on Dec. 2, up $5.7B from Nov. 25",
-      "take": "Federal Reserve total assets (FRED series WALCL) were 6,737,773 million dollars on Dec. 2, up 5,729 million from 6,732,044 million on Nov. 25 and 7,862 million below the 6,745,635 million on Oct. 28. The weekly level has moved within a narrow band across the last six readings. That points to a balance sheet that is steady rather than shifting direction.",
-      "source_name": "FRED, Federal Reserve Bank of St. Louis",
-      "source_url": "https://fred.stlouisfed.org/series/WALCL",
-      "checked": "2026-12-05T13:39:21Z"
-    },
-    {
-      "id": "2026-12-05-fred-30y-minus-10y-0p34-dec3-from-0p39-nov25",
-      "time": "2026-12-05T13:49:21Z",
-      "tag": "RATES",
-      "headline": "FRED: 30-year minus 10-year Treasury spread 0.34 pt on Dec. 3, from 0.39 on Nov. 25",
-      "take": "The 30-year Treasury yield was 5.42% on Dec. 3 and the 10-year was 5.08%, a 0.34-point gap; on Nov. 25 the yields were 5.24% and 4.85%, a 0.39-point gap. The 10-year rose 23 bp over that span and the 30-year 18 bp, so the long end moved up slightly less than the 10-year. The curve between 10 and 30 years flattened a little while yields climbed.",
-      "source_name": "FRED, Federal Reserve Bank of St. Louis",
-      "source_url": "https://fred.stlouisfed.org/series/DGS30",
-      "checked": "2026-12-05T13:39:21Z"
-    },
-    {
-      "id": "2026-12-05-fred-2y-yield-93bp-above-sofr-dec3-from-66bp-nov25",
-      "time": "2026-12-05T13:57:21Z",
-      "tag": "RATES",
-      "headline": "FRED: 2-year Treasury yield 93 bp above SOFR on Dec. 3, from 66 bp on Nov. 25",
-      "take": "The 2-year Treasury yield was 4.86% on Dec. 3 against a SOFR of 3.93%, a gap of 93 bp; on Nov. 25 the readings were 4.61% and 3.95%, a 66 bp gap. The 2-year yield rose 25 bp while SOFR slipped 2 bp over that span. The widening gap shows the 2-year yield moving further above overnight funding costs.",
-      "source_name": "FRED, Federal Reserve Bank of St. Louis",
-      "source_url": "https://fred.stlouisfed.org/series/DGS2",
-      "checked": "2026-12-05T13:39:21Z"
-    },
-    {
-      "id": "2026-12-05-bls-ppi-oct-final-demand-6p5pct-ex-food-energy-trade-4p9pct-goods-10p2pct",
-      "time": "2026-12-05T14:05:21Z",
-      "tag": "MACRO",
-      "headline": "BLS: October final demand PPI up 6.5% from a year earlier; 4.9% excluding food, energy, trade",
-      "take": "The Producer Price Index for final demand rose 0.3% in October and 6.5% on an unadjusted basis over the 12 months ended in October, the largest 12-month rise since 7.4% in November 2022. Final demand less foods, energy, and trade services advanced 4.9% over the same 12 months, and final demand goods rose 10.2%. AlphaGen read: stripping out food, energy and trade margins lowers the annual rise by 1.6 points but leaves it high.",
-      "source_name": "U.S. Bureau of Labor Statistics",
-      "source_url": "https://www.bls.gov/news.release/ppi.nr0.htm",
-      "checked": "2026-12-05T13:39:21Z"
-    },
-    {
-      "id": "2026-12-05-bls-q2-county-wages-santa-clara-19p8pct-largest-gain",
-      "time": "2026-12-05T14:13:21Z",
-      "tag": "MACRO",
-      "headline": "BLS: Santa Clara, CA had the largest county Q2 over-the-year wage gain, 19.8%",
-      "take": "BLS reported on Dec. 2 that Santa Clara, CA, had the largest county second-quarter over-the-year wage gain, at 19.8%. AlphaGen read: a single county leading at that pace is a reminder that national averages can hide large regional differences.",
-      "source_name": "U.S. Bureau of Labor Statistics",
-      "source_url": "https://www.bls.gov/",
-      "checked": "2026-12-05T13:39:21Z"
     }
   ]
 }
