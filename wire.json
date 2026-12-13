@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-13T16:39:31Z",
+ "updated": "2026-12-13T17:39:12Z",
  "items": [
+  {
+   "id": "2026-12-13-cftc-emini-sp500-leveraged-funds-net-short-228878-dec8",
+   "time": "2026-12-13T17:39:12Z",
+   "tag": "EQUITIES",
+   "headline": "CFTC: leveraged funds net short 228,878 E-mini S&P 500 contracts on Dec. 8",
+   "take": "CFTC's financial futures report as of Dec. 8, 2026 shows leveraged funds with 223,014 long and 451,892 short E-mini S&P 500 contracts, a net short of 228,878. Asset managers held 1,133,748 long and 203,867 short, a net long of 929,881. AlphaGen notes the two groups sit on opposite sides of the contract.",
+   "source_name": "CFTC",
+   "source_url": "https://www.cftc.gov/dea/futures/financial_lf.htm",
+   "checked": "2026-12-13T17:39:12Z"
+  },
+  {
+   "id": "2026-12-13-cftc-euro-fx-asset-managers-net-long-241488-dec8",
+   "time": "2026-12-13T17:49:12Z",
+   "tag": "FX",
+   "headline": "CFTC: asset managers net long 241,488 euro FX contracts on Dec. 8",
+   "take": "CFTC's Dec. 8, 2026 report shows asset managers with 491,449 long and 249,961 short CME euro FX contracts, a net long of 241,488. Leveraged funds held 106,604 long and 188,184 short, a net short of 81,580. AlphaGen notes the two groups are positioned in opposite directions.",
+   "source_name": "CFTC",
+   "source_url": "https://www.cftc.gov/dea/futures/financial_lf.htm",
+   "checked": "2026-12-13T17:39:12Z"
+  },
+  {
+   "id": "2026-12-13-cftc-yen-leveraged-funds-near-flat-net-short-644-dec8",
+   "time": "2026-12-13T17:59:12Z",
+   "tag": "FX",
+   "headline": "CFTC: leveraged funds near flat in yen futures, net short 644 contracts on Dec. 8",
+   "take": "CFTC's Dec. 8, 2026 report shows leveraged funds with 93,423 long and 94,067 short CME Japanese yen contracts, a net short of 644. Asset managers held 69,185 long and 98,042 short, a net short of 28,857. AlphaGen notes that leveraged funds' near-balanced book contrasts with the net-short stance of asset managers.",
+   "source_name": "CFTC",
+   "source_url": "https://www.cftc.gov/dea/futures/financial_lf.htm",
+   "checked": "2026-12-13T17:39:12Z"
+  },
+  {
+   "id": "2026-12-13-fred-initial-claims-193k-week-dec5-from-181k",
+   "time": "2026-12-13T18:09:12Z",
+   "tag": "MACRO",
+   "headline": "FRED: initial jobless claims 193,000 in week ended Dec. 5, up from 181,000",
+   "take": "FRED shows seasonally adjusted initial claims at 193,000 for the week ended Dec. 5, 2026, up from 181,000 the prior week. The average of the four weeks from Nov. 14 to Dec. 5 is 191,750. AlphaGen notes the latest reading is 12,000 higher than the week before but below the 202,000 recorded in the weeks ended Nov. 7 and Nov. 14.",
+   "source_name": "Federal Reserve Bank of St. Louis (FRED)",
+   "source_url": "https://fred.stlouisfed.org/series/ICSA",
+   "checked": "2026-12-13T17:39:12Z"
+  },
+  {
+   "id": "2026-12-13-eia-steo-us-crude-output-13p9-2026-14p3-2027",
+   "time": "2026-12-13T18:19:12Z",
+   "tag": "ENERGY",
+   "headline": "EIA: December outlook has U.S. crude output 13.9M b/d in 2026, 14.3M in 2027",
+   "take": "EIA's December 2026 Short-Term Energy Outlook shows U.S. crude oil production of 13.9 million barrels a day in 2026 and 14.3 million in 2027. The outlook also has Brent averaging $85 a barrel in 2027. AlphaGen notes the output path is rising alongside the lower price forecast.",
+   "source_name": "U.S. Energy Information Administration",
+   "source_url": "https://www.eia.gov/outlooks/steo/pdf/steo_full.pdf",
+   "checked": "2026-12-13T17:39:12Z"
+  },
   {
    "id": "2026-12-13-fred-10y-4p93-vs-4p13-year-ago-30y-5p30-vs-4p78",
    "time": "2026-12-13T17:27:31Z",
@@ -5023,57 +5073,6 @@
    "source_name": "Federal Reserve Board",
    "source_url": "https://www.federalreserve.gov/releases/h15/",
    "checked": "2026-12-05T21:39:21Z"
-  },
-  {
-   "id": "2026-12-05-fed-h15-1y-bill-4p49-dec3-27bp-above-3m-4p22",
-   "time": "2026-12-05T21:54:21Z",
-   "tag": "RATES",
-   "headline": "Fed H.15: 1-year bill 4.49% on Dec. 3, 27 bp above the 3-month at 4.22%",
-   "take": "Secondary-market Treasury bill yields in the H.15 release were 4.22% at 3 months and 4.49% at 1 year on Dec. 3, a 27 bp gap. On Nov. 27 they were 4.17% and 4.39%, a 22 bp gap. AlphaGen read: the bill curve between 3 months and 1 year steepened by 5 bp over the period.",
-   "source_name": "Federal Reserve Board",
-   "source_url": "https://www.federalreserve.gov/releases/h15/",
-   "checked": "2026-12-05T21:39:21Z"
-  },
-  {
-   "id": "2026-12-05-fed-h15-1m-treasury-4p29-dec3-40bp-above-effr-3p89",
-   "time": "2026-12-05T22:04:21Z",
-   "tag": "FED",
-   "headline": "Fed H.15: 1-month Treasury 4.29% on Dec. 3, 40 bp above the 3.89% funds rate",
-   "take": "The Fed's H.15 release lists the 1-month constant-maturity Treasury yield at 4.29% on Dec. 3, against an effective federal funds rate of 3.89%, a gap of 40 bp. The primary credit rate was 4.00% and the bank prime rate 7.00%. AlphaGen read: the shortest Treasury yield sat above the overnight policy rate.",
-   "source_name": "Federal Reserve Board",
-   "source_url": "https://www.federalreserve.gov/releases/h15/",
-   "checked": "2026-12-05T21:39:21Z"
-  },
-  {
-   "id": "2026-12-05-news-corp-8k-asx-daily-buyback-notices-1bn-program",
-   "time": "2026-12-05T22:14:21Z",
-   "tag": "EQUITIES",
-   "headline": "News Corp files ASX daily buy-back notices under $1B repurchase program",
-   "take": "News Corp filed a Form 8-K (Item 8.01) attaching two Appendix 3C daily buy-back notifications it provided to the Australian Securities Exchange for its Class A common stock. The filing says the program authorizes up to $1 billion of Class A and Class B shares, and the exhibit lists 357,131,404 Class A securities on issue. AlphaGen read: the filing describes the repurchase program as previously reported rather than newly authorized.",
-   "source_name": "SEC EDGAR, NWSA Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1564708/000156470826000275/0001564708-26-000275.txt",
-   "ticker": "NASDAQ:NWSA",
-   "checked": "2026-12-05T21:39:21Z"
-  },
-  {
-   "id": "2026-12-05-ffiec-camels-final-revisions-first-in-30-years",
-   "time": "2026-12-05T20:41:49Z",
-   "tag": "FED",
-   "headline": "FFIEC finalizes changes to CAMELS bank rating system, first overhaul in 30 years",
-   "take": "The FFIEC announced final revisions to the uniform rating system for financial institutions in a joint release dated Dec. 4. Vice Chair for Supervision Michelle W. Bowman, the FFIEC chair, led what the release describes as the first comprehensive revision of the framework in 30 years; the stated aims are to focus on risks that would materially affect an institution's financial condition and to improve rating transparency. The basic structure is kept: a composite rating plus six components (capital adequacy, asset quality, management, earnings, liquidity, sensitivity to market risk). AlphaGen read: the FFIEC recommends that member entities adopt and implement the revised system.",
-   "source_name": "Federal Reserve Board",
-   "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261204a.htm",
-   "checked": "2026-12-05T20:39:49Z"
-  },
-  {
-   "id": "2026-12-05-fed-h15-20y-5p47-dec3-from-5p36-nov27",
-   "time": "2026-12-05T20:49:49Z",
-   "tag": "RATES",
-   "headline": "Fed H.15: 20-year Treasury yield 5.47% on Dec. 3, from 5.36% on Nov. 27",
-   "take": "The Federal Reserve's H.15 release shows the 20-year constant-maturity Treasury yield at 5.47% on Dec. 3, up 11 bp from 5.36% on Nov. 27. The 1-year yield was 4.71%, up 10 bp from 4.61%, and the 7-year was 4.99%, up 17 bp from 4.82%. AlphaGen read: the rise from late November was broad across maturities, with the 7-year moving more than the 20-year.",
-   "source_name": "Federal Reserve Board, H.15",
-   "source_url": "https://www.federalreserve.gov/releases/h15/",
-   "checked": "2026-12-05T20:39:49Z"
   }
  ]
 }
