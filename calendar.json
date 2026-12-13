@@ -1,147 +1,7 @@
 {
-  "updated": "2026-12-11T13:44:11Z",
+  "updated": "2026-12-13T13:39:34Z",
   "note": "Times are ET. Blank time means the agency schedule lists no time.",
   "items": [
-    {
-      "id": "2026-11-20-fedgovernorcookspeechtheusecon",
-      "date": "2026-11-20",
-      "time": "",
-      "name": "Fed Governor Cook speech: The U.S. Economy in Global Context (Santiago, Chile)",
-      "agency": "Federal Reserve",
-      "category": "Fed",
-      "importance": 1,
-      "source_url": "https://www.federalreserve.gov/newsevents/2026-November.htm"
-    },
-    {
-      "id": "2026-11-20-fedgovernorwallerwelcomingrema",
-      "date": "2026-11-20",
-      "time": "08:25",
-      "name": "Fed Governor Waller welcoming remarks (College Fed Challenge Finals)",
-      "agency": "Federal Reserve",
-      "category": "Fed",
-      "importance": 1,
-      "source_url": "https://www.federalreserve.gov/newsevents/2026-November.htm"
-    },
-    {
-      "date": "2026-11-20",
-      "time": "10:00",
-      "name": "State Employment & Unemployment (Oct)",
-      "agency": "BLS",
-      "category": "Labor",
-      "importance": 1,
-      "source_url": "https://www.bls.gov/schedule/2026/11_sched_list.htm",
-      "id": "2026-11-20-stateemploymentunemploymentoct"
-    },
-    {
-      "id": "2026-11-24-ip-annual-revision",
-      "date": "2026-11-24",
-      "time": "12:00",
-      "name": "Industrial Production Annual Revision",
-      "agency": "Federal Reserve",
-      "category": "Growth",
-      "importance": 1,
-      "source_url": "https://www.federalreserve.gov/RELEASES/g17/"
-    },
-    {
-      "date": "2026-11-25",
-      "time": "08:30",
-      "name": "GDP, Second Estimate & Corporate Profits (Q3)",
-      "agency": "BEA",
-      "category": "Growth",
-      "importance": 2,
-      "source_url": "https://www.bea.gov/news/schedule/full",
-      "id": "2026-11-25-gdpsecondestimatecorporateprof"
-    },
-    {
-      "date": "2026-11-25",
-      "time": "08:30",
-      "name": "Personal Income & Outlays incl. PCE (Oct)",
-      "agency": "BEA",
-      "category": "Inflation",
-      "importance": 3,
-      "source_url": "https://www.bea.gov/news/schedule/full",
-      "id": "2026-11-25-personalincomeoutlaysinclpceoc"
-    },
-    {
-      "date": "2026-11-25",
-      "time": "08:30",
-      "name": "Durable Goods Orders (Oct)",
-      "agency": "Census",
-      "category": "Growth",
-      "importance": 2,
-      "source_url": "https://www.census.gov/manufacturing/m3/release_schedule.html",
-      "id": "2026-11-25-durablegoodsordersoct"
-    },
-    {
-      "date": "2026-11-25",
-      "time": "10:00",
-      "name": "New Home Sales (Oct)",
-      "agency": "Census",
-      "category": "Housing",
-      "importance": 2,
-      "source_url": "https://www.census.gov/construction/soc/schedule.html",
-      "id": "2026-11-25-newhomesalesoct"
-    },
-    {
-      "id": "2026-11-25-beige-book",
-      "date": "2026-11-25",
-      "time": "14:00",
-      "name": "Beige Book",
-      "agency": "Federal Reserve",
-      "category": "Fed",
-      "importance": 2,
-      "source_url": "https://www.federalreserve.gov/newsevents/2026-November.htm"
-    },
-    {
-      "id": "2026-11-27-advanceeconomicindicatorsrepor",
-      "date": "2026-11-27",
-      "time": "08:30",
-      "name": "Advance Economic Indicators Report",
-      "agency": "Census",
-      "category": "Growth",
-      "importance": 1,
-      "source_url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html"
-    },
-    {
-      "id": "2026-12-01-jolts",
-      "date": "2026-12-01",
-      "time": "10:00",
-      "name": "JOLTS Job Openings (Oct)",
-      "agency": "BLS",
-      "category": "Labor",
-      "importance": 2,
-      "source_url": "https://www.bls.gov/schedule/news_release/current_year.asp"
-    },
-    {
-      "id": "2026-12-01-construction-spending",
-      "date": "2026-12-01",
-      "time": "10:00",
-      "name": "Construction Spending (Oct)",
-      "agency": "Census",
-      "category": "Growth",
-      "importance": 1,
-      "source_url": "https://www.census.gov/construction/c30/release.html"
-    },
-    {
-      "date": "2026-12-03",
-      "time": "10:00",
-      "name": "Manufacturers' Shipments, Inventories & Orders, Full Report",
-      "agency": "Census",
-      "category": "Manufacturing",
-      "importance": 1,
-      "source_url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html",
-      "id": "2026-12-03-manufacturersshipmentsinventor"
-    },
-    {
-      "id": "2026-12-04-jobs-report",
-      "date": "2026-12-04",
-      "time": "08:30",
-      "name": "Employment Situation / Jobs Report (Nov)",
-      "agency": "BLS",
-      "category": "Labor",
-      "importance": 3,
-      "source_url": "https://www.bls.gov/schedule/news_release/current_year.asp"
-    },
     {
       "id": "2026-12-08-usinternationaltradeingoodsand",
       "date": "2026-12-08",
@@ -331,6 +191,46 @@
       "category": "Labor",
       "importance": 1,
       "source_url": "https://www.bls.gov/schedule/news_release/"
+    },
+    {
+      "id": "2027-01-07-usinternationaltradeingoodsandservices",
+      "date": "2027-01-07",
+      "time": "",
+      "name": "U.S. International Trade in Goods and Services (Nov)",
+      "agency": "BEA",
+      "category": "Growth",
+      "importance": 2,
+      "source_url": "https://www.bea.gov/data/intl-trade-investment/international-trade-goods-and-services"
+    },
+    {
+      "id": "2027-01-08-employmentsituationjobsreportdec",
+      "date": "2027-01-08",
+      "time": "08:30",
+      "name": "Employment Situation / Jobs Report (Dec)",
+      "agency": "BLS",
+      "category": "Labor",
+      "importance": 3,
+      "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm"
+    },
+    {
+      "id": "2027-01-13-consumerpriceindexdec",
+      "date": "2027-01-13",
+      "time": "08:30",
+      "name": "Consumer Price Index (Dec)",
+      "agency": "BLS",
+      "category": "Inflation",
+      "importance": 3,
+      "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm"
+    },
+    {
+      "id": "2027-01-13-realearningsdec",
+      "date": "2027-01-13",
+      "time": "08:30",
+      "name": "Real Earnings (Dec)",
+      "agency": "BLS",
+      "category": "Labor",
+      "importance": 1,
+      "source_url": "https://www.bls.gov/news.release/realer.nr0.htm"
     }
   ]
 }
