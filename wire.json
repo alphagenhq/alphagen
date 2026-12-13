@@ -1,6 +1,46 @@
 {
-  "updated": "2026-12-13T03:39:13Z",
+  "updated": "2026-12-13T11:44:07Z",
   "items": [
+    {
+      "id": "2026-12-13-bls-payrolls-three-month-average-47k-after-revisions",
+      "time": "2026-12-13T11:47:00Z",
+      "tag": "MACRO",
+      "headline": "BLS: payrolls average 47,000 a month over Sept-Nov after revisions",
+      "take": "BLS reported September payroll growth revised down to +3,000 from +60,000, October to +144,000 from +165,000, and November at -6,000. Averaging the three months gives +47,000 a month, against the +67,000 average over the prior 12 months that BLS cites for November. AlphaGen's read: November's decline alone overstates the weakness, but the three-month pace is still below the 12-month average.",
+      "source_name": "U.S. Bureau of Labor Statistics",
+      "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+      "checked": "2026-12-13T11:44:07Z"
+    },
+    {
+      "id": "2026-12-13-fred-10y-minus-3-month-bill-57bp-dec10-from-74bp-dec3",
+      "time": "2026-12-13T11:59:00Z",
+      "tag": "RATES",
+      "headline": "FRED: 10-year yield 0.57 point above 3-month bill on Dec. 10, from 0.74",
+      "take": "Treasury constant-maturity data on FRED show the 10-year at 4.93% and the 3-month bill at 4.36% on Dec. 10, a gap of 0.57 percentage point. On Dec. 3 the 10-year was 5.08% and the 3-month 4.34%, a gap of 0.74. The 10-year fell 15bp over that span while the 3-month rose 2bp, so the narrowing came almost entirely from longer maturities.",
+      "source_name": "Federal Reserve Board via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DGS10",
+      "checked": "2026-12-13T11:44:07Z"
+    },
+    {
+      "id": "2026-12-13-fred-2y-minus-3-month-bill-42bp-dec10-from-52bp-dec3",
+      "time": "2026-12-13T12:11:00Z",
+      "tag": "RATES",
+      "headline": "FRED: 2-year Treasury yield 0.42 point above 3-month bill on Dec. 10",
+      "take": "FRED shows the 2-year Treasury yield at 4.78% and the 3-month bill at 4.36% on Dec. 10, a 0.42 percentage-point gap, down from 0.52 on Dec. 3 when the 2-year was 4.86% and the 3-month 4.34%. The 2-year fell 8bp over the week while the 3-month bill rose 2bp. AlphaGen's read: the front-end gap between the 2-year and the bill rate narrowed.",
+      "source_name": "Federal Reserve Board via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DGS2",
+      "checked": "2026-12-13T11:44:07Z"
+    },
+    {
+      "id": "2026-12-13-fred-hy-spread-minus-ig-spread-2p79-dec10-from-2p55-dec3",
+      "time": "2026-12-13T12:23:00Z",
+      "tag": "CREDIT",
+      "headline": "FRED: high-yield spread 2.79 points above investment-grade on Dec. 10",
+      "take": "ICE BofA index data on FRED show the U.S. high-yield option-adjusted spread at 3.76 percentage points and the corporate (investment-grade) index spread at 0.97 on Dec. 10, a difference of 2.79. On Dec. 3 the readings were 3.48 and 0.93, a difference of 2.55. The extra compensation for holding lower-rated debt widened by 0.24 point in a week, with high yield moving 0.28 and investment grade 0.04.",
+      "source_name": "ICE Data Indices via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
+      "checked": "2026-12-13T11:44:07Z"
+    },
     {
       "id": "2026-12-12-bls-nov-cpi-full-service-meals-4p2-yoy-limited-3p6-food-away-3p9",
       "time": "2026-12-13T03:41:00Z",
@@ -5036,46 +5076,6 @@
       "source_name": "U.S. Bureau of Labor Statistics, CPI Summary (October 2026)",
       "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
       "checked": "2026-12-05T16:38:33Z"
-    },
-    {
-      "id": "2026-12-05-treasury-bill-calendar-dec7-10-seven-auctions",
-      "time": "2026-12-05T15:45:00Z",
-      "tag": "DEBT",
-      "headline": "Treasury bill calendar: seven auctions Dec. 7-10, settling Dec. 10 and Dec. 15",
-      "take": "Treasury's tentative schedule lists 13-week and 26-week bill auctions on Monday, Dec. 7, a 6-week auction on Dec. 8, a 17-week auction on Dec. 9, and 4-week and 8-week auctions on Dec. 10. The 13-week, 26-week and 6-week bills settle Dec. 10; the 17-week, 4-week and 8-week bills settle Dec. 15. The schedule gives dates only, not offering amounts, so size is not known from this source. The Dec. 15 settlement is the same day the 3-year, 10-year and 30-year coupon auctions settle.",
-      "source_name": "U.S. Treasury, Tentative Auction Schedule",
-      "source_url": "https://home.treasury.gov/system/files/221/Tentative-Auction-Schedule.pdf",
-      "checked": "2026-12-05T15:39:34Z"
-    },
-    {
-      "id": "2026-12-05-treasury-coupon-auctions-settle-dec15-maturities",
-      "time": "2026-12-05T15:55:00Z",
-      "tag": "DEBT",
-      "headline": "Treasury's 3-, 10- and 30-year auctions all settle Dec. 15; maturities 2029, 2036, 2056",
-      "take": "Per Treasury's tentative schedule, the 3-year note auctions Dec. 7 and matures Dec. 15, 2029 (dated Dec. 15, 2026). The 10-year reopening auctions Dec. 8 and matures Nov. 15, 2036, and the 30-year bond reopening auctions Dec. 10 and matures Nov. 15, 2056; both are dated Nov. 15, 2026. All three settle Tuesday, Dec. 15. Offering amounts are not listed in the schedule.",
-      "source_name": "U.S. Treasury, Tentative Auction Schedule",
-      "source_url": "https://home.treasury.gov/system/files/221/Tentative-Auction-Schedule.pdf",
-      "checked": "2026-12-05T15:39:34Z"
-    },
-    {
-      "id": "2026-12-05-fred-brent-wti-gap-11p56-dec1-from-16p36-nov30",
-      "time": "2026-12-05T16:05:00Z",
-      "tag": "COMMODITIES",
-      "headline": "FRED: Brent-WTI gap narrowed to $11.56 on Dec. 1 from $16.36 on Nov. 30",
-      "take": "FRED shows Brent at $98.28 and WTI at $86.72 a barrel on Dec. 1, a gap of $11.56. On Nov. 30 the gap was $16.36 (Brent $99.13, WTI $82.77), and on Nov. 24 it was $9.56. WTI rose $3.95 on Dec. 1 while Brent fell $0.85, so the narrowing came mostly from the WTI side.",
-      "source_name": "FRED, Federal Reserve Bank of St. Louis",
-      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
-      "checked": "2026-12-05T15:39:34Z"
-    },
-    {
-      "id": "2026-12-05-treasury-bill-calendar-dec14-17-seven-auctions",
-      "time": "2026-12-05T16:15:00Z",
-      "tag": "DEBT",
-      "headline": "Treasury bill calendar: seven auctions Dec. 14-17, settling Dec. 17 and Dec. 22",
-      "take": "Treasury's tentative schedule shows 13-week and 26-week bill auctions on Monday, Dec. 14, a 6-week auction on Dec. 15, a 17-week auction on Dec. 16, and 4-week and 8-week auctions on Dec. 17. The 13-week, 26-week and 6-week bills settle Dec. 17; the other three settle Dec. 22. The schedule is tentative and lists dates only.",
-      "source_name": "U.S. Treasury, Tentative Auction Schedule",
-      "source_url": "https://home.treasury.gov/system/files/221/Tentative-Auction-Schedule.pdf",
-      "checked": "2026-12-05T15:39:34Z"
     }
   ]
 }
