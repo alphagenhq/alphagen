@@ -1,6 +1,46 @@
 {
-  "updated": "2026-12-13T00:38:54Z",
+  "updated": "2026-12-13T01:44:30Z",
   "items": [
+    {
+      "id": "2026-12-12-fred-30y-mortgage-7p23-1p93-pts-above-30y-treasury-5p30-dec10",
+      "time": "2026-12-13T01:46:30Z",
+      "tag": "HOUSING",
+      "headline": "FRED: 30-year mortgage rate 7.23% on Dec. 10, 1.93 points above the 30-year Treasury",
+      "take": "Freddie Mac's 30-year fixed mortgage rate was 7.23% for the week of Dec. 10, versus 7.21% on Dec. 3, per FRED. The 30-year Treasury yield was 5.30% on Dec. 10, so the gap was 1.93 percentage points. The mortgage rate has stayed within 7.11%-7.28% since Nov. 5, so the long Treasury yield is the main thing to watch for borrowing costs.",
+      "source_name": "Federal Reserve Bank of St. Louis (FRED), MORTGAGE30US and DGS30",
+      "source_url": "https://fred.stlouisfed.org/series/MORTGAGE30US",
+      "checked": "2026-12-13T01:44:30Z"
+    },
+    {
+      "id": "2026-12-12-bls-nov-jobs-little-change-nine-industries-construction-government",
+      "time": "2026-12-13T01:58:30Z",
+      "tag": "MACRO",
+      "headline": "BLS: November payrolls little changed in nine more industries, incl. construction, government",
+      "take": "BLS's Employment Situation says employment showed little or no change in November in other major industries, including mining, quarrying, and oil and gas extraction; construction; wholesale trade; information; professional and business services; social assistance; leisure and hospitality; other services; and government. Total nonfarm payroll employment was essentially unchanged at -6,000, with the unemployment rate at 4.0%. The weakness is broad rather than concentrated in one sector, which is the pattern to watch in the Jan. 8 report.",
+      "source_name": "U.S. Bureau of Labor Statistics, The Employment Situation - November 2026",
+      "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+      "checked": "2026-12-13T01:44:30Z"
+    },
+    {
+      "id": "2026-12-12-fred-sofr-4p15-one-bp-above-effective-fed-funds-dec10",
+      "time": "2026-12-13T02:10:30Z",
+      "tag": "FED",
+      "headline": "FRED: SOFR 4.15% on Dec. 10, 1bp above effective fed funds 4.14%",
+      "take": "SOFR was 4.15% on Dec. 10, up from 3.91% on Dec. 9, and the effective federal funds rate was 4.14%, up from 3.89%, per FRED. The two overnight rates sat 1 basis point apart after the move, from 2 basis points the day before. Both reset by about the same amount, so overnight funding followed the policy rate change.",
+      "source_name": "Federal Reserve Bank of St. Louis (FRED), SOFR and DFF",
+      "source_url": "https://fred.stlouisfed.org/series/SOFR",
+      "checked": "2026-12-13T01:44:30Z"
+    },
+    {
+      "id": "2026-12-12-fred-effective-fed-funds-414-vs-nov-cpi-3p7-headline-2p9-core",
+      "time": "2026-12-13T02:22:30Z",
+      "tag": "RATES",
+      "headline": "Effective fed funds 4.14% sits 0.44 point above headline CPI, 1.24 above core",
+      "take": "The effective federal funds rate was 4.14% on Dec. 10 (FRED). BLS reports the November CPI-U rose 3.7% over 12 months and the index excluding food and energy rose 2.9%. That puts the policy rate 0.44 percentage point above headline CPI and 1.24 points above core, so the real policy rate is positive on both measures.",
+      "source_name": "BLS, Consumer Price Index - November 2026; FRED DFF",
+      "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+      "checked": "2026-12-13T01:44:30Z"
+    },
     {
       "id": "2026-12-12-trade-oct-taiwan-deficit-25p3b-up-3p4b",
       "time": "2026-12-13T00:46:54Z",
@@ -5036,49 +5076,6 @@
       "source_name": "U.S. Bureau of Labor Statistics",
       "source_url": "https://www.bls.gov/",
       "checked": "2026-12-05T13:39:21Z"
-    },
-    {
-      "id": "2026-12-05-bls-oct-metro-jobless-rates-below-us-rate-in-228-of-387-areas",
-      "time": "2026-12-05T14:21:21Z",
-      "tag": "MACRO",
-      "headline": "BLS: October jobless rates were below the U.S. rate in 228 of 387 metro areas",
-      "take": "BLS reported on Dec. 2 that October unemployment rates were below the U.S. rate in 228 of 387 metropolitan areas, with jobs up over the year in 16. The national unemployment rate was 4.0% in November. Local labor markets are uneven, so national figures describe the average rather than any single metro area.",
-      "source_name": "U.S. Bureau of Labor Statistics",
-      "source_url": "https://www.bls.gov/",
-      "checked": "2026-12-05T13:39:21Z"
-    },
-    {
-      "id": "2026-12-05-gpc-files-motion-form-10-separation-early-feb-2027",
-      "time": "2026-12-05T12:46:11Z",
-      "tag": "DEALS",
-      "headline": "Genuine Parts files Motion Form 10; separation targeted for early Feb. 2027",
-      "take": "Genuine Parts (NYSE: GPC) said on Dec. 3 it has publicly filed a Form 10 for the planned separation of Motion and that the separation is on track for completion in early February 2027. It expects a pro rata distribution of at least 80.1% of Motion shares to GPC shareholders, with up to 19.9% retained, and completion remains subject to final Board approval and effectiveness of the Form 10. AlphaGen read: the Form 10 is the document that sets out Motion's standalone profile.",
-      "source_name": "Genuine Parts Co. (SEC Form 8-K, Ex. 99.1)",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/40987/000119312526486047/d163230dex991.htm",
-      "ticker": "NYSE:GPC",
-      "checked": "2026-12-05T12:38:11Z"
-    },
-    {
-      "id": "2026-12-05-gpc-motion-dividends-60m-gpc-50m-annualized-post-separation",
-      "time": "2026-12-05T12:56:11Z",
-      "tag": "EQUITIES",
-      "headline": "GPC and Motion plan post-separation dividends of ~$60M and ~$50M a year",
-      "take": "Genuine Parts said GPC intends to pay dividends totaling approximately $60 million on an annualized basis after the separation, and Motion approximately $50 million. Timing, declaration, amount and payment remain subject to approval by each company's Board. AlphaGen read: these are stated intentions, not declared dividends.",
-      "source_name": "Genuine Parts Co. (SEC Form 8-K, Ex. 99.1)",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/40987/000119312526486047/d163230dex991.htm",
-      "ticker": "NYSE:GPC",
-      "checked": "2026-12-05T12:38:11Z"
-    },
-    {
-      "id": "2026-12-05-gpc-motion-3p3b-net-debt-motn-ticker-19p9pct-stake",
-      "time": "2026-12-05T13:06:11Z",
-      "tag": "CREDIT",
-      "headline": "Motion to start with ~$3.3B net debt; GPC expects to sell retained stake",
-      "take": "Genuine Parts said Motion is expected to begin as a standalone company with approximately $3.3 billion of net debt, targeting net debt to trailing twelve-month adjusted EBITDA below 2.5x within 12 to 18 months after separation. GPC and Motion are each expected to be investment grade rated, and Motion intends to apply to list on the NYSE under the ticker MOTN. AlphaGen read: GPC says it expects to be debt free after selling its retained stake, which it anticipates within 12 months of the separation.",
-      "source_name": "Genuine Parts Co. (SEC Form 8-K, Ex. 99.1)",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/40987/000119312526486047/d163230dex991.htm",
-      "ticker": "NYSE:GPC",
-      "checked": "2026-12-05T12:38:11Z"
     }
   ]
 }
