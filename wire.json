@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-13T15:44:26Z",
+ "updated": "2026-12-13T16:39:31Z",
  "items": [
+  {
+   "id": "2026-12-13-fred-10y-4p93-vs-4p13-year-ago-30y-5p30-vs-4p78",
+   "time": "2026-12-13T17:27:31Z",
+   "tag": "RATES",
+   "headline": "FRED: 10-year Treasury yield 4.93% on Dec. 10, up 0.80 point from a year earlier",
+   "take": "FRED shows the 10-year constant-maturity Treasury yield at 4.93% on Dec. 10, 2026, against 4.13% on Dec. 10, 2025. The 30-year yield was 5.30%, versus 4.78% a year earlier, a rise of 0.52 point. AlphaGen notes the 10-year has risen more than the 30-year over the 12 months, so the gap between them narrowed from 0.65 point to 0.37 point.",
+   "source_name": "Federal Reserve Bank of St. Louis (FRED)",
+   "source_url": "https://fred.stlouisfed.org/series/DGS10",
+   "checked": "2026-12-13T16:39:31Z"
+  },
+  {
+   "id": "2026-12-13-fred-brent-101p36-dec8-vs-63p30-year-ago-wti-84p21-vs-59p04",
+   "time": "2026-12-13T17:19:31Z",
+   "tag": "ENERGY",
+   "headline": "FRED: Brent spot $101.36 on Dec. 8, up $38.06 from a year earlier; WTI $84.21",
+   "take": "FRED reports the Brent spot price at $101.36 a barrel on Dec. 8, 2026, compared with $63.30 on Dec. 8, 2025, a rise of $38.06. WTI spot was $84.21, versus $59.04 a year earlier, up $25.17. AlphaGen notes Brent rose by a larger dollar amount than WTI, so the Brent-WTI gap widened from $4.26 to $17.15.",
+   "source_name": "Federal Reserve Bank of St. Louis (FRED)",
+   "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+   "checked": "2026-12-13T16:39:31Z"
+  },
+  {
+   "id": "2026-12-13-fred-30y-mortgage-7p23-dec10-vs-6p22-year-ago",
+   "time": "2026-12-13T17:11:31Z",
+   "tag": "HOUSING",
+   "headline": "FRED: 30-year mortgage rate 7.23% on Dec. 10, up 1.01 points from a year earlier",
+   "take": "Freddie Mac's weekly 30-year fixed mortgage rate, as published on FRED, was 7.23% for the week of Dec. 10, 2026, compared with 6.22% for the week of Dec. 11, 2025. That is a rise of 1.01 percentage points over 12 months. AlphaGen notes the rise in the mortgage rate is slightly larger than the 0.80-point rise in the 10-year Treasury yield over the same stretch.",
+   "source_name": "Federal Reserve Bank of St. Louis (FRED)",
+   "source_url": "https://fred.stlouisfed.org/series/MORTGAGE30US",
+   "checked": "2026-12-13T16:39:31Z"
+  },
+  {
+   "id": "2026-12-13-fred-regular-gasoline-3p464-dec7-vs-2p940-year-ago",
+   "time": "2026-12-13T17:03:31Z",
+   "tag": "COMMODITIES",
+   "headline": "FRED: regular gasoline averaged $3.464 a gallon in week of Dec. 7, up 52.4 cents y/y",
+   "take": "FRED's weekly series for U.S. regular all-formulations retail gasoline shows $3.464 a gallon for the week of Dec. 7, 2026, against $2.940 for the week of Dec. 8, 2025, an increase of 52.4 cents. The series was $4.153 for the week of Nov. 2. AlphaGen notes the weekly average has fallen in each week since then but remains well above its level a year ago.",
+   "source_name": "Federal Reserve Bank of St. Louis (FRED)",
+   "source_url": "https://fred.stlouisfed.org/series/GASREGW",
+   "checked": "2026-12-13T16:39:31Z"
+  },
+  {
+   "id": "2026-12-13-fred-payrolls-159p209m-nov-up-760k-from-nov-2025",
+   "time": "2026-12-13T16:55:31Z",
+   "tag": "MACRO",
+   "headline": "FRED: nonfarm payrolls 159.209M in November, up 760,000 from November 2025",
+   "take": "FRED's PAYEMS series puts total nonfarm payroll employment at 159,209 thousand in November 2026, versus 158,449 thousand in November 2025, a gain of 760,000 or 0.48% over 12 months. That works out to an average of about 63,000 a month. AlphaGen notes BLS reported a 6,000 decline for November itself, so the 12-month gain predates the latest month.",
+   "source_name": "Federal Reserve Bank of St. Louis (FRED)",
+   "source_url": "https://fred.stlouisfed.org/series/PAYEMS",
+   "checked": "2026-12-13T16:39:31Z"
+  },
+  {
+   "id": "2026-12-13-fred-case-shiller-national-335p754-sept-up-2p1-pct-y-y",
+   "time": "2026-12-13T16:47:31Z",
+   "tag": "HOUSING",
+   "headline": "FRED: Case-Shiller national home price index 335.754 in September, up 2.1% y/y",
+   "take": "FRED's Case-Shiller U.S. National Home Price Index (not seasonally adjusted) stood at 335.754 in September 2026, compared with 328.877 in September 2025, a gain of 2.09% over 12 months. AlphaGen notes that is a slower pace than the 3.7% 12-month rise in the CPI all-items index for November, so measured home prices lagged consumer inflation over the period.",
+   "source_name": "Federal Reserve Bank of St. Louis (FRED)",
+   "source_url": "https://fred.stlouisfed.org/series/CSUSHPINSA",
+   "checked": "2026-12-13T16:39:31Z"
+  },
   {
    "id": "2026-12-13-bea-oct-3mo-avg-imports-up-88p5b-vs-exports-30p6b-yoy",
    "time": "2026-12-13T15:49:26Z",
@@ -5014,68 +5074,6 @@
    "source_name": "Federal Reserve Board, H.15",
    "source_url": "https://www.federalreserve.gov/releases/h15/",
    "checked": "2026-12-05T20:39:49Z"
-  },
-  {
-   "id": "2026-12-05-fed-h15-tips-real-yields-dec3-5y-2p77-10y-2p95-30y-3p30",
-   "time": "2026-12-05T20:57:49Z",
-   "tag": "RATES",
-   "headline": "Fed H.15: inflation-indexed yields up Nov. 27 to Dec. 3; 5-year 2.77%, 30-year 3.30%",
-   "take": "H.15 inflation-indexed constant-maturity yields on Dec. 3 were 2.77% at 5 years, 2.95% at 10 years and 3.30% at 30 years, versus 2.58%, 2.79% and 3.19% on Nov. 27. That is increases of 19 bp, 16 bp and 11 bp. AlphaGen read: the 5-year real yield rose more than the 30-year, so the move was concentrated in shorter maturities.",
-   "source_name": "Federal Reserve Board, H.15",
-   "source_url": "https://www.federalreserve.gov/releases/h15/",
-   "checked": "2026-12-05T20:39:49Z"
-  },
-  {
-   "id": "2026-12-05-fed-h15-policy-rates-effr-3p89-prime-7p00-discount-4p00",
-   "time": "2026-12-05T21:05:49Z",
-   "tag": "FED",
-   "headline": "Fed H.15: effective funds rate 3.89%, prime 7.00%, primary credit 4.00% on Dec. 3",
-   "take": "The H.15 shows the effective federal funds rate at 3.89% on Dec. 3, from 3.88% on Nov. 27. The bank prime loan rate was 7.00% and the discount window primary credit rate 4.00% on every date from Nov. 27 to Dec. 3. The 4-week Treasury bill yield was 4.11% and the 3-month bill 4.22% on Dec. 3. AlphaGen read: bill yields remain above the effective funds rate.",
-   "source_name": "Federal Reserve Board, H.15",
-   "source_url": "https://www.federalreserve.gov/releases/h15/",
-   "checked": "2026-12-05T20:39:49Z"
-  },
-  {
-   "id": "2026-12-05-stran-to-acquire-harte-hanks-4p60-per-share-35p3m",
-   "time": "2026-12-05T21:13:49Z",
-   "tag": "DEALS",
-   "headline": "Stran to acquire Harte Hanks for $4.60 a share in cash, about $35.3M equity value",
-   "take": "Stran & Company (NASDAQ: SWAG) signed a definitive merger agreement to acquire Harte Hanks (NASDAQ: HHS) for $4.60 per share in cash, about $35.3 million of total equity value on about 7.67 million fully diluted shares. The price is a premium of about 64% to Harte Hanks' unaffected price on Aug. 13 and about 22% to its Dec. 1 close, and closing is expected in Q1 2027. AlphaGen read: Harte Hanks terminated its Aug. 14 agreement with Star Equity Holdings on Dec. 1 after its board found Stran's proposal superior.",
-   "source_name": "Stran & Company (GlobeNewswire)",
-   "source_url": "https://www.globenewswire.com/news-release/2026/12/02/3413839/0/en/stran-company-to-acquire-longtime-partner-harte-hanks-creating-an-approximately-276-million-branded-engagement-fulfillment-and-customer-experience-company.html",
-   "ticker": "NASDAQ:SWAG",
-   "checked": "2026-12-05T20:39:49Z"
-  },
-  {
-   "id": "2026-12-05-stran-harte-hanks-funding-45m-revolver-33p5m-draw",
-   "time": "2026-12-05T21:21:49Z",
-   "tag": "DEALS",
-   "headline": "Stran funds Harte Hanks deal with cash and $45M revolver; about $33.5M drawn at close",
-   "take": "Stran said it will fund the Harte Hanks purchase with cash on hand and a $45 million senior secured revolving facility committed by Siena Lending Group, expecting to draw about $33.5 million at closing; no Stran shares will be issued. The release says there is no financing condition and no Stran stockholder vote, and cites about $7 million of annual cost savings as a management estimate. AlphaGen read: the $4.60 price is about five times Harte Hanks' fiscal 2025 adjusted EBITDA of $6.9 million, as Harte Hanks reported it.",
-   "source_name": "Stran & Company (GlobeNewswire)",
-   "source_url": "https://www.globenewswire.com/news-release/2026/12/02/3413839/0/en/stran-company-to-acquire-longtime-partner-harte-hanks-creating-an-approximately-276-million-branded-engagement-fulfillment-and-customer-experience-company.html",
-   "ticker": "NASDAQ:SWAG",
-   "checked": "2026-12-05T20:39:49Z"
-  },
-  {
-   "id": "2026-12-05-fed-open-board-meeting-dec10-capital-rules-10am",
-   "time": "2026-12-05T19:42:21Z",
-   "tag": "FED",
-   "headline": "Fed Board sets Dec. 10 open meeting on final risk-based capital rules",
-   "take": "The Federal Reserve Board's notice, dated Dec. 3, schedules an open meeting for 10:00 a.m. on Thursday, Dec. 10 at the Martin Building in Washington, with a webcast. The single listed item is discussion of final rules to revise risk-based capital requirements, including adjustments to the surcharge for U.S. global systemically important banking organizations. AlphaGen read: the meeting falls on the same day as the November CPI release, scheduled for 8:30 a.m. ET.",
-   "source_name": "Federal Reserve Board",
-   "source_url": "https://www.federalreserve.gov/aboutthefed/boardmeetings/20261210open.htm",
-   "checked": "2026-12-05T19:39:21Z"
-  },
-  {
-   "id": "2026-12-05-fred-5y-breakeven-2p12-dec4-from-2p33-year-ago",
-   "time": "2026-12-05T19:53:21Z",
-   "tag": "RATES",
-   "headline": "FRED: 5-year breakeven inflation rate 2.12% on Dec. 4, from 2.33% a year ago",
-   "take": "The 5-year breakeven inflation rate was 2.12% on Dec. 4, down 8 bp from 2.20% on Dec. 1 and 21 bp below the 2.33% recorded on Dec. 4, 2025. The breakeven is the gap between the nominal 5-year Treasury yield and the 5-year TIPS yield. AlphaGen read: the market-implied inflation compensation has eased even as October CPI printed 0.4%.",
-   "source_name": "Federal Reserve Bank of St. Louis (FRED, T5YIE)",
-   "source_url": "https://fred.stlouisfed.org/series/T5YIE",
-   "checked": "2026-12-05T19:39:21Z"
   }
  ]
 }
