@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-13T20:45:44Z",
+ "updated": "2026-12-13T21:44:36Z",
  "items": [
+  {
+   "id": "2026-12-13-trade-q3-canada-deficit-8p7b-exports-113p3b-imports-122p0b",
+   "time": "2026-12-13T21:46:36Z",
+   "tag": "MACRO",
+   "headline": "BEA: Q3 deficit with Canada narrowed $6.1B to $8.7B as imports fell $4.1B",
+   "take": "BEA and Census report the third-quarter deficit with Canada decreased $6.1 billion to $8.7 billion on a balance-of-payments basis. Exports increased $2.0 billion to $113.3 billion and imports decreased $4.1 billion to $122.0 billion. Both sides moved in the narrowing direction, and the $8.7 billion gap is small next to the $81.1 billion deficit with Mexico in the same release.",
+   "source_name": "BEA, U.S. International Trade in Goods and Services, October 2026",
+   "source_url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
+   "checked": "2026-12-13T21:44:36Z"
+  },
+  {
+   "id": "2026-12-13-trade-q3-south-korea-exports-26p5b-imports-56p1b",
+   "time": "2026-12-13T21:58:36Z",
+   "tag": "GLOBAL",
+   "headline": "BEA: Q3 South Korea deficit rose $15.4B to $29.6B on a $11.2B rise in imports",
+   "take": "BEA and Census report the third-quarter deficit with South Korea increased $15.4 billion to $29.6 billion. Exports decreased $4.2 billion to $26.5 billion while imports increased $11.2 billion to $56.1 billion. Imports are about 2.1 times exports in the quarter, so the widening came from both sides of the ledger.",
+   "source_name": "BEA, U.S. International Trade in Goods and Services, October 2026",
+   "source_url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
+   "checked": "2026-12-13T21:44:36Z"
+  },
+  {
+   "id": "2026-12-13-bls-nov-jobless-white-3p5-asian-3p5-black-6p4-gap-2p9",
+   "time": "2026-12-13T22:10:36Z",
+   "tag": "MACRO",
+   "headline": "BLS: November jobless rate 3.5% for White and Asian workers vs 6.4% for Black workers",
+   "take": "BLS reports the November unemployment rate for White workers edged down to 3.5%, while the rates for Asian workers (3.5%) and Black workers (6.4%) showed little or no change over the month; the overall rate was 4.0%. The Black rate sits 2.9 percentage points above the White rate. The overall rate is 0.5 point below the 4.5% of a year earlier.",
+   "source_name": "BLS, Employment Situation news release",
+   "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+   "checked": "2026-12-13T21:44:36Z"
+  },
+  {
+   "id": "2026-12-13-bea-oct-goods-deficits-vietnam-mexico-taiwan-86p7b-vs-china-18p5b",
+   "time": "2026-12-13T22:22:36Z",
+   "tag": "GLOBAL",
+   "headline": "BEA: October goods deficits with Vietnam, Mexico and Taiwan sum to $86.7B; China $18.5B",
+   "take": "The October trade release lists monthly goods deficits (Census basis) of $33.7 billion with Vietnam, $27.7 billion with Mexico and $25.3 billion with Taiwan, which AlphaGen sums to $86.7 billion. The deficit with China was $18.5 billion, so the three combined are about 4.7 times the China figure. The release lists the deficits by country without attributing any shift in sourcing.",
+   "source_name": "BEA, U.S. International Trade in Goods and Services, October 2026",
+   "source_url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
+   "checked": "2026-12-13T21:44:36Z"
+  },
   {
    "id": "2026-12-13-bls-nov-core-cpi-six-month-compounded-1p3-2p6-annualized",
    "time": "2026-12-13T20:47:44Z",
@@ -5033,46 +5073,6 @@
    "source_name": "FRED, Federal Reserve Bank of St. Louis",
    "source_url": "https://fred.stlouisfed.org/series/RSAFS",
    "checked": "2026-12-06T01:44:22Z"
-  },
-  {
-   "id": "2026-12-06-fred-wheat-maize-oct-yoy",
-   "time": "2026-12-06T02:22:22Z",
-   "tag": "COMMODITIES",
-   "headline": "FRED: global wheat price $217.49 a tonne in October, 38.2% above a year earlier; maize up 9.5%",
-   "take": "Global wheat averaged $217.49 per metric ton in October 2026, versus $157.39 in October 2025, a 38.2% rise by AlphaGen calculation. Maize averaged $216.92 per metric ton, up 9.5% from $198.02. Both fell from September readings of $246.85 and $236.92, respectively. AlphaGen read: October's decline left grains well above their year-ago levels.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis",
-   "source_url": "https://fred.stlouisfed.org/series/PWHEAMTUSDM",
-   "checked": "2026-12-06T01:44:22Z"
-  },
-  {
-   "id": "2026-12-06-fred-copper-aluminum-oct-yoy",
-   "time": "2026-12-06T02:34:22Z",
-   "tag": "COMMODITIES",
-   "headline": "FRED: copper $14,508 a tonne in October, 35.1% above a year earlier; aluminum up 9.6%",
-   "take": "Global copper averaged $14,508 per metric ton in October 2026, versus $10,740 a year earlier, up 35.1% by AlphaGen calculation. Aluminum averaged $3,061 per metric ton, up 9.6% from $2,793. AlphaGen read: the gap between copper and aluminum shows metals have not moved together over the year.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis",
-   "source_url": "https://fred.stlouisfed.org/series/PCOPPUSDM",
-   "checked": "2026-12-06T01:44:22Z"
-  },
-  {
-   "id": "2026-12-06-fred-fed-total-assets-6p738t-dec2-up-202b-from-year-ago",
-   "time": "2026-12-06T01:25:00Z",
-   "tag": "FED",
-   "headline": "FRED: Fed total assets $6.738T on Dec. 2, up $202.0B (3.1%) from Dec. 3, 2025",
-   "take": "Federal Reserve total assets were $6,737,773 million on Dec. 2, versus $6,535,781 million on Dec. 3, 2025, an increase of $202.0 billion or 3.1% (AlphaGen calculation). The 2026 series ranges from $6,573,602 million on Jan. 7 to $6,759,955 million on Aug. 12. AlphaGen read: the balance sheet is about $22 billion below its 2026 peak and well above its January low.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis",
-   "source_url": "https://fred.stlouisfed.org/series/WALCL",
-   "checked": "2026-12-06T00:44:00Z"
-  },
-  {
-   "id": "2026-12-06-fred-bea-effr-3p89-vs-pce-inflation-3p8-core-3p3-real-gap",
-   "time": "2026-12-06T01:12:00Z",
-   "tag": "FED",
-   "headline": "Effective funds rate 3.89% is 0.09 pt above October PCE inflation of 3.8%, 0.59 above core",
-   "take": "The effective federal funds rate was 3.89% on Dec. 3 (FRED). BEA reports the October PCE price index up 3.8% from a year earlier and 3.3% excluding food and energy. Subtracting, the funds rate sits 0.09 percentage point above headline PCE inflation and 0.59 point above the core rate (AlphaGen calculations, mixing a Dec. 3 rate with October inflation). AlphaGen read: on these measures the policy rate is only slightly positive in real terms heading into the Dec. 8-9 FOMC meeting.",
-   "source_name": "BEA; FRED, Federal Reserve Bank of St. Louis",
-   "source_url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
-   "checked": "2026-12-06T00:44:00Z"
   }
  ]
 }
