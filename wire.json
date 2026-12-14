@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-14T15:44:05Z",
+ "updated": "2026-12-14T16:39:08Z",
  "items": [
+  {
+   "id": "2026-12-14-fred-hy-spread-3p80-dec11-up-32bp-from-dec3-bb-2p30",
+   "time": "2026-12-14T16:55:00Z",
+   "tag": "CREDIT",
+   "headline": "FRED: high-yield spread 3.80 pts on Dec. 11, up from 3.48 on Dec. 3",
+   "take": "The ICE BofA US High Yield option-adjusted spread was 3.80 percentage points on Dec. 11, versus 3.76 on Dec. 10 and 3.48 on Dec. 3, a 32 bp widening over six observations. The BB sub-index was 2.30 (2.04 on Dec. 3) and CCC and lower was 13.80 (13.50 on Dec. 3). AlphaGen read: the widening since Dec. 3 has come across the quality range, with BB up 26 bp and CCC up 30 bp.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis (ICE BofA indexes)",
+   "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
+   "checked": "2026-12-14T16:39:08Z"
+  },
+  {
+   "id": "2026-12-14-fred-ig-spread-0p99-dec11-bbb-1p24-from-0p93-1p17-dec3",
+   "time": "2026-12-14T17:08:00Z",
+   "tag": "CREDIT",
+   "headline": "FRED: investment-grade spread 0.99 pts Dec. 11, BBB 1.24, both up since Dec. 3",
+   "take": "The ICE BofA US Corporate option-adjusted spread was 0.99 percentage points on Dec. 11, up from 0.93 on Dec. 3, while the BBB index was 1.24, up from 1.17. That is 6 bp wider for the broad index and 7 bp for BBB. AlphaGen read: investment-grade spreads moved far less than the 32 bp rise in high yield over the same dates.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis (ICE BofA indexes)",
+   "source_url": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
+   "checked": "2026-12-14T16:39:08Z"
+  },
+  {
+   "id": "2026-12-14-fred-fed-total-assets-6p743t-dec9-up-5b-wk-down-5b-since-nov4",
+   "time": "2026-12-14T17:21:00Z",
+   "tag": "FED",
+   "headline": "FRED: Fed total assets $6.743T on Dec. 9, up $5.3B on the week",
+   "take": "Federal Reserve total assets were $6,743,107 million on Dec. 9, up $5,334 million from $6,737,773 million on Dec. 2. They were $5,038 million below the $6,748,145 million recorded on Nov. 4. AlphaGen read: the balance sheet has moved within a narrow band across the six weekly readings since Nov. 4.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis (Federal Reserve H.4.1)",
+   "source_url": "https://fred.stlouisfed.org/series/WALCL",
+   "checked": "2026-12-14T16:39:08Z"
+  },
+  {
+   "id": "2026-12-14-bls-nov-semiconductor-mfg-plus-3k-furniture-minus-3k-primary-metals-machinery-plus-2k",
+   "time": "2026-12-14T17:34:00Z",
+   "tag": "MACRO",
+   "headline": "BLS: Nov manufacturing gains led by semiconductors +3,000; furniture -3,000",
+   "take": "Within November manufacturing, which rose by 13,000, BLS reported gains in semiconductor and other electronic component manufacturing (+3,000), primary metal manufacturing (+2,000) and machinery manufacturing (+2,000), while furniture and related product manufacturing lost 3,000 jobs. Manufacturing employment has increased by 117,000 since a low in December 2025. AlphaGen read: the three named gaining industries account for 7,000 of the 13,000 monthly gain.",
+   "source_name": "U.S. Bureau of Labor Statistics, Employment Situation (Nov. 2026)",
+   "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+   "checked": "2026-12-14T16:39:08Z"
+  },
   {
    "id": "2026-12-14-atlanticus-axiom-bank-all-stock-book-value",
    "time": "2026-12-14T15:52:00Z",
@@ -5037,46 +5077,6 @@
    "source_name": "BLS (Consumer Price Index news release)",
    "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
    "checked": "2026-12-07T00:40:32Z"
-  },
-  {
-   "id": "2026-12-07-bls-core-goods-0p6-vs-services-2p0-apr-oct",
-   "time": "2026-12-07T01:24:00Z",
-   "tag": "MACRO",
-   "headline": "BLS: core goods up about 0.6% since April; services less energy services about 2.0%",
-   "take": "Compounding BLS's Table A monthly changes for April through October, commodities less food and energy commodities rose about 0.6% (0.0, -0.1, -0.1, 0.2, 0.1, 0.3, 0.2) and services less energy services about 2.0% (0.5, 0.3, 0.0, 0.2, 0.3, 0.4, 0.3). These are AlphaGen calculations from rounded monthly figures. AlphaGen read: services have supplied most of the core increase over the period.",
-   "source_name": "BLS (Consumer Price Index news release)",
-   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-   "checked": "2026-12-07T00:40:32Z"
-  },
-  {
-   "id": "2026-12-07-fred-germany-10y-3p42-oct-80bp-above-year-ago",
-   "time": "2026-12-07T01:36:00Z",
-   "tag": "GLOBAL",
-   "headline": "FRED: Germany's 10-year yield 3.42% in October, about 80 bp above a year earlier",
-   "take": "FRED's long-term government bond yield series for Germany was 3.42% in October 2026, down from 3.47% in September and up from 2.62% in October 2025, a rise of about 80 bp. FRED's U.K. series was 5.34% in October, 1.92 points above Germany's. AlphaGen read: the German yield has climbed from 3.07% in July.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis (OECD long-term interest rates, Germany)",
-   "source_url": "https://fred.stlouisfed.org/series/IRLTLT01DEM156N",
-   "checked": "2026-12-07T00:40:32Z"
-  },
-  {
-   "id": "2026-12-06-rba-dec-8-decision-230pm-aedt-conference-330pm",
-   "time": "2026-12-06T22:45:00Z",
-   "tag": "GLOBAL",
-   "headline": "RBA sets Dec. 8 decision for 2:30 pm AEDT, press conference at 3:30 pm",
-   "take": "The Reserve Bank of Australia's Monetary Policy Board meets Dec. 7–8, with the decision statement due Dec. 8 at 2.30 pm AEDT and a media conference at 3.30 pm AEDT, per its calendar. That is 10:30 pm and 11:30 pm ET on Dec. 7. AlphaGen read: the cash rate target stands at 4.85% after the Nov. 3 increase, so this is the first decision since that hike.",
-   "source_name": "RBA (coming up calendar)",
-   "source_url": "https://www.rba.gov.au/coming-up/",
-   "checked": "2026-12-06T22:39:24Z"
-  },
-  {
-   "id": "2026-12-06-rba-dec-calendar-chart-pack-dec-9-cfr-dec-15-minutes-dec-22",
-   "time": "2026-12-06T22:57:00Z",
-   "tag": "GLOBAL",
-   "headline": "RBA calendar: Chart Pack Dec. 9, regulators' statement Dec. 15, minutes Dec. 22",
-   "take": "After the Dec. 8 decision, the RBA lists its Chart Pack on Dec. 9 at 11.30 am AEDT, the Council of Financial Regulators' quarterly statement on Dec. 15 at 2.30 pm AEDT, and the minutes of the December Board meeting on Dec. 22 at 11.30 am AEDT. No Statement on Monetary Policy is listed for December. AlphaGen read: the minutes, not the decision, are where the Board's reasoning on the cash rate path will be spelled out.",
-   "source_name": "RBA (coming up calendar)",
-   "source_url": "https://www.rba.gov.au/coming-up/",
-   "checked": "2026-12-06T22:39:24Z"
   }
  ]
 }
