@@ -1,6 +1,69 @@
 {
-  "updated": "2026-12-11T21:39:09Z",
+  "updated": "2026-12-14T14:45:06Z",
   "items": [
+    {
+      "id": "2026-12-14-morning-brief",
+      "time": "2026-12-14T14:45:06Z",
+      "tag": "MACRO",
+      "series": "morning-brief",
+      "title": "Morning Brief: After a falling CPI, producer-price and retail-sales reports are next",
+      "dek": "A quiet Monday on the official calendar sits between last week's inflation and jobs data and a run of Tuesday-to-Thursday releases.",
+      "key_points": [
+        "BLS: November CPI fell 0.1% on the month and rose 3.7% over 12 months; excluding food and energy it rose 0.2% and 2.9%.",
+        "BLS: October PPI final demand rose 0.3% on the month and 6.5% over 12 months, the largest 12-month rise since November 2022; services for intermediate demand are up 6.8%.",
+        "BLS: November payrolls were -6,000, the unemployment rate 4.0% and average hourly earnings $38.10, up 3.0% in 12 months.",
+        "FRED: the 10-year Treasury yield was 4.93% on Dec. 10, made up of a 2.80% real yield and a 2.13% breakeven.",
+        "Ahead on AlphaGen's official-schedule calendar: PPI on Dec. 15 at 8:30 a.m. ET, retail sales at 8:30 and industrial production at 9:15 on Dec. 16, and housing starts on Dec. 17 at 8:30."
+      ],
+      "talking_points": [
+        "Is inflation coming down? Not yet over the year. BLS reported that the November CPI fell 0.1% on the month as gasoline dropped 8.6%, but it is still up 3.7% from a year earlier, and core prices are up 2.9%. Judge your own budget against the yearly rates, since one cheap-gasoline month can flatter the picture.",
+        "Is the job market falling apart? Not on the unemployment rate. BLS reported payrolls of -6,000 in November, yet the jobless rate was 4.0%, down from 4.5% a year earlier. Slower hiring is a reason to keep an emergency fund and avoid leaning on overtime or a raise you have not yet received.",
+        "Do the producer-price numbers matter to me? Possibly later. BLS said October producer prices for final demand were up 6.5% from a year earlier, the most since November 2022, and these are costs businesses pay before goods reach shoppers. Tuesday's report will show whether that pressure continued, so it is worth watching for higher prices on the goods you buy."
+      ],
+      "body": [
+        "Monday's official calendar is light, which gives investors a chance to digest a heavy stretch of data: November consumer prices, the jobs report and October producer prices have all landed in the past week.",
+        {
+          "h": "Inflation: lower gasoline, firmer elsewhere"
+        },
+        "BLS said the Consumer Price Index for All Urban Consumers decreased 0.1 percent in November on a seasonally adjusted basis, after rising 0.4 percent in October and 0.6 percent in September. Over 12 months the all-items index rose 3.7 percent. The energy index fell 4.6 percent on the month and gasoline fell 8.6 percent, the largest contributor to the monthly decline, yet energy is still up 13.9 percent over the year. Excluding food and energy, prices rose 0.2 percent in November and 2.9 percent over 12 months. Services less energy services were up 3.6 percent over the year, above the core rate.",
+        "The producer-price report shows pressure further up the supply chain. For the 12 months ended in October, BLS said final demand prices rose 6.5 percent, the largest 12-month rise since 7.4 percent in November 2022, and final demand goods were up 10.2 percent. Services for intermediate demand rose 6.8 percent over the year.",
+        {
+          "h": "Labor: slower hiring, steady unemployment"
+        },
+        "BLS reported total nonfarm payroll employment was essentially unchanged in November (-6,000), after an average monthly gain of 67,000 over the prior 12 months. The unemployment rate was 4.0 percent and 6.9 million people were unemployed, compared with 4.5 percent a year earlier. Average hourly earnings rose 8 cents, or 0.2 percent, to $38.10, up 3.0 percent over 12 months. Adjusted for prices, real average hourly earnings rose 0.3 percent in November but were down 0.7 percent from November 2025.",
+        {
+          "h": "Rates: where yields stand"
+        },
+        "FRED, citing the Treasury Department, shows the 10-year yield at 4.93 percent on Dec. 10, from 5.08 percent on Dec. 3, and the 2-year at 4.78 percent. The 10-year inflation-indexed yield was 2.80 percent and the 10-year breakeven inflation rate was 2.13 percent that day, 2.09 percent on Dec. 11. Freddie Mac's 30-year mortgage rate was 7.23 percent in the week of Dec. 10, and weekly initial jobless claims were 193,000 in the week ended Dec. 5.",
+        {
+          "h": "What to watch this week"
+        },
+        "On AlphaGen's calendar, built from official agency schedules, the November PPI is due Tuesday, Dec. 15 at 8:30 a.m. ET. Wednesday brings advance retail sales at 8:30 a.m. and industrial production at 9:15 a.m., and Thursday brings housing starts and permits at 8:30 a.m. Together they will show how consumers, factories and builders handled falling gasoline prices and still-elevated borrowing costs. All times are Eastern."
+      ],
+      "sources": [
+        {
+          "name": "BLS, Consumer Price Index",
+          "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
+        },
+        {
+          "name": "BLS, Producer Price Index",
+          "url": "https://www.bls.gov/news.release/ppi.nr0.htm"
+        },
+        {
+          "name": "BLS, Employment Situation",
+          "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
+        },
+        {
+          "name": "BLS, Real Earnings",
+          "url": "https://www.bls.gov/news.release/realer.nr0.htm"
+        },
+        {
+          "name": "FRED, 10-Year Treasury yield",
+          "url": "https://fred.stlouisfed.org/series/DGS10"
+        }
+      ],
+      "checked": "2026-12-14T14:45:06Z"
+    },
     {
       "id": "2026-12-11-the-close",
       "time": "2026-12-11T21:39:09Z",
