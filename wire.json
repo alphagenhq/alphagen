@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-14T11:39:06Z",
+ "updated": "2026-12-14T12:44:35Z",
  "items": [
+  {
+   "id": "2026-12-14-fed-note-iorb-4p15-onrrp-4p0-primary-credit-4p25-dec10",
+   "time": "2026-12-14T12:46:00Z",
+   "tag": "FED",
+   "headline": "Fed sets reserve-balance rate at 4.15%, ON RRP at 4.0%, primary credit at 4.25% from Dec. 10",
+   "take": "The Fed's Dec. 9 implementation note raised the interest rate on reserve balances to 4.15 percent and set the standing overnight reverse repo offering rate at 4.0 percent, with a per-counterparty limit of $160 billion a day. It also raised the primary credit rate by 1/4 percentage point to 4.25 percent, all effective Dec. 10, with the target range at 4 to 4-1/4 percent. AlphaGen read: the reverse repo rate sits at the bottom of the range and the primary credit rate at the top, so the three administered rates bracket the new range.",
+   "source_name": "Federal Reserve Board",
+   "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
+   "checked": "2026-12-14T12:44:35Z"
+  },
+  {
+   "id": "2026-12-14-fed-note-standing-repo-4p25-vs-fred-sofr-4p15-dec10",
+   "time": "2026-12-14T12:56:00Z",
+   "tag": "RATES",
+   "headline": "SOFR 4.15% on Dec. 10 sat 10 bp below the Fed's 4.25% standing repo rate",
+   "take": "The Fed's Dec. 9 implementation note set standing overnight repurchase agreement operations at a rate of 4.25 percent, effective Dec. 10. FRED shows SOFR at 4.15% on Dec. 10, up from 3.91% on Dec. 9. AlphaGen computes SOFR 10 basis points below the standing repo rate and equal to the 4.15 percent rate on reserve balances.",
+   "source_name": "Federal Reserve Board; FRED, Federal Reserve Bank of St. Louis",
+   "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
+   "checked": "2026-12-14T12:44:35Z"
+  },
+  {
+   "id": "2026-12-14-fed-note-effr-4p14-1bp-below-iorb-14bp-above-onrrp",
+   "time": "2026-12-14T13:06:00Z",
+   "tag": "FED",
+   "headline": "Effective fed funds 4.14% on Dec. 10 sat 1 bp below reserve-balance rate, 14 bp above ON RRP",
+   "take": "FRED shows the effective federal funds rate at 4.14% on Dec. 10. The Fed's implementation note sets the rate on reserve balances at 4.15 percent and the overnight reverse repo offering rate at 4.0 percent, effective that day. AlphaGen computes the effective rate 1 basis point under the reserve-balance rate and 14 basis points over the reverse repo rate.",
+   "source_name": "Federal Reserve Board; FRED, Federal Reserve Bank of St. Louis",
+   "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
+   "checked": "2026-12-14T12:44:35Z"
+  },
   {
    "id": "2026-12-14-bkr-sells-ssps-to-expro-3p5b",
    "time": "2026-12-14T11:41:00Z",
@@ -5045,37 +5075,6 @@
    "source_name": "U.S. Bureau of Labor Statistics",
    "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
    "checked": "2026-12-06T17:40:18Z"
-  },
-  {
-   "id": "2026-12-06-amzn-convertible-notes-due-2030-senior-unsecured-capped-call-terms",
-   "time": "2026-12-06T18:31:00Z",
-   "tag": "CREDIT",
-   "ticker": "NASDAQ:AMZN",
-   "headline": "Amazon's proposed $13B convertible notes: senior unsecured, capped calls to curb dilution",
-   "take": "Amazon's Dec. 1 release, furnished with its Dec. 4 8-K, says the proposed $13.0 billion of convertible senior notes due 2030 would be senior unsecured obligations paying interest semiannually and maturing Jan. 15, 2030 unless earlier converted, redeemed or repurchased. Planned capped calls would cover the same number of shares underlying the notes and are expected generally to reduce potential dilution, subject to a cap. AlphaGen read: the initial conversion rate and other terms are still to be negotiated with the initial purchasers.",
-   "source_name": "SEC EDGAR, AMZN Form 8-K (Exhibit 99.1)",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_ex99-1.htm",
-   "checked": "2026-12-06T17:40:18Z"
-  },
-  {
-   "id": "2026-12-06-bls-oct-cpi-food-at-home-0p4-largest-since-april-0p7",
-   "time": "2026-12-06T16:47:37Z",
-   "tag": "MACRO",
-   "headline": "BLS: October CPI food at home up 0.4%, largest monthly gain since April's 0.7%",
-   "take": "BLS reports the food-at-home index rose 0.4% in October, after -0.1% in September, 0.0% in August and -0.1% in July; April's 0.7% is the only larger monthly change in Table A (April to October). Food away from home rose 0.5%. AlphaGen read: grocery prices stopped drifting lower in October after three soft months, which matters for the November CPI due Dec. 10.",
-   "source_name": "U.S. Bureau of Labor Statistics",
-   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-   "checked": "2026-12-06T16:45:37Z"
-  },
-  {
-   "id": "2026-12-06-bls-oct-cpi-electricity-0p9-largest-since-april-2p1-gas-minus-0p8",
-   "time": "2026-12-06T16:57:37Z",
-   "tag": "ENERGY",
-   "headline": "BLS: October CPI electricity up 0.9%, biggest gain since April; piped gas down 0.8%",
-   "take": "In BLS Table A the electricity index rose 0.9% in October after +0.2% in September and -0.2% in August; April's +2.1% is the only larger monthly change since. Utility (piped) gas service fell 0.8% after -0.3%, and energy services rose 0.6% after +0.1%. AlphaGen read: the energy-services gain came from electricity while piped gas fell.",
-   "source_name": "U.S. Bureau of Labor Statistics",
-   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-   "checked": "2026-12-06T16:45:37Z"
   }
  ]
 }
