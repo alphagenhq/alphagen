@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-14T12:44:35Z",
+ "updated": "2026-12-14T13:52:00Z",
  "items": [
+  {
+   "id": "2026-12-14-cpi-nov-gasoline-unadjusted-11p3-sa-8p6-12m-22p2",
+   "time": "2026-12-14T13:42:00Z",
+   "tag": "ENERGY",
+   "headline": "BLS: Nov gasoline CPI -8.6% seasonally adjusted, -11.3% before; +22.2% over 12 months",
+   "take": "The Consumer Price Index gasoline index fell 8.6 percent in November on a seasonally adjusted basis, after rising 1.0 percent in October; before seasonal adjustment, gasoline prices decreased 11.3 percent. Over the 12 months ended in November the gasoline index is still up 22.2 percent, and the energy index up 13.9 percent. AlphaGen read: the monthly drop was the largest contributor to the 0.1 percent decline in the all-items index, while the yearly energy gain remains well above the 2.9 percent core rate.",
+   "source_name": "BLS, Consumer Price Index news release",
+   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+   "checked": "2026-12-14T13:45:00Z"
+  },
+  {
+   "id": "2026-12-14-cpi-nov-fruits-vegetables-1p5-tomatoes-11p5-cheese-2p6",
+   "time": "2026-12-14T13:51:00Z",
+   "tag": "MACRO",
+   "headline": "BLS: Nov CPI fruits and vegetables +1.5%, tomatoes +11.5%; cheese -2.6%",
+   "take": "BLS reported the fruits and vegetables index rose 1.5 percent in November as the tomatoes index rose 11.5 percent, while the dairy and related products index fell 0.7 percent as cheese fell 2.6 percent. Over 12 months, fruits and vegetables are up 6.7 percent and food at home up 3.1 percent. AlphaGen read: grocery price changes in November were uneven by category rather than uniform.",
+   "source_name": "BLS, Consumer Price Index news release",
+   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+   "checked": "2026-12-14T13:45:00Z"
+  },
+  {
+   "id": "2026-12-14-cpi-nov-transportation-services-0p3-yoy-4p3-services-3p6",
+   "time": "2026-12-14T14:00:00Z",
+   "tag": "MACRO",
+   "headline": "BLS: Nov CPI transportation services +0.3%, +4.3% yoy; services less energy +3.6%",
+   "take": "The transportation services index rose 0.3 percent in November after gains of 0.8 percent in October and 0.6 percent in September, BLS said, and is up 4.3 percent over the 12 months ended in November. Services less energy services rose 0.3 percent on the month and 3.6 percent on the year, versus 2.9 percent for all items less food and energy. AlphaGen read: services inflation is running above the core rate, which includes goods.",
+   "source_name": "BLS, Consumer Price Index news release",
+   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+   "checked": "2026-12-14T13:45:00Z"
+  },
+  {
+   "id": "2026-12-14-ppi-oct-final-demand-goods-10p2-yoy-largest-since-oct-2022",
+   "time": "2026-12-14T14:09:00Z",
+   "tag": "MACRO",
+   "headline": "BLS: Oct PPI final demand goods +10.2% in 12 months, largest since Oct. 2022",
+   "take": "BLS reported the Producer Price Index for final demand goods rose 0.5 percent in October after a 2.5 percent rise in September, and is up 10.2 percent over the 12 months ended in October, the largest 12-month rise since 10.5 percent in October 2022. Final demand overall is up 6.5 percent on the year, and final demand less foods, energy, and trade services up 4.9 percent. AlphaGen read: the goods index is rising faster than the broader final-demand measure.",
+   "source_name": "BLS, Producer Price Index news release",
+   "source_url": "https://www.bls.gov/news.release/ppi.nr0.htm",
+   "checked": "2026-12-14T13:45:00Z"
+  },
+  {
+   "id": "2026-12-14-ppi-oct-truck-freight-3p9-transportation-warehousing-2p0",
+   "time": "2026-12-14T14:18:00Z",
+   "tag": "MACRO",
+   "headline": "BLS: Oct PPI truck freight prices +3.9%; transportation and warehousing services +2.0%",
+   "take": "BLS said final demand services rose 0.2 percent in October, the fifth consecutive advance, with three-fourths of the rise tied to a 2.0 percent increase in transportation and warehousing services. Over 80 percent of the services increase came from truck transportation of freight, which rose 3.9 percent, while margins for final demand trade services fell 0.2 percent. AlphaGen read: freight costs, not retail margins, drove the October services gain at the producer level.",
+   "source_name": "BLS, Producer Price Index news release",
+   "source_url": "https://www.bls.gov/news.release/ppi.nr0.htm",
+   "checked": "2026-12-14T13:45:00Z"
+  },
+  {
+   "id": "2026-12-14-cpi-nov-electricity-0p7-piped-gas-1p7-12m-3p7-3p5",
+   "time": "2026-12-14T14:27:00Z",
+   "tag": "ENERGY",
+   "headline": "BLS: Nov CPI electricity +0.7%, piped gas -1.7%; 12-month +3.7% and +3.5%",
+   "take": "The electricity index rose 0.7 percent in November, after 0.9 percent in October, while the utility (piped) natural gas service index fell 1.7 percent, BLS reported. Over the 12 months ending in November electricity is up 3.7 percent and natural gas up 3.5 percent. AlphaGen read: household utility prices moved opposite ways in November even as both are up on the year by a similar amount.",
+   "source_name": "BLS, Consumer Price Index news release",
+   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+   "checked": "2026-12-14T13:45:00Z"
+  },
   {
    "id": "2026-12-14-fed-note-iorb-4p15-onrrp-4p0-primary-credit-4p25-dec10",
    "time": "2026-12-14T12:46:00Z",
@@ -5015,66 +5075,6 @@
    "source_name": "European Central Bank",
    "source_url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
    "checked": "2026-12-06T20:39:33Z"
-  },
-  {
-   "id": "2026-12-06-boe-nov-hike-bank-rate-4pct-8-1-vote-cpi-3p5-sept",
-   "time": "2026-12-06T19:41:16Z",
-   "tag": "GLOBAL",
-   "headline": "BoE raised Bank Rate 0.25 pt to 4% on Nov. 5 in an 8–1 vote; Mann wanted 0.5",
-   "take": "The Bank of England's Monetary Policy Committee voted 8–1 in the meeting ending Nov. 4 to raise Bank Rate by 0.25 percentage point to 4%, with one member voting for 0.5 point to 4.25%. The summary says UK CPI inflation rose to 3.5% in September and is expected to rise to around 5% by the middle of next year. AlphaGen read: the committee's own projection of inflation near 5% by mid-2027 frames the Dec. 17 decision.",
-   "source_name": "Bank of England",
-   "source_url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/november-2026",
-   "checked": "2026-12-06T19:39:16Z"
-  },
-  {
-   "id": "2026-12-06-boe-next-mpc-dec-17-2027-dates-feb-4-mar-18",
-   "time": "2026-12-06T19:53:16Z",
-   "tag": "GLOBAL",
-   "headline": "BoE's next rate decision is Dec. 17; 2027 MPC dates start Feb. 4",
-   "take": "The Bank of England lists Thursday Dec. 17 as the next Monetary Policy Committee announcement, with Bank Rate currently 4%. Its confirmed 2027 dates are Feb. 4, Mar. 18, Apr. 29, Jun. 17, Jul. 29, Sep. 16, Nov. 4 and Dec. 16. AlphaGen read: Dec. 17 is the last scheduled UK rate decision of 2026.",
-   "source_name": "Bank of England",
-   "source_url": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates",
-   "checked": "2026-12-06T19:39:16Z"
-  },
-  {
-   "id": "2026-12-06-treasury-late-dec-auctions-20y-dec-22-frn-tips-dec-23-2y-5y-7y",
-   "time": "2026-12-06T20:05:16Z",
-   "tag": "DEBT",
-   "headline": "Treasury's late-December auctions: 20-year Dec. 22, 5-year TIPS Dec. 23, 2/5/7-year Dec. 28–29",
-   "take": "Treasury's tentative Q4 2026 schedule shows the 20-year bond reopening auctioning Tue Dec. 22 (settling Dec. 28), the 2-year FRN and 5-year TIPS reopenings Wed Dec. 23, the 2-year and 5-year notes Mon Dec. 28 and the 7-year note Tue Dec. 29, with the latter three settling Dec. 31. AlphaGen read: the 2-, 5- and 7-year notes land in the final week of the year.",
-   "source_name": "U.S. Department of the Treasury",
-   "source_url": "https://home.treasury.gov/system/files/221/TentativeAuctionScheduleQ42026.pdf",
-   "checked": "2026-12-06T19:39:16Z"
-  },
-  {
-   "id": "2026-12-06-fred-hy-oas-3p48-dec3-29bp-below-nov26-ig-0p93",
-   "time": "2026-12-06T20:17:16Z",
-   "tag": "CREDIT",
-   "headline": "FRED: high-yield spread 3.48% on Dec. 3, 29 bp below Nov. 26; IG 0.93%",
-   "take": "The ICE BofA US High Yield option-adjusted spread was 3.48% on Dec. 3, versus 3.77% on Nov. 26, a 29 basis point decline; the investment-grade spread was 0.93% versus 0.99%, down 6 basis points. AlphaGen read: both credit spreads narrowed over the week while the 10-year Treasury yield rose, so the move was in spreads, not just in the base rate.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis",
-   "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-   "checked": "2026-12-06T19:39:16Z"
-  },
-  {
-   "id": "2026-12-06-bea-q3-gdp-1p1pct-quarterly-rate-4p3-annualized-q2-2p2",
-   "time": "2026-12-06T17:45:00Z",
-   "tag": "MACRO",
-   "headline": "BEA: Q3 real GDP 4.3% annualized is 1.1% at a quarterly rate; Q2 was 2.2%",
-   "take": "In its Nov. 25 second estimate, BEA put third-quarter real GDP growth at a 4.3% annual rate, which its technical note states is 1.1% at a quarterly rate, up 0.9 percentage point from the advance estimate's 3.4%; second-quarter growth was 2.2%. AlphaGen read: the quarterly figure is the actual quarter-over-quarter gain behind the annualized headline, and the third estimate is due Dec. 23.",
-   "source_name": "U.S. Bureau of Economic Analysis",
-   "source_url": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026",
-   "checked": "2026-12-06T17:40:18Z"
-  },
-  {
-   "id": "2026-12-06-bls-oct-cpi-shelter-0p3-over-30pct-of-all-items-increase",
-   "time": "2026-12-06T18:08:00Z",
-   "tag": "MACRO",
-   "headline": "BLS: October shelter up 0.3%, over 30% of the 0.4% rise in CPI",
-   "take": "BLS's Nov. 10 release says the October CPI-U rose 0.4% seasonally adjusted, and the shelter index rose 0.3% (after 0.4% in September), accounting for over thirty percent of the monthly all-items increase. Owners' equivalent rent rose 0.3% and rent 0.2%. AlphaGen read: shelter is a line to watch in the November CPI due Dec. 10.",
-   "source_name": "U.S. Bureau of Labor Statistics",
-   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-   "checked": "2026-12-06T17:40:18Z"
   }
  ]
 }
