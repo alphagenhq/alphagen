@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-12T03:59:27Z",
+ "updated": "2026-12-14T11:04:09Z",
  "items": [
+  {
+   "id": "live-0001628280-26-078712-5.02",
+   "time": "2026-12-14T11:02:48Z",
+   "tag": "EQUITIES",
+   "live": true,
+   "headline": "Aflac reports an executive or board change",
+   "take": "Aflac reported a change among its officers or directors in an SEC filing (Form 8-K, Item 5.02). Filed 6:02 AM ET, Dec 14.",
+   "source_name": "SEC EDGAR, AFL Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/4977/000162828026078712/0001628280-26-078712-index.htm",
+   "ticker": "NYSE:AFL"
+  },
+  {
+   "id": "live-0001104659-26-136631-1.01",
+   "time": "2026-12-11T23:58:40Z",
+   "tag": "DEALS",
+   "live": true,
+   "headline": "Diamondback Energy discloses a material agreement",
+   "take": "Diamondback Energy reported entering a material definitive agreement in an SEC filing (Form 8-K, Item 1.01). Filed 6:58 PM ET, Dec 11.",
+   "source_name": "SEC EDGAR, FANG Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1539838/000110465926136631/0001104659-26-136631-index.htm",
+   "ticker": "NASDAQ:FANG"
+  },
   {
    "id": "live-0001437749-26-039534-1.01",
    "time": "2026-12-11T22:20:25Z",
@@ -3278,28 +3300,6 @@
    "source_name": "SEC EDGAR, AEP Form 8-K",
    "source_url": "https://www.sec.gov/Archives/edgar/data/4904/000000490426000069/0000004904-26-000069-index.htm",
    "ticker": "NASDAQ:AEP"
-  },
-  {
-   "id": "live-0001534701-26-000035-2.02",
-   "time": "2026-10-28T10:47:11Z",
-   "tag": "EARNINGS",
-   "live": true,
-   "headline": "Phillips 66 releases financial results",
-   "take": "Phillips 66 filed its results announcement with the SEC (Form 8-K, Item 2.02). Filed 6:47 AM ET, Oct 28. AlphaGen's breakdown follows on the Wire.",
-   "source_name": "SEC EDGAR, PSX Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1534701/000153470126000035/0001534701-26-000035-index.htm",
-   "ticker": "NYSE:PSX"
-  },
-  {
-   "id": "live-0001628280-26-067714-2.02",
-   "time": "2026-10-28T10:35:58Z",
-   "tag": "EARNINGS",
-   "live": true,
-   "headline": "AON releases financial results",
-   "take": "AON filed its results announcement with the SEC (Form 8-K, Item 2.02). Filed 6:35 AM ET, Oct 28. AlphaGen's breakdown follows on the Wire.",
-   "source_name": "SEC EDGAR, AON Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/315293/000162828026067714/0001628280-26-067714-index.htm",
-   "ticker": "NYSE:AON"
   }
  ]
 }
