@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-13T23:44:11Z",
+ "updated": "2026-12-14T00:44:14Z",
  "items": [
+  {
+   "id": "2026-12-13-bea-q3-deficits-taiwan-57p3b-china-41p0b",
+   "time": "2026-12-14T00:52:00Z",
+   "tag": "GLOBAL",
+   "headline": "BEA: Q3 trade deficit with Taiwan was $57.3B, ahead of China at $41.0B",
+   "take": "BEA and Census list third-quarter goods and services deficits, in billions of dollars, of $57.3 with Taiwan and $41.0 with China, against $81.1 with Mexico and $72.4 with Vietnam; South Korea was $29.6. Taiwan and China together come to $98.3 billion by our sum, and Taiwan's deficit is about 1.4 times China's. AlphaGen read: on this balance-of-payments measure the Taiwan gap in the quarter was larger than the China gap.",
+   "source_name": "U.S. Bureau of Economic Analysis and Census Bureau, U.S. International Trade in Goods and Services, October 2026",
+   "source_url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
+   "checked": "2026-12-14T00:44:14Z"
+  },
+  {
+   "id": "2026-12-13-bea-q3-deficits-germany-20p0b-india-17p0b-malaysia-16p0b-italy-14p9b",
+   "time": "2026-12-14T01:04:00Z",
+   "tag": "MACRO",
+   "headline": "BEA: Q3 deficits with Germany $20.0B, India $17.0B, Malaysia $16.0B, Italy $14.9B",
+   "take": "In the October trade release, BEA and Census list third-quarter goods and services deficits, in billions of dollars, with Germany (20.0), India (17.0), Malaysia (16.0) and Italy (14.9). Those four sum to $67.9 billion by our calculation. AlphaGen read: the middle tier of bilateral gaps in the quarter sits well below the $81.1 billion with Mexico and $72.4 billion with Vietnam.",
+   "source_name": "U.S. Bureau of Economic Analysis and Census Bureau, U.S. International Trade in Goods and Services, October 2026",
+   "source_url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
+   "checked": "2026-12-14T00:44:14Z"
+  },
+  {
+   "id": "2026-12-13-bea-q3-deficits-japan-8p8b-canada-8p7b-france-4p7b-israel-2p0b-eu-1p0b",
+   "time": "2026-12-14T01:16:00Z",
+   "tag": "GLOBAL",
+   "headline": "BEA: Q3 deficits with Japan $8.8B, Canada $8.7B, France $4.7B, Israel $2.0B, EU $1.0B",
+   "take": "BEA and Census list third-quarter goods and services deficits, in billions of dollars, with Japan (8.8), Canada (8.7), France (4.7), Israel (2.0) and the European Union (1.0). Together the five come to $25.2 billion by our sum. AlphaGen read: these are the smallest bilateral deficits on the quarterly list, and the EU figure at $1.0 billion is the smallest of the group.",
+   "source_name": "U.S. Bureau of Economic Analysis and Census Bureau, U.S. International Trade in Goods and Services, October 2026",
+   "source_url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
+   "checked": "2026-12-14T00:44:14Z"
+  },
+  {
+   "id": "2026-12-13-bea-q3-surpluses-hong-kong-8p4b-australia-7p8b-switzerland-5p3b-saudi-4p5b-belgium-2p4b",
+   "time": "2026-12-14T01:28:00Z",
+   "tag": "GLOBAL",
+   "headline": "BEA: Q3 trade surpluses with Hong Kong $8.4B, Australia $7.8B, Switzerland $5.3B",
+   "take": "BEA and Census list third-quarter goods and services surpluses, in billions of dollars, with Hong Kong (8.4), Australia (7.8), Switzerland (5.3), Saudi Arabia (4.5) and Belgium (2.4), which sum to $28.4 billion by our calculation. Adding the larger surpluses reported in the same release (Netherlands 28.0 through Singapore 11.0) gives $126.4 billion in listed surpluses against $374.5 billion in listed deficits. AlphaGen read: the listed surpluses cover about a third of the listed deficits.",
+   "source_name": "U.S. Bureau of Economic Analysis and Census Bureau, U.S. International Trade in Goods and Services, October 2026",
+   "source_url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
+   "checked": "2026-12-14T00:44:14Z"
+  },
   {
    "id": "2026-12-13-eia-alaska-in-state-refineries-supply-most-transport-fuel",
    "time": "2026-12-13T23:46:00Z",
@@ -5033,46 +5073,6 @@
    "source_name": "U.S. Bureau of Economic Analysis",
    "source_url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
    "checked": "2026-12-06T11:38:54Z"
-  },
-  {
-   "id": "2026-12-06-fred-henry-hub-3p14-dec1-14c-below-nov23-band-3p10-3p30",
-   "time": "2026-12-06T12:10:54Z",
-   "tag": "ENERGY",
-   "headline": "FRED: Henry Hub gas $3.14 on Dec. 1, 14 cents below Nov. 23; band $3.10–$3.30",
-   "take": "FRED shows the Henry Hub natural gas spot price at $3.14 per million Btu on Dec. 1, down 14 cents (4.3%) from $3.28 on Nov. 23. The six readings from Nov. 23 to Dec. 1 ranged from $3.10 on Nov. 30 to $3.30 on Nov. 24, a 20-cent band. AlphaGen read: gas was steady inside that band while Brent and WTI moved much more over the same stretch.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis",
-   "source_url": "https://fred.stlouisfed.org/series/DHHNGSP",
-   "checked": "2026-12-06T11:38:54Z"
-  },
-  {
-   "id": "2026-12-06-fred-initial-claims-181k-nov28-lowest-of-six-weeks",
-   "time": "2026-12-06T12:22:54Z",
-   "tag": "MACRO",
-   "headline": "FRED: initial jobless claims 181,000 in week of Nov. 28, lowest of six weekly readings",
-   "take": "FRED shows initial jobless claims of 181,000 for the week of Nov. 28, down from 191,000 the prior week, 14,000 below the Oct. 24 reading of 195,000 and 21,000 below the 202,000 readings of Nov. 7 and Nov. 14. It is the lowest of the six weekly readings from Oct. 24. AlphaGen read: a reading near the low end of this window points to few layoffs.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis",
-   "source_url": "https://fred.stlouisfed.org/series/ICSA",
-   "checked": "2026-12-06T11:38:54Z"
-  },
-  {
-   "id": "2026-12-06-bls-oct-ppi-final-demand-goods-0p5-foods-1p3-energy-minus-0p1",
-   "time": "2026-12-06T03:44:48Z",
-   "tag": "MACRO",
-   "headline": "BLS: October PPI final demand goods up 0.5% after 2.5%; foods +1.3%, energy -0.1%",
-   "take": "BLS says the PPI for final demand goods rose 0.5% in October after a 2.5% rise in September. Final demand foods increased 1.3% and final demand energy edged down 0.1%, while goods less foods and energy rose 0.5%, accounting for over 60% of the advance. AlphaGen read: October's goods gain was broad-based in core goods and food rather than energy, which was flat after September's surge.",
-   "source_name": "U.S. Bureau of Labor Statistics",
-   "source_url": "https://www.bls.gov/news.release/ppi.nr0.htm",
-   "checked": "2026-12-06T03:39:48Z"
-  },
-  {
-   "id": "2026-12-06-bls-oct-ppi-goods-detail-vegetables-gas-fuels-jet-fuel-up-diesel-pork-cars-down",
-   "time": "2026-12-06T03:57:48Z",
-   "tag": "MACRO",
-   "headline": "BLS: October PPI goods detail: vegetables, gas fuels, jet fuel up; diesel down 7.9%",
-   "take": "BLS product detail for October final demand goods shows basic organic chemicals up 3.9%, with fresh and dry vegetables, gas fuels, aeronautical, nautical and navigational instruments, jet fuel and processed young chickens also higher. Diesel fuel prices fell 7.9%, and pork and passenger cars also declined. AlphaGen read: within energy, jet fuel and gas fuels rose while diesel fell, which is why the energy index as a whole barely moved.",
-   "source_name": "U.S. Bureau of Labor Statistics",
-   "source_url": "https://www.bls.gov/news.release/ppi.nr0.htm",
-   "checked": "2026-12-06T03:39:48Z"
   }
  ]
 }
