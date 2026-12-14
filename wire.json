@@ -1,6 +1,59 @@
 {
- "updated": "2026-12-14T03:39:28Z",
+ "updated": "2026-12-14T11:39:06Z",
  "items": [
+  {
+   "id": "2026-12-14-bkr-sells-ssps-to-expro-3p5b",
+   "time": "2026-12-14T11:41:00Z",
+   "tag": "DEALS",
+   "headline": "Baker Hughes agrees to sell subsea and surface pressure unit to Expro in $3.5B deal",
+   "take": "Baker Hughes said in a Dec. 13 release that it signed a definitive agreement to sell its Subsea & Surface Pressure Systems business to Expro, in a transaction valued at approximately $3.5 billion that includes approximately $1.9 billion in total cash proceeds. Baker Hughes would retain approximately 47% ownership of the combined offshore technology and services company, and the release states the price is approximately 7x SSPS's 2026 expected EBITDA. AlphaGen read: taking about 47% of the buyer in stock means Baker Hughes is exiting the unit as an operator while keeping exposure to its results.",
+   "source_name": "Baker Hughes press release (GlobeNewswire)",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/14/3420393/0/en/baker-hughes-advances-portfolio-transformation-with-3-5-billion-agreement-to-sell-subsea-surface-pressure-systems-business-to-expro.html",
+   "ticker": "NASDAQ:BKR",
+   "checked": "2026-12-14T11:39:06Z"
+  },
+  {
+   "id": "2026-12-14-bkr-expro-consideration-cash-preferred-shares",
+   "time": "2026-12-14T11:49:00Z",
+   "tag": "DEALS",
+   "headline": "Baker Hughes-Expro deal: $1.925B cash, $350M preferred, 98.9M Expro shares",
+   "take": "Per the release, consideration is approximately $1.925 billion in cash ($1.7 billion at closing and $225 million paid in four quarterly installments beginning 180 days after closing), $350 million stated value of senior redeemable preferred equity with a 9.5% annual dividend and 10-year maturity, and approximately 98.9 million Expro ordinary shares valued at $1.225 billion. The components sum to $3.5 billion by AlphaGen calculation, and the total is subject to customary purchase price adjustments. AlphaGen read: roughly 35% of the headline value is stock in the buyer, so the final value to Baker Hughes depends partly on how the combined company performs.",
+   "source_name": "Baker Hughes press release (GlobeNewswire)",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/14/3420393/0/en/baker-hughes-advances-portfolio-transformation-with-3-5-billion-agreement-to-sell-subsea-surface-pressure-systems-business-to-expro.html",
+   "ticker": "NYSE:XPRO",
+   "checked": "2026-12-14T11:39:06Z"
+  },
+  {
+   "id": "2026-12-14-bkr-expro-close-2h-2027-leverage-target-1p5x",
+   "time": "2026-12-14T11:57:00Z",
+   "tag": "DEALS",
+   "headline": "Baker Hughes: Expro deal expected to close 2H 2027; cash eyed for 1.5x leverage goal",
+   "take": "The release says the deal is expected to close in the second half of 2027, subject to customary conditions including Expro shareholder approval and applicable regulatory approvals, and was unanimously approved by both boards. Baker Hughes said cash proceeds are expected to support progress toward a leverage target of 1.5x or below by the second half of 2028, and it may nominate up to three independent directors to Expro's seven-person board. AlphaGen read: the long timeline to closing leaves the deal exposed to approval and integration risks the release itself flags.",
+   "source_name": "Baker Hughes press release (GlobeNewswire)",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/14/3420393/0/en/baker-hughes-advances-portfolio-transformation-with-3-5-billion-agreement-to-sell-subsea-surface-pressure-systems-business-to-expro.html",
+   "ticker": "NASDAQ:BKR",
+   "checked": "2026-12-14T11:39:06Z"
+  },
+  {
+   "id": "2026-12-14-snb-holds-0pct-willing-fx-market-dec10",
+   "time": "2026-12-14T12:05:00Z",
+   "tag": "GLOBAL",
+   "headline": "SNB holds policy rate at 0% on Dec. 10, says it is willing to act in FX market",
+   "take": "The Swiss National Bank left its policy rate unchanged at 0% in its Dec. 10 assessment, with the discount on sight deposits above the threshold unchanged at 0.25 percentage points. It said it is willing to be active in the foreign exchange market as necessary to ensure appropriate monetary conditions, and that it is closely monitoring inflation pressure, including second-round effects. AlphaGen read: the SNB paired a no-change decision with explicit language about inflation vigilance and the FX tool.",
+   "source_name": "Swiss National Bank",
+   "source_url": "https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20261210",
+   "checked": "2026-12-14T11:39:06Z"
+  },
+  {
+   "id": "2026-12-14-snb-inflation-1p4-nov-forecast-0p7-0p9-0p9",
+   "time": "2026-12-14T12:13:00Z",
+   "tag": "GLOBAL",
+   "headline": "SNB: Swiss inflation rose to 1.4% in November; forecast 0.7% 2026, 0.9% in 2027 and 2028",
+   "take": "The SNB said Swiss inflation rose from 0.8% in August to 1.4% in November, driven mainly by oil products. Its conditional forecast, which assumes a 0% policy rate over the whole horizon, is for average annual inflation of 0.7% in 2026, 0.9% in 2027 and 0.9% in 2028, and it expects GDP growth of 1.7% in 2026 and around 1.5% in 2027. AlphaGen read: the SNB names Middle East energy prices as an upside risk to inflation while its forecast stays within the price stability range.",
+   "source_name": "Swiss National Bank",
+   "source_url": "https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20261210",
+   "checked": "2026-12-14T11:39:06Z"
+  },
   {
    "id": "2026-12-14-fred-regular-gasoline-down-every-week-since-nov-2-3p464",
    "time": "2026-12-14T03:44:00Z",
@@ -5023,56 +5076,6 @@
    "source_name": "U.S. Bureau of Labor Statistics",
    "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
    "checked": "2026-12-06T16:45:37Z"
-  },
-  {
-   "id": "2026-12-06-bls-oct-cpi-medical-care-commodities-0p5-first-rise-in-table",
-   "time": "2026-12-06T17:07:37Z",
-   "tag": "MACRO",
-   "headline": "BLS: October CPI medical care commodities up 0.5% after six straight declines",
-   "take": "BLS Table A shows medical care commodities, a not seasonally adjusted series, rose 0.5% in October after falling in each of the prior six months shown (April -0.4%, May -0.7%, June -0.2%, July -0.6%, August -0.2%, September -0.7%). The prescription drugs index rose 0.3% and the overall medical care index 0.3%. AlphaGen read: October ended a half-year slide in this goods category, though one month is not a trend.",
-   "source_name": "U.S. Bureau of Labor Statistics",
-   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-   "checked": "2026-12-06T16:45:37Z"
-  },
-  {
-   "id": "2026-12-06-fred-case-shiller-national-sep-two-straight-declines-0p4pct-below-july",
-   "time": "2026-12-06T17:17:37Z",
-   "tag": "HOUSING",
-   "headline": "FRED: Case-Shiller national home price index fell in Aug. and Sept., 0.4% below July",
-   "take": "The Case-Shiller U.S. National Home Price Index (not seasonally adjusted, via FRED) read 335.754 in September, down 0.3% from 336.779 in August, which was itself 0.1% below July's 337.204. September sits 0.4% below July, the highest reading of 2026 in the series. AlphaGen read: the index rose each month from February through July before the two declines; because it is not seasonally adjusted, small monthly moves carry less weight.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis",
-   "source_url": "https://fred.stlouisfed.org/series/CSUSHPINSA",
-   "checked": "2026-12-06T16:45:37Z"
-  },
-  {
-   "id": "2026-12-06-bea-county-gdp-medium-small-counties-403-up-1592-up",
-   "time": "2026-12-06T15:48:00Z",
-   "tag": "MACRO",
-   "headline": "BEA: 2025 real GDP rose in 403 of 478 mid-size counties, 1,592 of 2,487 small ones",
-   "take": "BEA's Dec. 2 county release shows real GDP rose in 403 medium counties (100,000–500,000 people), fell in 67 and was unchanged in 8, versus 1,592 up, 868 down and 27 unchanged among small counties (under 100,000). Medium-county changes ran from +11.8% (Franklin County, WA) to -11.5% (Grant County, WA); small-county changes from +127.2% (Esmeralda County, NV) to -32.4% (Haskell County, KS). AlphaGen read: the share of counties with growth was about 84% for medium (403 of 478) and 64% for small (1,592 of 2,487), our calculation.",
-   "source_name": "U.S. Bureau of Economic Analysis",
-   "source_url": "https://www.bea.gov/news/2026/gdp-county-and-personal-income-county-2025",
-   "checked": "2026-12-06T15:40:12Z"
-  },
-  {
-   "id": "2026-12-06-bea-county-personal-income-2025-maui-21p7-pinal-8p5",
-   "time": "2026-12-06T15:59:00Z",
-   "tag": "MACRO",
-   "headline": "BEA: 2025 county personal income led by Maui +21.7%, Pinal +8.5% among larger counties",
-   "take": "BEA's county data for 2025 show personal income rose in 3,087 counties and fell in 28. Among medium counties (100,000–500,000 people) growth ranged from 21.7% (Maui plus Kalawao County, HI) to 1.6% (Blackhawk County, IA); among large counties (over 500,000) from 8.5% (Pinal County, AZ) to 2.8% (Polk County, IA). AlphaGen read: the 28 declines fall in the small-county group, where changes ran from +49.5% (Cochran County, TX) to -16.9% (Haskell County, KS).",
-   "source_name": "U.S. Bureau of Economic Analysis",
-   "source_url": "https://www.bea.gov/news/2026/gdp-county-and-personal-income-county-2025",
-   "checked": "2026-12-06T15:40:12Z"
-  },
-  {
-   "id": "2026-12-06-bea-oct-income-medicare-rebate-one-time-dividends-led-assets",
-   "time": "2026-12-06T16:10:00Z",
-   "tag": "MACRO",
-   "headline": "BEA: October income gain included one-time Medicare premium rebate payments",
-   "take": "BEA said October personal income rose $201.8 billion (0.7%), and that the increase in government social benefits was led by other social benefits, primarily one-time payments tied to the Medicare Improvement Fund premium rebate. Within income receipts on assets, the increase was led by personal dividend income, based on data from publicly traded companies. AlphaGen read: part of the October income gain was a one-time transfer, a point to keep in mind when comparing it with the 0.3% September rise.",
-   "source_name": "U.S. Bureau of Economic Analysis",
-   "source_url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
-   "checked": "2026-12-06T15:40:12Z"
   }
  ]
 }
