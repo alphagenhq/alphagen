@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-14T11:39:06Z",
+ "updated": "2026-12-14T15:44:05Z",
  "items": [
+  {
+   "id": "2026-12-14-atlanticus-axiom-bank",
+   "time": "2026-12-14T13:30:00Z",
+   "type": "M&A",
+   "headline": "Atlanticus agrees to acquire Axiom Bancshares, parent of Axiom Bank, in all-stock deal",
+   "parties": "Acquirer: Atlanticus Holdings Corporation; Target: Axiom Bancshares, Inc. (parent of Axiom Bank, N.A.)",
+   "value": null,
+   "value_text": "All-stock at Axiom's aggregate book value ($87.2 million as of Sept. 30, 2026)",
+   "status": "Announced",
+   "announced": "2026-12-14",
+   "sector": "Consumer Finance",
+   "take": "Atlanticus announced an all-stock agreement to acquire Axiom Bancshares at a price equal to Axiom's aggregate book value, with Axiom holding approximately $716 million in assets on Sept. 30, 2026. The release lists OCC, Federal Reserve and shareholder approvals as conditions and states no closing date.",
+   "source_name": "Atlanticus Holdings press release (GlobeNewswire)",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/14/3420704/0/en/atlanticus-announces-agreement-to-acquire-axiom-bank.html",
+   "tickers": [
+    "NASDAQ:ATLC"
+   ],
+   "checked": "2026-12-14T15:44:05Z"
+  },
   {
    "id": "2026-12-13-baker-hughes-expro-ssps",
    "time": "2026-12-14T11:41:00Z",
