@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-14T01:45:15Z",
+ "updated": "2026-12-14T02:38:41Z",
  "items": [
+  {
+   "id": "2026-12-14-fred-retail-sales-oct-748p2b-up-6p8-yoy",
+   "time": "2026-12-14T02:50:00Z",
+   "tag": "MACRO",
+   "headline": "FRED: October retail and food services sales $748.2B, up 6.8% from a year earlier",
+   "take": "Advance retail and food services sales were $748.22 billion in October, up from $746.64 billion in September (+0.2%) and from $700.43 billion in October 2025 (+6.8%), by AlphaGen calculation on the FRED series. AlphaGen read: the 12-month gain in nominal sales is the figure to compare with the November retail sales release due Dec. 16.",
+   "source_name": "U.S. Census Bureau via FRED (RSAFS)",
+   "source_url": "https://fred.stlouisfed.org/series/RSAFS",
+   "checked": "2026-12-14T02:38:41Z"
+  },
+  {
+   "id": "2026-12-14-fred-copper-oct-14508-up-35-yoy",
+   "time": "2026-12-14T03:02:00Z",
+   "tag": "COMMODITIES",
+   "headline": "IMF via FRED: copper averaged $14,508 a tonne in October, up 35.1% from a year earlier",
+   "take": "Global copper averaged $14,507.97 a tonne in October, up from $14,473.06 in September (+0.2%) and from $10,739.92 in October 2025 (+35.1%), by AlphaGen calculation. The monthly average has risen from $13,512.16 in May. AlphaGen read: copper held its gain in October even as aluminum fell 6.6% on the month.",
+   "source_name": "International Monetary Fund via FRED (PCOPPUSDM)",
+   "source_url": "https://fred.stlouisfed.org/series/PCOPPUSDM",
+   "checked": "2026-12-14T02:38:41Z"
+  },
+  {
+   "id": "2026-12-14-fred-maize-oct-217-down-8p4-month",
+   "time": "2026-12-14T03:14:00Z",
+   "tag": "COMMODITIES",
+   "headline": "IMF via FRED: maize averaged $216.92 a tonne in October, down 8.4% on the month",
+   "take": "Global maize averaged $216.92 a tonne in October, down from $236.92 in September (-8.4%) but above $198.02 in October 2025 (+9.5%), by AlphaGen calculation. AlphaGen read: maize joined wheat, which fell 11.9% in October, in a monthly pullback, though both comparisons with last year remain positive for maize.",
+   "source_name": "International Monetary Fund via FRED (PMAIZMTUSDM)",
+   "source_url": "https://fred.stlouisfed.org/series/PMAIZMTUSDM",
+   "checked": "2026-12-14T02:38:41Z"
+  },
+  {
+   "id": "2026-12-14-fred-sloos-ci-large-firms-net-1p7-tightening",
+   "time": "2026-12-14T03:26:00Z",
+   "tag": "CREDIT",
+   "headline": "Fed survey via FRED: net 1.7% of banks tightened C&I loan standards for large firms",
+   "take": "The Senior Loan Officer survey series for commercial and industrial loans to large and middle-market firms shows a net 1.7% of domestic banks tightening standards in the latest reading, dated Oct. 1, 2026, from 0.0% in July, 8.1% in April and 5.3% in January. AlphaGen read: the net share has stayed in single digits through 2026, far below the 33.9% recorded in October 2023.",
+   "source_name": "Federal Reserve Board, Senior Loan Officer Opinion Survey, via FRED (DRTSCILM)",
+   "source_url": "https://fred.stlouisfed.org/series/DRTSCILM",
+   "checked": "2026-12-14T02:38:41Z"
+  },
+  {
+   "id": "2026-12-14-fred-indpro-oct-102p24-up-1p7-yoy",
+   "time": "2026-12-14T03:38:00Z",
+   "tag": "MACRO",
+   "headline": "FRED: industrial production index 102.24 in October, up 1.7% from a year earlier",
+   "take": "The industrial production index was 102.2421 in October, down 0.4% from 102.6785 in September but up 1.7% from 100.5732 in October 2025, by AlphaGen calculation. AlphaGen read: the monthly dip leaves output higher than a year earlier; the November reading is due with the Dec. 16 release.",
+   "source_name": "Federal Reserve Board via FRED (INDPRO)",
+   "source_url": "https://fred.stlouisfed.org/series/INDPRO",
+   "checked": "2026-12-14T02:38:41Z"
+  },
   {
    "id": "2026-12-14-cook-fed-widens-outreach-markets-labor-unions-community-groups-scholars",
    "time": "2026-12-14T01:48:00Z",
@@ -5023,56 +5073,6 @@
    "source_name": "FRED, Federal Reserve Bank of St. Louis (Federal Reserve Board data)",
    "source_url": "https://fred.stlouisfed.org/series/DTWEXBGS",
    "checked": "2026-12-06T14:39:48Z"
-  },
-  {
-   "id": "2026-12-06-30y-yield-2026-range",
-   "time": "2026-12-06T15:28:00Z",
-   "tag": "RATES",
-   "headline": "FRED: 30-year Treasury 5.42% on Dec. 3, 25 bp below Oct. 7 high; 69 bp above a year ago",
-   "take": "The 30-year constant-maturity Treasury yield (DGS30) was 5.42% on Dec. 3. That compares with a 2026 high of 5.67% on Oct. 7, a 2026 low of 4.64% on Feb. 27 and 4.73% on Dec. 3, 2025. AlphaGen read: the long end has retraced about one-quarter of the climb from the February low to the October peak, but remains well above year-ago levels.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis",
-   "source_url": "https://fred.stlouisfed.org/series/DGS30",
-   "checked": "2026-12-06T14:39:48Z"
-  },
-  {
-   "id": "2026-12-06-fed-cook-speaks-dec-11-230pm-financial-stability-nyabe",
-   "time": "2026-12-06T13:56:00Z",
-   "tag": "FED",
-   "headline": "Fed's Cook to speak Dec. 11 at 2:15 p.m. on financial stability analysis",
-   "take": "The Federal Reserve Board's December calendar lists a speech by Governor Lisa D. Cook titled \"Continuous Improvement in Financial Stability Analysis\" on Dec. 11 at 2:15 p.m., at a conversation hosted by the New York Association for Business Economics in New York. It falls two days after the Dec. 8-9 FOMC meeting. AlphaGen read: the topic points to financial-stability monitoring rather than the policy decision itself.",
-   "source_name": "Federal Reserve Board",
-   "source_url": "https://www.federalreserve.gov/newsevents/2026-December.htm",
-   "checked": "2026-12-06T13:39:40Z"
-  },
-  {
-   "id": "2026-12-06-fed-waller-payments-discussion-dec-11-atlantic-council-miami",
-   "time": "2026-12-06T14:03:00Z",
-   "tag": "FED",
-   "headline": "Fed's Waller on payments panel Dec. 11 at 2:00 p.m. in Miami",
-   "take": "The Federal Reserve Board's December calendar lists a discussion on \"Payments\" with Governor Christopher J. Waller on Dec. 11 at 2:00 p.m., at the Atlantic Council's 2026 Transatlantic Forum on GeoEconomics in Miami. The Board also finalized a rule on Dec. 1 letting banks and credit unions use intermediaries to move funds through FedNow. AlphaGen read: payments policy is in the Fed's public calendar the same week as the FOMC aftermath.",
-   "source_name": "Federal Reserve Board",
-   "source_url": "https://www.federalreserve.gov/newsevents/2026-December.htm",
-   "checked": "2026-12-06T13:39:40Z"
-  },
-  {
-   "id": "2026-12-06-fed-calendar-g19-consumer-credit-dec-7-3pm-z1-dec-10-noon",
-   "time": "2026-12-06T14:12:00Z",
-   "tag": "FED",
-   "headline": "Fed calendar: G.19 consumer credit Dec. 7 at 3:00 p.m.; Z.1 Dec. 10 at noon",
-   "take": "The Federal Reserve Board's December statistical calendar lists the G.19 Consumer Credit release on Dec. 7 at 3:00 p.m. and the Z.1 Financial Accounts of the United States on Dec. 10 at 12:00 p.m. It lists the H.15 Selected Interest Rates daily at 4:15 p.m. and the H.4.1 balance sheet release at 4:30 p.m. on Thursdays. AlphaGen read: the week combines household borrowing and balance-sheet data with the FOMC meeting on Dec. 8-9.",
-   "source_name": "Federal Reserve Board",
-   "source_url": "https://www.federalreserve.gov/newsevents/2026-December.htm",
-   "checked": "2026-12-06T13:39:40Z"
-  },
-  {
-   "id": "2026-12-06-fed-calendar-fomc-minutes-dec-30-2pm-g17-dec-16-scoos-dec-17",
-   "time": "2026-12-06T14:21:00Z",
-   "tag": "FED",
-   "headline": "Fed calendar: FOMC minutes Dec. 30; industrial production Dec. 16 at 9:15 a.m.",
-   "take": "The Federal Reserve Board's December calendar lists the minutes of the Dec. 8-9 FOMC meeting for Dec. 30 at 2:00 p.m. It also lists G.17 Industrial Production and Capacity Utilization on Dec. 16 at 9:15 a.m. and the Senior Credit Officer Opinion Survey on Dealer Financing Terms on Dec. 17 at 2:00 p.m. AlphaGen read: the minutes arrive 21 days after the meeting, after the year-end holiday week begins.",
-   "source_name": "Federal Reserve Board",
-   "source_url": "https://www.federalreserve.gov/newsevents/2026-December.htm",
-   "checked": "2026-12-06T13:39:40Z"
   }
  ]
 }
