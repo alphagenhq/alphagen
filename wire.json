@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-14T02:38:41Z",
+ "updated": "2026-12-14T03:39:28Z",
  "items": [
+  {
+   "id": "2026-12-14-fred-regular-gasoline-down-every-week-since-nov-2-3p464",
+   "time": "2026-12-14T03:44:00Z",
+   "tag": "ENERGY",
+   "headline": "FRED: regular gasoline fell every week since Nov. 2, to $3.464 a gallon on Dec. 7",
+   "take": "The weekly U.S. regular gasoline price was $3.464 a gallon on Dec. 7, down from $3.505 on Nov. 30 and $4.153 on Nov. 2, a drop of $0.689 (16.6%) across five consecutive weekly declines, by AlphaGen calculation on the FRED series. AlphaGen read: the pump-price decline since early November is the energy leg of the cooling that showed up in the November CPI gasoline index.",
+   "source_name": "U.S. Energy Information Administration via FRED (GASREGW)",
+   "source_url": "https://fred.stlouisfed.org/series/GASREGW",
+   "checked": "2026-12-14T03:39:28Z"
+  },
+  {
+   "id": "2026-12-14-fred-initial-claims-193k-dec5-down-17p9-yoy",
+   "time": "2026-12-14T03:55:00Z",
+   "tag": "MACRO",
+   "headline": "FRED: initial jobless claims 193,000 in week ended Dec. 5, down 17.9% from a year earlier",
+   "take": "Seasonally adjusted initial claims for unemployment insurance were 193,000 in the week ended Dec. 5, versus 235,000 in the week ended Dec. 6, 2025, a decline of 17.9% by AlphaGen calculation on the FRED series. AlphaGen read: claims remain well below year-ago levels even as November payrolls were essentially unchanged.",
+   "source_name": "U.S. Department of Labor via FRED (ICSA)",
+   "source_url": "https://fred.stlouisfed.org/series/ICSA",
+   "checked": "2026-12-14T03:39:28Z"
+  },
+  {
+   "id": "2026-12-14-fred-30y-minus-10y-37bp-dec10-vs-65bp-year-ago",
+   "time": "2026-12-14T04:06:00Z",
+   "tag": "RATES",
+   "headline": "FRED: 30-year minus 10-year Treasury yield gap 37 bp on Dec. 10, from 34 bp a week earlier",
+   "take": "The 30-year constant-maturity Treasury yield was 5.30% and the 10-year 4.93% on Dec. 10, a gap of 37 basis points; on Dec. 3 it was 5.42% and 5.08% (34 bp), and on Dec. 10, 2025 it was 4.78% and 4.13% (65 bp), by AlphaGen calculation on the FRED series. AlphaGen read: the long end still pays more than the 10-year, but the extra yield for holding 30-year paper is well below where it stood a year ago.",
+   "source_name": "Board of Governors of the Federal Reserve System via FRED (DGS30, DGS10)",
+   "source_url": "https://fred.stlouisfed.org/series/DGS30",
+   "checked": "2026-12-14T03:39:28Z"
+  },
+  {
+   "id": "2026-12-14-fred-henry-hub-3p09-dec8-down-40p5-yoy",
+   "time": "2026-12-14T04:17:00Z",
+   "tag": "ENERGY",
+   "headline": "FRED: Henry Hub natural gas $3.09 per million Btu on Dec. 8, down 40.5% from a year earlier",
+   "take": "The Henry Hub spot price was $3.09 per million Btu on Dec. 8, against $5.19 on Dec. 8, 2025, a decline of 40.5% by AlphaGen calculation on the FRED series. AlphaGen read: gas is far cheaper than a year ago even though the Dec. 8 reading rebounded from $2.54 on Dec. 4 and Dec. 7.",
+   "source_name": "U.S. Energy Information Administration via FRED (DHHNGSP)",
+   "source_url": "https://fred.stlouisfed.org/series/DHHNGSP",
+   "checked": "2026-12-14T03:39:28Z"
+  },
+  {
+   "id": "2026-12-14-fred-broad-dollar-index-up-3p2-yoy-euro-1p0841-vs-1p1659",
+   "time": "2026-12-14T04:28:00Z",
+   "tag": "FX",
+   "headline": "FRED: broad dollar index up 3.2% from a year earlier on Dec. 4; euro at $1.0841 vs $1.1659",
+   "take": "The Federal Reserve's nominal broad dollar index was 124.5892 on Dec. 4, versus 120.6766 on Dec. 4, 2025, an increase of 3.2% by AlphaGen calculation on the FRED series. The euro bought $1.0841 on Dec. 4 against $1.1659 a year earlier (-7.0%). AlphaGen read: the dollar's year-on-year strength against the euro is wider than its gain against the broad basket of trading partners.",
+   "source_name": "Board of Governors of the Federal Reserve System via FRED (DTWEXBGS, DEXUSEU)",
+   "source_url": "https://fred.stlouisfed.org/series/DTWEXBGS",
+   "checked": "2026-12-14T03:39:28Z"
+  },
   {
    "id": "2026-12-14-fred-retail-sales-oct-748p2b-up-6p8-yoy",
    "time": "2026-12-14T02:50:00Z",
@@ -5023,56 +5073,6 @@
    "source_name": "U.S. Bureau of Economic Analysis",
    "source_url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
    "checked": "2026-12-06T15:40:12Z"
-  },
-  {
-   "id": "2026-12-06-bea-q3-gdp-acceleration-investment-government-exports-drag",
-   "time": "2026-12-06T16:21:00Z",
-   "tag": "MACRO",
-   "headline": "BEA: Q3 GDP acceleration came from investment and government; exports fell",
-   "take": "BEA's second estimate, released Nov. 25, puts third-quarter real GDP at a 4.3% annual rate versus 2.2% in the second quarter. BEA said the acceleration primarily reflected an acceleration in investment and an upturn in government spending, partly offset by a downturn in exports, and that imports, a subtraction in the GDP calculation, increased more than in the second quarter. AlphaGen read: the next update is the third estimate on Dec. 23 at 8:30 a.m. EST.",
-   "source_name": "U.S. Bureau of Economic Analysis",
-   "source_url": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026",
-   "checked": "2026-12-06T15:40:12Z"
-  },
-  {
-   "id": "2026-12-06-core-pce-3m-annualized",
-   "time": "2026-12-06T14:50:00Z",
-   "tag": "MACRO",
-   "headline": "FRED: core PCE price index up 3.6% annualized over three months to October",
-   "take": "The core PCE price index (PCEPILFE) rose from 130.148 in July to 131.312 in October, a 3.6% annualized pace, versus 2.3% annualized over the prior three months (April to July). It is 3.3% above October 2025 (127.165). AlphaGen read: the recent pace is running above the year-over-year rate, the same pattern the core CPI shows over the same window (3.7% annualized).",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis (BEA data)",
-   "source_url": "https://fred.stlouisfed.org/series/PCEPILFE",
-   "checked": "2026-12-06T14:39:48Z"
-  },
-  {
-   "id": "2026-12-06-ip-oct-yoy",
-   "time": "2026-12-06T14:58:00Z",
-   "tag": "MACRO",
-   "headline": "FRED: industrial production 1.7% above a year earlier in October, 0.4% below September's peak",
-   "take": "The industrial production index (INDPRO) was 102.242 in October, up 1.7% from 100.573 in October 2025 and down 0.4% from 102.679 in September, which was the highest reading of the past 12 months. The index was 100.333 in January 2026. AlphaGen read: output is higher on the year, but the October dip left it below September's level.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis (Federal Reserve Board data)",
-   "source_url": "https://fred.stlouisfed.org/series/INDPRO",
-   "checked": "2026-12-06T14:39:48Z"
-  },
-  {
-   "id": "2026-12-06-housing-starts-permits-yoy",
-   "time": "2026-12-06T15:08:00Z",
-   "tag": "HOUSING",
-   "headline": "FRED: October housing starts 2.8% above a year ago; permits 8.5% below",
-   "take": "Housing starts (HOUST) were 1.309M annualized in October versus 1.273M in October 2025, up 2.8%. Permits (PERMIT) were 1.297M versus 1.418M a year earlier, down 8.5%. AlphaGen read: starts have recovered from September's 1.191M, but the permit gap on the year points to a weaker pipeline of future starts.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis (Census Bureau data)",
-   "source_url": "https://fred.stlouisfed.org/series/HOUST",
-   "checked": "2026-12-06T14:39:48Z"
-  },
-  {
-   "id": "2026-12-06-usd-broad-index-2026-range",
-   "time": "2026-12-06T15:18:00Z",
-   "tag": "FX",
-   "headline": "FRED: Fed broad dollar index 123.99 on Nov. 27, 5.6% above its Jan. 29 low",
-   "take": "The Federal Reserve's nominal broad dollar index (DTWEXBGS) was 123.988 on Nov. 27, up 5.6% from the 2026 low of 117.440 on Jan. 29 and 2.3% above 121.244 on Nov. 26, 2025. The 2026 high so far is 124.103 on Nov. 25. AlphaGen read: the dollar sits within 0.12 index points of that high.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis (Federal Reserve Board data)",
-   "source_url": "https://fred.stlouisfed.org/series/DTWEXBGS",
-   "checked": "2026-12-06T14:39:48Z"
   }
  ]
 }
