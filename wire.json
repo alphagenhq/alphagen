@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-14T00:44:14Z",
+ "updated": "2026-12-14T01:45:15Z",
  "items": [
+  {
+   "id": "2026-12-14-cook-fed-widens-outreach-markets-labor-unions-community-groups-scholars",
+   "time": "2026-12-14T01:48:00Z",
+   "tag": "FED",
+   "headline": "Cook: Fed stability work to draw on markets, unions, community groups, scholars",
+   "take": "In a Dec. 11 speech to the New York Association for Business Economics, Governor Lisa Cook said she sees a role for greater engagement with the public and meets with market participants, business owners, labor unions, community groups and scholars doing financial-stability research. She said market participants can explain emerging practices or products that matter for stability, and academic researchers may point to new data sources that help close data gaps. AlphaGen read: the Fed is presenting outside input as a way to improve its monitoring of opaque corners of the financial system.",
+   "source_name": "Federal Reserve Board, Governor Lisa D. Cook speech, \"Continuous Improvement in Financial Stability Analysis\", Dec. 11, 2026",
+   "source_url": "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm",
+   "checked": "2026-12-14T01:45:15Z"
+  },
+  {
+   "id": "2026-12-14-cook-fsr-near-term-risks-weaker-business-sector-corporate-asset-prices-ai-financing-box",
+   "time": "2026-12-14T02:02:00Z",
+   "tag": "FED",
+   "headline": "Cook: stability report weighs strains if business sector weakens, asset prices fall",
+   "take": "Governor Cook said the latest Financial Stability Report's near-term-risks section discussed potential strains from a material weakening in the business sector and related declines in corporate asset prices, reflecting the substantial role of business fixed investment as a driver of U.S. growth this year. She said the report also covered cyber-related risks, including those deepened by advanced models and agentic systems, and included a box on complex AI financing arrangements and increased leverage tied to the buildout. AlphaGen read: the Fed is linking AI-related investment to both growth and financial-stability risk.",
+   "source_name": "Federal Reserve Board, Governor Lisa D. Cook speech, \"Continuous Improvement in Financial Stability Analysis\", Dec. 11, 2026",
+   "source_url": "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm",
+   "checked": "2026-12-14T01:45:15Z"
+  },
+  {
+   "id": "2026-12-14-cook-fsr-boxes-ai-financing-latest-private-credit-may-report",
+   "time": "2026-12-14T02:16:00Z",
+   "tag": "FED",
+   "headline": "Cook: stability reports use boxes on risks: AI financing now, private credit in May",
+   "take": "Governor Cook said the Financial Stability Report uses boxes to point to specific trends, sectors and events that could precipitate and amplify shocks. She said the latest report's box covered complex AI financing arrangements, while the May report had a box on developments in private credit, which she described as a frequently cited risk in the survey conducted at that time. AlphaGen read: the Fed rotates its spotlight to whatever market contacts cite most, so a topic's appearance in a box signals what the survey is surfacing.",
+   "source_name": "Federal Reserve Board, Governor Lisa D. Cook speech, \"Continuous Improvement in Financial Stability Analysis\", Dec. 11, 2026",
+   "source_url": "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm",
+   "checked": "2026-12-14T01:45:15Z"
+  },
+  {
+   "id": "2026-12-14-cook-may-21-2027-conference-format-policymakers-panel-fireside-chat-junior-researchers",
+   "time": "2026-12-14T02:30:00Z",
+   "tag": "FED",
+   "headline": "Cook: Fed's May 2027 stability conference to have policymakers' panel, industry chat",
+   "take": "Governor Cook said the format of the Board's May 21, 2027 financial stability conference will include presentations from leaders in the field, an opportunity for junior researchers to present, a policymakers' panel and a fireside chat with representatives from industry. She said the Board is developing the program, including outreach for presenters and panelists, and that the conference will aim to test ideas and learn the data gaps scenarios reveal. AlphaGen read: the program is still being built, so the speakers and agenda are not yet set.",
+   "source_name": "Federal Reserve Board, Governor Lisa D. Cook speech, \"Continuous Improvement in Financial Stability Analysis\", Dec. 11, 2026",
+   "source_url": "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm",
+   "checked": "2026-12-14T01:45:15Z"
+  },
   {
    "id": "2026-12-13-bea-q3-deficits-taiwan-57p3b-china-41p0b",
    "time": "2026-12-14T00:52:00Z",
@@ -5033,46 +5073,6 @@
    "source_name": "Federal Reserve Board",
    "source_url": "https://www.federalreserve.gov/newsevents/2026-December.htm",
    "checked": "2026-12-06T13:39:40Z"
-  },
-  {
-   "id": "2026-12-06-bls-oct-cpi-lodging-away-from-home-0p6-after-2p0-sept",
-   "time": "2026-12-06T12:49:06Z",
-   "tag": "MACRO",
-   "headline": "BLS: October CPI lodging away from home up 0.6% after 2.0% in September",
-   "take": "BLS reports the lodging away from home index rose 0.6% in October after rising 2.0% the previous month. The shelter index increased 0.3% after 0.4% in September, with owners' equivalent rent up 0.3% and rent up 0.2%. AlphaGen read: the hotel-stay component cooled sharply from September's jump, which helped shelter's monthly gain ease by 0.1 point.",
-   "source_name": "U.S. Bureau of Labor Statistics",
-   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-   "checked": "2026-12-06T12:44:06Z"
-  },
-  {
-   "id": "2026-12-06-bls-oct-cpi-education-0p3-household-furnishings-0p2-personal-care-airfares-apparel-up",
-   "time": "2026-12-06T13:14:06Z",
-   "tag": "MACRO",
-   "headline": "BLS: October CPI education up 0.3%, household furnishings and operations 0.2%",
-   "take": "In BLS's October CPI, the education index rose 0.3% and the household furnishings and operations index rose 0.2%. BLS also said the personal care, airline fares and apparel indexes increased over the month. AlphaGen read: these smaller components rose alongside the 0.3% core gain, which BLS reports was the same as in September and August.",
-   "source_name": "U.S. Bureau of Labor Statistics",
-   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-   "checked": "2026-12-06T12:44:06Z"
-  },
-  {
-   "id": "2026-12-06-bea-pio-html-only-from-january-2027-next-release-dec-23",
-   "time": "2026-12-06T11:46:54Z",
-   "tag": "MACRO",
-   "headline": "BEA: personal income release goes HTML-only from January 2027; next out Dec. 23",
-   "take": "BEA says it will no longer produce identical PDF and HTML versions of its news release and that, starting in January 2027, the Personal Income and Outlays release will be posted in HTML only. The next release, covering November, is set for Dec. 23, 2026 at 8:30 a.m. EST. AlphaGen read: the change is about format, not data, but anyone who scrapes the PDF will need to switch to the HTML or the interactive tables.",
-   "source_name": "U.S. Bureau of Economic Analysis",
-   "source_url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
-   "checked": "2026-12-06T11:38:54Z"
-  },
-  {
-   "id": "2026-12-06-bea-pio-oct-revisions-april-september-qcew-ces",
-   "time": "2026-12-06T11:58:54Z",
-   "tag": "MACRO",
-   "headline": "BEA: October income report revised April–September, using Q2 wage data and new CES",
-   "take": "BEA says estimates for April through September were updated in the October Personal Income and Outlays release. For April through June, compensation, personal taxes and contributions for government social insurance reflect second-quarter wage and salary data from the BLS Quarterly Census of Employment and Wages; July through September reflect updated BLS Current Employment Statistics data. AlphaGen read: earlier monthly income and saving figures for those months may differ from what was first published.",
-   "source_name": "U.S. Bureau of Economic Analysis",
-   "source_url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
-   "checked": "2026-12-06T11:38:54Z"
   }
  ]
 }
