@@ -1,6 +1,73 @@
 {
-  "updated": "2026-12-16T17:39:00Z",
+  "updated": "2026-12-16T21:44:00Z",
   "items": [
+    {
+      "id": "2026-12-16-the-close",
+      "time": "2026-12-16T21:44:00Z",
+      "tag": "MACRO",
+      "series": "the-close",
+      "title": "The Close: Bowman lays out Fed hike and energy path, credit spreads widen, trade deficit narrows year to date",
+      "dek": "Wednesday's official record: Fed Vice Chair for Supervision Bowman's Yale remarks, FRED credit and funding readings through Dec. 15, and the October trade report.",
+      "key_points": [
+        "Federal Reserve (Bowman, Dec. 16): the FOMC voted last week to raise the target range 1/4 point to 4 to 4-1/4 percent; she put 12-month core PCE inflation at 3.4% in November and headline at 3.7%, and the unemployment rate at 4.0%.",
+        "Bowman said oil futures prices have declined well below $100 per barrel and gas prices reached their lowest level since March; if energy prices keep falling, she said, inflation could return toward the Fed's goal.",
+        "FRED (Dec. 15): the ICE BofA high-yield spread was 3.91%, up 31bp from 3.60% on Dec. 8; the investment-grade spread was 1.03%, up from 0.95%. SOFR was 4.20%.",
+        "BEA/Census: the October goods and services deficit was $120.3 billion, up from $104.5 billion in September; year to date the deficit is $10.3 billion, or 1.3%, below the same period of 2025.",
+        "Progressive reported November net income of $595 million versus $958 million a year earlier."
+      ],
+      "talking_points": [
+        "Did the Fed just raise interest rates? Yes. Vice Chair for Supervision Bowman said on Dec. 16 that the FOMC voted last week to raise the target range by 1/4 point to 4 to 4-1/4 percent. She put 12-month core PCE inflation at 3.4% and headline at 3.7% for November. For everyday investors, that means short-term savings and borrowing rates are tied to the new range, so it is worth checking what your accounts and variable-rate loans actually pay.",
+        "Is inflation going to keep rising? Not necessarily. Bowman said oil futures prices have declined well below $100 per barrel and gas prices reached their lowest level since March, and that if energy prices keep falling, inflation could return toward the Fed's goal. Energy has been a major part of this year's rise, so the path of fuel prices matters for your budget, but a single speech is not a forecast you can bank on.",
+        "Are credit markets under strain? Spreads are wider. The ICE BofA high-yield spread was 3.91% on Dec. 15, up from 3.60% on Dec. 8, and the investment-grade spread was 1.03%, up from 0.95%. Bowman also said corporate bond and mortgage rate spreads have widened materially. If you own bond funds, it is worth checking how much sits in lower-quality credit."
+      ],
+      "body": [
+        "Wednesday's official record was dominated by a Federal Reserve speech, daily credit and funding data from FRED, and the October trade report.",
+        {
+          "h": "The Fed"
+        },
+        "In remarks at Yale, Federal Reserve Vice Chair for Supervision Michelle Bowman said the FOMC voted at last week's meeting to raise the target range for the federal funds rate by 1/4 percentage point, to 4 to 4-1/4 percent, a decision she said she supported. She said inflation remains elevated and more persistent than she expected. She cited 12-month core PCE inflation of 3.4% in November and headline inflation of 3.7%, and said the unemployment rate edged down to 4.0% in November. She also said she expects core PCE inflation to moderate next year as special factors wane.",
+        "On energy, Bowman said oil futures prices have declined well below $100 per barrel as crude flows in the Persian Gulf have recovered to near pre-conflict levels, and that gas prices have reached their lowest level since March. She said that if prices continue to fall and return to pre-conflict levels, inflation could move back toward the Fed's goal.",
+        {
+          "h": "Financial conditions"
+        },
+        "Bowman said financial conditions have tightened significantly in recent months because of lower equity prices, higher private interest rates and a stronger dollar, and that corporate bond and mortgage rate spreads have widened materially. FRED's latest readings point the same way: the high-yield option-adjusted spread was 3.91% on Dec. 15, up from 3.60% on Dec. 8, and the investment-grade spread was 1.03%, up from 0.95%. SOFR was 4.20% on Dec. 15, versus 3.91% on Dec. 9.",
+        {
+          "h": "Trade and earnings"
+        },
+        "The Census Bureau and BEA reported an October goods and services deficit of $120.3 billion, up $15.7 billion from September's revised $104.5 billion. Through October, the deficit is $10.3 billion, or 1.3 percent, below the same period of 2025, with exports up $332.2 billion (11.6 percent) and imports up $321.9 billion (8.8 percent). Separately, Progressive reported November net income of $595 million versus $958 million a year earlier, or $1.03 per share versus $1.63.",
+        {
+          "h": "What it means"
+        },
+        "The official record shows a Fed that has moved rates up while its own officials point to energy prices as the main swing factor for inflation, alongside wider credit spreads. For everyday investors, the practical takeaways are to know what your cash and loans pay at the new rate range and to check how much of a bond allocation sits in lower-quality credit. This is general education, not a recommendation."
+      ],
+      "sources": [
+        {
+          "name": "Federal Reserve Board, Bowman speech, Dec. 16, 2026",
+          "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm"
+        },
+        {
+          "name": "FRED, ICE BofA US High Yield Index Option-Adjusted Spread",
+          "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
+        },
+        {
+          "name": "FRED, ICE BofA US Corporate Index Option-Adjusted Spread",
+          "url": "https://fred.stlouisfed.org/series/BAMLC0A0CM"
+        },
+        {
+          "name": "FRED, Secured Overnight Financing Rate",
+          "url": "https://fred.stlouisfed.org/series/SOFR"
+        },
+        {
+          "name": "BEA, U.S. International Trade in Goods and Services, October 2026",
+          "url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026"
+        },
+        {
+          "name": "SEC EDGAR, Progressive Form 8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/80661/000008066126000393/pgr202611ex99earningsrelea.htm"
+        }
+      ],
+      "checked": "2026-12-16T21:44:00Z"
+    },
     {
       "id": "2026-12-16-yields-fall-credit-spreads-widen",
       "time": "2026-12-16T17:39:00Z",
