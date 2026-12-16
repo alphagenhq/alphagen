@@ -1,6 +1,91 @@
 {
-  "updated": "2026-12-14T22:46:00Z",
+  "updated": "2026-12-16T15:39:15Z",
   "items": [
+    {
+      "id": "2026-12-16-orcl-q2-fy27-revenue-22p1b-cloud-14p3b-rpo-638b",
+      "time": "2026-12-16T16:27:00Z",
+      "tag": "EARNINGS",
+      "headline": "Oracle Q2 FY27: revenue $22.1B, cloud $14.3B, remaining performance obligations $638B",
+      "take": "Oracle reported Q2 fiscal 2027 total revenues of $22.1 billion, up 38%, with cloud revenues (IaaS plus SaaS) of $14.3 billion, up 80%, and cloud infrastructure of $10.0 billion, up 146%. GAAP EPS was $1.58 and non-GAAP EPS $2.04; remaining performance obligations were $638 billion, up $115 billion year over year, and free cash flow for the quarter was negative $24.4 billion. AlphaGen read: the company says early delivery of datacenter capacity pulled capital spending forward, and it reaffirmed fiscal 2027 capex guidance of $90 to $95 billion.",
+      "source_name": "Oracle Corporation (Form 8-K, Exhibit 99.1 earnings release)",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm",
+      "ticker": "NYSE:ORCL",
+      "checked": "2026-12-16T15:39:15Z"
+    },
+    {
+      "id": "2026-12-16-unh-2027-outlook-revenue-457b-adj-eps-23p50",
+      "time": "2026-12-16T16:15:00Z",
+      "tag": "EARNINGS",
+      "headline": "UnitedHealth: 2027 outlook adjusted EPS above $23.50 on revenue above $457B",
+      "take": "In an 8-K furnished Dec. 15 ahead of its Dec. 16 Enterprise Summit, UnitedHealth said it now expects 2026 net earnings of about $19.40 per share and adjusted net earnings of about $20.75 per share. Its 2027 outlook is revenues greater than $457 billion, net earnings greater than $22.30 per share, adjusted net earnings greater than $23.50 per share and cash flows from operations greater than $25 billion. AlphaGen read: the company will detail the outlook at the summit, with the livestream starting at 8:00 a.m. EST.",
+      "source_name": "UnitedHealth Group (Form 8-K, Item 7.01)",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000288/0000731766-26-000288.txt",
+      "ticker": "NYSE:UNH",
+      "checked": "2026-12-16T15:39:15Z"
+    },
+    {
+      "id": "2026-12-16-fred-hy-spread-3p85-dec14-ig-1p01-both-widest-in-week",
+      "time": "2026-12-16T16:03:00Z",
+      "tag": "CREDIT",
+      "headline": "FRED: high-yield spread 3.85 pts on Dec. 14, up from 3.63 on Dec. 7; IG 1.01",
+      "take": "The ICE BofA US High Yield option-adjusted spread was 3.85 percentage points on Dec. 14, up 0.05 from 3.80 on Dec. 11 and 0.22 from 3.63 on Dec. 7, per FRED. The investment-grade spread was 1.01 on Dec. 14, up 0.02 from 0.99 on Dec. 11 and 0.05 from 0.96 on Dec. 7. AlphaGen read: both measures rose in the last three readings in the series, a gradual widening in the extra yield investors are paid over Treasuries.",
+      "source_name": "ICE Data Indices via FRED, Federal Reserve Bank of St. Louis",
+      "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
+      "checked": "2026-12-16T15:39:15Z"
+    },
+    {
+      "id": "2026-12-16-rocket-lab-iridium-fcc-approval-close-dec-17",
+      "time": "2026-12-16T15:51:00Z",
+      "tag": "DEALS",
+      "headline": "Rocket Lab says FCC approved Iridium acquisition; closing expected on or about Dec. 17",
+      "take": "Rocket Lab announced Dec. 15 that it received Federal Communications Commission approval for its previously disclosed acquisition of Iridium Communications. It said all required regulatory approvals have now been received and the transaction is expected to close on or about December 17, 2026, subject to remaining customary closing conditions. AlphaGen read: Rocket Lab says it will operate the Iridium constellation within its space services line of business.",
+      "source_name": "Rocket Lab Corporation (Form 8-K, Exhibit 99.1)",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1819994/000175392626002424/g086076_ex99-1.htm",
+      "ticker": "NASDAQ:RKLB",
+      "checked": "2026-12-16T15:39:15Z"
+    },
+    {
+      "id": "2026-12-16-fred-10y-4p86-dec14-from-5p01-dec7-2y-4p72",
+      "time": "2026-12-16T15:45:00Z",
+      "tag": "RATES",
+      "headline": "FRED: 10-year Treasury 4.86% on Dec. 14, down from 5.01% on Dec. 7; 2-year 4.72%",
+      "take": "The 10-year constant-maturity Treasury yield was 4.86% on Dec. 14, down 0.15 points from 5.01% on Dec. 7; the 2-year was 4.72%, down 0.07 from 4.79%, and the 30-year was 5.24%. The 10-year minus 2-year spread was 0.17 points on Dec. 15 and the 10-year breakeven inflation rate was 2.07%. AlphaGen read: over Dec. 7-14 the 10-year fell more than the 2-year.",
+      "source_name": "U.S. Treasury via FRED, Federal Reserve Bank of St. Louis",
+      "source_url": "https://fred.stlouisfed.org/series/DGS10",
+      "checked": "2026-12-16T15:39:15Z"
+    },
+    {
+      "id": "2026-12-16-cloudflare-7p9b-cpu-compute-agreement-ai-customer",
+      "time": "2026-12-16T15:42:00Z",
+      "tag": "DEALS",
+      "headline": "Cloudflare signs CPU compute agreement worth about $7.9B over its term with U.S. AI company",
+      "take": "Cloudflare disclosed in an 8-K that on Dec. 10 it entered into a CPU Compute Infrastructure Agreement with an unnamed leading US-based AI company, with aggregate payments of approximately $7.9 billion over the term, subject to adjustments and credits. Services are delivered in tranches during 2027, each with an 84-month commitment, and Cloudflare expects incremental capital expenditures of approximately $2.3 billion. AlphaGen read: the filing includes delivery-delay discounts and termination rights if late deliveries exceed a specified time.",
+      "source_name": "Cloudflare, Inc. (Form 8-K, Item 1.01)",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/000147733326000063/0001477333-26-000063.txt",
+      "ticker": "NYSE:NET",
+      "checked": "2026-12-16T15:39:15Z"
+    },
+    {
+      "id": "2026-12-16-allstate-8k-ai-driven-cyberattacks-since-nov-18",
+      "time": "2026-12-16T15:40:00Z",
+      "tag": "EQUITIES",
+      "headline": "Allstate 8-K: investigating cyberattacks since Nov. 18 it believes were AI-driven",
+      "take": "Allstate said in an 8-K that beginning Nov. 18, 2026 it identified suspicious activity in its technology environment that it now believes were artificial intelligence-driven cyberattacks, and took applications offline and suspended access to certain systems. The filing says this temporarily disrupted customer service, agent support and new business sales, that the investigation is ongoing, and that it does not believe the incident has had or is reasonably likely to have a material impact on its financial condition or results of operations. AlphaGen read: the company says the full scope is not yet known and that it will share updates.",
+      "source_name": "The Allstate Corporation (Form 8-K, Item 8.01)",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/899051/000089905126000166/0000899051-26-000166.txt",
+      "ticker": "NYSE:ALL",
+      "checked": "2026-12-16T15:39:15Z"
+    },
+    {
+      "id": "2026-12-16-cftc-semiweekly-cot-launch-dec-16-330pm",
+      "time": "2026-12-16T15:38:00Z",
+      "tag": "COMMODITIES",
+      "headline": "CFTC launches twice-weekly COT reports today, first at 3:30 p.m. ET with Dec. 14 data",
+      "take": "The CFTC said it will publish the Commitments of Traders report twice a week starting Dec. 16, with the first release at 3:30 p.m. ET reflecting data as of Dec. 14. Going forward, Monday data publishes Wednesday and Wednesday data publishes Friday, both at 3:30 p.m. ET, cutting latency from three days to two. AlphaGen read: the change applies to all existing COT reports, including agriculture, energy, metals and financial futures.",
+      "source_name": "U.S. Commodity Futures Trading Commission",
+      "source_url": "https://www.cftc.gov/PressRoom/PressReleases/9336-26",
+      "checked": "2026-12-16T15:39:15Z"
+    },
     {
       "id": "2026-12-14-bls-cpi-jun-nov-headline-six-month-compounded-1p0-2p0-annualized",
       "time": "2026-12-14T23:36:00Z",
@@ -4997,86 +5082,6 @@
       "source_name": "Bank of Japan (Monetary Policy Meetings schedule)",
       "source_url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
       "checked": "2026-12-07T03:44:56Z"
-    },
-    {
-      "id": "2026-12-07-fred-30y-minus-10y-34bp-dec3-from-39bp-nov25",
-      "time": "2026-12-07T03:58:56Z",
-      "tag": "RATES",
-      "headline": "FRED: 30-year minus 10-year Treasury yield 34bp on Dec. 3, from 39bp Nov. 25",
-      "take": "FRED shows the 30-year constant-maturity Treasury yield at 5.42% on Dec. 3 and the 10-year at 5.08%, a 34bp gap versus 39bp on Nov. 25 (5.24% and 4.85%). The 10-year rose 23bp over that span and the 30-year 18bp (AlphaGen calculation). AlphaGen read: the long end rose less than the 10-year, narrowing the gap between them.",
-      "source_name": "FRED, Federal Reserve Bank of St. Louis (DGS10, DGS30)",
-      "source_url": "https://fred.stlouisfed.org/series/DGS30",
-      "checked": "2026-12-07T03:44:56Z"
-    },
-    {
-      "id": "2026-12-07-fed-nov-releases-reserve-balances-survey-discount-rate-minutes",
-      "time": "2026-12-07T04:10:56Z",
-      "tag": "FED",
-      "headline": "Fed posts reserve-balance survey and discount rate meeting minutes",
-      "take": "The Federal Reserve Board's 2026 press release list shows two November items: on Nov. 20, results of a survey of senior financial officers on managing reserve balances, and on Nov. 24, \"Minutes of the Board's discount rate meetings on October 19 and October 28, 2026.\" The same list shows the minutes of the Oct. 27-28 FOMC meeting posted Nov. 18. AlphaGen read: the survey release is a useful reference alongside the weekly reserve-balance data.",
-      "source_name": "Federal Reserve Board (2026 press releases)",
-      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/2026-press.htm",
-      "checked": "2026-12-07T03:44:56Z"
-    },
-    {
-      "id": "2026-12-07-treasury-bessent-japan-finance-minister-call-readout-dec-3",
-      "time": "2026-12-07T04:22:56Z",
-      "tag": "FX",
-      "headline": "Treasury posts readout of Bessent call with Japan's finance minister",
-      "take": "The U.S. Treasury's press release list shows a Dec. 3 readout of Secretary Scott Bessent's call with Japanese Minister of Finance Satsuki Katayama. FRED's latest daily dollar-yen reading is 159.28 yen per dollar on Nov. 23, from 159.65 on Nov. 16. AlphaGen read: FRED's dollar-yen series runs well behind the readout date, so it does not show the exchange rate around the call.",
-      "source_name": "U.S. Department of the Treasury (press releases)",
-      "source_url": "https://home.treasury.gov/news/press-releases",
-      "checked": "2026-12-07T03:44:56Z"
-    },
-    {
-      "id": "2026-12-07-fed-calendar-christmas-holiday-releases-move-to-dec-28",
-      "time": "2026-12-07T02:50:00Z",
-      "tag": "FED",
-      "headline": "Fed: releases due Christmas Day will come out Monday, Dec. 28",
-      "take": "The Federal Reserve Board's December calendar lists Dec. 25 as a Christmas Day holiday and says the daily and weekly statistical releases scheduled for that day will be released on Monday, Dec. 28. The same calendar lists the H.15 Selected Interest Rates and Commercial Paper releases for most business days of the month, including Dec. 24 and Dec. 28. AlphaGen read: anyone tracking the daily Treasury yield series from the Fed should expect a gap on the holiday.",
-      "source_name": "Federal Reserve Board (December 2026 calendar)",
-      "source_url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
-      "checked": "2026-12-07T02:39:13Z"
-    },
-    {
-      "id": "2026-12-07-fed-calendar-h41-thursdays-4-30pm-h6-dec-22-h8-dec-11-18-24",
-      "time": "2026-12-07T03:05:00Z",
-      "tag": "FED",
-      "headline": "Fed calendar: H.4.1 balance-sheet reports set for four more Thursdays in December",
-      "take": "The Fed's December calendar lists the H.4.1 (Factors Affecting Reserve Balances) at 4:30 p.m. on Dec. 10, 17, 24 and 31. It lists H.8 (commercial bank assets and liabilities) at 4:15 p.m. on Dec. 11, 18 and 24, and H.6 (Money Stock Measures) at 1:00 p.m. on Dec. 22. AlphaGen read: the H.4.1 dates matter because the FOMC meets Dec. 8-9, so the next readings show the balance sheet around that decision.",
-      "source_name": "Federal Reserve Board (December 2026 calendar)",
-      "source_url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
-      "checked": "2026-12-07T02:39:13Z"
-    },
-    {
-      "id": "2026-12-07-fred-fed-total-assets-6p738t-dec2-21p1b-below-nov11-level",
-      "time": "2026-12-07T03:20:00Z",
-      "tag": "FED",
-      "headline": "FRED: Fed total assets $21.1B below their Nov. 11 level on Dec. 2",
-      "take": "FRED's weekly series for Federal Reserve total assets shows $6,737,773 million on Dec. 2, versus $6,758,867 million on Nov. 11, the highest of the six readings from Oct. 28 to Dec. 2. The difference is $21.1 billion, and the Dec. 2 level is $5.7 billion above Nov. 25. AlphaGen read: the balance sheet has moved in a narrow range of under $27 billion across these six weeks.",
-      "source_name": "FRED, Federal Reserve Bank of St. Louis (WALCL)",
-      "source_url": "https://fred.stlouisfed.org/series/WALCL",
-      "checked": "2026-12-07T02:39:13Z"
-    },
-    {
-      "id": "2026-12-07-fred-30y-mortgage-rate-7p21-dec3-six-week-range-7p11-7p28",
-      "time": "2026-12-07T03:35:00Z",
-      "tag": "HOUSING",
-      "headline": "FRED: 30-year mortgage rate 7.21% on Dec. 3, inside a 7.11%-7.28% six-week range",
-      "take": "Freddie Mac's 30-year fixed mortgage rate, as carried by FRED, was 7.21% on Dec. 3, unchanged from Nov. 25 and 3 bp below 7.24% on Oct. 29. Across the six readings from Oct. 29 to Dec. 3 the low was 7.11% on Nov. 12 and the high 7.28% on Nov. 19, a 17 bp range. AlphaGen read: rates have moved sideways rather than trended, so affordability has not changed much in six weeks.",
-      "source_name": "Freddie Mac via FRED (MORTGAGE30US)",
-      "source_url": "https://fred.stlouisfed.org/series/MORTGAGE30US",
-      "checked": "2026-12-07T02:39:13Z"
-    },
-    {
-      "id": "2026-12-07-bls-ppi-oct-processed-intermediate-goods-14p6pct-yoy-vs-17p2-jul-2022",
-      "time": "2026-12-07T01:50:00Z",
-      "tag": "MACRO",
-      "headline": "BLS: processed intermediate goods prices up 14.6% in 12 months to October",
-      "take": "BLS reports processed goods for intermediate demand rose 0.4% in October, the third consecutive rise, and 14.6% over the 12 months ended in October, the largest 12-month rise since 17.2% in July 2022. Processed materials less foods and energy rose 0.9% in the month and processed foods and feeds 1.0%, while processed energy goods fell 1.6%. AlphaGen read: the 12-month rate sits only a few points below the 2022 peak the release cites, so input costs remain a live inflation channel.",
-      "source_name": "BLS (Producer Price Index news release)",
-      "source_url": "https://www.bls.gov/news.release/ppi.nr0.htm",
-      "checked": "2026-12-07T01:44:46Z"
     }
   ]
 }
