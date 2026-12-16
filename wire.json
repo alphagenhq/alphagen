@@ -1,6 +1,80 @@
 {
-  "updated": "2026-12-16T16:38:55Z",
+  "updated": "2026-12-16T17:38:00Z",
   "items": [
+    {
+      "id": "2026-12-16-cencora-completes-eyesouth-900m",
+      "time": "2026-12-16T17:38:00Z",
+      "tag": "DEALS",
+      "headline": "Cencora closes EyeSouth Partners transaction for about $900M",
+      "take": "Cencora said it closed its transaction with EyeSouth Partners for approximately $900 million, and its Retina Consultants of America network added 50 retina physicians formerly with EyeSouth. The company also reaffirmed fiscal 2027 adjusted diluted EPS guidance of $19.40 to $19.75. The deal extends Cencora's retina-practice footprint rather than changing its guidance.",
+      "source_name": "Cencora, Inc. (Form 8-K, Exhibit 99.1)",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1140859/000110465926136982/tm2631610d1_ex99-1.htm",
+      "ticker": "NYSE:COR",
+      "checked": "2026-12-16T17:38:00Z"
+    },
+    {
+      "id": "2026-12-16-ko-howard-buffett-rejoins-board",
+      "time": "2026-12-16T17:46:00Z",
+      "tag": "EQUITIES",
+      "headline": "Coca-Cola elects Howard G. Buffett to its board for a second time",
+      "take": "Coca-Cola's release, dated Dec. 9 and filed with an Item 5.02 8-K on Dec. 14, says Howard G. Buffett, chairman of Berkshire Hathaway, was elected a director effective immediately. He previously served from late 2010 to 2017. The release notes Berkshire is the single-largest owner of Coca-Cola stock.",
+      "source_name": "The Coca-Cola Company (Form 8-K, Exhibit 99.1)",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/21344/000155278126000573/0001552781-26-000573-index.htm",
+      "ticker": "NYSE:KO",
+      "checked": "2026-12-16T17:38:00Z"
+    },
+    {
+      "id": "2026-12-16-stld-edgerley-joins-board",
+      "time": "2026-12-16T17:54:00Z",
+      "tag": "EQUITIES",
+      "headline": "Steel Dynamics appoints Paul Edgerley to its board as independent director",
+      "take": "Steel Dynamics said its board appointed Paul B. Edgerley, age 71, for the balance of a term ending May 2027, to serve as an independent director. He previously served on the board, most recently from 2002 to 2015, and is a co-founder of VantEdge Partners and a senior advisory partner of Bain Capital. The filing is an Item 5.02 and 8.01 8-K dated Dec. 14.",
+      "source_name": "Steel Dynamics, Inc. (Form 8-K, Exhibit 99.1)",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1022671/000110465926136965/0001104659-26-136965-index.htm",
+      "ticker": "NASDAQ:STLD",
+      "checked": "2026-12-16T17:38:00Z"
+    },
+    {
+      "id": "2026-12-16-sre-borthwick-chief-legal-counsel-mar-1-2027",
+      "time": "2026-12-16T18:02:00Z",
+      "tag": "EQUITIES",
+      "headline": "Sempra names Robert Borthwick chief legal counsel, effective March 1, 2027",
+      "take": "Sempra's 8-K says Diana L. Day gave notice on Dec. 10 that she will retire as Chief Legal Counsel and Corporate Secretary, and the board appointed Robert J. Borthwick to the roles on Dec. 15. Both changes take effect March 1, 2027. The filing sets the handover date about two and a half months after the board vote.",
+      "source_name": "SEC EDGAR, Sempra Form 8-K",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1032208/000103220826000059/0001032208-26-000059-index.htm",
+      "ticker": "NYSE:SRE",
+      "checked": "2026-12-16T17:38:00Z"
+    },
+    {
+      "id": "2026-12-16-fred-10y2y-0p17-dec15-up-3bp",
+      "time": "2026-12-16T18:10:00Z",
+      "tag": "RATES",
+      "headline": "FRED: 10-year minus 2-year Treasury spread 0.17 pt on Dec. 15, up 3bp from Dec. 14",
+      "take": "The 10-year/2-year Treasury spread was 0.17 percentage point on Dec. 15, from 0.14 on Dec. 14 and 0.18 on Dec. 8. Across the six observations from Dec. 8 to Dec. 15 it ranged from 0.14 to 0.18. The 3bp rise on Dec. 15 followed four straight readings of 0.14 to 0.15.",
+      "source_name": "FRED, Federal Reserve Bank of St. Louis (T10Y2Y)",
+      "source_url": "https://fred.stlouisfed.org/series/T10Y2Y",
+      "checked": "2026-12-16T17:38:00Z"
+    },
+    {
+      "id": "2026-12-16-fred-10y-breakeven-2p07-dec15-down-6bp-dec8",
+      "time": "2026-12-16T18:18:00Z",
+      "tag": "RATES",
+      "headline": "FRED: 10-year breakeven inflation 2.07% on Dec. 15, down 6bp from Dec. 8",
+      "take": "The 10-year breakeven inflation rate was 2.07% on Dec. 15, down 1bp from 2.08% on Dec. 14 and 6bp from 2.13% on Dec. 8. It is the lowest of the six observations from Dec. 8 to Dec. 15. The slide in market-implied inflation compensation came as the 10-year nominal yield fell to 4.86% by Dec. 14.",
+      "source_name": "FRED, Federal Reserve Bank of St. Louis (T10YIE)",
+      "source_url": "https://fred.stlouisfed.org/series/T10YIE",
+      "checked": "2026-12-16T17:38:00Z"
+    },
+    {
+      "id": "2026-12-16-fred-on-rrp-0p332b-dec15-vs-2p645b-dec10",
+      "time": "2026-12-16T18:26:00Z",
+      "tag": "FED",
+      "headline": "FRED: overnight reverse repo $0.332B on Dec. 15, vs $2.645B on Dec. 10 spike",
+      "take": "Take-up at the Fed's overnight reverse repo facility was $0.332 billion on Dec. 15, little changed from $0.329 billion on Dec. 14. It remains far below the $2.645 billion recorded on Dec. 10, the high of the six observations from Dec. 8 to Dec. 15. Facility usage stays small relative to the $6.743 trillion in Fed total assets reported for Dec. 9.",
+      "source_name": "FRED, Federal Reserve Bank of St. Louis (RRPONTSYD)",
+      "source_url": "https://fred.stlouisfed.org/series/RRPONTSYD",
+      "checked": "2026-12-16T17:38:00Z"
+    },
     {
       "id": "2026-12-16-ecb-no-objection-hernandez-de-cos-president-feb-8-2027",
       "time": "2026-12-16T16:40:00Z",
@@ -5014,77 +5088,6 @@
       "source_name": "U.S. Bureau of Labor Statistics, Consumer Price Index, October 2026",
       "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
       "checked": "2026-12-07T14:44:18Z"
-    },
-    {
-      "id": "2026-12-07-cpi-apparel-apr-oct-0p8",
-      "time": "2026-12-07T15:16:18Z",
-      "tag": "MACRO",
-      "headline": "BLS: CPI apparel up about 0.8% Apr-Oct, with one monthly decline and one flat reading",
-      "take": "BLS's October CPI table shows the apparel index at +0.6% in April, +0.3% in May, -0.6% in June, +0.1% in July, 0.0% in August, +0.3% in September and +0.1% in October. Compounded, apparel rose about 0.8% from April to October, and about 0.4% over August to October. AlphaGen read: apparel prices rose more slowly than the roughly 2.2% rise in the all-items index over the same seven months. (Compounded by AlphaGen from BLS Table A seasonally adjusted monthly changes for April through October 2026, which are rounded, so the totals are approximate.)",
-      "source_name": "U.S. Bureau of Labor Statistics, Consumer Price Index, October 2026",
-      "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-      "checked": "2026-12-07T14:44:18Z"
-    },
-    {
-      "id": "2026-12-07-cpi-energy-services-apr-oct-1p9",
-      "time": "2026-12-07T15:28:18Z",
-      "tag": "ENERGY",
-      "headline": "BLS: CPI energy services up about 1.9% Apr-Oct, only about 0.3% in last three months",
-      "take": "BLS's October CPI table shows energy services at +1.6% in April, +0.4% in May, -0.7% in June, +0.3% in July, -0.4% in August, +0.1% in September and +0.6% in October. Compounded, energy services rose about 1.9% from April to October and about 0.3% over August to October, as electricity (+0.9% in October) rose while piped gas fell 0.8%. AlphaGen read: utility-bill prices rose much more slowly than gasoline over the same period. (Compounded by AlphaGen from BLS Table A seasonally adjusted monthly changes for April through October 2026, which are rounded, so the totals are approximate.)",
-      "source_name": "U.S. Bureau of Labor Statistics, Consumer Price Index, October 2026",
-      "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-      "checked": "2026-12-07T14:44:18Z"
-    },
-    {
-      "id": "2026-12-07-bea-q3-pce-prices-2p1-core-2p5-unchanged-second-estimate",
-      "time": "2026-12-07T14:29:20Z",
-      "tag": "MACRO",
-      "headline": "BEA: Q3 PCE price index up 2.1% annualized, core 2.5%, both unrevised in second estimate",
-      "take": "BEA's second estimate for the third quarter put the PCE price index up 2.1% at an annual rate and the PCE price index excluding food and energy up 2.5%, both the same as previously estimated. The gross domestic purchases price index was revised down 0.3 percentage point to 2.7%, from 3.0%. AlphaGen read: the PCE inflation readings were not changed in the revision, which instead raised real GDP to 4.3% from 3.4%; the third estimate is due Dec. 23 at 8:30 a.m. EST.",
-      "source_name": "U.S. Bureau of Economic Analysis, GDP (Second Estimate) and Corporate Profits, 3rd Quarter 2026",
-      "source_url": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026",
-      "checked": "2026-12-07T13:39:20Z"
-    },
-    {
-      "id": "2026-12-07-bls-cpi-index-title-changes-jan-2027-data-feb-11",
-      "time": "2026-12-07T14:13:20Z",
-      "tag": "MACRO",
-      "headline": "BLS to rename three CPI index titles with January 2027 data on Feb. 11, 2027",
-      "take": "BLS said that with the publication of January 2027 CPI data on February 11, 2027, several index titles will change: \"wireless telephone services\" becomes \"wireless telephone service\"; \"physicians' services\" becomes \"physician services\"; and \"music instruments and accessories\" becomes \"music instruments and accessories including instrument rentals.\" The notice appears in the October CPI release, which also lists the November CPI release for Thursday, Dec. 10 at 8:30 a.m. ET. AlphaGen read: these are title changes announced ahead of time; the notice does not mention any change in how the indexes are calculated.",
-      "source_name": "U.S. Bureau of Labor Statistics, CPI Summary (October 2026)",
-      "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-      "checked": "2026-12-07T13:39:20Z"
-    },
-    {
-      "id": "2026-12-07-cpi-used-new-vehicles-apr-oct",
-      "time": "2026-12-07T13:57:20Z",
-      "tag": "MACRO",
-      "headline": "BLS: used cars up about 0.2%, new vehicles about 0.3% Apr-Oct after October used-car drop",
-      "take": "In the October CPI table, the used cars and trucks index changed 0.0%, 0.1%, -0.2%, 0.4%, 0.4%, 0.7% and -1.2% from April through October, which compounds to about 0.2% over the seven months. New vehicles moved -0.2%, -0.3%, 0.0%, 0.1%, 0.3%, 0.2% and 0.2%, about 0.3% compounded. BLS lists 12-month changes of 0.7% for new vehicles and -3.3% for used cars and trucks. AlphaGen read: October's used-car decline offset most of the prior four months' gains, leaving both indexes close to their April levels on the monthly figures.",
-      "source_name": "U.S. Bureau of Labor Statistics, CPI Summary (October 2026)",
-      "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-      "checked": "2026-12-07T13:39:20Z"
-    },
-    {
-      "id": "2026-12-07-cpi-medical-services-vs-commodities-apr-oct",
-      "time": "2026-12-07T13:41:20Z",
-      "tag": "MACRO",
-      "headline": "BLS: medical services up about 1.4% Apr-Oct while medical commodities fell about 2.3%",
-      "take": "BLS's October CPI table shows monthly seasonally adjusted changes in medical care services of 0.0%, 0.5%, -0.1%, 0.6%, -0.2%, 0.3% and 0.3% from April through October. Compounding those rounded figures gives about 1.4% over the seven months. Medical care commodities, which the table footnotes as not seasonally adjusted, fell in six of the seven months and rose 0.5% in October; compounded, they are down about 2.3% since April. AlphaGen read: services and commodities moved in opposite directions across the stretch, a split the headline medical care index (up 0.3% in October) blends together.",
-      "source_name": "U.S. Bureau of Labor Statistics, CPI Summary (October 2026)",
-      "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-      "checked": "2026-12-07T13:39:20Z"
-    },
-    {
-      "id": "2026-12-07-acn-ceo-americas-sharma-appointed-walsh-terminated",
-      "time": "2026-12-07T12:48:30Z",
-      "tag": "EQUITIES",
-      "headline": "Accenture names Manish Sharma CEO—Americas after terminating John Walsh for cause",
-      "take": "In an 8-K, Accenture said it terminated John Walsh as CEO—Americas on Dec. 6, effective immediately, after an independent review by outside counsel found he violated company policies through an undisclosed personal relationship with an employee. The company said his departure is unrelated to its business operations, client engagements or financial performance, and that he is not entitled to severance and will forfeit his outstanding equity awards. Manish Sharma, Chief Strategy and Reinvention Services Officer, succeeds him effective immediately while keeping his current responsibilities; he previously held the CEO—Americas role in fiscal 2024 and 2025. AlphaGen read: the filing frames this as a personnel matter and installs a former holder of the role.",
-      "source_name": "SEC EDGAR, Accenture Form 8-K",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000051/0001467373-26-000051.txt",
-      "ticker": "NYSE:ACN",
-      "checked": "2026-12-07T12:47:30Z"
     }
   ]
 }
