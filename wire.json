@@ -1,6 +1,39 @@
 {
-  "updated": "2026-12-16T22:38Z",
+  "updated": "2026-12-16T23:43Z",
   "items": [
+    {
+      "id": "2026-12-16-azo-8k-item-5-02-officer-director-change-dec-16",
+      "time": "2026-12-16T23:48:00Z",
+      "tag": "EQUITIES",
+      "headline": "AutoZone files 8-K Item 5.02 on officer or director change",
+      "take": "AutoZone filed a Form 8-K under Item 5.02 on Dec. 16 at 5:30 PM ET, the item companies use to report changes among directors and certain officers. The alert does not state who is affected or when the change takes effect. AlphaGen read: read the filing itself for the names and effective dates before drawing any conclusion.",
+      "source_name": "SEC EDGAR, AZO Form 8-K",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/866787/000117184326008122/0001171843-26-008122-index.htm",
+      "ticker": "NYSE:AZO",
+      "checked": "2026-12-16T23:43Z"
+    },
+    {
+      "id": "2026-12-16-tfc-8k-item-5-02-officer-director-change-dec-16",
+      "time": "2026-12-17T00:08:00Z",
+      "tag": "EQUITIES",
+      "headline": "Truist Financial files 8-K Item 5.02 on officer or director change",
+      "take": "Truist Financial filed a Form 8-K under Item 5.02 on Dec. 16 at 4:32 PM ET, the item companies use to report changes among directors and certain officers. The alert does not state who is affected or when the change takes effect. AlphaGen read: read the filing itself for the names and effective dates before drawing any conclusion.",
+      "source_name": "SEC EDGAR, TFC Form 8-K",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/92230/000009223026000135/0000092230-26-000135-index.htm",
+      "ticker": "NYSE:TFC",
+      "checked": "2026-12-16T23:43Z"
+    },
+    {
+      "id": "2026-12-16-eog-8k-item-5-02-officer-director-change-dec-16",
+      "time": "2026-12-17T00:28:00Z",
+      "tag": "EQUITIES",
+      "headline": "EOG Resources files 8-K Item 5.02 on officer or director change",
+      "take": "EOG Resources filed a Form 8-K under Item 5.02 on Dec. 16 at 4:12 PM ET, the item companies use to report changes among directors and certain officers. The alert does not state who is affected or when the change takes effect. AlphaGen read: read the filing itself for the names and effective dates before drawing any conclusion.",
+      "source_name": "SEC EDGAR, EOG Form 8-K",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/821189/000119312526499372/0001193125-26-499372-index.htm",
+      "ticker": "NYSE:EOG",
+      "checked": "2026-12-16T23:43Z"
+    },
     {
       "id": "2026-12-16-ppi-nov-final-demand-minus-0p1-month-5p7-yoy",
       "time": "2026-12-16T22:38:00Z",
@@ -5061,36 +5094,6 @@
       "take": "FRED shows the 10-year breakeven inflation rate at 2.12% on Dec. 7, up from 2.11% on Dec. 4 and below 2.18% on Dec. 1. The 5-year breakeven was 2.11%, down from 2.12% on Dec. 4 and 2.20% on Dec. 1. The 10-year rate is now 1bp above the 5-year rate, after being 1bp below it on Dec. 4.",
       "source_name": "Federal Reserve Bank of St. Louis, FRED (10-Year Breakeven Inflation Rate)",
       "source_url": "https://fred.stlouisfed.org/series/T10YIE",
-      "checked": "2026-12-08T00:39:14Z"
-    },
-    {
-      "id": "2026-12-07-fred-on-rrp-0p686b-dec7-from-0p504b-dec4",
-      "time": "2026-12-08T01:09:00Z",
-      "tag": "FED",
-      "headline": "FRED: overnight reverse repo take-up $0.686B on Dec. 7, up from $0.504B on Dec. 4",
-      "take": "Overnight reverse repurchase agreement take-up was $0.686B on Dec. 7, up from $0.504B on Dec. 4, $0.940B on Dec. 3 and $0.242B on Nov. 30. The Fed's target range was 3.75% to 4.00% on Dec. 7. Take-up has stayed below $1B on every observation since Nov. 30.",
-      "source_name": "Federal Reserve Bank of St. Louis, FRED (Overnight Reverse Repurchase Agreements)",
-      "source_url": "https://fred.stlouisfed.org/series/RRPONTSYD",
-      "checked": "2026-12-08T00:39:14Z"
-    },
-    {
-      "id": "2026-12-07-fred-sofr-3p91-dec4-2bp-above-effr-from-4p03-nov30",
-      "time": "2026-12-08T01:18:00Z",
-      "tag": "RATES",
-      "headline": "FRED: SOFR 3.91% on Dec. 4, 2bp above fed funds; down from 4.03% on Nov. 30",
-      "take": "The Secured Overnight Financing Rate was 3.91% on Dec. 4, versus an effective fed funds rate of 3.89% and a target range of 3.75% to 4.00%. SOFR was 4.03% on Nov. 30, 3bp above the top of the range, and has fallen 12bp since. That puts it 9bp below the top of the range.",
-      "source_name": "Federal Reserve Bank of St. Louis, FRED (SOFR)",
-      "source_url": "https://fred.stlouisfed.org/series/SOFR",
-      "checked": "2026-12-08T00:39:14Z"
-    },
-    {
-      "id": "2026-12-07-fred-2y-45bp-above-3m-bill-dec4-from-52bp-dec3",
-      "time": "2026-12-08T01:27:00Z",
-      "tag": "RATES",
-      "headline": "FRED: 2-year Treasury yield 45bp above 3-month bill on Dec. 4, from 52bp on Dec. 3",
-      "take": "The 2-year constant-maturity Treasury yield was 4.79% on Dec. 4 against 4.34% for the 3-month bill, a 45bp gap, down from 52bp on Dec. 3 (4.86% and 4.34%) and up from 34bp on Nov. 27 (4.69% and 4.35%). The 2-year yield fell 7bp on Dec. 4 while the 3-month yield was unchanged.",
-      "source_name": "Federal Reserve Bank of St. Louis, FRED (2-Year Treasury Constant Maturity)",
-      "source_url": "https://fred.stlouisfed.org/series/DGS2",
       "checked": "2026-12-08T00:39:14Z"
     }
   ]
