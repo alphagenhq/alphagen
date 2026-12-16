@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-15T08:35:10Z",
+ "updated": "2026-12-16T03:56:34Z",
  "items": [
+  {
+   "id": "live-0001032208-26-000059-5.02",
+   "time": "2026-12-15T21:16:04Z",
+   "tag": "EQUITIES",
+   "live": true,
+   "headline": "Sempra reports an executive or board change",
+   "take": "Sempra reported a change among its officers or directors in an SEC filing (Form 8-K, Item 5.02). Filed 4:16 PM ET, Dec 15.",
+   "source_name": "SEC EDGAR, SRE Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1032208/000103220826000059/0001032208-26-000059-index.htm",
+   "ticker": "NYSE:SRE"
+  },
   {
    "id": "live-0001552781-26-000573-5.02",
    "time": "2026-12-14T21:38:59Z",
@@ -3289,17 +3300,6 @@
    "source_name": "SEC EDGAR, FTNT Form 8-K",
    "source_url": "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000024/0001262039-26-000024-index.htm",
    "ticker": "NASDAQ:FTNT"
-  },
-  {
-   "id": "live-0000319201-26-000032-2.02",
-   "time": "2026-10-28T20:07:50Z",
-   "tag": "EARNINGS",
-   "live": true,
-   "headline": "KLA releases financial results",
-   "take": "KLA filed its results announcement with the SEC (Form 8-K, Item 2.02). Filed 4:07 PM ET, Oct 28. AlphaGen's breakdown follows on the Wire.",
-   "source_name": "SEC EDGAR, KLAC Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000032/0000319201-26-000032-index.htm",
-   "ticker": "NASDAQ:KLAC"
   }
  ]
 }
