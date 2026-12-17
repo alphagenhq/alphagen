@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-17T11:38:52Z",
+ "updated": "2026-12-17T12:52:00Z",
  "items": [
+  {
+   "id": "2026-12-17-fred-fed-total-assets-6p743t-dec9-down-5b-from-nov-4",
+   "time": "2026-12-17T13:20:00Z",
+   "tag": "FED",
+   "headline": "FRED: Fed total assets $6.743T on Dec. 9, $5.0B below Nov. 4 after small weekly swings",
+   "take": "FRED's weekly Federal Reserve balance-sheet series shows total assets of $6,743,107 million on Dec. 9, versus $6,748,145 million on Nov. 4, a decline of $5.0 billion over five weeks. The series dipped to $6,732,044 million on Nov. 25 and has risen $11.1 billion since. AlphaGen read: the balance sheet has moved within a roughly $27 billion band since Nov. 4, essentially flat against its $6.7 trillion size.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis",
+   "source_url": "https://fred.stlouisfed.org/series/WALCL",
+   "checked": "2026-12-17T12:52:00Z"
+  },
+  {
+   "id": "2026-12-17-fred-10y-real-yield-2p77-dec15-down-11bp-of-17bp-10y-drop-from-dec8",
+   "time": "2026-12-17T13:10:00Z",
+   "tag": "RATES",
+   "headline": "FRED: 10-year yield fell 17bp to 4.84% since Dec. 8; real yield 2.77% accounts for 11bp",
+   "take": "FRED shows the 10-year Treasury yield at 4.84% on Dec. 15, down 17bp from 5.01% on Dec. 8, while the 10-year inflation-indexed (real) yield was 2.77%, down 11bp from 2.88%. The nominal yield less the real yield, a measure of breakeven inflation, was 2.07% versus 2.13% (our calculation). AlphaGen read: about two-thirds of the decline came from the real component and the rest from lower implied inflation.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis",
+   "source_url": "https://fred.stlouisfed.org/series/DFII10",
+   "checked": "2026-12-17T12:52:00Z"
+  },
+  {
+   "id": "2026-12-17-fred-wti-77p73-henry-hub-3p29-ratio-23p6-dec15-from-27p3",
+   "time": "2026-12-17T13:00:00Z",
+   "tag": "COMMODITIES",
+   "headline": "FRED: WTI $77.73 is 23.6 times Henry Hub gas $3.29 on Dec. 15, from 27.3 on Dec. 8",
+   "take": "FRED reports WTI crude at $77.73 a barrel and Henry Hub natural gas at $3.29 per million Btu on Dec. 15, versus $84.21 and $3.09 on Dec. 8. WTI divided by Henry Hub was 23.6 on Dec. 15 and 27.3 on Dec. 8 (our calculation). AlphaGen read: crude fell $6.48 while gas rose 20 cents, so the oil-to-gas price ratio narrowed.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis",
+   "source_url": "https://fred.stlouisfed.org/series/DCOILWTICO",
+   "checked": "2026-12-17T12:52:00Z"
+  },
+  {
+   "id": "2026-12-17-bowman-fsb-regulatory-modernization-material-risks-principles-final-2027",
+   "time": "2026-12-17T12:50:00Z",
+   "tag": "FED",
+   "headline": "Bowman at FSB event: supervision judged by material risks, not number of exams or findings",
+   "take": "In pre-recorded remarks on Dec. 15 at a Financial Stability Board outreach event, Fed Vice Chair for Supervision Michelle Bowman said effective supervision is not measured by the number of examinations, findings issued or documentation produced, but by whether supervisory work identifies, mitigates and remediates the risks that matter most. She said the FSB, which published a consultation report in October setting out eight high-level principles, plans to finalize them next year. AlphaGen read: the remarks add to her emphasis on tailoring supervision and regulation to institutions' risk profiles.",
+   "source_name": "Federal Reserve Board",
+   "source_url": "https://www.federalreserve.gov/newsevents/speech/bowman20261215a.htm",
+   "checked": "2026-12-17T12:52:00Z"
+  },
+  {
+   "id": "2026-12-17-fred-2y-4p67-sofr-4p20-gap-0p47-dec15-from-0p92-dec8",
+   "time": "2026-12-17T12:40:00Z",
+   "tag": "RATES",
+   "headline": "FRED: 2-year yield 4.67% vs SOFR 4.20% on Dec. 15; gap 0.47 pt, from 0.92 on Dec. 8",
+   "take": "FRED shows the 2-year Treasury constant-maturity yield at 4.67% on Dec. 15 and the secured overnight financing rate (SOFR) at 4.20%, a gap of 0.47 percentage points. On Dec. 8 the 2-year was 4.83% and SOFR 3.91%, a gap of 0.92 points. AlphaGen read: the 2-year yield has fallen 16bp while overnight funding rose 29bp, so the short end of the curve has moved much closer to the overnight rate.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis",
+   "source_url": "https://fred.stlouisfed.org/series/DGS2",
+   "checked": "2026-12-17T12:52:00Z"
+  },
   {
    "id": "2026-12-17-fred-30y-10y-gap-0p40-dec15-from-0p37-dec8-30y-5p24",
    "time": "2026-12-17T12:31:00Z",
@@ -5040,58 +5090,6 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026077948/0001628280-26-077948.txt",
    "ticker": "NASDAQ:META",
    "checked": "2026-12-09T16:38:19Z"
-  },
-  {
-   "id": "2026-12-09-ecb-lane-le-monde-dec-hike-2p50-to-2p75-nov-inflation-3p7",
-   "time": "2026-12-09T17:14:19Z",
-   "tag": "GLOBAL",
-   "headline": "ECB's Lane (Le Monde): a December rise would take rates from 2.50% to 2.75%",
-   "take": "In an interview with Le Monde conducted Dec. 5 and published Dec. 8, ECB Executive Board member Philip Lane said the ECB has raised rates twice this year, in June and September, and a December increase would make a cumulative 0.75 percentage points. The interview text gives November inflation as 3.7%, down from 4% in October, and Lane said that does not alter the overall problem of energy prices up around 20% across Europe, with inflation likely to spread to food, goods and services. He called the response proportionate and measured.",
-   "source_name": "European Central Bank (Interview with Philip R. Lane, Le Monde, 8 December 2026)",
-   "source_url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
-   "checked": "2026-12-09T16:38:19Z"
-  },
-  {
-   "id": "2026-12-09-ecb-lane-le-monde-france-spread-fiscal-plan-not-ecb-intervention",
-   "time": "2026-12-09T17:23:19Z",
-   "tag": "GLOBAL",
-   "headline": "ECB's Lane: French spread issue \"must be resolved in France\" with a credible fiscal plan",
-   "take": "Philip Lane told Le Monde the French-German spread is significant, even though it has narrowed over the past two weeks, and that autonomous ECB intervention is justified only when there is a \"disorderly and unwarranted\" panic, not if France lacks a sound budgetary plan. The interviewer put the rise in the spread from 80 to 175 basis points in under two months; Lane said the system overall has remained orderly and grounded in fundamentals. He said political and budgetary clarity is needed, which he said will not be possible until the result of the presidential election is known.",
-   "source_name": "European Central Bank (Interview with Philip R. Lane, Le Monde, 8 December 2026)",
-   "source_url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
-   "checked": "2026-12-09T16:38:19Z"
-  },
-  {
-   "id": "2026-12-09-lulu-q3-eps-1p74-footwear-exit-fy-outlook-cut",
-   "time": "2026-12-09T15:43:25Z",
-   "tag": "EARNINGS",
-   "headline": "lululemon Q3 EPS $1.74, plans footwear exit and updates 2026 outlook",
-   "take": "lululemon reported third-quarter fiscal 2026 net revenue down 9% to $2.3 billion, comparable sales down 13% and diluted EPS of $1.74 versus $2.59 a year earlier. The results include $85.5 million of tariff refunds that lifted EPS by $0.56, and it intends to cease selling footwear in the first half of 2027. It now expects 2026 net revenue of $10.260–$10.360 billion, a decline of 7% to 8%, and it guided fourth-quarter net revenue to a decline of 14% to 17%.",
-   "source_name": "lululemon athletica (Form 8-K, Exhibit 99.1 earnings release)",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1397187/000139718726000149/lulu-20261101xex991.htm",
-   "ticker": "NASDAQ:LULU",
-   "checked": "2026-12-09T15:38:25Z"
-  },
-  {
-   "id": "2026-12-09-snps-q4-rev-2p612b-backlog-14b-fy27-guide",
-   "time": "2026-12-09T15:53:25Z",
-   "tag": "EARNINGS",
-   "headline": "Synopsys Q4 revenue $2.612B; backlog about $14B; FY27 revenue target $11.15B midpoint",
-   "take": "Synopsys reported fourth-quarter fiscal 2026 revenue of $2.612 billion versus $2.255 billion a year earlier, and full-year revenue of $9.774 billion, with backlog of approximately $14 billion. GAAP diluted EPS was $0.84 versus $2.39, while non-GAAP EPS was $4.42 versus $2.90. The company targets fiscal 2027 revenue of $11.100–$11.200 billion, so the gap between GAAP and non-GAAP earnings is the figure to watch.",
-   "source_name": "Synopsys (Form 8-K, Exhibit 99.1 earnings release)",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/883241/000119312526491035/d165275dex991.htm",
-   "ticker": "NASDAQ:SNPS",
-   "checked": "2026-12-09T15:38:25Z"
-  },
-  {
-   "id": "2026-12-09-fred-2s10s-0p18-dec8-from-0p22-breakeven-2p13",
-   "time": "2026-12-09T16:03:25Z",
-   "tag": "RATES",
-   "headline": "FRED: 10-year minus 2-year spread 0.18 pts on Dec. 8, from 0.22 on Dec. 7",
-   "take": "The 10-year minus 2-year Treasury spread was 0.18 percentage points on Dec. 8, versus 0.22 on Dec. 7 and Dec. 4. The 10-year breakeven inflation rate was 2.13% on Dec. 8, up from 2.12% on Dec. 7. The curve was the flattest of the readings in the Dec. 1–8 window, though it remains positive.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis",
-   "source_url": "https://fred.stlouisfed.org/series/T10Y2Y",
-   "checked": "2026-12-09T15:38:25Z"
   }
  ]
 }
