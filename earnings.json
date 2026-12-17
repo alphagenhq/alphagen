@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-17T15:38:38Z",
+  "updated": "2026-12-17T23:38:29Z",
   "items": [
+    {
+      "id": "2026-12-17-NKE-Q2FY27",
+      "time": "2026-12-17T23:43:00Z",
+      "ticker": "NYSE:NKE",
+      "name": "Nike",
+      "period": "Q2 fiscal 2027 (ended Nov. 30, 2026)",
+      "report_date": "2026-12-17",
+      "revenue": 11.0,
+      "revenue_yoy": null,
+      "eps_yoy": null,
+      "eps": 0.37,
+      "take": "Revenue was $11.0 billion, down 11% on a reported and currency-neutral basis, with net income of $543 million (down 31%) and diluted EPS of $0.37. Gross margin expanded 20 basis points to 40.8%; the company reaffirmed fiscal 2027 guidance, including adjusted diluted EPS of $1.15 to $1.35.",
+      "source_name": "NIKE, Inc. (Form 8-K, Exhibit 99.1)",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000222/0000320187-26-000222.txt",
+      "checked": "2026-12-17T23:38:29Z"
+    },
     {
       "id": "2026-12-17-ACN-Q1FY27",
       "time": "2026-12-17T15:44:00Z",

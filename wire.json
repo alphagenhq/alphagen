@@ -1,6 +1,69 @@
 {
- "updated": "2026-12-17T22:45:05Z",
+ "updated": "2026-12-17T23:38:29Z",
  "items": [
+  {
+   "id": "2026-12-17-nke-q2fy27-revenue-11p0b-down-11pct-eps-0p37",
+   "time": "2026-12-17T23:43:00Z",
+   "tag": "EARNINGS",
+   "headline": "Nike Q2 revenue $11.0B, down 11%; diluted EPS $0.37, net income $543M",
+   "take": "Nike reported fiscal Q2 (ended Nov. 30, 2026) revenue of $11.0 billion, down 11% on a reported and currency-neutral basis. Net income was $543 million, down 31%, with diluted EPS of $0.37. AlphaGen read: the company says it is making deliberate choices to improve revenue quality, so the release frames the decline as a trade-off rather than a demand shortfall alone.",
+   "source_name": "NIKE, Inc. (Form 8-K, Exhibit 99.1)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000222/0000320187-26-000222.txt",
+   "ticker": "NYSE:NKE",
+   "checked": "2026-12-17T23:38:29Z"
+  },
+  {
+   "id": "2026-12-17-nke-gross-margin-40p8-op-income-820m-tax-31p5",
+   "time": "2026-12-17T23:52:00Z",
+   "tag": "EQUITIES",
+   "headline": "Nike gross margin up 20bp to 40.8%; operating income down 18% to $820M",
+   "take": "Nike's fiscal Q2 gross margin expanded 20 basis points to 40.8%, which the company attributes primarily to lower product costs, reflecting lower tariffs in North America and supply chain initiatives, partly offset by higher discounts. Selling and administrative expense fell 9% to $3.7 billion, and operating income fell 18% to $820 million. The effective tax rate was 31.5% versus 20.7% a year earlier, which Nike links primarily to a valuation allowance on deferred tax assets in China.",
+   "source_name": "NIKE, Inc. (Form 8-K, Exhibit 99.1)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000222/0000320187-26-000222.txt",
+   "ticker": "NYSE:NKE",
+   "checked": "2026-12-17T23:38:29Z"
+  },
+  {
+   "id": "2026-12-17-nke-reaffirms-fy27-adj-eps-1p15-1p35-pace-savings-2p5b",
+   "time": "2026-12-18T00:01:00Z",
+   "tag": "EQUITIES",
+   "headline": "Nike reaffirms FY27 outlook: adjusted EPS $1.15-$1.35; Pace savings target $2.5B",
+   "take": "Nike reaffirmed fiscal 2027 guidance: revenue down in the high-single digits, an adjusted operating margin of about 6%, and adjusted diluted EPS of $1.15 to $1.35, which excludes about $0.15 of Pace restructuring expense. Pace is expected to deliver about $2.5 billion of annualized run-rate savings by fiscal 2031, against about $1.3 billion of pre-tax charges. AlphaGen read: the savings are stated before charges and reinvestment, so the net benefit depends on how much is reinvested.",
+   "source_name": "NIKE, Inc. (Form 8-K, Exhibit 99.1)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000222/0000320187-26-000222.txt",
+   "ticker": "NYSE:NKE",
+   "checked": "2026-12-17T23:38:29Z"
+  },
+  {
+   "id": "2026-12-17-fred-10y-breakeven-2p13-dec17-10s2s-0p18",
+   "time": "2026-12-18T00:10:00Z",
+   "tag": "RATES",
+   "headline": "FRED: 10-year breakeven 2.13% on Dec. 17, up 4bp from Dec. 16; 10s-2s gap 0.18 pt",
+   "take": "FRED's 10-year breakeven inflation rate read 2.13% on Dec. 17, up from 2.09% on Dec. 16 and from a low of 2.07% on Dec. 15; it also read 2.13% on Dec. 10. The 10-year minus 2-year Treasury spread was 0.18 percentage point on Dec. 17 versus 0.19 on Dec. 16 and 0.15 on Dec. 10. AlphaGen read: the breakeven has fully retraced its three-day dip, while the curve gap is little changed on the day.",
+   "source_name": "Federal Reserve Bank of St. Louis (FRED)",
+   "source_url": "https://fred.stlouisfed.org/series/T10YIE",
+   "checked": "2026-12-17T23:38:29Z"
+  },
+  {
+   "id": "2026-12-17-fed-proposes-update-20-plus-dollar-thresholds-index-every-5-years",
+   "time": "2026-12-18T00:19:00Z",
+   "tag": "FED",
+   "headline": "Fed proposes updating 20+ fixed-dollar bank rule thresholds, indexing every five years",
+   "take": "The Federal Reserve Board invited comment Dec. 17 on a proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy. It would also set an automatic indexing mechanism that adjusts the thresholds every five years; comments are due 60 days after Federal Register publication. AlphaGen read: Vice Chair for Supervision Bowman framed it as keeping requirements scaled as the economy evolves, since small and regional banks have become subject to rules designed for larger banks.",
+   "source_name": "Federal Reserve Board",
+   "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+   "checked": "2026-12-17T23:38:29Z"
+  },
+  {
+   "id": "2026-12-17-cftc-staff-drops-annual-affirmation-cpo-no-action-letter-26-34",
+   "time": "2026-12-18T00:28:00Z",
+   "tag": "COMMODITIES",
+   "headline": "CFTC staff drops annual affirmation from no-action relief for certain CPOs",
+   "take": "CFTC staff issued a no-action letter (Staff Letter No. 26-34) removing the annual affirmation requirement from the registration no-action position for commodity pool operators registered as SEC investment advisers that run pools offered privately solely to qualified eligible persons. The letter amends and restates Staff Letter 25-50, as amended by 26-06. AlphaGen read: the change reduces a recurring filing step for those operators; the registration relief itself is carried forward.",
+   "source_name": "U.S. Commodity Futures Trading Commission",
+   "source_url": "https://www.cftc.gov/PressRoom/PressReleases/9338-26",
+   "checked": "2026-12-17T23:38:29Z"
+  },
   {
    "id": "2026-12-17-fred-brent-fell-6p46-dec11-to-84p37-largest-daily-drop-wti-minus-4p75",
    "time": "2026-12-17T22:50:00Z",
@@ -5021,66 +5084,6 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/0001730168-26-000089-index.htm",
    "ticker": "NASDAQ:AVGO",
    "checked": "2026-12-10T03:46:00Z"
-  },
-  {
-   "id": "2026-12-09-fred-30y-minus-10y-0p37-dec8-from-0p35-dec1",
-   "time": "2026-12-10T02:46:00Z",
-   "tag": "RATES",
-   "headline": "FRED: 30-year yield 37bp above 10-year on Dec. 8, from 35bp on Dec. 1",
-   "take": "Daily Treasury constant-maturity data on FRED show the 30-year yield at 5.38% and the 10-year at 5.01% on Dec. 8, a 0.37 percentage-point gap; on Dec. 7 it was 0.36 (5.37% vs. 5.01%) and on Dec. 1 it was 0.35 (5.41% vs. 5.06%). The 10-year fell 5bp over the week while the 30-year fell 3bp. The long end is steepening only slightly, which fits a market still focused on the near-term policy path.",
-   "source_name": "Federal Reserve Bank of St. Louis (FRED), DGS30 and DGS10",
-   "source_url": "https://fred.stlouisfed.org/series/DGS30",
-   "checked": "2026-12-10T02:43:39Z"
-  },
-  {
-   "id": "2026-12-09-fred-hy-minus-ig-spread-2p65-dec8-from-2p56-dec1",
-   "time": "2026-12-10T02:58:00Z",
-   "tag": "CREDIT",
-   "headline": "FRED: high-yield premium over investment grade 2.65 pts on Dec. 8",
-   "take": "ICE BofA option-adjusted spreads on FRED were 3.60% for high yield and 0.95% for investment grade on Dec. 8, a 2.65-point gap. That compares with 2.67 points on Dec. 7 (3.63% vs. 0.96%) and 2.56 points on Dec. 1 (3.51% vs. 0.95%). The extra compensation for junk-rated risk has widened over the week even as investment-grade spreads held at 0.95%.",
-   "source_name": "Federal Reserve Bank of St. Louis (FRED), BAMLH0A0HYM2 and BAMLC0A0CM",
-   "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-   "checked": "2026-12-10T02:43:39Z"
-  },
-  {
-   "id": "2026-12-09-fred-sofr-3p91-dec8-down-11bp-on-week-from-4p02",
-   "time": "2026-12-10T03:10:00Z",
-   "tag": "RATES",
-   "headline": "FRED: SOFR 3.91% on Dec. 8, down 11bp from 4.02% on Dec. 1",
-   "take": "The Secured Overnight Financing Rate was 3.91% on Dec. 8, versus 4.02% on Dec. 1, 3.99% on Dec. 2, 3.93% on Dec. 3 and 3.91% on both Dec. 4 and Dec. 7, per FRED. These readings predate the Dec. 9 FOMC decision to raise the target range to 4 to 4-1/4 percent. The first SOFR prints after the decision will show how overnight funding rates reprice.",
-   "source_name": "Federal Reserve Bank of St. Louis (FRED), SOFR",
-   "source_url": "https://fred.stlouisfed.org/series/SOFR",
-   "checked": "2026-12-10T02:43:39Z"
-  },
-  {
-   "id": "2026-12-09-fred-on-rrp-0p281b-dec9-vs-0p876b-dec2",
-   "time": "2026-12-10T03:22:00Z",
-   "tag": "FED",
-   "headline": "FRED: overnight reverse repo take-up $0.281B on Dec. 9, from $0.876B on Dec. 2",
-   "take": "Overnight reverse repurchase agreement take-up at the Fed was $0.281 billion on Dec. 9, per FRED, versus $0.876 billion on Dec. 2. Intervening readings were $0.940 billion (Dec. 3), $0.504 billion (Dec. 4), $0.686 billion (Dec. 7) and $0.481 billion (Dec. 8). With usage under $1 billion every day that week, the facility is a negligible source of liquidity absorption as the Fed raises rates.",
-   "source_name": "Federal Reserve Bank of St. Louis (FRED), RRPONTSYD",
-   "source_url": "https://fred.stlouisfed.org/series/RRPONTSYD",
-   "checked": "2026-12-10T02:43:39Z"
-  },
-  {
-   "id": "2026-12-09-eia-gas-generation-summer-record-722bkwh",
-   "time": "2026-12-10T01:43:00Z",
-   "tag": "ENERGY",
-   "headline": "EIA: natural gas power generation hit a record 722 BkWh in summer 2026",
-   "take": "EIA's Dec. 3 analysis says gas-fired generation rose 4% (30.2 BkWh) from summer 2025 to a record 722 billion kilowatthours over June–September, while renewable generation rose 13% to 380 BkWh, also a summer high. Gas held a 44% share of combined gas, renewables, coal and nuclear generation in both summers, and renewables' share rose from 21% to 23%. EIA's November STEO forecasts gas-fired generation 1% lower in summer 2027, so the record rests on weather and data-center demand that may not repeat.",
-   "source_name": "U.S. Energy Information Administration, Today in Energy",
-   "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68564",
-   "checked": "2026-12-10T01:38:30Z"
-  },
-  {
-   "id": "2026-12-09-fred-10y-breakeven-2p11-dec9",
-   "time": "2026-12-10T01:54:00Z",
-   "tag": "RATES",
-   "headline": "FRED: 10-year breakeven inflation 2.11% on Dec. 9, down 2bp from Dec. 8",
-   "take": "The St. Louis Fed's 10-year breakeven inflation rate was 2.11% on Dec. 9, from 2.13% on Dec. 8 and 2.16% on Dec. 2, a 5bp decline over the week. The reading was recorded on the day the FOMC raised the target range to 4%-4¼%. Market-implied inflation drifting lower on the day of a hike fits a bond market that sees the Fed's move as supporting its inflation goal.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis (T10YIE)",
-   "source_url": "https://fred.stlouisfed.org/series/T10YIE",
-   "checked": "2026-12-10T01:38:30Z"
   }
  ]
 }
