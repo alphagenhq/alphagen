@@ -1,6 +1,46 @@
 {
-  "updated": "2026-12-17T19:38:23Z",
+  "updated": "2026-12-17T20:38:59Z",
   "items": [
+    {
+      "id": "2026-12-17-fed-terminates-peoples-marion-written-agreement",
+      "time": "2026-12-17T20:40:00Z",
+      "tag": "FED",
+      "headline": "Fed ends Peoples-Marion Bancorp written agreement, effective Dec. 9",
+      "take": "The Federal Reserve Board announced Dec. 17 the termination of its enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank of Marion, Kentucky. The Written Agreement was dated Jan. 22, 2024, and the termination is listed as Dec. 9, 2026. AlphaGen read: the release is a routine status update on a small-bank supervisory action and gives no reason for the termination.",
+      "source_name": "Federal Reserve Board",
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
+      "checked": "2026-12-17T20:38:59Z"
+    },
+    {
+      "id": "2026-12-17-fred-hy-ig-spreads-dec16",
+      "time": "2026-12-17T20:52:00Z",
+      "tag": "CREDIT",
+      "headline": "FRED: high-yield spread 3.89 pts on Dec. 16, up 24bp since Dec. 9; IG 1.03",
+      "take": "FRED's ICE BofA high-yield option-adjusted spread was 3.89 percentage points on Dec. 16, versus 3.91 on Dec. 15 and 3.65 on Dec. 9. The investment-grade spread was 1.03, unchanged from Dec. 15 and up from 0.95 on Dec. 9. AlphaGen read: the high-yield premium over investment grade was 2.86 points on Dec. 16, and both spreads widened over the week even as the high-yield measure eased slightly on the last day.",
+      "source_name": "FRED, Federal Reserve Bank of St. Louis",
+      "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
+      "checked": "2026-12-17T20:38:59Z"
+    },
+    {
+      "id": "2026-12-17-fred-sofr-dec16-418",
+      "time": "2026-12-17T21:04:00Z",
+      "tag": "RATES",
+      "headline": "FRED: SOFR 4.18% on Dec. 16, down 2bp from 4.20%; still 27bp above Dec. 9",
+      "take": "The Secured Overnight Financing Rate was 4.18% on Dec. 16, down from 4.20% on Dec. 15 and up from 3.91% on Dec. 9. The series stepped to 4.15% on Dec. 10 and has stayed between 4.13% and 4.20% since. AlphaGen read: overnight funding costs reset about a quarter point higher in the week and have held in a narrow range since.",
+      "source_name": "FRED, Federal Reserve Bank of St. Louis",
+      "source_url": "https://fred.stlouisfed.org/series/SOFR",
+      "checked": "2026-12-17T20:38:59Z"
+    },
+    {
+      "id": "2026-12-17-fred-mortgage-vs-10y-gap-dec10",
+      "time": "2026-12-17T21:16:00Z",
+      "tag": "HOUSING",
+      "headline": "FRED: 30-year mortgage rate sat 2.30 pts above the 10-year yield on Dec. 10",
+      "take": "Freddie Mac's 30-year fixed mortgage rate was 7.23% in the week of Dec. 10, while the 10-year Treasury yield was 4.93% that day, a gap of 2.30 percentage points. The Dec. 17 mortgage reading is 7.15%, down 8bp from 7.23%. AlphaGen read: the gap for matching dates is the cleaner measure of mortgage spreads than comparing a weekly rate with a daily yield on different days.",
+      "source_name": "FRED, Federal Reserve Bank of St. Louis",
+      "source_url": "https://fred.stlouisfed.org/series/MORTGAGE30US",
+      "checked": "2026-12-17T20:38:59Z"
+    },
     {
       "id": "2026-12-17-stld-q4-guidance-5p51-5p55-vs-1p82-year-ago-backlog-65pct",
       "time": "2026-12-17T19:46:00Z",
@@ -5042,47 +5082,6 @@
       "source_name": "U.S. Energy Information Administration, Today in Energy",
       "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68605",
       "checked": "2026-12-10T00:50:00Z"
-    },
-    {
-      "id": "2026-12-09-nvda-8k-kress-20m-rsu-retention-15m-four-officers-huang-1-salary",
-      "time": "2026-12-09T23:41:00Z",
-      "tag": "EQUITIES",
-      "headline": "NVIDIA 8-K: Kress gets $20M RSUs as interim CEO; Huang salary cut to $1",
-      "take": "NVIDIA's 8-K says its Compensation Committee approved, effective Dec. 8, retention RSUs with a $15M target value each for Colette Kress, Nicholas Parker, Debora Shoquist and Timothy Teter, vesting quarterly over two years. Kress also receives a $250,000 cash stipend and a $20M-target RSU grant for her tenure as interim CEO in November 2026. The filing says Jen-Hsun Huang resigned Nov. 11 over Code of Conduct violations, forfeited about $189M of unvested equity, and after reinstatement agreed to a $1 base salary through fiscal 2028. Leadership-continuity awards of this size signal how much the board wants the executive bench to stay put.",
-      "source_name": "SEC EDGAR, NVIDIA Form 8-K (Item 5.02)",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/0001045810-26-000100.txt",
-      "ticker": "NASDAQ:NVDA",
-      "checked": "2026-12-09T23:38:38Z"
-    },
-    {
-      "id": "2026-12-09-fred-2s10s-0p14-dec9-from-0p18-dec8-breakeven-2p11",
-      "time": "2026-12-09T23:48:00Z",
-      "tag": "RATES",
-      "headline": "FRED: 10y-2y Treasury spread 0.14 pt on Dec. 9, from 0.18 on Dec. 8",
-      "take": "FRED shows the 10-year minus 2-year Treasury spread at 0.14 percentage point on Dec. 9, down from 0.18 on Dec. 8 and 0.22 on Dec. 7. The 10-year breakeven inflation rate was 2.11% on Dec. 9, from 2.13% on Dec. 8. The spread has narrowed 8 basis points in two sessions, which is the curve's reading of the day the FOMC raised rates.",
-      "source_name": "FRED, Federal Reserve Bank of St. Louis (T10Y2Y, T10YIE)",
-      "source_url": "https://fred.stlouisfed.org/series/T10Y2Y",
-      "checked": "2026-12-09T23:38:38Z"
-    },
-    {
-      "id": "2026-12-09-fred-brent-101p36-dec8-from-95p19-wti-84p21-gap-17p15",
-      "time": "2026-12-09T23:55:00Z",
-      "tag": "COMMODITIES",
-      "headline": "FRED: Brent $101.36 on Dec. 8, up $6.17 from Dec. 7; WTI $84.21",
-      "take": "FRED's daily spot series show Brent at $101.36 a barrel on Dec. 8, up $6.17 from $95.19 on Dec. 7, while WTI was $84.21, up $0.63 from $83.58. The Brent-WTI gap widened to $17.15 from $11.61 the session before. A gap this wide shows the global benchmark moving much more than the U.S. one in a single day.",
-      "source_name": "FRED, Federal Reserve Bank of St. Louis (DCOILBRENTEU, DCOILWTICO)",
-      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
-      "checked": "2026-12-09T23:38:38Z"
-    },
-    {
-      "id": "2026-12-09-fred-henry-hub-3p09-dec8-from-2p54-dec7",
-      "time": "2026-12-10T00:02:00Z",
-      "tag": "ENERGY",
-      "headline": "FRED: Henry Hub natural gas spot $3.09 on Dec. 8, up $0.55 from Dec. 7",
-      "take": "FRED's Henry Hub spot price was $3.09 per million BTU on Dec. 8, up $0.55 from $2.54 on both Dec. 4 and Dec. 7 and back near the $3.10 of Dec. 2. It had been $3.14 on Dec. 1. The series has swung in a $0.60 range in the first six sessions of December.",
-      "source_name": "FRED, Federal Reserve Bank of St. Louis (DHHNGSP)",
-      "source_url": "https://fred.stlouisfed.org/series/DHHNGSP",
-      "checked": "2026-12-09T23:38:38Z"
     }
   ]
 }
