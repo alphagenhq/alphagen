@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-17T01:38Z",
+ "updated": "2026-12-17T02:38Z",
  "items": [
+  {
+   "id": "2026-12-16-azo-8k-additional-1p5b-buyback-authorization",
+   "tag": "EQUITIES",
+   "headline": "AutoZone board authorizes additional $1.5B share repurchase",
+   "take": "AutoZone's Dec. 16 8-K (Item 8.01) says its Board authorized the repurchase of an additional $1.5 billion of common stock in connection with its ongoing share repurchase program, announced in a press release filed as Exhibit 99.1. AlphaGen read: the filing gives the size of the add-on but, in the text reviewed, no timetable for using it.",
+   "source_name": "AutoZone Form 8-K (SEC EDGAR)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/866787/000117184326008122/0001171843-26-008122.txt",
+   "ticker": "NYSE:AZO",
+   "time": "2026-12-17T02:40:17Z",
+   "checked": "2026-12-17T02:38:17Z"
+  },
+  {
+   "id": "2026-12-16-azo-stockholders-approve-espp-limit-20k-exec-plan-25k-shares",
+   "tag": "EQUITIES",
+   "headline": "AutoZone holders approve stock purchase plans; exec plan reserve cut to 25,000 shares",
+   "take": "At AutoZone's Dec. 16, 2026 annual meeting, stockholders approved the Ninth Amended and Restated Employee Stock Purchase Plan, which runs to Dec. 31, 2036, raises the per-pay-period withholding cap from 10% to 20% and the annual cap from $15,000 to $20,000, and authorizes up to 100,000 shares, all previously reserved. They also approved the Executive Stock Purchase Plan, effective Jan. 1, 2027, with a reserve of 25,000 shares, down from 300,000. AlphaGen read: the new share requests are zero for the employee plan and smaller for the executive plan.",
+   "source_name": "AutoZone Form 8-K (SEC EDGAR)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/866787/000117184326008122/0001171843-26-008122.txt",
+   "ticker": "NYSE:AZO",
+   "time": "2026-12-17T02:50:17Z",
+   "checked": "2026-12-17T02:38:17Z"
+  },
+  {
+   "id": "2026-12-16-azo-annual-meeting-say-on-pay-12p58m-for-686k-against-ey-ratified",
+   "tag": "EQUITIES",
+   "headline": "AutoZone say-on-pay passes: 12,580,473 for, 686,306 against",
+   "take": "AutoZone's Item 5.07 disclosure for the Dec. 16 annual meeting shows 12,580,473 votes for and 686,306 against the advisory vote on named executive officer pay, with 11,006 abstentions and 1,139,392 broker non-votes. Stockholders also ratified Ernst & Young LLP as auditor for fiscal 2026 (13,460,387 for, 951,915 against) and elected 10 directors, each with more votes for than against. AlphaGen read: in the advisory pay vote, votes for exceeded votes against by roughly 18 to 1.",
+   "source_name": "AutoZone Form 8-K (SEC EDGAR)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/866787/000117184326008122/0001171843-26-008122.txt",
+   "ticker": "NYSE:AZO",
+   "time": "2026-12-17T03:00:17Z",
+   "checked": "2026-12-17T02:38:17Z"
+  },
+  {
+   "id": "2026-12-16-tfc-larossa-psegs-ceo-joins-truist-board-independent-director",
+   "tag": "EQUITIES",
+   "headline": "Truist appoints PSEG chair and CEO Ralph LaRossa as independent director",
+   "take": "Truist Financial said on Dec. 16, 2026 that its board appointed Ralph A. LaRossa, chair, president and CEO of Public Service Enterprise Group (PSEG), as an independent director, effective immediately. LaRossa has led PSEG since 2023 and joined PSE&G in 1985. AlphaGen read: Truist's own release frames his regulated-utility experience as the relevant addition for the board.",
+   "source_name": "Truist Financial press release, Form 8-K Exhibit 99.1 (SEC EDGAR)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/92230/000009223026000135/ex991newsrelease.htm",
+   "ticker": "NYSE:TFC",
+   "time": "2026-12-17T03:10:17Z",
+   "checked": "2026-12-17T02:38:17Z"
+  },
+  {
+   "id": "2026-12-16-eog-hibbard-cfo-jan-1-2027-salary-750k-21662-restricted-shares",
+   "tag": "EQUITIES",
+   "headline": "EOG sets incoming CFO Hibbard's pay: $750,000 salary, 21,662 restricted shares",
+   "take": "EOG Resources' Dec. 16 8-K says its compensation committee, meeting Dec. 14, approved a $750,000 base salary and a 100% bonus target for Jeffrey W. Hibbard, 44, effective Jan. 1, 2027, when he becomes Executive Vice President and CFO as previously reported. He also received a grant of 21,662 restricted shares that vest 33%, 33% and 34% on the third, fourth and fifth anniversaries. He replaces Ann D. Janssen, who will retire in 2027.",
+   "source_name": "EOG Resources Form 8-K (SEC EDGAR)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/821189/000119312526499372/0001193125-26-499372.txt",
+   "ticker": "NYSE:EOG",
+   "time": "2026-12-17T03:20:17Z",
+   "checked": "2026-12-17T02:38:17Z"
+  },
   {
    "id": "2026-12-16-fox-8k-roku-acquisition-completed-nov-6-recast-segments",
    "time": "2026-12-17T01:40:51Z",
@@ -5042,58 +5097,6 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/927628/000092762826000164/0000927628-26-000164.txt",
    "ticker": "NYSE:COF",
    "checked": "2026-12-08T02:52:00Z"
-  },
-  {
-   "id": "2026-12-08-chubb-posts-december-2026-investor-presentation",
-   "time": "2026-12-08T03:01:00Z",
-   "tag": "EQUITIES",
-   "headline": "Chubb posts December investor presentation for meetings from Dec. 7",
-   "take": "Chubb said in an 8-K that it is posting a slide presentation on its website prepared for investor meetings held on or after Dec. 7, 2026. The filing says the slides cover financial performance, business mix, strategic initiatives and growth opportunities. The 8-K itself carries no figures, so any new numbers will have to come from the presentation.",
-   "source_name": "SEC EDGAR, CB Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/896159/000110465926135234/0001104659-26-135234.txt",
-   "ticker": "NYSE:CB",
-   "checked": "2026-12-08T02:52:00Z"
-  },
-  {
-   "id": "2026-12-08-eia-pnw-refineries-650k-bcd-27pct-west-coast-capacity",
-   "time": "2026-12-08T03:08:00Z",
-   "tag": "ENERGY",
-   "headline": "EIA: Pacific Northwest refineries hold about 27% of West Coast capacity",
-   "take": "EIA said in a Dec. 7 Today in Energy note that the Pacific Northwest's five refineries, all on Washington's Puget Sound, have combined atmospheric distillation capacity of around 650,000 barrels per calendar day, about 27% of total West Coast (PADD 5) refining capacity. EIA says the region produces more gasoline, distillate and jet fuel than it consumes, with surplus shipped to California and Alaska and exported, mainly to Canada and Mexico. The Olympic Pipeline is described as the backbone of regional fuel supply, which makes Puget Sound uptime a West Coast fuel-supply variable.",
-   "source_name": "U.S. Energy Information Administration",
-   "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68584",
-   "checked": "2026-12-08T02:52:00Z"
-  },
-  {
-   "id": "2026-12-08-fred-fed-total-assets-6p738t-dec2-up-5p7b-wk",
-   "time": "2026-12-08T03:15:00Z",
-   "tag": "FED",
-   "headline": "FRED: Fed total assets $6.738T on Dec. 2, up $5.7B on the week",
-   "take": "FRED's weekly series for Federal Reserve total assets (WALCL) shows $6,737,773 million on Dec. 2, up $5,729 million from $6,732,044 million on Nov. 25. The level is still $7,862 million below the $6,745,635 million recorded on Oct. 28. Across the window the series has moved within a narrow band.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis",
-   "source_url": "https://fred.stlouisfed.org/series/WALCL",
-   "checked": "2026-12-08T02:52:00Z"
-  },
-  {
-   "id": "2026-12-08-fred-10y-real-yield-2p90-dec4-from-2p95-dec3",
-   "time": "2026-12-08T03:22:00Z",
-   "tag": "RATES",
-   "headline": "FRED: 10-year TIPS real yield 2.90% on Dec. 4, down 5bp from Dec. 3",
-   "take": "FRED shows the 10-year Treasury inflation-indexed (TIPS) yield at 2.90% on Dec. 4, down from 2.95% on Dec. 3 and up from 2.79% on Nov. 27. The 10-year nominal yield was 5.01% on Dec. 4, which leaves an implied breakeven of 2.11 points, matching FRED's 10-year breakeven reading of 2.11% that day. Since Nov. 27 the real yield has risen 11bp against 7bp for the nominal yield (4.94% to 5.01%).",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis",
-   "source_url": "https://fred.stlouisfed.org/series/DFII10",
-   "checked": "2026-12-08T02:52:00Z"
-  },
-  {
-   "id": "2026-12-07-onsemi-completes-ferric-600m-cash-175m-contingent",
-   "time": "2026-12-08T01:45:00Z",
-   "tag": "DEALS",
-   "headline": "onsemi completes Ferric acquisition for about $600M cash",
-   "take": "ON Semiconductor said in an 8-K that it completed the acquisition of Ferric, Inc. on Dec. 7 for approximately $600.0 million in cash, plus up to $175.0 million in contingent consideration tied to specified revenue milestones. The deal was announced on Nov. 2, so the filing marks the close. The contingent portion means total consideration could reach $775 million if all milestones are met.",
-   "source_name": "SEC EDGAR, ON Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1097864/000114036126047209/0001140361-26-047209.txt",
-   "ticker": "NASDAQ:ON",
-   "checked": "2026-12-08T01:38:35Z"
   }
  ]
 }
