@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-17T21:41:00Z",
+ "updated": "2026-12-17T22:45:05Z",
  "items": [
+  {
+   "id": "2026-12-17-fred-brent-fell-6p46-dec11-to-84p37-largest-daily-drop-wti-minus-4p75",
+   "time": "2026-12-17T22:50:00Z",
+   "tag": "COMMODITIES",
+   "headline": "FRED: Brent fell $6.46 on Dec. 11 to $84.37, the biggest daily drop since Dec. 8",
+   "take": "FRED's daily Brent series read $101.36 on Dec. 8, $95.70 on Dec. 9, $90.83 on Dec. 10 and $84.37 on Dec. 11, a $6.46 drop on the last day; it then read $84.28 on Dec. 14 and $83.33 on Dec. 15. WTI fell $4.75 on Dec. 11, to $79.00, and read $77.73 on Dec. 15. AlphaGen read: the slide came in three steps and then flattened for a day, so the latest observations are a pause in the series rather than a reversal.",
+   "source_name": "Federal Reserve Bank of St. Louis (FRED)",
+   "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+   "checked": "2026-12-17T22:45:05Z"
+  },
+  {
+   "id": "2026-12-17-bea-oct-capital-goods-imports-plus-14p5b-computer-accessories-6p8b-semis-2p2b",
+   "time": "2026-12-17T23:04:00Z",
+   "tag": "MACRO",
+   "headline": "BEA: October capital-goods imports rose $14.5B, led by computer accessories (+$6.8B)",
+   "take": "BEA and Census said October imports of goods rose $23.0 billion to $369.6 billion, with capital goods up $14.5 billion: computer accessories $6.8 billion, semiconductors $2.2 billion, telecommunications equipment $1.5 billion, electric apparatus $1.3 billion and computers $1.3 billion. Capital-goods exports rose $2.5 billion. AlphaGen read: capital goods supplied $14.5 billion of the $23.0 billion rise in goods imports, so the widening October deficit was largely an equipment story.",
+   "source_name": "U.S. Bureau of Economic Analysis",
+   "source_url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
+   "checked": "2026-12-17T22:45:05Z"
+  },
+  {
+   "id": "2026-12-17-bea-oct-petroleum-exports-crude-2p0b-other-products-1p1b-ngl-0p9b-of-5p0b-industrial-supplies",
+   "time": "2026-12-17T23:18:00Z",
+   "tag": "ENERGY",
+   "headline": "BEA: crude, petroleum product and NGL exports added $4.0B to October supplies gain",
+   "take": "BEA and Census reported October exports of industrial supplies and materials rose $5.0 billion. Crude oil rose $2.0 billion, other petroleum products $1.1 billion and natural gas liquids $0.9 billion. AlphaGen read: those three energy lines sum to $4.0 billion, or four-fifths of the industrial-supplies increase.",
+   "source_name": "U.S. Bureau of Economic Analysis",
+   "source_url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
+   "checked": "2026-12-17T22:45:05Z"
+  },
+  {
+   "id": "2026-12-17-bea-oct-travel-exports-minus-0p2b-imports-plus-0p9b-services-surplus-30p0b",
+   "time": "2026-12-17T23:32:00Z",
+   "tag": "MACRO",
+   "headline": "BEA: Oct. travel exports fell $0.2B, travel imports rose $0.9B; services surplus $30.0B",
+   "take": "In BEA and Census data for October, exports of services rose $0.6 billion to $112.0 billion while imports of services rose $1.8 billion to $82.1 billion, leaving a services surplus of $30.0 billion, down $1.2 billion. Travel exports decreased $0.2 billion and travel imports increased $0.9 billion. AlphaGen read: the travel line alone moved the services balance by $1.1 billion, most of the month's $1.2 billion decline.",
+   "source_name": "U.S. Bureau of Economic Analysis",
+   "source_url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
+   "checked": "2026-12-17T22:45:05Z"
+  },
   {
    "id": "2026-12-17-philly-fed-general-activity-2p3-dec-fourth-decline",
    "time": "2026-12-17T21:44:00Z",
@@ -5041,47 +5081,6 @@
    "source_name": "FRED, Federal Reserve Bank of St. Louis (T10YIE)",
    "source_url": "https://fred.stlouisfed.org/series/T10YIE",
    "checked": "2026-12-10T01:38:30Z"
-  },
-  {
-   "id": "2026-12-09-fred-treasury-curve-dec8-2y-4p83-10y-5p01-30y-5p38",
-   "time": "2026-12-10T02:05:00Z",
-   "tag": "RATES",
-   "headline": "FRED: Dec. 8 Treasury yields: 2-year 4.83% (+4bp), 10-year 5.01%, 30-year 5.38%",
-   "take": "Treasury constant-maturity yields on Dec. 8 were 4.83% at 2 years, up 4bp from Dec. 7, 5.01% at 10 years, unchanged, and 5.38% at 30 years, up 1bp. That left the 10-year 18bp above the 2-year, narrower than the prior day's 22bp. A rise concentrated in the 2-year points to front-end pricing of the hike ahead of the FOMC decision.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis (DGS2, DGS10, DGS30)",
-   "source_url": "https://fred.stlouisfed.org/series/DGS10",
-   "checked": "2026-12-10T01:38:30Z"
-  },
-  {
-   "id": "2026-12-09-fred-10y-real-yield-2p88-breakeven-2p13-dec8",
-   "time": "2026-12-10T02:16:00Z",
-   "tag": "RATES",
-   "headline": "FRED: 10-year yield of 5.01% on Dec. 8 splits into 2.88% real and 2.13% breakeven",
-   "take": "On Dec. 8 the 10-year Treasury yield was 5.01%, made up of a 2.88% TIPS real yield, down 1bp from Dec. 7, and a 2.13% breakeven inflation rate, up 1bp. The real yield was 2.90% on Dec. 4 and 2.91% on Dec. 2. Real yields near 2.9% are doing most of the work in the 10-year's level, so the cost of long-term borrowing reflects the real return investors demand more than inflation expectations.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis (DFII10, T10YIE, DGS10)",
-   "source_url": "https://fred.stlouisfed.org/series/DFII10",
-   "checked": "2026-12-10T01:38:30Z"
-  },
-  {
-   "id": "2026-12-09-fomc-statement-ample-reserves-price-stability-language",
-   "time": "2026-12-10T02:27:00Z",
-   "tag": "FED",
-   "headline": "FOMC statement keeps ample-reserves policy and pledges to \"deliver price stability\"",
-   "take": "The Dec. 9 FOMC statement, approved 12-0, says the Committee \"is continuing its policy of maintaining ample reserves in the banking system\" and that \"the Committee will deliver price stability.\" It describes productivity growth as strong, capital investment as robust and the unemployment rate as little changed. The ample-reserves line signals no change to balance-sheet operations alongside the rate increase, and the price-stability sentence is a firm commitment on the inflation goal.",
-   "source_name": "Federal Reserve Board, FOMC statement",
-   "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-   "checked": "2026-12-10T01:38:30Z"
-  },
-  {
-   "id": "2026-12-09-t-8k-desroches-consulting-2-8m",
-   "time": "2026-12-10T00:46:00Z",
-   "tag": "EQUITIES",
-   "headline": "AT&T 8-K: outgoing CFO Desroches signs consulting deal worth up to $2.8M",
-   "take": "AT&T's Form 8-K (Item 5.02) says Pascal Desroches, retiring as CFO effective Dec. 31, 2026, entered a one-year consulting agreement on Dec. 8 paying up to $2,800,000: $1.4M on Dec. 31, 2027, $700,000 on completion of the Forged Fiber 37-Gigapower joint venture, and $700,000 if 2027 free cash flow exceeds 2026. Jennifer Biry becomes CFO on Jan. 1, 2027. The filing also says Global Marketing Officer Lori Lee's role will be eliminated in connection with the Mexico wireless divestiture and other reorganizational efforts. Tying part of the payout to the joint-venture closing and free cash flow keeps the outgoing CFO's pay linked to deal and cash targets.",
-   "source_name": "SEC EDGAR, AT&T Form 8-K (Item 5.02)",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/732717/000119312526492125/0001193125-26-492125.txt",
-   "ticker": "NYSE:T",
-   "checked": "2026-12-10T00:50:00Z"
   }
  ]
 }
