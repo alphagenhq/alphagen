@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-14T22:46:00Z",
+  "updated": "2026-12-17T14:45:00Z",
   "items": [
+    {
+      "id": "2026-12-17-GIS-Q2FY27",
+      "time": "2026-12-17T15:32:00Z",
+      "ticker": "NYSE:GIS",
+      "name": "General Mills",
+      "period": "Q2 fiscal 2027 (ended Nov. 29, 2026)",
+      "report_date": "2026-12-17",
+      "revenue": 4.7,
+      "revenue_yoy": null,
+      "eps_yoy": null,
+      "eps": 1.57,
+      "take": "Net sales were $4.7 billion, down 4% as reported by the company; diluted EPS was $1.57 (adjusted $1.06). The company reaffirmed fiscal 2027 guidance, with profit and earnings likely toward the lower end of initial ranges.",
+      "source_name": "General Mills (Form 8-K, Exhibit 99)",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/40704/000162828026079908/a20261217ex99.htm",
+      "checked": "2026-12-17T14:45:00Z"
+    },
     {
       "id": "2026-12-14-ORCL-Q2FY27",
       "time": "2026-12-16T15:40:00Z",
