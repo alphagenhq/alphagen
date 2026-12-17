@@ -1,6 +1,59 @@
 {
-  "updated": "2026-12-17T14:45:00Z",
+  "updated": "2026-12-17T15:38:38Z",
   "items": [
+    {
+      "id": "2026-12-17-acn-q1-fy27-revenue-19p44b-bookings-21p45b-eps-4p06",
+      "time": "2026-12-17T15:42:00Z",
+      "tag": "EARNINGS",
+      "headline": "Accenture Q1 FY27: revenue $19.44B, new bookings $21.45B, EPS $4.06",
+      "take": "Accenture reported first-quarter fiscal 2027 revenue of $19.44 billion, up 4% in U.S. dollars and 5% in local currency, and new bookings of $21.45 billion. GAAP diluted EPS was $4.06 versus $3.54 a year earlier, a 14.7% increase by AlphaGen calculation (the company states 15%). AlphaGen read: Accenture's GAAP operating margin rose to 17.2% from 15.3%, a comparison flattered by the prior-year business optimization costs.",
+      "source_name": "Accenture (Form 8-K, Exhibit 99)",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/0001467373-26-000056.txt",
+      "ticker": "NYSE:ACN",
+      "checked": "2026-12-17T15:38:38Z"
+    },
+    {
+      "id": "2026-12-17-alcoa-tender-results-2029-notes-267m-accepted-2030-none",
+      "time": "2026-12-17T15:52:00Z",
+      "tag": "DEBT",
+      "headline": "Alcoa tender: $267.4M of 2029 notes accepted, none of the 2030 notes",
+      "take": "Alcoa said ANHBV will buy US$267,352,000 of its 4.125% notes due 2029 out of US$390,182,000 tendered, subject to a 65.10% proration factor, after raising the tender cap to US$259,713,753.36 of total consideration. Alumina accepted none of the US$302,898,000 of 6.125% notes due 2030 tendered, because the 2029 notes had priority; US$232,648,000 of the 2029 notes and US$500,000,000 of the 2030 notes will remain outstanding after settlement, expected Dec. 18. AlphaGen read: holder interest in the 2029 notes exceeded the cap, so the buyback is fully used on that series.",
+      "source_name": "Alcoa Corporation (Form 8-K, Exhibit 99.1)",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1675149/000119312526500410/d208876dex991.htm",
+      "ticker": "NYSE:AA",
+      "checked": "2026-12-17T15:38:38Z"
+    },
+    {
+      "id": "2026-12-17-fred-initial-claims-181k-dec12-down-14k-from-195k",
+      "time": "2026-12-17T16:02:00Z",
+      "tag": "MACRO",
+      "headline": "FRED: initial jobless claims 181,000 in week ended Dec. 12, from 195,000",
+      "take": "Seasonally adjusted initial claims for unemployment insurance were 181,000 in the week ended Dec. 12, down 14,000 from 195,000 the prior week, on the FRED series. The four weeks ended Dec. 12 averaged 187,000 by AlphaGen calculation, with a range of 181,000 to 195,000. AlphaGen read: layoff filings remain low even as other labor indicators have been mixed.",
+      "source_name": "FRED, Federal Reserve Bank of St. Louis (ICSA)",
+      "source_url": "https://fred.stlouisfed.org/series/ICSA",
+      "checked": "2026-12-17T15:38:38Z"
+    },
+    {
+      "id": "2026-12-17-eia-global-seaborne-diesel-exports-recover-hormuz-450k-bd-nov",
+      "time": "2026-12-17T16:12:00Z",
+      "tag": "ENERGY",
+      "headline": "EIA: seaborne diesel flows recovered in Oct-Nov; Hormuz flows 450,000 b/d in Nov",
+      "take": "EIA said global seaborne diesel flows rose in October and November after running 11% lower from March to September than a year earlier. Southbound diesel flows through the Strait of Hormuz averaged 220,000 barrels per day from March through November, 620,000 b/d below the same months of 2025, and rose to 450,000 b/d in November. AlphaGen read: U.S. exports of 1.4 million b/d, 22% above last year's pace, have offset part of the Middle East and Russia shortfall.",
+      "source_name": "U.S. Energy Information Administration",
+      "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68624",
+      "checked": "2026-12-17T15:38:38Z"
+    },
+    {
+      "id": "2026-12-17-acn-fy27-outlook-revenue-3-6pct-eps-14p11-14p53-fcf-11-11p8b",
+      "time": "2026-12-17T16:22:00Z",
+      "tag": "EARNINGS",
+      "headline": "Accenture keeps FY27 revenue growth 3%-6%; EPS guidance $14.11-$14.53",
+      "take": "Accenture continues to expect fiscal 2027 revenue growth of 3% to 6% in local currency and free cash flow of $11.0 billion to $11.8 billion. Diluted EPS guidance is now $14.11 to $14.53; excluding an approximately negative 2% foreign-exchange impact, the outlook is unchanged at $14.39 to $14.81. First-quarter cash returned to shareholders was $2.8 billion, including $1.8 billion of repurchases or redemptions and $1.0 billion of dividends at $1.71 per share.",
+      "source_name": "Accenture (Form 8-K, Exhibit 99)",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/0001467373-26-000056.txt",
+      "ticker": "NYSE:ACN",
+      "checked": "2026-12-17T15:38:38Z"
+    },
     {
       "id": "2026-12-17-ecb-raises-key-rates-25bp-deposit-2p75",
       "time": "2026-12-17T14:42:00Z",
@@ -5035,58 +5088,6 @@
       "source_url": "https://www.sec.gov/Archives/edgar/data/866787/000117184326007951/0001171843-26-007951-index.htm",
       "ticker": "NYSE:AZO",
       "checked": "2026-12-09T19:50:00Z"
-    },
-    {
-      "id": "2026-12-09-bls-q3-productivity-4p9-ulc-minus-2p0-mfg-productivity-minus-0p5",
-      "time": "2026-12-09T18:46:00Z",
-      "tag": "MACRO",
-      "headline": "BLS: Q3 nonfarm productivity up 4.9%; unit labor costs down 2.0% annualized",
-      "take": "BLS reports nonfarm business productivity rose 4.9% in the third quarter of 2026 and unit labor costs fell 2.0%, both seasonally adjusted annualized rates. In manufacturing, productivity fell 0.5% and unit labor costs rose 4.1%. Falling unit labor costs alongside rising productivity is the combination that eases pressure on business margins and prices, though the manufacturing split shows the gain was not broad.",
-      "source_name": "BLS",
-      "source_url": "https://www.bls.gov/bls/",
-      "checked": "2026-12-09T18:50:00Z"
-    },
-    {
-      "id": "2026-12-09-fred-yields-dec7-2y-4p79-10y-5p01-30y-5p37-unchanged-from-dec4",
-      "time": "2026-12-09T18:56:00Z",
-      "tag": "RATES",
-      "headline": "FRED: Treasury yields unchanged on Dec. 7: 2-year 4.79%, 10-year 5.01%, 30-year 5.37%",
-      "take": "FRED's Dec. 7 observations show the 2-year Treasury yield at 4.79%, the 10-year at 5.01% and the 30-year at 5.37%, each identical to its Dec. 4 reading. The 10-year real yield was 2.89% on Dec. 7, from 2.90% on Dec. 4. A flat session after a week in which yields climbed from Nov. 30 leaves the curve's long end still above 5%.",
-      "source_name": "FRED, Federal Reserve Bank of St. Louis",
-      "source_url": "https://fred.stlouisfed.org/series/DGS10",
-      "checked": "2026-12-09T18:50:00Z"
-    },
-    {
-      "id": "2026-12-09-fred-10y-breakeven-2p13-dec8-from-2p11-dec4",
-      "time": "2026-12-09T19:06:00Z",
-      "tag": "RATES",
-      "headline": "FRED: 10-year breakeven inflation 2.13% on Dec. 8, up 2bp from Dec. 4",
-      "take": "The 10-year breakeven inflation rate was 2.13% on Dec. 8, from 2.12% on Dec. 7 and 2.11% on Dec. 4, per FRED. The breakeven is the gap between nominal and inflation-protected 10-year Treasury yields, so it reflects what bond investors are pricing for average inflation, not a forecast. The two-basis-point rise over four days is small against the 2.16%-2.18% seen on Dec. 1-2.",
-      "source_name": "FRED, Federal Reserve Bank of St. Louis",
-      "source_url": "https://fred.stlouisfed.org/series/T10YIE",
-      "checked": "2026-12-09T18:50:00Z"
-    },
-    {
-      "id": "2026-12-09-fitb-goldman-sachs-financial-services-conference-dec-9-8k",
-      "time": "2026-12-09T19:16:00Z",
-      "tag": "EQUITIES",
-      "headline": "Fifth Third files 8-K for its Dec. 9 Goldman Sachs financials conference presentation",
-      "take": "Fifth Third Bancorp filed an 8-K under Item 7.01 stating it will present at the 2026 Goldman Sachs U.S. Financial Services Conference on Dec. 9, with the presentation attached as Exhibit 99.1. The filing is Regulation FD disclosure and is furnished, not filed. Bank conference decks like this are where management updates investors on the outlook between earnings reports.",
-      "source_name": "SEC EDGAR, FITB Form 8-K",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/35527/000003552726000245/0000035527-26-000245.txt",
-      "ticker": "NASDAQ:FITB",
-      "checked": "2026-12-09T18:50:00Z"
-    },
-    {
-      "id": "2026-12-09-mtb-posts-investor-presentation-dec-8-8k-item-7p01",
-      "time": "2026-12-09T19:26:00Z",
-      "tag": "EQUITIES",
-      "headline": "M&T Bank posts investor presentation Dec. 8, furnished in 8-K",
-      "take": "M&T Bank Corporation filed an 8-K under Item 7.01 saying it posted an investor presentation to its website on Dec. 8, 2026, attached as Exhibit 99.1, and that it may use the presentation in conversations with investors and analysts. The information is furnished and not deemed filed under Section 18 of the Exchange Act. It follows other regional banks, such as KeyCorp, that published slides for investor conferences this week.",
-      "source_name": "SEC EDGAR, MTB Form 8-K",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/36270/000003627026000062/0000036270-26-000062.txt",
-      "ticker": "NYSE:MTB",
-      "checked": "2026-12-09T18:50:00Z"
     }
   ]
 }

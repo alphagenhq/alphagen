@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-17T14:45:00Z",
+  "updated": "2026-12-17T15:38:38Z",
   "items": [
+    {
+      "id": "2026-12-17-ACN-Q1FY27",
+      "time": "2026-12-17T15:44:00Z",
+      "ticker": "NYSE:ACN",
+      "name": "Accenture",
+      "period": "Q1 fiscal 2027 (ended Nov. 30, 2026)",
+      "report_date": "2026-12-17",
+      "revenue": 19.44,
+      "revenue_yoy": null,
+      "eps_yoy": 14.7,
+      "eps": 4.06,
+      "take": "Revenue was $19.44 billion, up 4% in U.S. dollars as reported by the company, with new bookings of $21.45 billion. GAAP diluted EPS was $4.06 versus $3.54 a year earlier; the company continues to expect fiscal 2027 revenue growth of 3% to 6% in local currency.",
+      "source_name": "Accenture (Form 8-K, Exhibit 99)",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/0001467373-26-000056.txt",
+      "checked": "2026-12-17T15:38:38Z"
+    },
     {
       "id": "2026-12-17-GIS-Q2FY27",
       "time": "2026-12-17T15:32:00Z",
