@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-16T22:41:03Z",
+ "updated": "2026-12-17T15:50:40Z",
  "items": [
+  {
+   "id": "live-0001753926-26-002444-1.01",
+   "time": "2026-12-17T14:24:26Z",
+   "tag": "DEALS",
+   "live": true,
+   "headline": "Rocket LAB discloses a material agreement",
+   "take": "Rocket LAB reported entering a material definitive agreement in an SEC filing (Form 8-K, Item 1.01). Filed 9:24 AM ET, Dec 17.",
+   "source_name": "SEC EDGAR, RKLB Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1819994/000175392626002444/0001753926-26-002444-index.htm",
+   "ticker": "NASDAQ:RKLB"
+  },
+  {
+   "id": "live-0001753926-26-002444-2.01",
+   "time": "2026-12-17T14:24:26Z",
+   "tag": "DEALS",
+   "live": true,
+   "headline": "Rocket LAB completes an acquisition or sale of assets",
+   "take": "Rocket LAB reported completing an acquisition or disposition of assets in an SEC filing (Form 8-K, Item 2.01). Filed 9:24 AM ET, Dec 17.",
+   "source_name": "SEC EDGAR, RKLB Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1819994/000175392626002444/0001753926-26-002444-index.htm",
+   "ticker": "NASDAQ:RKLB"
+  },
+  {
+   "id": "live-0001628280-26-079908-2.02",
+   "time": "2026-12-17T12:02:29Z",
+   "tag": "EARNINGS",
+   "live": true,
+   "headline": "General Mills releases financial results",
+   "take": "General Mills filed its results announcement with the SEC (Form 8-K, Item 2.02). Filed 7:02 AM ET, Dec 17.",
+   "source_name": "SEC EDGAR, GIS Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/40704/000162828026079908/0001628280-26-079908-index.htm",
+   "ticker": "NYSE:GIS"
+  },
+  {
+   "id": "live-0001467373-26-000056-2.02",
+   "time": "2026-12-17T11:41:25Z",
+   "tag": "EARNINGS",
+   "live": true,
+   "headline": "Accenture releases financial results",
+   "take": "Accenture filed its results announcement with the SEC (Form 8-K, Item 2.02). Filed 6:41 AM ET, Dec 17.",
+   "source_name": "SEC EDGAR, ACN Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/0001467373-26-000056-index.htm",
+   "ticker": "NYSE:ACN"
+  },
   {
    "id": "live-0001171843-26-008122-5.02",
    "time": "2026-12-16T22:30:16Z",
@@ -3256,50 +3300,6 @@
    "source_name": "SEC EDGAR, RJF Form 8-K",
    "source_url": "https://www.sec.gov/Archives/edgar/data/720005/000072000526000080/0000720005-26-000080-index.htm",
    "ticker": "NYSE:RJF"
-  },
-  {
-   "id": "live-0001705696-26-000119-2.02",
-   "time": "2026-10-28T20:16:17Z",
-   "tag": "EARNINGS",
-   "live": true,
-   "headline": "Vici Properties releases financial results",
-   "take": "Vici Properties filed its results announcement with the SEC (Form 8-K, Item 2.02). Filed 4:16 PM ET, Oct 28. AlphaGen's breakdown follows on the Wire.",
-   "source_name": "SEC EDGAR, VICI Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1705696/000170569626000119/0001705696-26-000119-index.htm",
-   "ticker": "NYSE:VICI"
-  },
-  {
-   "id": "live-0001373715-26-000092-2.02",
-   "time": "2026-10-28T20:14:14Z",
-   "tag": "EARNINGS",
-   "live": true,
-   "headline": "Servicenow releases financial results",
-   "take": "Servicenow filed its results announcement with the SEC (Form 8-K, Item 2.02). Filed 4:14 PM ET, Oct 28. AlphaGen's breakdown follows on the Wire.",
-   "source_name": "SEC EDGAR, NOW Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1373715/000137371526000092/0001373715-26-000092-index.htm",
-   "ticker": "NYSE:NOW"
-  },
-  {
-   "id": "live-0001048911-26-000128-2.02",
-   "time": "2026-10-28T20:12:47Z",
-   "tag": "EARNINGS",
-   "live": true,
-   "headline": "FedEx releases financial results",
-   "take": "FedEx filed its results announcement with the SEC (Form 8-K, Item 2.02). Filed 4:12 PM ET, Oct 28. AlphaGen's breakdown follows on the Wire.",
-   "source_name": "SEC EDGAR, FDX Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1048911/000104891126000128/0001048911-26-000128-index.htm",
-   "ticker": "NYSE:FDX"
-  },
-  {
-   "id": "live-0001101239-26-000178-2.02",
-   "time": "2026-10-28T20:12:08Z",
-   "tag": "EARNINGS",
-   "live": true,
-   "headline": "Equinix releases financial results",
-   "take": "Equinix filed its results announcement with the SEC (Form 8-K, Item 2.02). Filed 4:12 PM ET, Oct 28. AlphaGen's breakdown follows on the Wire.",
-   "source_name": "SEC EDGAR, EQIX Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1101239/000110123926000178/0001101239-26-000178-index.htm",
-   "ticker": "NASDAQ:EQIX"
   }
  ]
 }
