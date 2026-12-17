@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-17T02:38Z",
+ "updated": "2026-12-17T03:38:49Z",
  "items": [
+  {
+   "id": "2026-12-16-bowman-unemployment-rate-overstates-labor-health",
+   "tag": "FED",
+   "headline": "Bowman: unemployment rate 'overstates the health of the labor market'",
+   "take": "In her Dec. 16 Yale CEO Summit speech, Fed Vice Chair for Supervision Michelle Bowman said low household survey response rates reduce her confidence in the unemployment data, which edged down to 4.0% in November. She said the job-finding rate remains very low, especially for new labor force entrants, and the share of long-term unemployed workers has moved up significantly. AlphaGen read: a Fed official is leaning on hiring flows rather than the headline rate to judge labor demand.",
+   "source_name": "Federal Reserve Board (Bowman speech, Dec. 16, 2026)",
+   "source_url": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm",
+   "time": "2026-12-17T03:41:49Z",
+   "checked": "2026-12-17T03:38:49Z"
+  },
+  {
+   "id": "2026-12-16-bowman-mortgage-rates-dragging-home-construction",
+   "tag": "HOUSING",
+   "headline": "Bowman: rise in mortgage rates 'dragging down' home construction and sales",
+   "take": "Bowman said growth has been uneven, with interest rate sensitive sectors such as residential and commercial real estate investment, outside of power and data centers, continuing to decline. She said the recent rise in mortgage rates is dragging down home construction and sales even further. AlphaGen read: the Fed's own speeches now name housing as the sector absorbing the rate and spread moves.",
+   "source_name": "Federal Reserve Board (Bowman speech, Dec. 16, 2026)",
+   "source_url": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm",
+   "time": "2026-12-17T03:55:49Z",
+   "checked": "2026-12-17T03:38:49Z"
+  },
+  {
+   "id": "2026-12-16-bowman-seasonal-pickup-markups-risk-early-2027",
+   "tag": "MACRO",
+   "headline": "Bowman: monthly inflation may pick up early next year on seasonal-adjustment issues",
+   "take": "Bowman said she is more focused on upside risks to inflation and that, as in previous years, monthly inflation readings may pick up early next year due to difficulties in adjusting the data for seasonal patterns. She said it is possible businesses try to mark up prices by more than usual, but that the recent sharp decline in energy prices could deter them. AlphaGen read: the Fed is pre-signaling that early-2027 prints may look firmer than the underlying trend.",
+   "source_name": "Federal Reserve Board (Bowman speech, Dec. 16, 2026)",
+   "source_url": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm",
+   "time": "2026-12-17T04:09:49Z",
+   "checked": "2026-12-17T03:38:49Z"
+  },
+  {
+   "id": "2026-12-16-fred-brent-wti-gap-5p60-dec15-from-17p15-dec8",
+   "tag": "COMMODITIES",
+   "headline": "FRED: Brent-WTI gap narrowed to $5.60 on Dec. 15 from $17.15 on Dec. 8",
+   "take": "FRED daily spot data show Brent at $83.33 a barrel on Dec. 15 versus $101.36 on Dec. 8, a drop of $18.03, while WTI fell $6.48 to $77.73 from $84.21. That leaves the Brent-WTI gap at $5.60, from $17.15 a week earlier (AlphaGen calculation). AlphaGen read: nearly all of the week's move came in Brent, which compressed the premium.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis (EIA spot prices)",
+   "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+   "time": "2026-12-17T04:23:49Z",
+   "checked": "2026-12-17T03:38:49Z"
+  },
   {
    "id": "2026-12-16-azo-8k-additional-1p5b-buyback-authorization",
    "tag": "EQUITIES",
@@ -5053,50 +5093,6 @@
    "source_name": "BLS, Employment Situation Summary (Nov 2026)",
    "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
    "checked": "2026-12-08T03:44:39Z"
-  },
-  {
-   "id": "2026-12-08-low-ellison-40m-performance-option-hurdles-250-325",
-   "time": "2026-12-08T03:58:00Z",
-   "tag": "EQUITIES",
-   "headline": "Lowe's board approves ~$40M performance option for CEO Ellison",
-   "take": "Lowe's said in an 8-K that its board approved on Dec. 2, 2026 a performance stock option award for President and CEO Marvin Ellison with a grant date value of approximately $40 million. The exercise price is the closing share price on the Dec. 11, 2026 grant date and the term is 10 years; one-fourth of the shares can vest at each of $250, $275, $300 and $325 (trailing 20-trading-day average close), and the award also requires service through the fourth anniversary of the grant. The structure ties the award to both continued employment and the stock-price hurdles the filing sets.",
-   "source_name": "SEC EDGAR, LOW Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/60667/000006066726000134/0000060667-26-000134.txt",
-   "ticker": "NYSE:LOW",
-   "checked": "2026-12-08T03:44:39Z"
-  },
-  {
-   "id": "2026-12-08-jpm-paul-ryan-elected-director-risk-committee",
-   "time": "2026-12-08T02:40:00Z",
-   "tag": "EQUITIES",
-   "headline": "JPMorgan elects former House Speaker Paul Ryan to its board",
-   "take": "JPMorgan Chase said in an 8-K that it elected Paul Ryan as a director effective Dec. 7, 2026, and appointed him to the Board's Risk Committee. The filing says he was the 54th Speaker of the U.S. House of Representatives from 2015 to 2019 and is a partner at Solamere Capital. He was also elected a manager of JPMorgan Chase Holdings LLC, and becomes a director of JPMorgan Chase Bank, N.A. effective Dec. 18, 2026. The Risk Committee seat puts him on the board's oversight of risk.",
-   "source_name": "SEC EDGAR, JPM Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/19617/000001961726000424/0000019617-26-000424.txt",
-   "ticker": "NYSE:JPM",
-   "checked": "2026-12-08T02:52:00Z"
-  },
-  {
-   "id": "2026-12-08-cigna-evp-neville-retires-dec-31-advisory-133k-month",
-   "time": "2026-12-08T02:47:00Z",
-   "tag": "EQUITIES",
-   "headline": "Cigna EVP Neville to retire Dec. 31, then advise through 2027",
-   "take": "Cigna said in an 8-K that Everett Neville, Executive Vice President and Special Advisor to the CEO, notified the company on Dec. 4 of his intent to retire effective Dec. 31, 2026. An advisory agreement runs Jan. 1 to Dec. 31, 2027 at $133,333 per month, plus a performance bonus of up to $400,000. The filing also provides for his $800,000 2026 incentive plan target bonus and about $3.81 million of equity treatment, based on a $273.82 closing share price on Dec. 4. The advisory arrangement keeps him on key strategic initiatives for one year after retirement.",
-   "source_name": "SEC EDGAR, CI Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1739940/000114036126047210/0001140361-26-047210.txt",
-   "ticker": "NYSE:CI",
-   "checked": "2026-12-08T02:52:00Z"
-  },
-  {
-   "id": "2026-12-08-capital-one-goldman-conference-dec-8-220pm",
-   "time": "2026-12-08T02:54:00Z",
-   "tag": "EQUITIES",
-   "headline": "Capital One to present at Goldman Sachs financials conference Dec. 8",
-   "take": "Capital One said in an 8-K that it will present at the Goldman Sachs 2026 U.S. Financial Services Conference in New York on Tuesday, Dec. 8, 2026, at 2:20 p.m. EST. A live audio webcast will be available through its investor site, and the replay will be archived through at least Dec. 21, 2026. The filing is a scheduling notice and contains no financial results.",
-   "source_name": "SEC EDGAR, COF Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/927628/000092762826000164/0000927628-26-000164.txt",
-   "ticker": "NYSE:COF",
-   "checked": "2026-12-08T02:52:00Z"
   }
  ]
 }
