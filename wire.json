@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-17T12:52:00Z",
+ "updated": "2026-12-17T13:44:00Z",
  "items": [
+  {
+   "id": "2026-12-17-bowman-multiple-jobholders-supplemental-jobs-make-ends-meet",
+   "time": "2026-12-17T13:44:00Z",
+   "tag": "FED",
+   "headline": "Bowman: multiple jobholders back to early-2025 share, above pre-pandemic",
+   "take": "Fed Vice Chair for Supervision Bowman said on Dec. 16 that the share of multiple job holders has increased back to levels seen in early 2025 and somewhat above pre-pandemic levels, and that some workers appear to be taking on supplemental jobs to make ends meet. She also said wage growth has slowed to a modest pace at or even below what would be expected given strong productivity gains. AlphaGen read: she pairs multiple jobholding with her view that the 4.0% unemployment rate overstates labor-market health.",
+   "source_name": "Federal Reserve Board",
+   "source_url": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm",
+   "checked": "2026-12-17T13:44:00Z"
+  },
+  {
+   "id": "2026-12-17-bowman-growth-uneven-si-investment-rate-sensitive-real-estate-declining",
+   "time": "2026-12-17T13:59:00Z",
+   "tag": "MACRO",
+   "headline": "Bowman: SI investment and consumers drive growth; rate-sensitive real estate declining",
+   "take": "Bowman said U.S. growth has strengthened this year, driven by robust investment demand, largely related to superintelligence (SI), and solid consumer spending. She said growth remains uneven, with interest rate sensitive sectors, like residential and commercial real estate investment, outside of power and data centers, continuing to decline. AlphaGen read: her description is a two-speed economy, with AI-related capital spending alongside weakness in housing-linked activity.",
+   "source_name": "Federal Reserve Board",
+   "source_url": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm",
+   "checked": "2026-12-17T13:44:00Z"
+  },
+  {
+   "id": "2026-12-17-bowman-market-discipline-leveraged-si-projects-adoption-productivity-disinflation",
+   "time": "2026-12-17T14:14:00Z",
+   "tag": "MACRO",
+   "headline": "Bowman: market discipline on leveraged SI projects could tame price pressures",
+   "take": "Bowman said greater market discipline on highly leveraged projects will likely slow the pace of investment demand and help tame SI related price pressures. Over time, she said, she expects increased SI adoption to raise productivity and put some downward pressure on inflation as lower production costs pass through to consumer prices. AlphaGen read: her outlook ties near-term inflation relief to slower buildout spending and longer-term relief to productivity gains.",
+   "source_name": "Federal Reserve Board",
+   "source_url": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm",
+   "checked": "2026-12-17T13:44:00Z"
+  },
+  {
+   "id": "2026-12-17-bowman-persian-gulf-crude-flows-recovered-supply-to-outpace-demand-pre-conflict-prices",
+   "time": "2026-12-17T14:29:00Z",
+   "tag": "ENERGY",
+   "headline": "Bowman: Persian Gulf crude flows near pre-conflict levels; supply to outpace demand",
+   "take": "Bowman said crude oil flows in the Persian Gulf have recovered to near pre-conflict levels in recent weeks, and that global oil supply is now expected to outpace demand in the near term. She said that if energy prices continue to fall and return to pre-conflict levels, inflation could return to the Fed's goal soon thereafter. AlphaGen read: she frames energy prices as the main swing factor in whether this year's inflation pickup unwinds.",
+   "source_name": "Federal Reserve Board",
+   "source_url": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm",
+   "checked": "2026-12-17T13:44:00Z"
+  },
   {
    "id": "2026-12-17-fred-fed-total-assets-6p743t-dec9-down-5b-from-nov-4",
    "time": "2026-12-17T13:20:00Z",
@@ -5048,48 +5088,6 @@
    "source_name": "U.S. Energy Information Administration",
    "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68545",
    "checked": "2026-12-09T17:39:28Z"
-  },
-  {
-   "id": "2026-12-09-bea-oct-trade-deficit-120p3b-up-15p7b-exports-331p4b-imports-451p6b",
-   "time": "2026-12-09T16:39:19Z",
-   "tag": "MACRO",
-   "headline": "BEA/Census: October U.S. trade deficit $120.3B, up $15.7B from September",
-   "take": "The goods and services deficit was $120.3 billion in October, up $15.7 billion from a revised $104.5 billion in September, as exports rose $9.1 billion to $331.4 billion and imports rose $24.8 billion to $451.6 billion. The goods deficit increased $14.6 billion to $150.3 billion while the services surplus decreased $1.2 billion to $30.0 billion. The wider gap reflects a $24.8 billion rise in imports against a $9.1 billion rise in exports.",
-   "source_name": "U.S. Census Bureau / BEA (U.S. International Trade in Goods and Services, October 2026)",
-   "source_url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
-   "checked": "2026-12-09T16:38:19Z"
-  },
-  {
-   "id": "2026-12-09-bea-oct-trade-capital-goods-imports-up-14p5b-computer-accessories-6p8b",
-   "time": "2026-12-09T16:47:19Z",
-   "tag": "GLOBAL",
-   "headline": "Trade data: October capital goods imports up $14.5B, led by computer accessories",
-   "take": "Imports of goods increased $23.0 billion to $369.6 billion in October, with capital goods up $14.5 billion, of which computer accessories rose $6.8 billion and semiconductors $2.2 billion. By country, the October goods deficit with Vietnam rose $8.3 billion to $33.7 billion and with Taiwan rose $3.4 billion to $25.3 billion, while the deficit with the European Union fell $3.3 billion to $10.8 billion. Capital goods accounted for $14.5 billion of the $23.0 billion rise in goods imports.",
-   "source_name": "U.S. Census Bureau / BEA (U.S. International Trade in Goods and Services, October 2026)",
-   "source_url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
-   "checked": "2026-12-09T16:38:19Z"
-  },
-  {
-   "id": "2026-12-09-amd-papermaster-president-norrod-retire-sep-2027",
-   "time": "2026-12-09T16:56:19Z",
-   "tag": "EQUITIES",
-   "headline": "AMD names Mark Papermaster president; Forrest Norrod to retire Sept. 16, 2027",
-   "take": "In a Form 8-K, AMD said Mark Papermaster was appointed President effective Dec. 8, 2026 and will continue as Chief Technology Officer, a role he has held since January 2019. Forrest Norrod, Executive Vice President and General Manager of the Data Center Solutions Business Group, notified AMD on Dec. 2 of his intention to retire effective Sept. 16, 2027, and will serve in an advisory role as EVP, Networking and Systems Strategy until then. The filing pairs a larger role for the CTO with a planned handover in the data center unit.",
-   "source_name": "Advanced Micro Devices (Form 8-K, Item 5.02)",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000223/0000002488-26-000223.txt",
-   "ticker": "NASDAQ:AMD",
-   "checked": "2026-12-09T16:38:19Z"
-  },
-  {
-   "id": "2026-12-09-meta-bosworth-no-longer-section-16-officer-remains-cto",
-   "time": "2026-12-09T17:05:19Z",
-   "tag": "EQUITIES",
-   "headline": "Meta board says CTO Bosworth is no longer a designated \"officer\" under SEC rules",
-   "take": "Meta disclosed in a Form 8-K that on Dec. 3, 2026 its Board determined Andrew Bosworth, Chief Technology Officer, is no longer required to be designated an \"officer\" under Rule 16a-1(f) and Rule 3b-7, effective immediately. The filing states Mr. Bosworth continues his responsibilities as Chief Technology Officer. The change concerns regulatory designation, not his role.",
-   "source_name": "Meta Platforms (Form 8-K, Item 5.02)",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026077948/0001628280-26-077948.txt",
-   "ticker": "NASDAQ:META",
-   "checked": "2026-12-09T16:38:19Z"
   }
  ]
 }
