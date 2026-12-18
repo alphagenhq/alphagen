@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-17T12:52:00Z",
+ "updated": "2026-12-18T12:39:24Z",
  "items": [
+  {
+   "id": "2026-12-18-mortgage-10y-dec17",
+   "time": "2026-12-18T12:39:24Z",
+   "title": "30-year mortgage rate 7.15% on Dec. 17; 10-year Treasury yield 4.90% on Dec. 16",
+   "subtitle": "Weekly 30-year fixed mortgage rate and daily 10-year constant-maturity Treasury yield, via FRED",
+   "series": [
+    {
+     "id": "MORTGAGE30US",
+     "label": "30-year mortgage rate",
+     "t": "lvl"
+    },
+    {
+     "id": "DGS10",
+     "label": "10-year Treasury yield",
+     "t": "lvl"
+    }
+   ],
+   "start": "2025-12-01",
+   "units": "Percent",
+   "take": "FRED shows the 30-year mortgage rate at 7.15% on Dec. 17, down 8bp from 7.23% on Dec. 10 and within the 7.11% to 7.28% range of the last six weekly readings. The 10-year Treasury yield was 4.90% on Dec. 16, up 6bp from 4.84% on Dec. 15 and down from 4.93% on Dec. 10. AlphaGen read: the weekly mortgage rate and the 10-year yield have moved by small amounts in recent weeks, while Census reported on Dec. 17 that November housing starts were 7.1% below October.",
+   "source": "FRED, Federal Reserve Bank of St. Louis",
+   "source_url": "https://fred.stlouisfed.org/series/MORTGAGE30US",
+   "checked": "2026-12-18T12:39:24Z"
+  },
   {
    "id": "2026-12-17-2y-sofr-dec15",
    "time": "2026-12-17T12:40:00Z",

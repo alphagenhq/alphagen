@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-18T11:50:00Z",
+ "updated": "2026-12-18T12:39:24Z",
  "items": [
+  {
+   "id": "2026-12-18-census-housing-starts-nov-1p191m",
+   "time": "2026-12-18T12:44:24Z",
+   "tag": "HOUSING",
+   "headline": "Census: November housing starts 1.191M annual rate, down 7.1% on month, 9.7% on year",
+   "take": "Census reported privately-owned housing starts in November at a seasonally adjusted annual rate of 1,191,000, 7.1% below the revised October estimate of 1,282,000 and 9.7% below the November 2025 rate of 1,319,000. The page prints margins of ±12.6 percent and ±11.9 percent on those two changes. Both margins are wider than the changes themselves, so the report alone is a weak read on direction.",
+   "source_name": "U.S. Census Bureau, New Residential Construction",
+   "source_url": "https://www.census.gov/construction/nrc/current/index.html",
+   "checked": "2026-12-18T12:39:24Z"
+  },
+  {
+   "id": "2026-12-18-census-permits-nov-1p191m-down-8p2",
+   "time": "2026-12-18T12:56:24Z",
+   "tag": "HOUSING",
+   "headline": "Census: November building permits 1.191M annual rate, down 8.2% from October",
+   "take": "Privately-owned housing units authorized by building permits in November were at a seasonally adjusted annual rate of 1,191,000, 8.2% below the revised October rate of 1,297,000 and 15.8% below the November 2025 rate of 1,414,000. Single-family permits were 743,000, 4.4% below October's revised 777,000. Permits fell more than starts on both the monthly and yearly comparisons.",
+   "source_name": "U.S. Census Bureau, New Residential Construction",
+   "source_url": "https://www.census.gov/construction/nrc/current/index.html",
+   "checked": "2026-12-18T12:39:24Z"
+  },
+  {
+   "id": "2026-12-18-census-completions-nov-1p109m",
+   "time": "2026-12-18T13:08:24Z",
+   "tag": "HOUSING",
+   "headline": "Census: November housing completions 1.109M, down 12.4% on month and 23.1% on year",
+   "take": "Privately-owned housing completions in November were at a seasonally adjusted annual rate of 1,109,000, 12.4% (±9.1 percent) below the revised October estimate of 1,266,000 and 23.1% (±7.3 percent) below the November 2025 rate of 1,443,000. Single-family completions were 741,000, down 17.7% from October's revised 900,000. Completions are the stage of the pipeline that feeds the supply of finished homes.",
+   "source_name": "U.S. Census Bureau, New Residential Construction",
+   "source_url": "https://www.census.gov/construction/nrc/current/index.html",
+   "checked": "2026-12-18T12:39:24Z"
+  },
+  {
+   "id": "2026-12-18-census-retail-sales-nov-748p7b-flat",
+   "time": "2026-12-18T13:20:24Z",
+   "tag": "MACRO",
+   "headline": "Census: November retail and food services sales $748.7B, virtually unchanged on month",
+   "take": "Advance estimates of November retail and food services sales were $748.7 billion, virtually unchanged (±0.4 percent) from October and up 6.2 percent (±0.7 percent) from November 2025. September through November sales were up 6.6 percent (±0.5 percent) from the same period a year earlier, and the September-to-October change was revised to up 0.3 percent from up 0.2 percent. The figures are not adjusted for price changes, so the year-on-year gain includes inflation.",
+   "source_name": "U.S. Census Bureau, Monthly Retail Trade",
+   "source_url": "https://www.census.gov/retail/sales.html",
+   "checked": "2026-12-18T12:39:24Z"
+  },
+  {
+   "id": "2026-12-18-census-starts-single-family-786k-multifamily-389k",
+   "time": "2026-12-18T13:32:24Z",
+   "tag": "HOUSING",
+   "headline": "Census: November single-family starts 786,000, 5+ unit starts 389,000 annual rate",
+   "take": "Single-family housing starts in November were 786,000 at a seasonally adjusted annual rate, down 6.5% (±10.2 percent) from October's revised 841,000, while starts in buildings with five or more units were 389,000. Single-family starts were 66.0% of the 1,191,000 total and 5+ unit starts 32.7% (our calculation). Single-family permits of 743,000 and 5+ unit permits of 396,000 point to a similar mix in the pipeline.",
+   "source_name": "U.S. Census Bureau, New Residential Construction",
+   "source_url": "https://www.census.gov/construction/nrc/current/index.html",
+   "checked": "2026-12-18T12:39:24Z"
+  },
   {
    "id": "2026-12-18-fred-30y-5p30-dec16-30y2y-0p59",
    "time": "2026-12-18T11:42:00Z",
@@ -5038,56 +5088,6 @@
    "source_name": "Federal Reserve Bank of St. Louis (FRED: DGS2, DGS30)",
    "source_url": "https://fred.stlouisfed.org/series/DGS30",
    "checked": "2026-12-10T15:44:02Z"
-  },
-  {
-   "id": "2026-12-10-fred-2y-yield-58bp-above-new-fed-range-top",
-   "time": "2026-12-10T15:58:00Z",
-   "tag": "FED",
-   "headline": "FRED: 2-year yield of 4.83% on Dec. 8 sat 58bp above the top of the Fed's new range",
-   "take": "The FOMC raised the target range to 4% to 4-1/4% on Dec. 9, and the 2-year Treasury yield was 4.83% on Dec. 8, the last FRED observation before the decision. That is 0.58 point above the new 4.25% ceiling and 0.83 point above the 4.00% floor. The latest 2-year reading therefore sat above the new range; the first post-decision observation will show whether that changes.",
-   "source_name": "Federal Reserve Bank of St. Louis (FRED: DGS2); Federal Reserve Board",
-   "source_url": "https://fred.stlouisfed.org/series/DGS2",
-   "checked": "2026-12-10T15:44:02Z"
-  },
-  {
-   "id": "2026-12-10-fred-30y-mortgage-7p21-range-7p11-7p28-since-oct29",
-   "time": "2026-12-10T16:10:00Z",
-   "tag": "HOUSING",
-   "headline": "FRED: 30-year mortgage rate 7.21% on Dec. 3, within a 7.11%-7.28% band since Oct. 29",
-   "take": "The 30-year fixed mortgage rate was 7.21% in the week of Dec. 3, unchanged from Nov. 25 and 3bp below the 7.24% reading on Oct. 29. Across the six weekly readings since Oct. 29, it ranged from 7.11% (Nov. 12) to 7.28% (Nov. 19), a 0.17-point spread. Borrowing costs for home buyers have moved sideways over the period rather than trending.",
-   "source_name": "Federal Reserve Bank of St. Louis (FRED: MORTGAGE30US)",
-   "source_url": "https://fred.stlouisfed.org/series/MORTGAGE30US",
-   "checked": "2026-12-10T15:44:02Z"
-  },
-  {
-   "id": "2026-12-10-fred-henry-hub-3p09-dec8-range-2p54-3p14",
-   "time": "2026-12-10T16:22:00Z",
-   "tag": "ENERGY",
-   "headline": "FRED: Henry Hub gas $3.09 on Dec. 8, inside a $2.54-$3.14 range since Dec. 1",
-   "take": "Henry Hub natural gas spot was $3.09 per million Btu on Dec. 8, after bottoming at $2.54 on both Dec. 4 and Dec. 7 and starting the period at $3.14 on Dec. 1. The Dec. 8 level is $0.05 below Dec. 1 and $0.55 above the Dec. 7 low. Six daily readings show a 60-cent swing in one week, so the spot gas price has been volatile even with little net change.",
-   "source_name": "Federal Reserve Bank of St. Louis (FRED: DHHNGSP)",
-   "source_url": "https://fred.stlouisfed.org/series/DHHNGSP",
-   "checked": "2026-12-10T15:44:02Z"
-  },
-  {
-   "id": "2026-12-10-fed-fomc-projections-released-dec9-2pm-with-statement",
-   "time": "2026-12-10T16:34:00Z",
-   "tag": "FED",
-   "headline": "Fed released FOMC participants' economic projections at 2 p.m. on Dec. 9",
-   "take": "The Federal Reserve Board said tables and charts summarizing FOMC participants' economic projections from the Dec. 8-9 meeting were released Wednesday at 2:00 p.m. EST, alongside the committee's statement. The release itself carries the figures in an attached PDF, which is not reproduced in the text AlphaGen reviewed, so no projection numbers are cited here. The projections add the committee's rate and growth path to the 12-0 decision to raise the range to 4%-4-1/4%.",
-   "source_name": "Federal Reserve Board",
-   "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
-   "checked": "2026-12-10T15:44:02Z"
-  },
-  {
-   "id": "2026-12-10-elderson-small-bank-regime-simplified-data-fewer-onsite-inspections",
-   "time": "2026-12-10T15:16:33Z",
-   "tag": "GLOBAL",
-   "headline": "ECB's Elderson: small, non-complex banks already get lighter data and inspection rules",
-   "take": "Asked about proportionality for smaller banks, Elderson said there is already a dedicated regime for small and non-complex institutions that provides for simplified data requirements and less frequent on-site inspections. The comments came in the Dec. 10 Milano Finanza interview, which also covered the ECB's effort to close low-severity supervisory findings. The regime is the ECB's existing answer to complaints about supervisory burden on smaller lenders.",
-   "source_name": "ECB (interview with Milano Finanza)",
-   "source_url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
-   "checked": "2026-12-10T14:39:33Z"
   }
  ]
 }

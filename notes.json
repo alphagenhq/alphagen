@@ -1,6 +1,72 @@
 {
- "updated": "2026-12-17T21:41:00Z",
+ "updated": "2026-12-18T12:39:24Z",
  "items": [
+  {
+   "id": "2026-12-18-morning-brief",
+   "time": "2026-12-18T12:39:24Z",
+   "tag": "MACRO",
+   "series": "morning-brief",
+   "title": "Morning Brief: Housing starts fall and retail sales stall as state jobs data arrive at 10:00",
+   "dek": "Friday's official calendar, this week's Census housing and retail reports, last night's central-bank decisions, and where FRED's rates and mortgage readings stood.",
+   "key_points": [
+    "BLS releases November State Employment and Unemployment at 10:00 a.m. ET today, per the BLS schedule.",
+    "Census (Dec. 17): November housing starts were 1,191,000 at an annual rate, down 7.1% from October; building permits were 1,191,000, down 8.2%.",
+    "Census (Dec. 16): November retail and food services sales were $748.7 billion, virtually unchanged from October and up 6.2% from a year earlier.",
+    "Abroad on Dec. 17, the ECB raised its three key rates by 25 basis points, and the Bank of England kept Bank Rate at 4% on a 5-4 vote, with four members voting for 4.25%.",
+    "FRED: the 10-year Treasury yield was 4.90% on Dec. 16, up 6bp from 4.84%; the 30-year mortgage rate was 7.15% on Dec. 17, down from 7.23% a week earlier; initial jobless claims were 181,000 in the week ended Dec. 12."
+   ],
+   "talking_points": [
+    "Are mortgage rates coming down? Only slightly. FRED's weekly 30-year mortgage rate was 7.15% on Dec. 17, down from 7.23% a week earlier, while the 10-year Treasury yield was 4.90% on Dec. 16, up from 4.84% the day before. If you are shopping for a home, compare quotes from a few lenders rather than waiting on small weekly moves.",
+    "Is the housing market weakening? This report says so. Census put November housing starts at an annual rate of 1,191,000, down 7.1% from October, and permits down 8.2%. The starts change carries a margin of ±12.6 percent, so one report is not a verdict; if you plan to buy or build, local conditions matter more than a single national figure.",
+    "Is the consumer still spending? Sales stalled in November. Census put retail and food services sales at $748.7 billion, virtually unchanged from October and up 6.2% from a year earlier, before any adjustment for price changes. For your own budget, what matters is whether your pay is keeping up with the prices you actually face."
+   ],
+   "body": [
+    "The calendar is light today. BLS publishes November State Employment and Unemployment at 10:00 a.m. ET, and the week's biggest national reports are already out.",
+    {
+     "h": "Housing and the consumer"
+    },
+    "Census reported on Dec. 17 that November housing starts were at a seasonally adjusted annual rate of 1,191,000, 7.1% below the revised October estimate and 9.7% below November 2025. Permits were also 1,191,000, 8.2% below October and 15.8% below a year earlier, and completions were 1,109,000, 12.4% below October. Census prints margins of error of ±12.6 percent on the starts change and ±9.1 percent on completions, so month-to-month swings are noisy. On Dec. 16, Census estimated November retail and food services sales at $748.7 billion, virtually unchanged from October, with the September-to-October change revised up to 0.3 percent from 0.2 percent. These are not adjusted for price changes.",
+    {
+     "h": "Central banks"
+    },
+    "The European Central Bank decided on Dec. 17 to raise its three key interest rates by 25 basis points, citing an energy shock that has proved more persistent. The Bank of England's Monetary Policy Committee voted 5-4 to maintain Bank Rate at 4%, with four members voting for an increase to 4.25%.",
+    {
+     "h": "Rates and labor"
+    },
+    "FRED shows the 10-year Treasury yield at 4.90% on Dec. 16, up 6bp from 4.84%, the 2-year at 4.71% and the 30-year at 5.30%. The 10-year minus 2-year spread was 0.18 percentage points on Dec. 17. The weekly 30-year mortgage rate was 7.15% on Dec. 17, down from 7.23% on Dec. 10. Initial jobless claims were 181,000 in the week ended Dec. 12, down from 195,000 the week before.",
+    {
+     "h": "What to watch"
+    },
+    "Today's state data show how the November labor picture varies across the country. The housing figures matter because mortgage rates have stayed above 7% in the series since mid-November, with a six-week range of 7.11% to 7.28%. This note does not forecast how any of these will move."
+   ],
+   "sources": [
+    {
+     "name": "U.S. Census Bureau, New Residential Construction",
+     "url": "https://www.census.gov/construction/nrc/current/index.html"
+    },
+    {
+     "name": "U.S. Census Bureau, Monthly Retail Trade",
+     "url": "https://www.census.gov/retail/sales.html"
+    },
+    {
+     "name": "BLS, December 2026 release schedule",
+     "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+    },
+    {
+     "name": "European Central Bank, Monetary policy decisions, Dec. 17, 2026",
+     "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+    },
+    {
+     "name": "Bank of England, Monetary Policy Summary, December 2026",
+     "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
+    },
+    {
+     "name": "FRED, Federal Reserve Bank of St. Louis",
+     "url": "https://fred.stlouisfed.org/series/DGS10"
+    }
+   ],
+   "checked": "2026-12-18T12:39:24Z"
+  },
   {
    "id": "2026-12-17-the-close",
    "time": "2026-12-17T21:41:00Z",
