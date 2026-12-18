@@ -1,6 +1,48 @@
 {
- "updated": "2026-12-18T02:38:17Z",
+ "updated": "2026-12-18T03:38:33Z",
  "items": [
+  {
+   "id": "2026-12-17-pgr-november-npw-6557m-net-income-595m-combined-ratio-90p8",
+   "time": "2026-12-18T03:40:00Z",
+   "tag": "EARNINGS",
+   "headline": "Progressive November: premiums written $6.56B, net income $595M, combined ratio 90.8",
+   "take": "Progressive reported November net premiums written of $6,557 million, up 6% from $6,193 million, and net income of $595 million versus $958 million a year earlier, down 38%. The combined ratio was 90.8 versus 87.1, and total pretax net realized losses on securities were $256 million versus gains of $32 million. Policies in force reached 40,572 thousand, up 6%; the income decline coincides with a higher combined ratio and the realized securities losses.",
+   "source_name": "Progressive (SEC Form 8-K, Ex. 99)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/80661/000008066126000393/pgr202611ex99earningsrelea.htm",
+   "ticker": "NYSE:PGR",
+   "checked": "2026-12-18T03:38:33Z"
+  },
+  {
+   "id": "2026-12-17-azo-board-adds-1p5b-buyback-espp-withholding-cap-20pct",
+   "time": "2026-12-18T03:52:00Z",
+   "tag": "EQUITIES",
+   "headline": "AutoZone board authorizes additional $1.5B share repurchase; holders approve ESPP",
+   "take": "AutoZone said on Dec. 16 that its board authorized the repurchase of an additional $1.5 billion of common stock under its ongoing program. At the annual meeting, stockholders approved the Ninth Amended and Restated Employee Stock Purchase Plan, which extends the plan term to Dec. 31, 2036, raises the per-pay-period withholding limit from 10% to 20% of eligible compensation and the annual cap from $15,000 to $20,000, with up to 100,000 shares, all previously reserved. The plan received 13,247,469 votes for and 20,576 against.",
+   "source_name": "AutoZone (SEC Form 8-K, Items 5.02, 5.07, 8.01)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/866787/000117184326008122/0001171843-26-008122.txt",
+   "ticker": "NYSE:AZO",
+   "checked": "2026-12-18T03:38:33Z"
+  },
+  {
+   "id": "2026-12-17-eia-arizona-no-refineries-western-gateway-pipeline-reversal",
+   "time": "2026-12-18T04:04:00Z",
+   "tag": "ENERGY",
+   "headline": "EIA: Arizona has no operating refineries, so fuel supply leans on California and Texas",
+   "take": "EIA says Arizona is the only PADD 5 state without an operating refinery, receiving refined products by pipeline from Southern California, New Mexico and Texas, with more than half of its gasoline from PADD 3 refineries. In 2024 combined state and federal fuel taxes averaged 38 cents per gallon in Arizona versus a national average of 58 cents. EIA notes that dependence on California makes Arizona exposed to refinery outages there, which can contribute to short-term retail price spikes.",
+   "source_name": "U.S. Energy Information Administration",
+   "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68604",
+   "checked": "2026-12-18T03:38:33Z"
+  },
+  {
+   "id": "2026-12-17-eia-alaska-in-state-refineries-supply-most-transport-fuels",
+   "time": "2026-12-18T04:16:00Z",
+   "tag": "ENERGY",
+   "headline": "EIA: In-state refineries supply most of Alaska's transportation fuels",
+   "take": "EIA says Alaska's transportation fuel comes mainly from in-state refineries, supplemented by marine shipments from Washington and California and imports from Canada. Two refineries at Prudhoe Bay make diesel used in field operations, while crude shipped on the Trans-Alaska Pipeline System supplies the Fairbanks refinery and the Petro Star Valdez refinery. For fuel markets, the state's geography makes it a largely self-supplied corner of the West Coast system.",
+   "source_name": "U.S. Energy Information Administration",
+   "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68605",
+   "checked": "2026-12-18T03:38:33Z"
+  },
   {
    "id": "2026-12-17-nke-q2-wholesale-6p6b-down-12-direct-4p2b-converse-218m",
    "time": "2026-12-18T02:43:00Z",
@@ -5043,46 +5085,6 @@
    "source_name": "FRED, Federal Reserve Bank of St. Louis (Brent; WTI)",
    "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
    "checked": "2026-12-10T14:39:33Z"
-  },
-  {
-   "id": "2026-12-10-ecb-elderson-big-tech-off-balance-sheet-commitments-over-4t",
-   "time": "2026-12-10T13:44:00Z",
-   "tag": "CREDIT",
-   "headline": "ECB's Elderson cites over $4T in big-tech off-balance-sheet AI commitments",
-   "take": "In a Dec. 9 speech at the Grand Continent Summit in Aosta, ECB Executive Board member Frank Elderson said the ECB's latest Financial Stability Review estimates that major technology firms had accumulated more than USD 4 trillion in off-balance-sheet commitments by the second quarter of 2026. He said circular financing arrangements and interlinked ownership structures can amplify potential spillovers. The figure puts the scale of AI-related financing, much of it outside traditional balance sheets, in front of bank supervisors.",
-   "source_name": "ECB (speech)",
-   "source_url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
-   "checked": "2026-12-10T13:43:44Z"
-  },
-  {
-   "id": "2026-12-10-ecb-elderson-2027-on-site-inspections-data-centre-lending-hyperscalers",
-   "time": "2026-12-10T13:55:00Z",
-   "tag": "GLOBAL",
-   "headline": "ECB to run 2027 on-site inspections of data-centre lending to hyperscalers",
-   "take": "Elderson said the ECB is stepping up supervisory scrutiny and will conduct targeted deep dives and on-site inspections on data centre lending in 2027, focusing on exposures to hyperscalers. He noted that direct financing of data centres is 1.2% of banks' corporate credit exposures but may be a significant share of new lending for some individual banks. Supervisors are signalling that underwriting standards on AI infrastructure loans will be tested bank by bank.",
-   "source_name": "ECB (speech)",
-   "source_url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
-   "checked": "2026-12-10T13:43:44Z"
-  },
-  {
-   "id": "2026-12-10-ecb-elderson-banks-rely-on-few-cloud-providers-need-exit-strategies",
-   "time": "2026-12-10T14:06:00Z",
-   "tag": "GLOBAL",
-   "headline": "ECB's Elderson: banks rely on few tech providers; wants credible exit plans",
-   "take": "In an interview published Dec. 10 (conducted Dec. 2), Elderson said there is heavy reliance on relatively few external providers for cloud services, cybersecurity and advanced AI capabilities, and that a disruption could affect several banks at the same time. He said the ECB expects banks to manage concentration and outsourcing risks, including reliance on subcontractors, and to have credible contingency and exit strategies because switching providers can be complex and take time. Third-party dependence is being treated as a supervisory issue, not only an IT one.",
-   "source_name": "ECB (interview)",
-   "source_url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
-   "checked": "2026-12-10T13:43:44Z"
-  },
-  {
-   "id": "2026-12-10-ecb-elderson-ai-may-pressure-encryption-safeguards-sooner-than-expected",
-   "time": "2026-12-10T14:17:00Z",
-   "tag": "GLOBAL",
-   "headline": "ECB's Elderson: AI advances may pressure encryption safeguards sooner than expected",
-   "take": "Elderson said in the Milano Finanza interview that encryption methods were assumed to need updating mainly with the advent of quantum computing, but that advances in AI suggest some safeguards could come under pressure sooner than expected. He also said AI is making attacks more sophisticated, easier to carry out and quicker to execute, so banks need to identify vulnerabilities and update systems more quickly than in the past. The message to banks is that cyber-defence timelines are shortening.",
-   "source_name": "ECB (interview)",
-   "source_url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
-   "checked": "2026-12-10T13:43:44Z"
   }
  ]
 }
