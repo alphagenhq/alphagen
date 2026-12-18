@@ -1,6 +1,81 @@
 {
-  "updated": "2026-12-18T14:38:43Z",
+  "updated": "2026-12-18T15:39:34Z",
   "items": [
+    {
+      "id": "2026-12-18-ccl-q4-revenue-6p463b-net-income-257m-eps-0p19",
+      "tag": "EARNINGS",
+      "headline": "Carnival Q4 revenue $6.46B vs $6.33B; net income $257M, diluted EPS $0.19",
+      "take": "Carnival reported fourth-quarter (ended Nov. 30) total revenues of $6,463 million versus $6,330 million a year earlier. Net income attributable was $257 million ($0.19 diluted EPS) versus $422 million ($0.31); adjusted net income was $320 million, or $0.24 per share, versus $454 million, or $0.34. Revenue grew while GAAP and adjusted earnings per share fell from the year-ago quarter.",
+      "source_name": "Carnival Corporation (Form 8-K, Exhibit 99.1)",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/815097/000081509726000121/a20264qearningsrelease8-k.htm",
+      "ticker": "NYSE:CCL",
+      "time": "2026-12-18T15:39:34Z",
+      "checked": "2026-12-18T15:41:34Z"
+    },
+    {
+      "id": "2026-12-18-ccl-dividend-up-33pct-to-0p20-2027-adj-eps-2p50",
+      "tag": "EQUITIES",
+      "headline": "Carnival raises quarterly dividend 33% to $0.20; guides 2027 adjusted EPS ~$2.50",
+      "take": "Carnival said it is increasing its quarterly dividend 33 percent, from $0.15 to $0.20 per share, for the first quarter of 2027, with a Feb. 5, 2027 record date and Feb. 26 payment date. It guided full-year 2027 adjusted EPS of approximately $2.50 and adjusted net income of approximately $3,365 million, versus $2.28 and $3,127 million adjusted in fiscal 2026. That implies roughly 10% growth in adjusted EPS on the company's own numbers.",
+      "source_name": "Carnival Corporation (Form 8-K, Exhibit 99.1)",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/815097/000081509726000121/a20264qearningsrelease8-k.htm",
+      "ticker": "NYSE:CCL",
+      "time": "2026-12-18T15:47:34Z",
+      "checked": "2026-12-18T15:41:34Z"
+    },
+    {
+      "id": "2026-12-18-ecb-wage-tracker-2p7-2027-from-2p3-2026",
+      "tag": "GLOBAL",
+      "headline": "ECB wage tracker points to 2.7% negotiated wage growth in 2027, up from 2.3% in 2026",
+      "take": "The ECB's headline wage tracker, covering agreements signed through end-November 2026 with one-offs smoothed over 12 months, shows 2.7% for 2027 (30.6% employee coverage) versus 2.3% for 2026 (47.5% coverage). The ECB attributes the lower 2026 figure to a base effect from 2024 one-off payments that fades in 2027, and describes the 2027 outlook as broadly stable compared with 2026. For euro-area inflation watchers, negotiated wages running near 2.7% is one input the ECB will weigh alongside services prices.",
+      "source_name": "European Central Bank",
+      "source_url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
+      "time": "2026-12-18T15:55:34Z",
+      "checked": "2026-12-18T15:41:34Z"
+    },
+    {
+      "id": "2026-12-18-klac-appoints-kirsten-spears-board-audit-committee",
+      "tag": "EQUITIES",
+      "headline": "KLA appoints former Broadcom CFO Kirsten Spears to its board",
+      "take": "KLA's board appointed Kirsten M. Spears as a director effective immediately on December 17, 2026, and named her to the Audit Committee. The filing says she was Chief Financial Officer and Chief Accounting Officer at Broadcom from 2020 until her retirement in June 2026. She will receive a prorated restricted stock unit grant and prorated director and committee retainers.",
+      "source_name": "KLA Corporation (Form 8-K, Item 5.02)",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/319201/000119312526501779/0001193125-26-501779.txt",
+      "ticker": "NASDAQ:KLAC",
+      "time": "2026-12-18T16:03:34Z",
+      "checked": "2026-12-18T15:41:34Z"
+    },
+    {
+      "id": "2026-12-18-gww-interim-cfo-thomson-500k-rsu-award",
+      "tag": "EQUITIES",
+      "headline": "Grainger board approves $500,000 RSU award for interim CFO Laurie Thomson",
+      "take": "Grainger's board approved a one-time restricted stock unit award with a grant date value of $500,000 to Laurie R. Thomson, interim CFO since September 5, 2026 while remaining Vice President and Controller. The RSUs vest in three equal installments on January 1 of 2028, 2029 and 2030. She continues as interim CFO until a permanent CFO is appointed.",
+      "source_name": "W.W. Grainger, Inc. (Form 8-K, Item 5.02)",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/277135/000027713526000100/0000277135-26-000100.txt",
+      "ticker": "NYSE:GWW",
+      "time": "2026-12-18T16:11:34Z",
+      "checked": "2026-12-18T15:41:34Z"
+    },
+    {
+      "id": "2026-12-18-asts-chief-accounting-officer-bernal-resigns-jan-20",
+      "tag": "EQUITIES",
+      "headline": "AST SpaceMobile's chief accounting officer to resign effective Jan. 20, 2027",
+      "take": "AST SpaceMobile disclosed that Maya Bernal notified the company on December 14 of her resignation as Chief Accounting Officer, effective January 20, 2027, to pursue another career opportunity. The filing says the resignation was not the result of any disagreement on operations, policies or practices, and that the company has begun a search for a successor.",
+      "source_name": "AST SpaceMobile, Inc. (Form 8-K, Item 5.02)",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1780312/000149315226057290/0001493152-26-057290.txt",
+      "ticker": "NASDAQ:ASTS",
+      "time": "2026-12-18T16:19:34Z",
+      "checked": "2026-12-18T15:41:34Z"
+    },
+    {
+      "id": "2026-12-18-fred-initial-claims-4wk-avg-187k-week-dec12",
+      "tag": "MACRO",
+      "headline": "FRED: Initial jobless claims averaged 187,000 over four weeks to Dec. 12",
+      "take": "FRED data show initial claims of 181,000 for the week ended Dec. 12, 195,000 for Dec. 5, 181,000 for Nov. 28 and 191,000 for Nov. 21, a four-week average of 187,000 (computed by AlphaGen). The weekly readings ranged between 181,000 and 195,000 over the span. Claims in this range indicate few new unemployment filings, a data point to weigh alongside the BLS payroll figures.",
+      "source_name": "FRED, Federal Reserve Bank of St. Louis (ICSA)",
+      "source_url": "https://fred.stlouisfed.org/series/ICSA",
+      "time": "2026-12-18T16:27:34Z",
+      "checked": "2026-12-18T15:41:34Z"
+    },
     {
       "id": "2026-12-18-ice-completes-marketaxess-167-cash-per-share",
       "time": "2026-12-18T14:50:00Z",
@@ -5020,76 +5095,6 @@
       "source_url": "https://fred.stlouisfed.org/series/DEXUSUK",
       "time": "2026-12-10T20:04:00Z",
       "checked": "2026-12-10T19:39:11Z"
-    },
-    {
-      "id": "2026-12-10-fred-5y-breakeven-2p14-dec9-from-2p20-dec1",
-      "tag": "RATES",
-      "headline": "FRED: 5-year breakeven inflation rate 2.14% on Dec. 9, from 2.20% on Dec. 1",
-      "take": "The 5-year breakeven inflation rate (T5YIE) was 2.14% on Dec. 9, up 3bp from 2.11% on Dec. 7 but 6bp below 2.20% on Dec. 1. The 10-year breakeven was 2.11% the same day, so the 5-year rate sat 3bp above it. The measure stayed between 2.11% and 2.20% over the last eight observations, including the sessions around the Fed's 25bp rate increase on Dec. 9.",
-      "source_name": "Federal Reserve Bank of St. Louis (FRED, T5YIE)",
-      "source_url": "https://fred.stlouisfed.org/series/T5YIE",
-      "time": "2026-12-10T20:15:00Z",
-      "checked": "2026-12-10T19:39:11Z"
-    },
-    {
-      "id": "2026-12-10-fred-initial-claims-193k-dec5-up-12k-4wk-avg-191p75k",
-      "tag": "MACRO",
-      "headline": "FRED: Initial jobless claims 193,000 in week ended Dec. 5, up from 181,000",
-      "take": "Seasonally adjusted initial claims were 193,000 for the week ended Dec. 5, up 12,000 from 181,000 a week earlier, per FRED's ICSA series. The four-week average of the last four readings (202,000, 191,000, 181,000, 193,000) is 191,750, down from 194,000 a week earlier. Claims remain in a 181,000-202,000 band since Nov. 7, a pattern that fits a labor market with little hiring but few layoffs.",
-      "source_name": "U.S. Employment and Training Administration via FRED (ICSA)",
-      "source_url": "https://fred.stlouisfed.org/series/ICSA",
-      "time": "2026-12-10T18:44:00Z",
-      "checked": "2026-12-10T18:39:05Z"
-    },
-    {
-      "id": "2026-12-10-fred-30y-mortgage-7p23-dec10-from-7p21-dec3",
-      "tag": "HOUSING",
-      "headline": "Freddie Mac: 30-year mortgage rate 7.23% on Dec. 10, up 2bp from Dec. 3",
-      "take": "The 30-year fixed mortgage rate averaged 7.23% in the Dec. 10 survey, versus 7.21% on Dec. 3 and 7.28% on Nov. 19, per FRED's MORTGAGE30US series. The reading is the first since the FOMC's Dec. 9 decision. A rate held in a 7.11%-7.28% band since late October suggests the Fed move has not yet changed borrowing costs for homebuyers.",
-      "source_name": "Freddie Mac Primary Mortgage Market Survey via FRED (MORTGAGE30US)",
-      "source_url": "https://fred.stlouisfed.org/series/MORTGAGE30US",
-      "time": "2026-12-10T18:55:00Z",
-      "checked": "2026-12-10T18:39:05Z"
-    },
-    {
-      "id": "2026-12-10-fred-regular-gasoline-3p464-dec7-down-53c-from-nov9",
-      "tag": "ENERGY",
-      "headline": "EIA: Regular gasoline averaged $3.464 a gallon on Dec. 7, down 53 cents in four weeks",
-      "take": "The weekly U.S. regular gasoline price was $3.464 per gallon on Dec. 7, versus $3.505 on Nov. 30, $3.642 on Nov. 23, $3.805 on Nov. 16 and $3.995 on Nov. 9, per FRED's GASREGW series. That is a drop of 53.1 cents over four weeks, with each reading below the last. Lower pump prices ease pressure on household budgets heading into the holidays.",
-      "source_name": "U.S. Energy Information Administration via FRED (GASREGW)",
-      "source_url": "https://fred.stlouisfed.org/series/GASREGW",
-      "time": "2026-12-10T19:06:00Z",
-      "checked": "2026-12-10T18:39:05Z"
-    },
-    {
-      "id": "2026-12-10-fred-nfci-minus-0p422-dec4-from-minus-0p441-nov6",
-      "tag": "CREDIT",
-      "headline": "Chicago Fed: Financial conditions index -0.422 for week ended Dec. 4",
-      "take": "The National Financial Conditions Index was -0.422 for the week ended Dec. 4, compared with -0.423 on Nov. 27 and -0.441 on Nov. 6, per FRED's NFCI series. Negative readings mean financial conditions are looser than the long-run average, and the index has stayed negative at every weekly reading since Nov. 6. The drift toward zero over the period is small.",
-      "source_name": "Federal Reserve Bank of Chicago via FRED (NFCI)",
-      "source_url": "https://fred.stlouisfed.org/series/NFCI",
-      "time": "2026-12-10T19:17:00Z",
-      "checked": "2026-12-10T18:39:05Z"
-    },
-    {
-      "id": "2026-12-10-fred-hy-spread-3p65-dec9-up-17bp-from-dec3-bbb-1p20",
-      "tag": "CREDIT",
-      "headline": "FRED: High-yield spread 3.65 pts on Dec. 9, up 17bp from Dec. 3",
-      "take": "The ICE BofA US High Yield option-adjusted spread was 3.65 percentage points on Dec. 9, up from 3.60 on Dec. 8 and 3.48 on Dec. 3, per FRED. The BBB spread was 1.20 and the broad corporate (investment-grade) spread 0.95, both on Dec. 9. Junk-bond spreads widened more than investment-grade ones over the week, which points to some selectivity in credit demand.",
-      "source_name": "ICE Data Indices via FRED (BAMLH0A0HYM2)",
-      "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-      "time": "2026-12-10T19:28:00Z",
-      "checked": "2026-12-10T18:39:05Z"
-    },
-    {
-      "id": "2026-12-10-bls-nov-cpi-minus-0p1-yoy-3p7",
-      "time": "2026-12-10T17:47:00Z",
-      "tag": "MACRO",
-      "headline": "BLS: November CPI fell 0.1% on the month; 12-month rate 3.7%",
-      "take": "BLS reported the all-items CPI-U decreased 0.1% seasonally adjusted in November, after rising 0.4% in October and 0.6% in September. Over the last 12 months the all-items index increased 3.7% before seasonal adjustment. A monthly decline alongside a 3.7% annual rate shows how much of the year's inflation was built in earlier months.",
-      "source_name": "U.S. Bureau of Labor Statistics (Consumer Price Index, November 2026)",
-      "source_url": "https://www.bls.gov/news.release/pdf/cpi.pdf",
-      "checked": "2026-12-10T17:44:37Z"
     }
   ]
 }

@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-17T23:38:29Z",
+  "updated": "2026-12-18T15:39:34Z",
   "items": [
+    {
+      "id": "2026-12-18-CCL-Q4FY26",
+      "time": "2026-12-18T15:39:34Z",
+      "ticker": "NYSE:CCL",
+      "name": "Carnival Corporation",
+      "period": "Q4 fiscal 2026 (ended Nov. 30, 2026)",
+      "report_date": "2026-12-18",
+      "revenue": 6.463,
+      "revenue_yoy": 2.1,
+      "eps_yoy": -38.7,
+      "eps": 0.19,
+      "take": "Revenue was $6,463 million versus $6,330 million a year earlier; net income attributable was $257 million versus $422 million, or $0.19 diluted EPS versus $0.31. Adjusted EPS was $0.24 versus $0.34. The company raised its quarterly dividend 33% to $0.20 and guided fiscal 2027 adjusted EPS of approximately $2.50.",
+      "source_name": "Carnival Corporation (Form 8-K, Exhibit 99.1)",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/815097/000081509726000121/a20264qearningsrelease8-k.htm",
+      "checked": "2026-12-18T15:41:34Z"
+    },
     {
       "id": "2026-12-17-NKE-Q2FY27",
       "time": "2026-12-17T23:43:00Z",
