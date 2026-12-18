@@ -1,6 +1,56 @@
 {
-  "updated": "2026-12-18T15:39:34Z",
+  "updated": "2026-12-18T16:51:00Z",
   "items": [
+    {
+      "id": "2026-12-18-boe-pra-fca-lloyds-smf-appointments-new-approach-jan-11",
+      "tag": "GLOBAL",
+      "headline": "PRA, FCA and Lloyd's adopt coordinated approach to managing agent appointments",
+      "take": "The PRA, FCA and Lloyd's agreed to take forward a new approach for senior management function appointments at Lloyd's managing agents after a successful pilot, taking effect Jan. 11, 2027. Managing agents will submit one application to the PRA and FCA and notify Lloyd's within 24 hours, while the PRA and FCA keep the final regulatory decision. It is a process change aimed at less duplication, not a change to capital or conduct rules.",
+      "source_name": "Bank of England (PRA)",
+      "source_url": "https://www.bankofengland.co.uk/news/2026/december/pra-fca-and-lloyds-implement-coordinated-approach-to-appointments-for-the-lloyds-market",
+      "time": "2026-12-18T16:43:00Z",
+      "checked": "2026-12-18T16:51:00Z"
+    },
+    {
+      "id": "2026-12-18-fred-regular-gasoline-3p393-dec14-down-from-3p642-nov23",
+      "tag": "ENERGY",
+      "headline": "FRED: Regular gasoline $3.393/gal in week of Dec. 14, down from $3.642 on Nov. 23",
+      "take": "FRED's weekly regular gasoline series shows $3.393 per gallon for the week of Dec. 14, versus $3.464 on Dec. 7, $3.505 on Nov. 30 and $3.642 on Nov. 23. That is 24.9 cents below Nov. 23, but still 49.8 cents (17.2%) above the $2.895 recorded for the week of Dec. 15, 2025. The weekly price has fallen each week since Nov. 23 yet remains well above last year.",
+      "source_name": "FRED, Federal Reserve Bank of St. Louis (GASREGW)",
+      "source_url": "https://fred.stlouisfed.org/series/GASREGW",
+      "time": "2026-12-18T16:53:00Z",
+      "checked": "2026-12-18T16:51:00Z"
+    },
+    {
+      "id": "2026-12-18-fred-gbp-1p2918-dec11-down-0p0088-from-dec4",
+      "tag": "FX",
+      "headline": "FRED: Dollar-per-pound rate 1.2918 on Dec. 11, down from 1.3006 on Dec. 4",
+      "take": "FRED's daily U.S. dollar-to-U.K. pound rate was 1.2918 on Dec. 11, versus 1.3006 on Dec. 4 and 1.3043 on Dec. 9, a decline of 0.0088 over the week. Note the latest FRED observation predates the Bank of England's Dec. 17 decision to hold Bank Rate at 4%. A lower figure means fewer dollars per pound.",
+      "source_name": "FRED, Federal Reserve Bank of St. Louis (DEXUSUK)",
+      "source_url": "https://fred.stlouisfed.org/series/DEXUSUK",
+      "time": "2026-12-18T17:03:00Z",
+      "checked": "2026-12-18T16:51:00Z"
+    },
+    {
+      "id": "2026-12-18-fred-nfci-minus-0p433-dec11-unchanged-from-nov13",
+      "tag": "MACRO",
+      "headline": "FRED: Chicago Fed financial conditions index -0.433 for week of Dec. 11",
+      "take": "The Chicago Fed's National Financial Conditions Index read -0.433 for the week of Dec. 11, versus -0.429 on Dec. 4, -0.426 on Nov. 27 and -0.433 on Nov. 13. Negative readings indicate financial conditions looser than average, so the index has stayed within a 0.007-point range since Nov. 13.",
+      "source_name": "FRED, Federal Reserve Bank of St. Louis (NFCI)",
+      "source_url": "https://fred.stlouisfed.org/series/NFCI",
+      "time": "2026-12-18T17:13:00Z",
+      "checked": "2026-12-18T16:51:00Z"
+    },
+    {
+      "id": "2026-12-18-fred-gdpnow-q4-1p47-vs-q3-3p27",
+      "tag": "MACRO",
+      "headline": "FRED: Atlanta Fed GDPNow Q4 growth estimate 1.47% vs 3.27% for Q3",
+      "take": "FRED's latest GDPNow observation for the fourth quarter of 2026 is 1.4654%, compared with 3.2721% for the third quarter and 1.5400% for the second. GDPNow is a running model estimate, not an official forecast, and it changes as new data arrive. The gap implies a model-estimated slowdown of about 1.8 percentage points from Q3.",
+      "source_name": "FRED, Federal Reserve Bank of St. Louis (GDPNOW)",
+      "source_url": "https://fred.stlouisfed.org/series/GDPNOW",
+      "time": "2026-12-18T17:23:00Z",
+      "checked": "2026-12-18T16:51:00Z"
+    },
     {
       "id": "2026-12-18-ccl-q4-revenue-6p463b-net-income-257m-eps-0p19",
       "tag": "EARNINGS",
@@ -5045,56 +5095,6 @@
       "source_url": "https://fred.stlouisfed.org/series/GDPNOW",
       "time": "2026-12-10T20:58:00Z",
       "checked": "2026-12-10T20:38:46Z"
-    },
-    {
-      "id": "2026-12-10-fred-on-rrp-2p645b-dec10-from-0p281b-dec9",
-      "tag": "RATES",
-      "headline": "FRED: Overnight reverse repo take-up rose to $2.645B on Dec. 10 from $0.281B",
-      "take": "The New York Fed's overnight reverse repurchase facility take-up, as published on FRED (RRPONTSYD), was $2.645 billion on Dec. 10, up from $0.281 billion on Dec. 9 and $0.481 billion on Dec. 8. That is the highest of the eight daily readings since Dec. 1, though the balance remains small in absolute terms.",
-      "source_name": "Federal Reserve Bank of New York via FRED, Federal Reserve Bank of St. Louis (RRPONTSYD)",
-      "source_url": "https://fred.stlouisfed.org/series/RRPONTSYD",
-      "time": "2026-12-10T21:10:00Z",
-      "checked": "2026-12-10T20:38:46Z"
-    },
-    {
-      "id": "2026-12-10-fred-broad-dollar-index-124p59-dec4-from-123p99-nov27",
-      "tag": "FX",
-      "headline": "FRED: Fed's broad dollar index 124.59 on Dec. 4, up from 123.99 on Nov. 27",
-      "take": "The Federal Reserve's nominal broad U.S. dollar index (Jan. 2006=100), as published on FRED (DTWEXBGS), was 124.5892 on Dec. 4, up 0.6 index points from 123.9881 on Nov. 27. The index was 124.6154 on Dec. 3, the highest reading between Nov. 25 and Dec. 4. The measure has edged up over the past week of observations.",
-      "source_name": "Federal Reserve Board via FRED, Federal Reserve Bank of St. Louis (DTWEXBGS)",
-      "source_url": "https://fred.stlouisfed.org/series/DTWEXBGS",
-      "time": "2026-12-10T21:22:00Z",
-      "checked": "2026-12-10T20:38:46Z"
-    },
-    {
-      "id": "2026-12-10-fred-uk-10y-gilt-yield-5p34-oct-up-77bp-on-year",
-      "tag": "GLOBAL",
-      "headline": "OECD via FRED: U.K. 10-year yield averaged 5.34% in October, up from 5.24%",
-      "take": "The OECD's U.K. long-term government bond yield, as published by FRED (IRLTLT01GBM156N), was 5.3393% in October, up 10bp from 5.2421% in September and 77bp above 4.5721% in October 2025. The series has risen in each of the last two months, from 4.9886% in August. The U.K. long end has repriced sharply higher over the past year.",
-      "source_name": "OECD via FRED, Federal Reserve Bank of St. Louis (IRLTLT01GBM156N)",
-      "source_url": "https://fred.stlouisfed.org/series/IRLTLT01GBM156N",
-      "time": "2026-12-10T19:42:00Z",
-      "checked": "2026-12-10T19:39:11Z"
-    },
-    {
-      "id": "2026-12-10-fred-japan-10y-yield-2p755-oct-from-3p05-sep",
-      "tag": "GLOBAL",
-      "headline": "OECD via FRED: Japan 10-year yield averaged 2.755% in October, down from 3.05%",
-      "take": "The OECD's Japanese long-term government bond yield, published by FRED (IRLTLT01JPM156N), averaged 2.755% in October, down 29bp from 3.05% in September, the highest monthly reading in the past 14 months. October was still 110bp above 1.655% a year earlier. The dip ended seven straight monthly increases that began in March.",
-      "source_name": "OECD via FRED, Federal Reserve Bank of St. Louis (IRLTLT01JPM156N)",
-      "source_url": "https://fred.stlouisfed.org/series/IRLTLT01JPM156N",
-      "time": "2026-12-10T19:53:00Z",
-      "checked": "2026-12-10T19:39:11Z"
-    },
-    {
-      "id": "2026-12-10-fred-dollar-per-pound-1p3006-dec4-yuan-6p6701",
-      "tag": "FX",
-      "headline": "FRED: Dollar-per-pound rate 1.3006 on Dec. 4, below 1.3114 on Nov. 24",
-      "take": "The Federal Reserve's H.10 rate for sterling (DEXUSUK) was $1.3006 per pound on Dec. 4, down from $1.3114 on Nov. 24. The yuan rate (DEXCHUS) was 6.6701 per dollar on Dec. 4, versus 6.6522 on Nov. 30. Both readings are consistent with the broader dollar strength the Bank of Canada cited in its Dec. 9 statement.",
-      "source_name": "Federal Reserve Board H.10 via FRED (DEXUSUK, DEXCHUS)",
-      "source_url": "https://fred.stlouisfed.org/series/DEXUSUK",
-      "time": "2026-12-10T20:04:00Z",
-      "checked": "2026-12-10T19:39:11Z"
     }
   ]
 }
