@@ -1,6 +1,49 @@
 {
- "updated": "2026-12-18T03:38:33Z",
+ "updated": "2026-12-18T11:50:00Z",
  "items": [
+  {
+   "id": "2026-12-18-fred-30y-5p30-dec16-30y2y-0p59",
+   "time": "2026-12-18T11:42:00Z",
+   "tag": "RATES",
+   "headline": "FRED: 30-year Treasury yield 5.30% on Dec. 16, up 6bp; gap to 2-year 0.59 pt",
+   "take": "The 30-year constant-maturity Treasury yield was 5.30% on Dec. 16, up 6 basis points from 5.24% on Dec. 15, per FRED. The 2-year was 4.71% and the 10-year 4.90% the same day, leaving the 30-year 0.59 percentage point above the 2-year (0.57 on Dec. 15) and 0.40 above the 10-year (unchanged). The curve's 30-year-to-2-year gap widened by 2 basis points.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis",
+   "source_url": "https://fred.stlouisfed.org/series/DGS30",
+   "checked": "2026-12-18T11:50:00Z"
+  },
+  {
+   "id": "2026-12-18-nke-q2-expenses-sga-3p7b-demand-creation-1p2b",
+   "time": "2026-12-18T11:55:00Z",
+   "tag": "EARNINGS",
+   "headline": "Nike Q2 selling and administrative expense down 9% to $3.7B; demand creation $1.2B",
+   "take": "Nike reported second-quarter selling and administrative expense of $3.7 billion, down 9 percent. Demand creation expense was $1.2 billion, down 10 percent, primarily due to lower brand marketing expense, and operating overhead was $2.5 billion, down 9 percent, primarily due to lower wage-related and other administrative costs. Operating income was $820 million, down 18 percent, with an operating margin of 7.4 percent; expenses fell by less than the 11 percent revenue decline.",
+   "source_name": "Nike (SEC Form 8-K, Item 2.02)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000222/0000320187-26-000222.txt",
+   "ticker": "NYSE:NKE",
+   "checked": "2026-12-18T11:50:00Z"
+  },
+  {
+   "id": "2026-12-18-acn-q1-fy27-consulting-9p82b-managed-services-9p62b",
+   "time": "2026-12-18T12:10:00Z",
+   "tag": "EARNINGS",
+   "headline": "Accenture Q1: Consulting revenue $9.82B, Managed Services $9.62B; bookings $10.79B, $10.66B",
+   "take": "Accenture's first-quarter fiscal 2027 Consulting revenues were $9.82 billion, up 4% in U.S. dollars and 5% in local currency, and Managed Services revenues were $9.62 billion, up 3% in U.S. dollars and 4% in local currency. New bookings were $10.79 billion in Consulting and $10.66 billion in Managed Services, each with a book-to-bill of 1.1. The two lines grew within a point of each other, and bookings ran ahead of revenue in both.",
+   "source_name": "Accenture (SEC Form 8-K, Item 2.02)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/0001467373-26-000056.txt",
+   "ticker": "NYSE:ACN",
+   "checked": "2026-12-18T11:50:00Z"
+  },
+  {
+   "id": "2026-12-18-gis-q2-fy27-segment-net-sales-international-minus-12",
+   "time": "2026-12-18T12:25:00Z",
+   "tag": "EARNINGS",
+   "headline": "General Mills Q2 net sales: International down 12%, North America Retail down 4%, Foodservice up 3%",
+   "take": "General Mills reported second-quarter fiscal 2027 reported net sales down 4% in total, with North America Retail down 4%, North America Pet down 2%, North America Foodservice up 3% and International down 12%. International volume was down 22 points and price/mix up 10 points; the company notes the Brazil divestiture in the quarter affects comparability. Foodservice, where price/mix of 5 points outweighed a 2-point volume decline, was the only segment to grow.",
+   "source_name": "General Mills (SEC Form 8-K, Ex. 99)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/40704/000162828026079908/a20261217ex99.htm",
+   "ticker": "NYSE:GIS",
+   "checked": "2026-12-18T11:50:00Z"
+  },
   {
    "id": "2026-12-17-pgr-november-npw-6557m-net-income-595m-combined-ratio-90p8",
    "time": "2026-12-18T03:40:00Z",
@@ -5044,46 +5087,6 @@
    "take": "Asked about proportionality for smaller banks, Elderson said there is already a dedicated regime for small and non-complex institutions that provides for simplified data requirements and less frequent on-site inspections. The comments came in the Dec. 10 Milano Finanza interview, which also covered the ECB's effort to close low-severity supervisory findings. The regime is the ECB's existing answer to complaints about supervisory burden on smaller lenders.",
    "source_name": "ECB (interview with Milano Finanza)",
    "source_url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
-   "checked": "2026-12-10T14:39:33Z"
-  },
-  {
-   "id": "2026-12-10-fred-10y-yield-1p10-pts-above-sofr-dec8-from-1p04-dec1",
-   "time": "2026-12-10T15:07:33Z",
-   "tag": "RATES",
-   "headline": "FRED: 10-year Treasury yield 1.10 pts above SOFR on Dec. 8, from 1.04 on Dec. 1",
-   "take": "FRED shows the 10-year Treasury yield at 5.01% and SOFR at 3.91% on Dec. 8, a gap of 1.10 percentage points. On Dec. 1 the yield was 5.06% and SOFR 4.02%, a gap of 1.04 points. The gap widened because SOFR fell 11bp while the 10-year yield fell 5bp.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis (10-year yield; SOFR)",
-   "source_url": "https://fred.stlouisfed.org/series/DGS10",
-   "checked": "2026-12-10T14:39:33Z"
-  },
-  {
-   "id": "2026-12-10-elderson-cyber-disruptions-cannot-be-ruled-out-banks-must-restore",
-   "time": "2026-12-10T14:58:33Z",
-   "tag": "GLOBAL",
-   "headline": "ECB's Elderson: temporary bank-access cyber disruptions can't be ruled out in Europe",
-   "take": "Elderson told Milano Finanza that no financial system can reduce cyber risks to zero, so incidents causing temporary disruptions to banking access could occur in Europe as in any highly digitalised economy. He said supervisors cannot promise there will never be disruptions, but must ensure banks are well prepared and that incidents do not turn into threats to deposits and financial stability. He also said banks must be able to restore operations, not only keep hackers out.",
-   "source_name": "ECB (interview with Milano Finanza)",
-   "source_url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
-   "checked": "2026-12-10T14:39:33Z"
-  },
-  {
-   "id": "2026-12-10-elderson-euro-area-bank-ai-exposures-relatively-modest",
-   "time": "2026-12-10T14:49:33Z",
-   "tag": "CREDIT",
-   "headline": "ECB's Elderson: euro area banks' AI-company exposures are relatively modest",
-   "take": "In an interview with Milano Finanza published Dec. 10 (conducted Dec. 2), ECB Executive Board member Frank Elderson said euro area banks' exposures to AI companies are \"relatively modest\" overall. He added that supervisors want to understand growing sectors, since banks can have direct or indirect exposures and close bank and non-bank links could spread and amplify shocks. The remark offers a supervisory counterweight to the speech-based concern about large off-balance-sheet tech commitments.",
-   "source_name": "ECB (interview with Milano Finanza)",
-   "source_url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
-   "checked": "2026-12-10T14:39:33Z"
-  },
-  {
-   "id": "2026-12-10-fred-brent-wti-spread-17p15-dec8-from-11p56-dec1",
-   "time": "2026-12-10T14:40:33Z",
-   "tag": "COMMODITIES",
-   "headline": "FRED: Brent-WTI gap widened to $17.15 on Dec. 8 from $11.56 on Dec. 1",
-   "take": "FRED shows Brent at $101.36 and WTI at $84.21 on Dec. 8, a $17.15 gap, versus $98.28 and $86.72 on Dec. 1, a gap of $11.56. Brent rose $3.08 over the period while WTI fell $2.51. The gap was between $11.56 and $11.74 on Dec. 1, 4 and 7 before the Dec. 8 jump.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis (Brent; WTI)",
-   "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
    "checked": "2026-12-10T14:39:33Z"
   }
  ]
