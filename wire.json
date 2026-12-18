@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-18T12:39:24Z",
+ "updated": "2026-12-18T13:44:05Z",
  "items": [
+  {
+   "id": "2026-12-18-boj-raises-policy-rate-to-around-1p5-from-1p25",
+   "time": "2026-12-18T13:46:05Z",
+   "tag": "GLOBAL",
+   "headline": "BoJ raises overnight call rate target to around 1.5% from around 1.25%",
+   "take": "The Bank of Japan's December 18 meeting guideline sets the uncollateralized overnight call rate at around 1.5%, up from around 1.25%. The Bank said accommodative financial conditions are expected to be maintained after the change and that it will continue to raise the policy rate in response to activity, prices and financial conditions. It describes underlying CPI inflation as at around 2 percent. A pledge to keep raising, with timing and pace left open, makes this a gradual-tightening signal rather than a fixed schedule.",
+   "source_name": "Bank of Japan, Monetary Policy Meeting (December 2026)",
+   "source_url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218b.pdf",
+   "checked": "2026-12-18T13:44:05Z"
+  },
+  {
+   "id": "2026-12-18-freddie-pmms-30y-7p15-15y-6p55-year-ago-6p21",
+   "time": "2026-12-18T13:54:05Z",
+   "tag": "HOUSING",
+   "headline": "Freddie Mac: 30-year mortgage 7.15% and 15-year 6.55% as of Dec 17",
+   "take": "Freddie Mac's Primary Mortgage Market Survey put the 30-year fixed-rate average at 7.15% as of December 17, down from 7.23% a week earlier and up from 6.21% a year ago. The 15-year average was 6.55%, up from 6.51% the prior week and 5.47% a year ago. The 30-year is 94 basis points above its year-ago level, so the latest dip leaves borrowing costs well above where they stood last December.",
+   "source_name": "Freddie Mac, Primary Mortgage Market Survey",
+   "source_url": "https://www.freddiemac.com/pmms",
+   "checked": "2026-12-18T13:44:05Z"
+  },
+  {
+   "id": "2026-12-18-bls-nov-cpi-shelter-plus-0p4-core-plus-0p2-2p9-yoy",
+   "time": "2026-12-18T14:04:05Z",
+   "tag": "MACRO",
+   "headline": "BLS: November shelter CPI rose 0.4% on month and 3.7% on year; core 2.9%",
+   "take": "The BLS reported the November shelter index rose 0.4 percent, after 0.3 percent in October, and was up 3.7 percent over the 12 months. The index for all items less food and energy rose 0.2 percent in November and 2.9 percent over the year, while services less energy services rose 0.3 percent and 3.6 percent. Shelter alone matched the 3.7 percent headline annual rate, so housing costs are not what is pulling the core reading below the headline.",
+   "source_name": "U.S. Bureau of Labor Statistics, CPI Summary (November 2026)",
+   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+   "checked": "2026-12-18T13:44:05Z"
+  },
+  {
+   "id": "2026-12-18-bls-nov-cpi-used-cars-minus-1p6-apparel-minus-0p1-new-vehicles-0p2",
+   "time": "2026-12-18T14:14:05Z",
+   "tag": "MACRO",
+   "headline": "BLS: November used cars and trucks CPI fell 1.6%, down 4.9% on year",
+   "take": "In the November CPI, used cars and trucks fell 1.6 percent after a 1.2 percent decline in October, and stand 4.9 percent lower over 12 months. New vehicles rose 0.2 percent on the month and 0.8 percent on the year, and apparel slipped 0.1 percent on the month but is up 3.8 percent over 12 months. Commodities less food and energy commodities rose only 0.7 percent over the year, so goods are contributing little to core inflation.",
+   "source_name": "U.S. Bureau of Labor Statistics, CPI Summary (November 2026)",
+   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+   "checked": "2026-12-18T13:44:05Z"
+  },
+  {
+   "id": "2026-12-18-bls-nov-cpi-food-at-home-plus-0p6-food-away-3p9-yoy",
+   "time": "2026-12-18T14:24:05Z",
+   "tag": "MACRO",
+   "headline": "BLS: November food-at-home CPI up 0.6% on month, 3.1% on year",
+   "take": "The BLS said the food index rose 0.5 percent in November, as it did in October, with food at home up 0.6 percent. Over 12 months food rose 3.4 percent, food at home 3.1 percent and food away from home 3.9 percent. Restaurant prices are rising faster than grocery prices on an annual basis, with both running below the 3.7 percent all-items rate.",
+   "source_name": "U.S. Bureau of Labor Statistics, CPI Summary (November 2026)",
+   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+   "checked": "2026-12-18T13:44:05Z"
+  },
   {
    "id": "2026-12-18-census-housing-starts-nov-1p191m",
    "time": "2026-12-18T12:44:24Z",
@@ -5038,56 +5088,6 @@
    "source_name": "U.S. Bureau of Economic Analysis (GDP Second Estimate, 3rd Quarter 2026)",
    "source_url": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026",
    "checked": "2026-12-10T16:38:50Z"
-  },
-  {
-   "id": "2026-12-10-bls-eci-0p8-import-export-prices-1p1",
-   "time": "2026-12-10T16:58:00Z",
-   "tag": "MACRO",
-   "headline": "BLS: Q3 ECI +0.8%; October import and export prices each +1.1%",
-   "take": "BLS's latest-numbers panel lists the Employment Cost Index up 0.8% in Q3 2026 and both the U.S. import price index and export price index up 1.1% in October. Nonfarm productivity rose 4.9% in Q3 while unit labor costs fell 2.0% at an annualized rate. In this data, cost pressure shows up on the goods-price side rather than in labor costs per unit of output.",
-   "source_name": "U.S. Bureau of Labor Statistics (Latest Numbers)",
-   "source_url": "https://www.bls.gov/bls/",
-   "checked": "2026-12-10T16:38:50Z"
-  },
-  {
-   "id": "2026-12-10-boc-global-backdrop-strong-us-dollar",
-   "time": "2026-12-10T17:10:00Z",
-   "tag": "FX",
-   "headline": "BoC: Canadian dollar and most other currencies weaker vs a strong US dollar",
-   "take": "In its Dec. 9 rate decision the Bank of Canada said the Canadian dollar and most other currencies have depreciated against a strong US dollar, and that global financial conditions have tightened modestly since October, with volatile sovereign yields and wider corporate bond spreads. It also said US activity has been stronger than expected, supported by robust consumer spending and AI investment. The BoC lists dollar strength as part of the global backdrop alongside its 25bp hike to 2.75%.",
-   "source_name": "Bank of Canada (press release, Dec. 9, 2026)",
-   "source_url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-   "checked": "2026-12-10T16:38:50Z"
-  },
-  {
-   "id": "2026-12-10-boc-q3-growth-2p2-tariff-drag-q4",
-   "time": "2026-12-10T17:22:00Z",
-   "tag": "GLOBAL",
-   "headline": "BoC: Q3 growth 2.2%; Q4 seen slower as new US tariffs weigh on exports",
-   "take": "The Bank of Canada said Canada's economy grew 2.2% in Q3, in line with its projection, that employment rose in November, and that the unemployment rate remains around 6½%. It expects growth to slow in Q4 as exports are dragged down by new US tariffs, and still expects growth to pick up early next year. The Bank cites trade as one of the important remaining uncertainties for its rate path.",
-   "source_name": "Bank of Canada (press release, Dec. 9, 2026)",
-   "source_url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-   "checked": "2026-12-10T16:38:50Z"
-  },
-  {
-   "id": "2026-12-10-boc-core-inflation-ex-gasoline-2p2",
-   "time": "2026-12-10T17:34:00Z",
-   "tag": "MACRO",
-   "headline": "BoC: October CPI 3.1%, 2.2% excluding gasoline; producer prices seen adding pressure",
-   "take": "The Bank of Canada said CPI inflation was 3.1% in October, or 2.2% excluding gasoline, with measures of core inflation little changed. It said lower energy prices have improved the near-term inflation outlook, but elevated producer and import price inflation are expected to put upward pressure on consumer prices in the months ahead. The 0.9-point gap between headline and ex-gasoline inflation shows how much of the 3.1% reading comes from gasoline.",
-   "source_name": "Bank of Canada (press release, Dec. 9, 2026)",
-   "source_url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-   "checked": "2026-12-10T16:38:50Z"
-  },
-  {
-   "id": "2026-12-10-fred-30y-2y-spread-55bp-dec8-from-57bp-dec1",
-   "time": "2026-12-10T15:46:00Z",
-   "tag": "RATES",
-   "headline": "FRED: 30-year yield 55bp above 2-year on Dec. 8, from 57bp on Dec. 1",
-   "take": "The 30-year Treasury yield was 5.38% on Dec. 8 and the 2-year was 4.83%, a 0.55-point gap, versus 5.41% and 4.84% (0.57 point) on Dec. 1. The 2-year rose 4bp on the day (4.79% to 4.83%) while the 30-year rose 1bp (5.37% to 5.38%). The long end is moving broadly in step with the front end, so the curve has barely changed shape over the week.",
-   "source_name": "Federal Reserve Bank of St. Louis (FRED: DGS2, DGS30)",
-   "source_url": "https://fred.stlouisfed.org/series/DGS30",
-   "checked": "2026-12-10T15:44:02Z"
   }
  ]
 }
