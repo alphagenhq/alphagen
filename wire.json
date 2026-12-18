@@ -1,6 +1,57 @@
 {
- "updated": "2026-12-17T23:38:29Z",
+ "updated": "2026-12-18T00:38:28Z",
  "items": [
+  {
+   "id": "2026-12-17-fred-10y-4-90-dec16",
+   "time": "2026-12-18T00:42:00Z",
+   "tag": "RATES",
+   "headline": "FRED: 10-year yield 4.90% on Dec. 16, up 6bp from 4.84%; 2-year 4.71%",
+   "take": "The 10-year Treasury constant-maturity yield was 4.90% on Dec. 16 versus 4.84% on Dec. 15, while the 2-year was 4.71% (from 4.67%) and the 30-year 5.30% (from 5.24%). The 10s-2s gap was 0.19 pt. Yields rose across the curve in a day, reversing part of the prior week's decline.",
+   "source_name": "Federal Reserve Bank of St. Louis (FRED)",
+   "source_url": "https://fred.stlouisfed.org/series/DGS10",
+   "checked": "2026-12-18T00:38:28Z"
+  },
+  {
+   "id": "2026-12-17-fred-real-yield-dec16",
+   "time": "2026-12-18T00:54:00Z",
+   "tag": "RATES",
+   "headline": "FRED: 10-year real yield 2.81% on Dec. 16, up 4bp; breakeven 2.09%",
+   "take": "The 10-year TIPS real yield was 2.81% on Dec. 16, from 2.77% on Dec. 15, and the 10-year breakeven inflation rate was 2.09%, from 2.07%. The 6bp rise in the nominal 10-year yield to 4.90% therefore came mostly from the real component (4bp) rather than inflation compensation (2bp).",
+   "source_name": "Federal Reserve Bank of St. Louis (FRED)",
+   "source_url": "https://fred.stlouisfed.org/series/DFII10",
+   "checked": "2026-12-18T00:38:28Z"
+  },
+  {
+   "id": "2026-12-17-fred-fed-assets-dec16",
+   "time": "2026-12-18T01:06:00Z",
+   "tag": "FED",
+   "headline": "FRED: Fed total assets $6.750T on Dec. 16, up $6.6B on the week",
+   "take": "Federal Reserve total assets were $6,749,679 million on Dec. 16, versus $6,743,107 million on Dec. 9, a rise of $6.6 billion. The balance sheet has risen for two straight weekly readings, after $6,737,773 million on Dec. 2.",
+   "source_name": "Federal Reserve Bank of St. Louis (FRED)",
+   "source_url": "https://fred.stlouisfed.org/series/WALCL",
+   "checked": "2026-12-18T00:38:28Z"
+  },
+  {
+   "id": "2026-12-17-grainger-interim-cfo-rsu",
+   "time": "2026-12-18T01:18:00Z",
+   "tag": "EQUITIES",
+   "headline": "W.W. Grainger grants interim CFO Thomson $500,000 RSU award, effective Jan. 1",
+   "take": "W.W. Grainger's board approved on Dec. 15 a one-time restricted-stock-unit award with a grant-date value of $500,000 to Laurie R. Thomson, interim CFO since Sept. 5, 2026 and still Vice President and Controller. The units vest in three equal installments on Jan. 1 of 2028, 2029 and 2030, and she remains interim CFO until a permanent CFO is appointed. Retention-style awards tied to a vacant CFO seat are a continuity signal, not an earnings item.",
+   "source_name": "SEC EDGAR, GWW Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/277135/000027713526000100/0000277135-26-000100-index.htm",
+   "ticker": "NYSE:GWW",
+   "checked": "2026-12-18T00:38:28Z"
+  },
+  {
+   "id": "2026-12-17-bls-real-earnings-nov",
+   "time": "2026-12-18T01:28:00Z",
+   "tag": "MACRO",
+   "headline": "BLS (released Dec. 10): Nov. real hourly earnings +0.3% on month, -0.7% on year",
+   "take": "BLS reported that real average hourly earnings for all employees rose 0.3% from October to November (seasonally adjusted), as average hourly earnings rose 0.2% and CPI-U fell 0.1%. From November 2025 to November 2026, real hourly earnings fell 0.7% and real weekly earnings 0.4%. Wages gained on prices in the month, but the year-over-year comparison is still negative.",
+   "source_name": "BLS",
+   "source_url": "https://www.bls.gov/news.release/realer.nr0.htm",
+   "checked": "2026-12-18T00:38:28Z"
+  },
   {
    "id": "2026-12-17-nke-q2fy27-revenue-11p0b-down-11pct-eps-0p37",
    "time": "2026-12-17T23:43:00Z",
@@ -5030,60 +5081,6 @@
    "source_name": "ECB, Interview with Frank Elderson (Milano Finanza)",
    "source_url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
    "checked": "2026-12-10T11:38:41Z"
-  },
-  {
-   "id": "2026-12-10-ecb-elderson-sovereign-bank-nexus-dual-deposit-guarantee-step-forward",
-   "time": "2026-12-10T12:31:00Z",
-   "tag": "GLOBAL",
-   "headline": "ECB's Elderson: sovereign-bank link needs diversification; dual deposit scheme a step",
-   "take": "Elderson called the sovereign-bank nexus the main concern with banks' government bond holdings, and said any proposed limits on those purchases must be assessed carefully to avoid simplistic solutions with unintended consequences. He said a fully fledged European deposit insurance scheme remains the ECB's preferred solution, and that a dual system with adequate safeguards would be a step forward. Completing banking union is, in his view, the route to loosening the tie between banks and their home governments.",
-   "source_name": "ECB, Interview with Frank Elderson (Milano Finanza)",
-   "source_url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
-   "checked": "2026-12-10T11:38:41Z"
-  },
-  {
-   "id": "2026-12-09-adbe-fy26-ocf-10p45b-rpo-23p36b-buyback-34p2m-shares",
-   "time": "2026-12-10T04:20:00Z",
-   "tag": "EARNINGS",
-   "headline": "Adobe FY26: operating cash flow $10.45B, RPO $23.36B, 34.2M shares repurchased",
-   "take": "Adobe reported fiscal 2026 operating cash flow of $10.45 billion, exiting remaining performance obligations of $23.36 billion (66% current), and repurchases of about 34.2 million shares in the year, including about 8.2 million in Q4. Interim CFO Steve Day said FY2027 targets approximately $11 billion of operating cash flow. That implies cash flow growth of roughly 5% against the FY26 figure.",
-   "source_name": "SEC EDGAR, ADBE Form 8-K Exhibit 99.1",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/adbeex991q426.htm",
-   "ticker": "NASDAQ:ADBE",
-   "checked": "2026-12-10T03:46:00Z"
-  },
-  {
-   "id": "2026-12-09-adbe-q4-cxo-1p69b-up-20-creativity-3p01b-up-6-productivity-1p95b-up-14",
-   "time": "2026-12-10T04:10:00Z",
-   "tag": "EARNINGS",
-   "headline": "Adobe Q4 new groups: CXO subscription revenue up 20%, Creativity up 6%",
-   "take": "Adobe said that from FY2027 it will report subscription revenue as Creativity, Productivity and CXO. On that basis, fiscal Q4 subscription revenue was $3.01 billion for Creativity (up 6%), $1.95 billion for Productivity (up 14%) and $1.69 billion for CXO (up 20%). The new view shows growth coming mostly from outside the core creative products.",
-   "source_name": "SEC EDGAR, ADBE Form 8-K Exhibit 99.1",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/adbeex991q426.htm",
-   "ticker": "NASDAQ:ADBE",
-   "checked": "2026-12-10T03:46:00Z"
-  },
-  {
-   "id": "2026-12-09-avgo-fy26-rev-106p5b-up-67-fcf-45p3b-nongaap-eps-11p72",
-   "time": "2026-12-10T04:00:00Z",
-   "tag": "EARNINGS",
-   "headline": "Broadcom FY26: revenue $106.5B, up 67%; free cash flow $45.3B, up 68%",
-   "take": "For fiscal 2026 (ended Nov. 1), Broadcom reported revenue of $106,531 million, up 67% from $63,887 million, and non-GAAP diluted EPS of $11.72 versus $6.82 (up 72%); GAAP diluted EPS was $9.31. Free cash flow was $45,281 million, up 68%, and cash and equivalents ended the fourth quarter at $28.6 billion. Cash generation grew roughly in line with revenue.",
-   "source_name": "SEC EDGAR, AVGO Form 8-K Exhibit 99.1",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/0001730168-26-000089-index.htm",
-   "ticker": "NASDAQ:AVGO",
-   "checked": "2026-12-10T03:46:00Z"
-  },
-  {
-   "id": "2026-12-09-avgo-q4-semis-26p5b-up-140-software-8p9b-up-28",
-   "time": "2026-12-10T03:50:00Z",
-   "tag": "EARNINGS",
-   "headline": "Broadcom Q4: semiconductor revenue $26.5B, up 140%; software $8.9B, up 28%",
-   "take": "Broadcom's fiscal Q4 release shows semiconductor solutions revenue of $26,534 million, up 140% from $11,072 million a year earlier, and infrastructure software revenue of $8,908 million, up 28% from $6,943 million. Semiconductors were 75% of the $35,442 million total, versus 61% a year ago. The mix shift toward chips is the main change in the revenue base.",
-   "source_name": "SEC EDGAR, AVGO Form 8-K Exhibit 99.1",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/0001730168-26-000089-index.htm",
-   "ticker": "NASDAQ:AVGO",
-   "checked": "2026-12-10T03:46:00Z"
   }
  ]
 }
