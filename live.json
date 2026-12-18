@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-18T15:37:26Z",
+ "updated": "2026-12-18T23:39:24Z",
  "items": [
+  {
+   "id": "live-0001527166-26-000056-5.02",
+   "time": "2026-12-18T22:01:29Z",
+   "tag": "EQUITIES",
+   "live": true,
+   "headline": "Carlyle Group reports an executive or board change",
+   "take": "Carlyle Group reported a change among its officers or directors in an SEC filing (Form 8-K, Item 5.02). Filed 5:01 PM ET, Dec 18.",
+   "source_name": "SEC EDGAR, CG Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1527166/000152716626000056/0001527166-26-000056-index.htm",
+   "ticker": "NASDAQ:CG"
+  },
+  {
+   "id": "live-0000764065-26-000129-1.01",
+   "time": "2026-12-18T21:32:42Z",
+   "tag": "DEALS",
+   "live": true,
+   "headline": "Cleveland-Cliffs discloses a material agreement",
+   "take": "Cleveland-Cliffs reported entering a material definitive agreement in an SEC filing (Form 8-K, Item 1.01). Filed 4:32 PM ET, Dec 18.",
+   "source_name": "SEC EDGAR, CLF Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/764065/000076406526000129/0000764065-26-000129-index.htm",
+   "ticker": "NYSE:CLF"
+  },
+  {
+   "id": "live-0001792789-26-000073-5.02",
+   "time": "2026-12-18T21:27:31Z",
+   "tag": "EQUITIES",
+   "live": true,
+   "headline": "DoorDash reports an executive or board change",
+   "take": "DoorDash reported a change among its officers or directors in an SEC filing (Form 8-K, Item 5.02). Filed 4:27 PM ET, Dec 18.",
+   "source_name": "SEC EDGAR, DASH Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1792789/000179278926000073/0001792789-26-000073-index.htm",
+   "ticker": "NASDAQ:DASH"
+  },
   {
    "id": "live-0000815097-26-000121-2.02",
    "time": "2026-12-18T14:16:14Z",
@@ -3267,39 +3300,6 @@
    "source_name": "SEC EDGAR, MRK Form 8-K",
    "source_url": "https://www.sec.gov/Archives/edgar/data/310158/000110465926119825/0001104659-26-119825-index.htm",
    "ticker": "NYSE:MRK"
-  },
-  {
-   "id": "live-0001618756-26-000051-2.02",
-   "time": "2026-10-29T10:34:31Z",
-   "tag": "EARNINGS",
-   "live": true,
-   "headline": "Restaurant Brands International releases financial results",
-   "take": "Restaurant Brands International filed its results announcement with the SEC (Form 8-K, Item 2.02). Filed 6:34 AM ET, Oct 29. AlphaGen's breakdown follows on the Wire.",
-   "source_name": "SEC EDGAR, QSR Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1618756/000161875626000051/0001618756-26-000051-index.htm",
-   "ticker": "NYSE:QSR"
-  },
-  {
-   "id": "live-0000018230-26-000052-2.02",
-   "time": "2026-10-29T10:33:40Z",
-   "tag": "EARNINGS",
-   "live": true,
-   "headline": "Caterpillar releases financial results",
-   "take": "Caterpillar filed its results announcement with the SEC (Form 8-K, Item 2.02). Filed 6:33 AM ET, Oct 29. AlphaGen's breakdown follows on the Wire.",
-   "source_name": "SEC EDGAR, CAT Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/18230/000001823026000052/0000018230-26-000052-index.htm",
-   "ticker": "NYSE:CAT"
-  },
-  {
-   "id": "live-0001171843-26-006942-2.02",
-   "time": "2026-10-29T10:02:19Z",
-   "tag": "EARNINGS",
-   "live": true,
-   "headline": "Willis Towers Watson releases financial results",
-   "take": "Willis Towers Watson filed its results announcement with the SEC (Form 8-K, Item 2.02). Filed 6:02 AM ET, Oct 29. AlphaGen's breakdown follows on the Wire.",
-   "source_name": "SEC EDGAR, WTW Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1140536/000117184326006942/0001171843-26-006942-index.htm",
-   "ticker": "NASDAQ:WTW"
   }
  ]
 }
