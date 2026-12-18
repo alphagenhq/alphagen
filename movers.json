@@ -1,9 +1,45 @@
 {
-  "updated": "2026-12-17T17:39:35Z",
+  "updated": "2026-12-18T14:38:43Z",
   "items": [
     {
-      "id": "2026-12-17-ACN",
-      "time": "2026-12-17T17:39:35Z",
+      "id": "2026-12-18-NKE",
+      "time": "2026-12-18T14:38:43Z",
+      "ticker": "NKE",
+      "name": "Nike",
+      "headline": "Q2 revenue $11.0B, down 11%; guidance reaffirmed",
+      "catalyst": "Earnings release",
+      "thesis": "Nike reported second-quarter revenue of $11.0 billion, down 11% on a reported and currency-neutral basis, with diluted EPS of $0.37. It reaffirmed fiscal 2027 guidance, including adjusted diluted EPS of $1.15 to $1.35.",
+      "source_name": "Nike (Form 8-K, Exhibit 99)",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000222/0000320187-26-000222.txt",
+      "checked": "2026-12-18T14:38:43Z"
+    },
+    {
+      "id": "2026-12-18-ICE",
+      "time": "2026-12-18T14:38:43Z",
+      "ticker": "ICE",
+      "name": "Intercontinental Exchange",
+      "headline": "Completes MarketAxess acquisition",
+      "catalyst": "Deal closing",
+      "thesis": "ICE said it closed its acquisition of MarketAxess on December 18, paying $167 per share in cash. It expects about $100 million in annual run-rate expense synergies and $400 million of baseline buybacks per quarter.",
+      "source_name": "Intercontinental Exchange (Form 8-K, Exhibit 99.1)",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1571949/000119312526502195/d130585dex991.htm",
+      "checked": "2026-12-18T14:38:43Z"
+    },
+    {
+      "id": "2026-12-18-STLD",
+      "time": "2026-12-18T14:38:43Z",
+      "ticker": "STLD",
+      "name": "Steel Dynamics",
+      "headline": "Q4 EPS guidance $5.51 to $5.55",
+      "catalyst": "Earnings guidance",
+      "thesis": "Steel Dynamics guided fourth-quarter 2026 earnings to $5.51 to $5.55 per diluted share, versus $5.26 in the third quarter and $1.82 a year earlier. It expects steel operations profitability to increase meaningfully versus the third quarter.",
+      "source_name": "Steel Dynamics (Form 8-K, Exhibit 99.1)",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1022671/000110465926138146/tm2632135d1_ex99-1.htm",
+      "checked": "2026-12-18T14:38:43Z"
+    },
+    {
+      "id": "2026-12-18-ACN",
+      "time": "2026-12-18T14:38:43Z",
       "ticker": "ACN",
       "name": "Accenture",
       "headline": "Q1 FY27: revenue $19.44B, bookings $21.45B",
@@ -11,11 +47,11 @@
       "thesis": "Accenture reported first-quarter fiscal 2027 revenue of $19.44 billion, up 4% in U.S. dollars, and new bookings of $21.45 billion. It continues to expect fiscal 2027 revenue growth of 3% to 6% in local currency, with diluted EPS guidance of $14.11 to $14.53.",
       "source_name": "Accenture (Form 8-K, Exhibit 99)",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/0001467373-26-000056.txt",
-      "checked": "2026-12-17T17:39:35Z"
+      "checked": "2026-12-18T14:38:43Z"
     },
     {
-      "id": "2026-12-17-GIS",
-      "time": "2026-12-17T17:39:35Z",
+      "id": "2026-12-18-GIS",
+      "time": "2026-12-18T14:38:43Z",
       "ticker": "GIS",
       "name": "General Mills",
       "headline": "Q2 FY27 net sales $4.7B; outlook reaffirmed",
@@ -23,11 +59,11 @@
       "thesis": "General Mills reported second-quarter fiscal 2027 net sales of $4.7 billion, down 4%, and diluted EPS of $1.57. It reaffirmed full-year guidance but said profit and earnings are likely toward the lower end of the initial ranges on a higher cost outlook.",
       "source_name": "General Mills (Form 8-K, Exhibit 99)",
       "source_url": "https://www.sec.gov/Archives/edgar/data/40704/000162828026079908/a20261217ex99.htm",
-      "checked": "2026-12-17T17:39:35Z"
+      "checked": "2026-12-18T14:38:43Z"
     },
     {
-      "id": "2026-12-17-RKLB",
-      "time": "2026-12-17T17:39:35Z",
+      "id": "2026-12-18-RKLB",
+      "time": "2026-12-18T14:38:43Z",
       "ticker": "RKLB",
       "name": "Rocket Lab",
       "headline": "Completes Iridium acquisition",
@@ -35,23 +71,11 @@
       "thesis": "Rocket Lab said on Dec. 17 it completed the acquisition of Iridium Communications; each Iridium share converted into $27.00 in cash and 0.4000 Rocket Lab shares. The cash portion is funded from cash on hand.",
       "source_name": "Rocket Lab Corporation (Form 8-K, Exhibit 99.1)",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1819994/000175392626002444/g086077_ex99-1.htm",
-      "checked": "2026-12-17T17:39:35Z"
+      "checked": "2026-12-18T14:38:43Z"
     },
     {
-      "id": "2026-12-17-ALL",
-      "time": "2026-12-17T17:39:35Z",
-      "ticker": "ALL",
-      "name": "Allstate",
-      "headline": "November catastrophe losses more than offset by recoveries",
-      "catalyst": "Monthly loss disclosure",
-      "thesis": "Allstate estimated gross catastrophe losses of $40 million for November, more than offset by a $163 million pre-tax benefit from estimated subrogation recoveries tied to the 2025 Eaton wildfire, for a net catastrophe benefit of $123 million.",
-      "source_name": "Allstate Corporation (Form 8-K, Item 7.01)",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/899051/000089905126000168/0000899051-26-000168.txt",
-      "checked": "2026-12-17T17:39:35Z"
-    },
-    {
-      "id": "2026-12-17-SNPS",
-      "time": "2026-12-17T17:39:35Z",
+      "id": "2026-12-18-SNPS",
+      "time": "2026-12-18T14:38:43Z",
       "ticker": "SNPS",
       "name": "Synopsys",
       "headline": "Board replenishes buyback up to $2.5B",
@@ -59,31 +83,19 @@
       "thesis": "Synopsys disclosed that its board approved on Dec. 16 the replenishment of its stock repurchase program, authorizing purchases of up to $2.5 billion of common stock. The program authorizes but does not obligate repurchases.",
       "source_name": "Synopsys (Form 8-K, Item 8.01)",
       "source_url": "https://www.sec.gov/Archives/edgar/data/883241/000119312526500401/0001193125-26-500401.txt",
-      "checked": "2026-12-17T17:39:35Z"
+      "checked": "2026-12-18T14:38:43Z"
     },
     {
-      "id": "2026-12-17-AA",
-      "time": "2026-12-17T17:39:35Z",
-      "ticker": "AA",
-      "name": "Alcoa",
-      "headline": "Tender results: 2029 notes accepted, 2030 notes none",
-      "catalyst": "Debt tender",
-      "thesis": "Alcoa said ANHBV will buy US$267,352,000 of its 4.125% notes due 2029 after proration, and accepted none of the US$302,898,000 of 6.125% notes due 2030 tendered because the 2029 notes had priority. Settlement is expected Dec. 18.",
-      "source_name": "Alcoa Corporation (Form 8-K, Exhibit 99.1)",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1675149/000119312526500410/d208876dex991.htm",
-      "checked": "2026-12-17T17:39:35Z"
-    },
-    {
-      "id": "2026-12-17-PRU",
-      "time": "2026-12-17T17:39:35Z",
-      "ticker": "PRU",
-      "name": "Prudential Financial",
-      "headline": "Japan units: 718 customers eligible for reimbursement",
-      "catalyst": "Conduct disclosure",
-      "thesis": "Prudential reported, as of Dec. 11, that 583 individuals at Prudential Life and 135 at Gibraltar Life are eligible for reimbursement over improper conduct by current and former sales employees, ¥4.89 billion combined by AlphaGen calculation. It plans quarterly progress updates.",
-      "source_name": "Prudential Financial (Form 8-K, Exhibit 99.1)",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1137774/000119312526500266/d197629dex991.htm",
-      "checked": "2026-12-17T17:39:35Z"
+      "id": "2026-12-18-AZO",
+      "time": "2026-12-18T14:38:43Z",
+      "ticker": "AZO",
+      "name": "AutoZone",
+      "headline": "Board adds $1.5B to share repurchase authorization",
+      "catalyst": "Buyback authorization",
+      "thesis": "AutoZone said its board authorized the repurchase of an additional $1.5 billion of common stock under its ongoing share repurchase program.",
+      "source_name": "AutoZone (Form 8-K)",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/866787/000117184326008122/0001171843-26-008122.txt",
+      "checked": "2026-12-18T14:38:43Z"
     }
   ]
 }

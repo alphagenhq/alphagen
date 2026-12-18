@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-17T14:45:00Z",
+  "updated": "2026-12-18T14:38:43Z",
   "items": [
+    {
+      "id": "2026-12-18-ice-marketaxess",
+      "time": "2026-12-18T14:50:00Z",
+      "type": "M&A",
+      "headline": "ICE completes acquisition of MarketAxess",
+      "parties": "Acquirer: Intercontinental Exchange, Inc.; Target: MarketAxess Holdings Inc.",
+      "value": null,
+      "value_text": "$167 per share in cash",
+      "status": "Completed",
+      "announced": "2026-07-30",
+      "sector": "Financial Market Infrastructure",
+      "take": "ICE said the transaction, first announced July 30, 2026, closed December 18 after MarketAxess stockholder approval and regulatory clearances. ICE expects about $100 million in annual run-rate expense synergies within three years.",
+      "source_name": "Intercontinental Exchange (Form 8-K, Exhibit 99.1)",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1571949/000119312526502195/d130585dex991.htm",
+      "tickers": [
+        "NYSE:ICE",
+        "NASDAQ:MKTX"
+      ],
+      "checked": "2026-12-18T14:38:43Z"
+    },
     {
       "id": "2026-12-17-rocket-lab-iridium",
       "time": "2026-12-17T15:22:00Z",
