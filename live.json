@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-17T23:39:50Z",
+ "updated": "2026-12-18T15:37:26Z",
  "items": [
+  {
+   "id": "live-0000815097-26-000121-2.02",
+   "time": "2026-12-18T14:16:14Z",
+   "tag": "EARNINGS",
+   "live": true,
+   "headline": "Carnival Corp releases financial results",
+   "take": "Carnival Corp filed its results announcement with the SEC (Form 8-K, Item 2.02). Filed 9:16 AM ET, Dec 18.",
+   "source_name": "SEC EDGAR, CCL Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/815097/000081509726000121/0000815097-26-000121-index.htm",
+   "ticker": "NYSE:CCL"
+  },
+  {
+   "id": "live-0001193125-26-502195-2.01",
+   "time": "2026-12-18T14:00:11Z",
+   "tag": "DEALS",
+   "live": true,
+   "headline": "Intercontinental Exchange completes an acquisition or sale of assets",
+   "take": "Intercontinental Exchange reported completing an acquisition or disposition of assets in an SEC filing (Form 8-K, Item 2.01). Filed 9:00 AM ET, Dec 18.",
+   "source_name": "SEC EDGAR, ICE Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1571949/000119312526502195/0001193125-26-502195-index.htm",
+   "ticker": "NYSE:ICE"
+  },
+  {
+   "id": "live-0001493152-26-057290-5.02",
+   "time": "2026-12-18T12:30:14Z",
+   "tag": "EQUITIES",
+   "live": true,
+   "headline": "AST Spacemobile reports an executive or board change",
+   "take": "AST Spacemobile reported a change among its officers or directors in an SEC filing (Form 8-K, Item 5.02). Filed 7:30 AM ET, Dec 18.",
+   "source_name": "SEC EDGAR, ASTS Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1780312/000149315226057290/0001493152-26-057290-index.htm",
+   "ticker": "NASDAQ:ASTS"
+  },
+  {
+   "id": "live-0001193125-26-501779-5.02",
+   "time": "2026-12-18T01:26:59Z",
+   "tag": "EQUITIES",
+   "live": true,
+   "headline": "KLA reports an executive or board change",
+   "take": "KLA reported a change among its officers or directors in an SEC filing (Form 8-K, Item 5.02). Filed 8:26 PM ET, Dec 17.",
+   "source_name": "SEC EDGAR, KLAC Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/319201/000119312526501779/0001193125-26-501779-index.htm",
+   "ticker": "NASDAQ:KLAC"
+  },
   {
    "id": "live-0000277135-26-000100-5.02",
    "time": "2026-12-17T21:36:16Z",
@@ -3256,50 +3300,6 @@
    "source_name": "SEC EDGAR, WTW Form 8-K",
    "source_url": "https://www.sec.gov/Archives/edgar/data/1140536/000117184326006942/0001171843-26-006942-index.htm",
    "ticker": "NASDAQ:WTW"
-  },
-  {
-   "id": "live-0001628280-26-067994-2.02",
-   "time": "2026-10-29T01:02:36Z",
-   "tag": "EARNINGS",
-   "live": true,
-   "headline": "Ares Management releases financial results",
-   "take": "Ares Management filed its results announcement with the SEC (Form 8-K, Item 2.02). Filed 9:02 PM ET, Oct 28. AlphaGen's breakdown follows on the Wire.",
-   "source_name": "SEC EDGAR, ARES Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1176948/000162828026067994/0001628280-26-067994-index.htm",
-   "ticker": "NYSE:ARES"
-  },
-  {
-   "id": "live-0001061219-26-000028-2.02",
-   "time": "2026-10-28T21:44:49Z",
-   "tag": "EARNINGS",
-   "live": true,
-   "headline": "Enterprise Products Partners L.P releases financial results",
-   "take": "Enterprise Products Partners L.P filed its results announcement with the SEC (Form 8-K, Item 2.02). Filed 5:44 PM ET, Oct 28. AlphaGen's breakdown follows on the Wire.",
-   "source_name": "SEC EDGAR, EPD Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1061219/000106121926000028/0001061219-26-000028-index.htm",
-   "ticker": "NYSE:EPD"
-  },
-  {
-   "id": "live-0000072903-26-000178-2.02",
-   "time": "2026-10-28T21:38:08Z",
-   "tag": "EARNINGS",
-   "live": true,
-   "headline": "Xcel Energy releases financial results",
-   "take": "Xcel Energy filed its results announcement with the SEC (Form 8-K, Item 2.02). Filed 5:38 PM ET, Oct 28. AlphaGen's breakdown follows on the Wire.",
-   "source_name": "SEC EDGAR, XEL Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/72903/000007290326000178/0000072903-26-000178-index.htm",
-   "ticker": "NASDAQ:XEL"
-  },
-  {
-   "id": "live-0001096343-26-000082-1.01",
-   "time": "2026-10-28T21:19:25Z",
-   "tag": "DEALS",
-   "live": true,
-   "headline": "Markel Group discloses a material agreement",
-   "take": "Markel Group reported entering a material definitive agreement in an SEC filing (Form 8-K, Item 1.01). Filed 5:19 PM ET, Oct 28. AlphaGen's breakdown follows on the Wire.",
-   "source_name": "SEC EDGAR, MKL Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1096343/000109634326000082/0001096343-26-000082-index.htm",
-   "ticker": "NYSE:MKL"
   }
  ]
 }
