@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-18T00:38:28Z",
+ "updated": "2026-12-18T01:43:18Z",
  "items": [
+  {
+   "id": "2026-12-17-bls-nov-import-prices-plus-0p8-export-minus-0p7",
+   "time": "2026-12-18T02:00:00Z",
+   "tag": "MACRO",
+   "headline": "BLS: November import prices +0.8%, export prices -0.7%; imports up 9.7% on year",
+   "take": "BLS reports U.S. import prices rose 0.8% in November after a 1.1% rise in October, while export prices fell 0.7% after rising 1.3% in October. Over the past 12 months, import prices advanced 9.7% and export prices rose 11.9%. Import prices have now risen two months in a row, and the 12-month gaps remain large for anyone tracking goods costs.",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": "https://www.bls.gov/bls/",
+   "checked": "2026-12-18T01:43:18Z"
+  },
+  {
+   "id": "2026-12-17-bls-compensation-costs-47p39-per-hour-sept",
+   "time": "2026-12-18T02:12:00Z",
+   "tag": "MACRO",
+   "headline": "BLS: private industry compensation costs average $47.39 per hour in September",
+   "take": "BLS's Dec. 16 release shows private industry compensation costs averaged $47.39 per hour worked in September 2026. It is the employer-cost counterpart to the Employment Cost Index, which BLS lists at +0.8% for the third quarter. Together they give a dollar level and a quarterly change for what labor costs employers.",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": "https://www.bls.gov/bls/",
+   "checked": "2026-12-18T01:43:18Z"
+  },
+  {
+   "id": "2026-12-17-bls-productivity-plus-4p9-q3-revised-eci-0p8",
+   "time": "2026-12-18T02:24:00Z",
+   "tag": "MACRO",
+   "headline": "BLS: Q3 productivity revised to +4.9%; Employment Cost Index +0.8%",
+   "take": "BLS lists productivity at +4.9% (revised) for the third quarter of 2026 and the Employment Cost Index at +0.8% for the same quarter. Productivity growth above compensation growth is the arithmetic behind Fed Governor Bowman's recent point that labor costs are not driving inflation.",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": "https://www.bls.gov/bls/",
+   "checked": "2026-12-18T01:43:18Z"
+  },
+  {
+   "id": "2026-12-17-eia-pnw-refineries-650k-bcd-27pct-west-coast-capacity",
+   "time": "2026-12-18T02:36:00Z",
+   "tag": "ENERGY",
+   "headline": "EIA: Pacific Northwest's five refineries hold ~650,000 b/d, 27% of West Coast capacity",
+   "take": "EIA's Dec. 7 analysis says the Pacific Northwest's five refineries, all on Washington's Puget Sound, have atmospheric distillation capacity of around 650,000 barrels per calendar day, about 27% of West Coast refining capacity. They produce more gasoline, distillate and jet fuel than the region consumes, so they also supply California and Alaska, and export mainly to Canada and Mexico. The Olympic Pipeline, running 400 miles from Ferndale-Anacortes to Portland, is the backbone of that supply.",
+   "source_name": "U.S. Energy Information Administration",
+   "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68584",
+   "checked": "2026-12-18T01:43:18Z"
+  },
   {
    "id": "2026-12-17-fred-10y-4-90-dec16",
    "time": "2026-12-18T00:42:00Z",
@@ -5041,46 +5081,6 @@
    "source_name": "ECB, Frank Elderson speech: Bank resilience in the age of AI and emerging risks to cryptography",
    "source_url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
    "checked": "2026-12-10T12:45:36Z"
-  },
-  {
-   "id": "2026-12-10-ecb-elderson-disrupted-borrowers-deposit-flight-ai-assistants",
-   "time": "2026-12-10T13:32:10Z",
-   "tag": "GLOBAL",
-   "headline": "ECB's Elderson: top AI credit risk may be disrupted borrowers; deposits may turn volatile",
-   "take": "Elderson said the greatest AI-related credit risk for European banks may not lie in financing the AI ecosystem but in the companies being disrupted by it, and urged banks to run forward-looking, scenario-based credit assessments. He also said AI-powered financial assistants could help customers move liquidity between providers, which could intensify competition for deposits, raise funding costs and make traditionally sticky deposits much more volatile. In his framing, banks could face pressure on the quality of their assets and the stability of their funding at the same time.",
-   "source_name": "ECB, Frank Elderson speech: Bank resilience in the age of AI and emerging risks to cryptography",
-   "source_url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
-   "checked": "2026-12-10T12:45:36Z"
-  },
-  {
-   "id": "2026-12-10-ecb-elderson-ict-risk-second-after-credit-dora-almost-half-lag",
-   "time": "2026-12-10T11:46:00Z",
-   "tag": "GLOBAL",
-   "headline": "ECB's Elderson: ICT risk second only to credit; almost half of banks behind on DORA",
-   "take": "In an interview published Dec. 10, ECB Executive Board member Frank Elderson said operational and ICT risk is the second most significant category after credit risk in the ECB's supervisory assessments, and that the number of outstanding measures has increased. He said almost half of banks have made insufficient progress implementing the EU's DORA resilience rules, particularly on third-party providers and operational continuity. Technology resilience is now a core supervisory topic alongside credit quality.",
-   "source_name": "ECB, Interview with Frank Elderson (Milano Finanza)",
-   "source_url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
-   "checked": "2026-12-10T11:38:41Z"
-  },
-  {
-   "id": "2026-12-10-ecb-elderson-all-supervised-banks-submitted-ai-it-risk-action-plans",
-   "time": "2026-12-10T12:01:00Z",
-   "tag": "GLOBAL",
-   "headline": "ECB's Elderson: all supervised banks have submitted AI-related IT risk action plans",
-   "take": "Elderson said the ECB has received action plans from all the banks it supervises, covering cybersecurity, technology investment, staffing and measures to address AI-related IT risks, and is now assessing them bank by bank and across the sector. He said euro area banks' exposures to financing AI companies are relatively modest overall, though the ECB wants to understand how they develop. The ECB says the review is meant to identify common weaknesses and good practices that can be shared.",
-   "source_name": "ECB, Interview with Frank Elderson (Milano Finanza)",
-   "source_url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
-   "checked": "2026-12-10T11:38:41Z"
-  },
-  {
-   "id": "2026-12-10-ecb-elderson-closed-over-half-of-4500-low-severity-findings",
-   "time": "2026-12-10T12:16:00Z",
-   "tag": "GLOBAL",
-   "headline": "ECB's Elderson: more than half of 4,500 low-severity supervisory findings closed",
-   "take": "Elderson said the ECB has closed more than half of the 4,500 low-severity findings among its outstanding supervisory measures, leaving follow-up to banks, and will next focus on more severe measures. The interviewer cited about 12,000 outstanding measures, roughly 100 per bank; Elderson said the ECB has also shortened its SREP assessment process. Supervisory follow-up is being prioritised toward the more severe findings.",
-   "source_name": "ECB, Interview with Frank Elderson (Milano Finanza)",
-   "source_url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
-   "checked": "2026-12-10T11:38:41Z"
   }
  ]
 }
