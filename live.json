@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-18T23:39:24Z",
+ "updated": "2026-12-21T19:29:30Z",
  "items": [
+  {
+   "id": "live-0001193125-26-504465-1.01",
+   "time": "2026-12-21T14:04:48Z",
+   "tag": "DEALS",
+   "live": true,
+   "headline": "Amgen discloses a material agreement",
+   "take": "Amgen reported entering a material definitive agreement in an SEC filing (Form 8-K, Item 1.01). Filed 9:04 AM ET, Dec 21.",
+   "source_name": "SEC EDGAR, AMGN Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/318154/000119312526504465/0001193125-26-504465-index.htm",
+   "ticker": "NASDAQ:AMGN"
+  },
   {
    "id": "live-0001527166-26-000056-5.02",
    "time": "2026-12-18T22:01:29Z",
@@ -3289,17 +3300,6 @@
    "source_name": "SEC EDGAR, NCLH Form 8-K",
    "source_url": "https://www.sec.gov/Archives/edgar/data/1513761/000110465926119841/0001104659-26-119841-index.htm",
    "ticker": "NYSE:NCLH"
-  },
-  {
-   "id": "live-0001104659-26-119825-2.02",
-   "time": "2026-10-29T10:43:01Z",
-   "tag": "EARNINGS",
-   "live": true,
-   "headline": "Merck & Co. releases financial results",
-   "take": "Merck & Co. filed its results announcement with the SEC (Form 8-K, Item 2.02). Filed 6:43 AM ET, Oct 29. AlphaGen's breakdown follows on the Wire.",
-   "source_name": "SEC EDGAR, MRK Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/310158/000110465926119825/0001104659-26-119825-index.htm",
-   "ticker": "NYSE:MRK"
   }
  ]
 }
