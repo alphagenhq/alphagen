@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-23T01:26:40Z",
+ "updated": "2026-12-24T00:57:27Z",
  "items": [
+  {
+   "id": "live-0001193125-26-508751-5.02",
+   "time": "2026-12-23T22:00:08Z",
+   "tag": "EQUITIES",
+   "live": true,
+   "headline": "Church & Dwight CO reports an executive or board change",
+   "take": "Church & Dwight CO reported a change among its officers or directors in an SEC filing (Form 8-K, Item 5.02). Filed 5:00 PM ET, Dec 23.",
+   "source_name": "SEC EDGAR, CHD Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/313927/000119312526508751/0001193125-26-508751-index.htm",
+   "ticker": "NYSE:CHD"
+  },
   {
    "id": "live-0001628280-26-080871-2.02",
    "time": "2026-12-22T21:10:42Z",
@@ -3289,17 +3300,6 @@
    "source_name": "SEC EDGAR, TROW Form 8-K",
    "source_url": "https://www.sec.gov/Archives/edgar/data/1113169/000111316926000003/0001113169-26-000003-index.htm",
    "ticker": "NASDAQ:TROW"
-  },
-  {
-   "id": "live-0000014272-26-000022-2.02",
-   "time": "2026-10-29T11:05:52Z",
-   "tag": "EARNINGS",
-   "live": true,
-   "headline": "Bristol Myers Squibb releases financial results",
-   "take": "Bristol Myers Squibb filed its results announcement with the SEC (Form 8-K, Item 2.02). Filed 7:05 AM ET, Oct 29. AlphaGen's breakdown follows on the Wire.",
-   "source_name": "SEC EDGAR, BMY Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000022/0000014272-26-000022-index.htm",
-   "ticker": "NYSE:BMY"
   }
  ]
 }
