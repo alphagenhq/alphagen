@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-28T19:38:25Z",
+ "updated": "2026-12-28T20:38:47Z",
  "items": [
+  {
+   "id": "2026-12-28-treasury-26wk-bill-4p500-high-rate-bid-cover-2p69-dec21",
+   "tag": "DEBT",
+   "time": "2026-12-28T20:55:00Z",
+   "headline": "Treasury 26-week bill sold at 4.500% high rate, bid-to-cover 2.69",
+   "take": "Treasury's results for the 182-day bill released Dec. 21 show a 4.500% high rate, a 4.669% coupon-equivalent investment yield and a bid-to-cover ratio of 2.69 on $82.0 billion awarded (offering $82.0 billion). The bill was issued Dec. 24 and matures June 24, 2027. The prior week's 26-week bill cleared at 4.435%, so the high rate rose 6.5 basis points.",
+   "source_name": "U.S. Treasury, Auction Results (26-Week Bill, CUSIP 912797XN2)",
+   "source_url": "https://fiscaldata.treasury.gov/static-data/published-reports/auctions-query/results/R_20261221_2.pdf",
+   "checked": "2026-12-28T20:38:47Z"
+  },
+  {
+   "id": "2026-12-28-treasury-26wk-bill-indirect-bidders-52p9pct-dec21-vs-56p3pct-dec14",
+   "tag": "DEBT",
+   "time": "2026-12-28T21:07:00Z",
+   "headline": "26-week bill: indirect bidders took 52.9% of award, down from 56.3% a week earlier",
+   "take": "In the Dec. 21 26-week bill results, indirect bidders were awarded $43.40 billion of $82.00 billion (52.9%) and primary dealers $29.51 billion (36.0%). In the Dec. 14 results, indirect bidders took $46.13 billion of $82.00 billion (56.3%) and dealers $24.49 billion (29.9%). Shares are AlphaGen calculations from the Treasury tables. Bid-to-cover was 2.69 versus 2.76 the prior week.",
+   "source_name": "U.S. Treasury, Auction Results (26-Week Bills, CUSIPs 912797XN2 and 912797XM4)",
+   "source_url": "https://fiscaldata.treasury.gov/static-data/published-reports/auctions-query/results/R_20261221_2.pdf",
+   "checked": "2026-12-28T20:38:47Z"
+  },
+  {
+   "id": "2026-12-28-bea-q2-current-account-revised-260p0b-from-246p0b",
+   "tag": "MACRO",
+   "time": "2026-12-28T21:19:00Z",
+   "headline": "BEA revises Q2 current-account deficit to $260.0B from $246.0B",
+   "take": "With its third-quarter release, BEA revised the second-quarter current-account deficit to $260.0 billion from $246.0 billion, a $14.0 billion wider gap. The goods deficit was revised to $294.8 billion from $291.3 billion, the primary income balance to -$18.3 billion from -$11.4 billion, and the secondary income balance to -$37.8 billion from -$34.8 billion. The larger revision came from income balances rather than goods, which matters because the Q3 widening to $361.4 billion is measured from this higher base.",
+   "source_name": "U.S. Bureau of Economic Analysis",
+   "source_url": "https://www.bea.gov/news/2026/us-international-transactions-and-investment-position-3rd-quarter-2026",
+   "checked": "2026-12-28T20:38:47Z"
+  },
+  {
+   "id": "2026-12-28-bea-q3-iip-price-changes-assets-minus-366p2b-liabilities-minus-539p5b",
+   "tag": "MACRO",
+   "time": "2026-12-28T21:31:00Z",
+   "headline": "BEA: Q3 price changes cut U.S. foreign assets $366.2B and liabilities $539.5B",
+   "take": "BEA reported that third-quarter financial transactions of $139.7 billion in U.S. foreign assets were more than offset by price changes of -$366.2 billion, while liabilities saw transactions of $668.2 billion partly offset by price changes of -$539.5 billion. Total U.S. assets rose $211.6 billion to $47.27 trillion and liabilities rose $968.7 billion to $70.45 trillion, leaving the net investment position at -$23.18 trillion. BEA attributes the rise in liabilities to portfolio investment and financial derivatives, so valuation changes were only part of the picture.",
+   "source_name": "U.S. Bureau of Economic Analysis",
+   "source_url": "https://www.bea.gov/news/2026/us-international-transactions-and-investment-position-3rd-quarter-2026",
+   "checked": "2026-12-28T20:38:47Z"
+  },
   {
    "id": "2026-12-28-fred-2y-treasury-4p85-dec22-up-18bp-week",
    "tag": "RATES",
@@ -5054,46 +5094,6 @@
    "source_name": "Federal Reserve Bank of St. Louis (FRED, T10YIE and T5YIE)",
    "source_url": "https://fred.stlouisfed.org/series/T10YIE",
    "checked": "2026-12-11T00:44:24Z"
-  },
-  {
-   "id": "2026-12-11-fred-ecb-deposit-rate-2p50-dec10-since-sep16",
-   "time": "2026-12-11T01:10:24Z",
-   "tag": "GLOBAL",
-   "headline": "FRED: ECB deposit facility rate 2.50% on Dec. 10, in place since Sept. 16",
-   "take": "FRED's series for the ECB deposit facility rate shows 2.50% on Dec. 10, the level in place since Sept. 16, when it rose from 2.25%. The series shows 2.25% from June 17 and 2.00% from June 11, 2025 before that. The rate is now 50 basis points above its 2.00% level of a year ago.",
-   "source_name": "Federal Reserve Bank of St. Louis (FRED, ECBDFR; European Central Bank data)",
-   "source_url": "https://fred.stlouisfed.org/series/ECBDFR",
-   "checked": "2026-12-11T00:44:24Z"
-  },
-  {
-   "id": "2026-12-11-fred-fed-total-assets-6p743t-dec9-up-5p3b",
-   "time": "2026-12-11T01:18:24Z",
-   "tag": "FED",
-   "headline": "FRED: Fed total assets $6.743T on Dec. 9, up $5.3B on the week",
-   "take": "The Federal Reserve's total assets were $6,743.1 billion on Dec. 9, up $5.3 billion from $6,737.8 billion on Dec. 2, according to FRED's weekly series. That is $11.1 billion above the Nov. 25 level of $6,732.0 billion. The balance sheet has stayed within a range of about $27 billion since Oct. 28.",
-   "source_name": "Federal Reserve Bank of St. Louis (FRED, WALCL; Fed H.4.1)",
-   "source_url": "https://fred.stlouisfed.org/series/WALCL",
-   "checked": "2026-12-11T00:44:24Z"
-  },
-  {
-   "id": "2026-12-11-fred-credit-spreads-dec9-bb-2p17-ccc-13p69-bbb-1p20",
-   "time": "2026-12-11T01:26:24Z",
-   "tag": "CREDIT",
-   "headline": "FRED: CCC spread 13.69 pts and BB 2.17 on Dec. 9; BBB unchanged at 1.20",
-   "take": "ICE BofA option-adjusted spreads on FRED for Dec. 9: CCC and lower at 13.69 percentage points, up 10 bp from 13.59 on Dec. 8 and 16 bp from 13.53 on Dec. 1; BB at 2.17, up 3 bp; BBB unchanged at 1.20. The lowest-rated tier moved most while BBB held steady.",
-   "source_name": "Federal Reserve Bank of St. Louis (FRED, ICE BofA indices)",
-   "source_url": "https://fred.stlouisfed.org/series/BAMLH0A3HYC",
-   "checked": "2026-12-11T00:44:24Z"
-  },
-  {
-   "id": "2026-12-10-ecb-elderson-credit-watchlist-cre-leveraged-borrowers",
-   "time": "2026-12-10T23:44:34Z",
-   "tag": "CREDIT",
-   "headline": "ECB's Elderson: credit watch covers rate-sensitive portfolios, CRE, leveraged borrowers",
-   "take": "In an interview with Milano Finanza (conducted Dec. 2, published Dec. 10), ECB Executive Board member Frank Elderson said supervisors are monitoring \"portfolios vulnerable to rising financing costs, commercial real estate and highly leveraged borrowers.\" He also listed operational and IT risks, growing AI use, reliance on a limited number of non-European providers and climate and nature-related risks. AlphaGen read: the watchlist pairs credit exposures with the operational, AI and provider-concentration risks he has stressed this week.",
-   "source_name": "ECB",
-   "source_url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
-   "checked": "2026-12-10T23:39:34Z"
   }
  ]
 }
