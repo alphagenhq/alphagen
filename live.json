@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-24T00:57:27Z",
+ "updated": "2026-12-28T16:57:04Z",
  "items": [
+  {
+   "id": "live-0001104659-26-140715-1.01",
+   "time": "2026-12-28T11:01:42Z",
+   "tag": "DEALS",
+   "live": true,
+   "headline": "YUM Brands discloses a material agreement",
+   "take": "YUM Brands reported entering a material definitive agreement in an SEC filing (Form 8-K, Item 1.01). Filed 6:01 AM ET, Dec 28.",
+   "source_name": "SEC EDGAR, YUM Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1041061/000110465926140715/0001104659-26-140715-index.htm",
+   "ticker": "NYSE:YUM"
+  },
   {
    "id": "live-0001193125-26-508751-5.02",
    "time": "2026-12-23T22:00:08Z",
@@ -3289,17 +3300,6 @@
    "source_name": "SEC EDGAR, LIN Form 8-K",
    "source_url": "https://www.sec.gov/Archives/edgar/data/1707925/000165495426009199/0001654954-26-009199-index.htm",
    "ticker": "NASDAQ:LIN"
-  },
-  {
-   "id": "live-0001113169-26-000003-2.02",
-   "time": "2026-10-29T11:05:59Z",
-   "tag": "EARNINGS",
-   "live": true,
-   "headline": "Price T Rowe Group releases financial results",
-   "take": "Price T Rowe Group filed its results announcement with the SEC (Form 8-K, Item 2.02). Filed 7:05 AM ET, Oct 29. AlphaGen's breakdown follows on the Wire.",
-   "source_name": "SEC EDGAR, TROW Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1113169/000111316926000003/0001113169-26-000003-index.htm",
-   "ticker": "NASDAQ:TROW"
   }
  ]
 }
