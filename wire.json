@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-28T18:38:24Z",
+ "updated": "2026-12-28T19:38:25Z",
  "items": [
+  {
+   "id": "2026-12-28-fred-2y-treasury-4p85-dec22-up-18bp-week",
+   "tag": "RATES",
+   "headline": "FRED: 2-year Treasury yield 4.85% on Dec. 22, up 18bp from Dec. 15",
+   "take": "The 2-year constant-maturity Treasury yield was 4.85% on Dec. 22, versus 4.67% on Dec. 15, an increase of 18 basis points. The 10-year yield rose the same 18bp over the period (4.84% to 5.02%), so the two moved in step. SOFR was 4.17% on Dec. 22, below the 2-year yield.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis (series DGS2)",
+   "source_url": "https://fred.stlouisfed.org/series/DGS2",
+   "time": "2026-12-28T19:43:00Z",
+   "checked": "2026-12-28T19:38:25Z"
+  },
+  {
+   "id": "2026-12-28-fred-30y-treasury-5p41-dec22-up-17bp-week",
+   "tag": "RATES",
+   "headline": "FRED: 30-year Treasury yield 5.41% on Dec. 22, up 17bp from Dec. 15",
+   "take": "The 30-year constant-maturity Treasury yield was 5.41% on Dec. 22, up from 5.24% on Dec. 15, a rise of 17 basis points. The 30-year yield sat 39bp above the 10-year (5.02%) and 56bp above the 2-year (4.85%) on Dec. 22. Long-end yields rose slightly less than the 2-year over the week, a modest flattening between the 2-year and 30-year.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis (series DGS30)",
+   "source_url": "https://fred.stlouisfed.org/series/DGS30",
+   "time": "2026-12-28T19:54:00Z",
+   "checked": "2026-12-28T19:38:25Z"
+  },
+  {
+   "id": "2026-12-28-fred-10y-breakeven-2p17-dec24-10s2s-0p19",
+   "tag": "RATES",
+   "headline": "FRED: 10-year breakeven inflation rate 2.17% on Dec. 24; 10s2s spread 0.19",
+   "take": "The 10-year breakeven inflation rate was 2.17% on Dec. 24, up from 2.13% on Dec. 17. The 10-year minus 2-year Treasury spread was 0.19 percentage points on Dec. 24, versus 0.18 on Dec. 17. Breakevens edged higher while the curve stayed close to flat.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis (series T10YIE)",
+   "source_url": "https://fred.stlouisfed.org/series/T10YIE",
+   "time": "2026-12-28T20:05:00Z",
+   "checked": "2026-12-28T19:38:25Z"
+  },
+  {
+   "id": "2026-12-28-fred-euro-1p0693-dec18-down-from-1p0790-dec11",
+   "tag": "FX",
+   "headline": "FRED: Dollars per euro 1.0693 on Dec. 18, down from 1.0790 on Dec. 11",
+   "take": "The Federal Reserve's H.10 series shows 1.0693 U.S. dollars per euro on Dec. 18, compared with 1.0790 on Dec. 11, a decline of 0.0097. The low of the six observations Dec. 11 to Dec. 18 was 1.0674 on Dec. 16. The latest observation in the feed is dated Dec. 18.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis (series DEXUSEU)",
+   "source_url": "https://fred.stlouisfed.org/series/DEXUSEU",
+   "time": "2026-12-28T20:16:00Z",
+   "checked": "2026-12-28T19:38:25Z"
+  },
+  {
+   "id": "2026-12-28-fred-yen-161p67-per-dollar-dec18-vs-161p33-dec11",
+   "tag": "FX",
+   "headline": "FRED: Yen per dollar 161.67 on Dec. 18, versus 161.33 on Dec. 11",
+   "take": "The Federal Reserve's H.10 series shows 161.67 Japanese yen per U.S. dollar on Dec. 18, compared with 161.33 on Dec. 11, a difference of 0.34 yen. The series peaked at 162.17 on Dec. 16 within that span. The rate has held in a range of 161.33 to 162.17 across the six observations from Dec. 11 to Dec. 18.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis (series DEXJPUS)",
+   "source_url": "https://fred.stlouisfed.org/series/DEXJPUS",
+   "time": "2026-12-28T20:27:00Z",
+   "checked": "2026-12-28T19:38:25Z"
+  },
   {
    "id": "2026-12-28-fred-initial-claims-181k-dec19-4wk-avg-184p5k",
    "tag": "MACRO",
@@ -5044,58 +5094,6 @@
    "source_name": "ECB",
    "source_url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
    "checked": "2026-12-10T23:39:34Z"
-  },
-  {
-   "id": "2026-12-10-ecb-elderson-srep-shortened-guidance-docs-cut",
-   "time": "2026-12-10T23:51:34Z",
-   "tag": "GLOBAL",
-   "headline": "ECB's Elderson: SREP shortened; roughly 100 guidance documents significantly reduced",
-   "take": "Elderson said the ECB has shortened the SREP assessment process by focusing on the most significant findings, and does not systematically follow up on minor deficiencies, though it continues to address severe ones. The ECB has also adopted a multi-year approach and \"significantly reduced the roughly 100 guidance and good-practice documents.\" AlphaGen read: this is the supervisory simplification he cites in the same interview in which he says Europe still lacks a genuine single market for banking.",
-   "source_name": "ECB",
-   "source_url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
-   "checked": "2026-12-10T23:39:34Z"
-  },
-  {
-   "id": "2026-12-10-boe-src-membership-20-firms-5-authorities",
-   "time": "2026-12-10T23:58:34Z",
-   "tag": "GLOBAL",
-   "headline": "BoE's Systemic Resilience Council lists 20 firms, UK Finance and 5 authorities as members",
-   "take": "The Bank of England's Dec. 9 statement on the Council's first meeting (held Dec. 2) lists 20 member firms, including Barclays, HSBC, JPMorgan, LCH, SWIFT and Visa Europe, plus one industry body, UK Finance, and five authorities: the Bank, the PRA, the FCA, HM Treasury and the National Cyber Security Centre. The Council meets again in summer 2027. AlphaGen read: the membership spans banks, insurers, market infrastructures and public authorities.",
-   "source_name": "Bank of England",
-   "source_url": "https://www.bankofengland.co.uk/news/2026/december/first-meeting-of-the-systemic-resilience-council",
-   "checked": "2026-12-10T23:39:34Z"
-  },
-  {
-   "id": "2026-12-10-pcar-8k-item-502-dec10",
-   "time": "2026-12-11T00:05:34Z",
-   "tag": "EQUITIES",
-   "headline": "Paccar files 8-K Item 5.02 on Dec. 10 reporting an officer or director change",
-   "take": "Paccar filed a Form 8-K under Item 5.02 at 11:00 AM ET on Dec. 10, reporting a change among its officers or directors, per SEC EDGAR's filing alert. The alert does not say who is affected or what the change is. AlphaGen read: the filing's own text is the place to confirm the details.",
-   "source_name": "SEC EDGAR, PCAR Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/75362/000119312526492836/0001193125-26-492836-index.htm",
-   "ticker": "NASDAQ:PCAR",
-   "checked": "2026-12-10T23:39:34Z"
-  },
-  {
-   "id": "2026-12-10-panw-8k-item-502-dec10",
-   "time": "2026-12-11T00:12:34Z",
-   "tag": "EQUITIES",
-   "headline": "Palo Alto Networks files 8-K Item 5.02 on Dec. 10 reporting an officer or director change",
-   "take": "Palo Alto Networks filed a Form 8-K under Item 5.02 at 9:00 AM ET on Dec. 10, reporting a change among its officers or directors, per SEC EDGAR's filing alert. The alert does not say who is affected or what the change is. AlphaGen read: the filing's own text is the place to confirm the details.",
-   "source_name": "SEC EDGAR, PANW Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1327567/000119312526492721/0001193125-26-492721-index.htm",
-   "ticker": "NASDAQ:PANW",
-   "checked": "2026-12-10T23:39:34Z"
-  },
-  {
-   "id": "2026-12-10-fred-treasury-yields-dec9-10y-4p92-from-5p01",
-   "time": "2026-12-10T22:43:06Z",
-   "tag": "RATES",
-   "headline": "FRED: 10-year Treasury yield 4.92% on Dec. 9, down 9bp from 5.01% a day earlier",
-   "take": "FRED shows the 10-year constant-maturity yield at 4.92% on Dec. 9, from 5.01% on Dec. 8; the 2-year was 4.78%, from 4.83%, and the 30-year 5.31%, from 5.38%. The Dec. 9 reading is the first in this series after the FOMC statement released at 2 p.m. that day. The long end of the curve came down more than the 2-year, 9bp versus 5bp.",
-   "source_name": "Federal Reserve Bank of St. Louis (FRED)",
-   "source_url": "https://fred.stlouisfed.org/series/DGS10",
-   "checked": "2026-12-10T22:40:06Z"
   }
  ]
 }
