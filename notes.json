@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-18T12:39:24Z",
+ "updated": "2026-12-28T17:39:48Z",
  "items": [
+  {
+   "id": "2026-12-28-strong-growth-sticky-core-inflation",
+   "time": "2026-12-28T18:30:00Z",
+   "tag": "MACRO",
+   "title": "Strong growth, stubborn prices: what Q3 GDP and November PCE say together",
+   "dek": "BEA's Dec. 23 releases show real GDP growing 4.3% in Q3 while core PCE inflation ran 3.4% over 12 months in November.",
+   "key_points": [
+    "Real GDP grew at a 4.3% annual rate in Q3 (third estimate), unchanged from the second estimate; real GDI rose 4.6%.",
+    "November PCE prices rose 0.1% on the month and 3.8% on the year; core rose 0.2% and 3.4%.",
+    "Real PCE rose 0.3% in November and the personal saving rate was 4.2%.",
+    "FRED: the 10-year Treasury yield was 5.02% on Dec. 22, split into a 2.86% real yield and a 2.16% breakeven."
+   ],
+   "body": [
+    "Two Bureau of Economic Analysis releases on Dec. 23 describe an economy growing quickly while price pressure stays elevated. The third estimate of third-quarter GDP kept real growth at an annual rate of 4.3%, up from 2.2% in the second quarter. The November personal income and outlays report put the PCE price index up 3.8% from a year earlier, with the core measure, which excludes food and energy, up 3.4%.",
+    {
+     "h": "Growth is broad on the output side"
+    },
+    "Real gross domestic income, the income-side counterpart of GDP, rose 4.6% in the third quarter, revised up 0.2 point, and the average of GDP and GDI was 4.4%. Real final sales to private domestic purchasers, which combine consumer spending and private fixed investment, rose 5.5%, revised down 0.3 point. BEA said upward revisions to investment and exports were offset by a downward revision to consumer spending, so the headline held while its mix shifted.",
+    {
+     "h": "Two inflation readings, two time frames"
+    },
+    "The third-quarter PCE price index rose 2.2% and the core index 2.6%, both annualized quarterly rates and both revised up 0.1 point. The November figures are 12-month changes, 3.8% and 3.4%, so the two sets of numbers are not directly comparable. On the monthly pace, November's PCE price index rose 0.1% and the core index 0.2%, compared with 0.3% for the core index in October. That is a slower month, but the annual rate has not yet reflected it.",
+    {
+     "h": "Households kept spending"
+    },
+    "Personal income rose 0.3% in November and real disposable income rose 0.3%, after 0.5% in October. Real PCE rose 0.3% after a 0.1% decline in October, and the personal saving rate was 4.2%. Income and spending grew at similar rates in the month, rather than spending running ahead of earnings.",
+    {
+     "h": "Where markets sit"
+    },
+    "FRED shows the 10-year Treasury yield at 5.02% on Dec. 22, made up of a 2.86% inflation-indexed yield and a 2.16% breakeven rate. The weekly 30-year mortgage rate was 7.21% on Dec. 24, up from 7.15% a week earlier. Those are the borrowing costs households face while the inflation data stay above 3% on a year-over-year basis.",
+    {
+     "h": "What to watch"
+    },
+    "BEA's next releases are January 28, 2027 at 8:30 a.m. EST: the advance estimate of fourth-quarter GDP and the December personal income and outlays report. Those will show whether the slower monthly core reading in November becomes a trend. For a household, the practical point is that strong growth and still-high prices can coexist, so income growth relative to the prices you actually pay matters more than any single headline."
+   ],
+   "sources": [
+    {
+     "name": "BEA: GDP (Third Estimate), 3rd Quarter 2026",
+     "url": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd"
+    },
+    {
+     "name": "BEA: Personal Income and Outlays, November 2026",
+     "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
+    },
+    {
+     "name": "FRED: 10-year Treasury yield",
+     "url": "https://fred.stlouisfed.org/series/DGS10"
+    },
+    {
+     "name": "FRED: 30-year mortgage rate",
+     "url": "https://fred.stlouisfed.org/series/MORTGAGE30US"
+    }
+   ],
+   "checked": "2026-12-28T17:39:48Z"
+  },
   {
    "id": "2026-12-18-morning-brief",
    "time": "2026-12-18T12:39:24Z",
