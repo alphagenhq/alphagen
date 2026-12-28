@@ -1,6 +1,58 @@
 {
- "updated": "2026-12-28T21:39:06Z",
+ "updated": "2026-12-28T22:38:30Z",
  "items": [
+  {
+   "id": "2026-12-28-block-derivative-settlement-150m-insurers-preliminary-approval",
+   "time": "2026-12-28T22:41:30Z",
+   "tag": "EQUITIES",
+   "headline": "Block: court preliminarily approves derivative-suit settlement with $150M insurer payment",
+   "take": "In a Dec. 28 Form 8-K, Block said the court granted preliminary approval on Dec. 17, 2026 of the proposed settlement of stockholder derivative actions, which includes a $150 million payment from defendants' insurers to the company, less any fee award to plaintiffs' counsel. A final approval hearing is set for Feb. 24, 2027. Final approval is still required, so the settlement is not yet final.",
+   "source_name": "SEC EDGAR, Block, Inc. Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1512673/000162828026081268/0001628280-26-081268.txt",
+   "ticker": "NYSE:XYZ",
+   "checked": "2026-12-28T22:38:30Z"
+  },
+  {
+   "id": "2026-12-28-fred-treasury-curve-dec24-2y-4p85-10y-5p04-30y-5p43",
+   "time": "2026-12-28T22:52:30Z",
+   "tag": "RATES",
+   "headline": "FRED: 10-year Treasury yield 5.04% on Dec. 24, 30-year 5.43%, both up 5bp in a week",
+   "take": "FRED's constant-maturity yields on Dec. 24 were 4.85% at 2 years, 5.04% at 10 years and 5.43% at 30 years, versus 4.81%, 4.99% and 5.38% on Dec. 17 (AlphaGen calculation: +4bp, +5bp, +5bp). The 2-year moved slightly less than the longer maturities, so the 2s10s gap was 19bp on Dec. 24 against 18bp on Dec. 17.",
+   "source_name": "Federal Reserve Bank of St. Louis, FRED (DGS2, DGS10, DGS30)",
+   "source_url": "https://fred.stlouisfed.org/series/DGS10",
+   "checked": "2026-12-28T22:38:30Z"
+  },
+  {
+   "id": "2026-12-28-fred-fed-total-assets-6p758t-dec23-up-8p4b-week",
+   "time": "2026-12-28T23:03:30Z",
+   "tag": "FED",
+   "headline": "FRED: Fed total assets $6.758T on Dec. 23, up $8.4B from Dec. 16",
+   "take": "FRED's weekly series for Federal Reserve total assets showed $6,758,063 million on Dec. 23, versus $6,749,679 million on Dec. 16, an increase of $8.4B (AlphaGen calculation). That is $16.6B above the Nov. 18 reading of $6,741,452 million, so the balance sheet has edged up over the past five weeks.",
+   "source_name": "Federal Reserve Bank of St. Louis, FRED (WALCL)",
+   "source_url": "https://fred.stlouisfed.org/series/WALCL",
+   "checked": "2026-12-28T22:38:30Z"
+  },
+  {
+   "id": "2026-12-28-fred-euro-1p0711-yen-161p83-dec24",
+   "time": "2026-12-28T23:14:30Z",
+   "tag": "FX",
+   "headline": "FRED: Dollars per euro 1.0711 on Dec. 24; yen per dollar 161.83",
+   "take": "FRED's daily exchange-rate series showed 1.0711 U.S. dollars per euro on Dec. 24, up from 1.0693 on Dec. 18. The yen was at 161.83 per dollar on Dec. 24, versus 161.67 on Dec. 18. Both pairs moved only slightly over the window.",
+   "source_name": "Federal Reserve Bank of St. Louis, FRED (DEXUSEU, DEXJPUS)",
+   "source_url": "https://fred.stlouisfed.org/series/DEXUSEU",
+   "checked": "2026-12-28T22:38:30Z"
+  },
+  {
+   "id": "2026-12-28-devon-chair-jorden-to-retire-at-2027-annual-meeting",
+   "time": "2026-12-28T23:25:30Z",
+   "tag": "ENERGY",
+   "headline": "Devon Energy: non-executive Chair Thomas Jorden to retire from board in 2027",
+   "take": "In a Form 8-K filed Dec. 28, Devon Energy said non-executive Chair Thomas E. Jorden told the board on Dec. 26 that he will retire at the end of his current term and not stand for re-election at the 2027 annual meeting. The filing states his decision is not the result of any disagreement with Devon.",
+   "source_name": "SEC EDGAR, Devon Energy Corp Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1090012/000119312526510730/0001193125-26-510730.txt",
+   "ticker": "NYSE:DVN",
+   "checked": "2026-12-28T22:38:30Z"
+  },
   {
    "id": "2026-12-28-fred-10y-treasury-path-dec15-dec22-15bp-by-dec17",
    "time": "2026-12-28T21:45:00Z",
@@ -5043,57 +5095,6 @@
    "source_name": "U.S. Energy Information Administration, Weekly Natural Gas Storage Report",
    "source_url": "https://www.eia.gov/dnav/ng/hist/nw2_epg0_swo_r48_bcfw.htm",
    "checked": "2026-12-11T02:44:36Z"
-  },
-  {
-   "id": "2026-12-11-aep-100b-capex-2027-2031-footprint",
-   "time": "2026-12-11T03:02:00Z",
-   "tag": "ENERGY",
-   "headline": "AEP says it plans to invest $100 billion from 2027 through 2031",
-   "take": "American Electric Power's Dec. 8 release on finance leadership changes states the company plans to invest $100 billion from 2027 through 2031 to enhance service for customers and support growing energy needs in its communities. AEP describes the nation's largest electric transmission system, with approximately 40,000 line miles, and 5.6 million customers in 11 states. AlphaGen read: the figure is the company's stated plan, not a result, and it frames the executive changes around growth execution.",
-   "source_name": "American Electric Power (Form 8-K Ex. 99.1, Dec. 8, 2026)",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/4904/000000490426000074/ex991-aep8k12x2026.htm",
-   "ticker": "NASDAQ:AEP",
-   "checked": "2026-12-11T02:44:36Z"
-  },
-  {
-   "id": "2026-12-11-imf-aluminum-wheat-oct-mom",
-   "time": "2026-12-11T03:14:00Z",
-   "tag": "COMMODITIES",
-   "headline": "IMF via FRED: aluminum fell 6.6% in October to $3,061 a tonne; wheat down 11.9%",
-   "take": "IMF global price series on FRED show aluminum averaging $3,060.88 a tonne in October, down from $3,277.43 in September, a 6.6% monthly decline by AlphaGen calculation. Global wheat averaged $217.49 a tonne, down from $246.85, an 11.9% drop. AlphaGen read: both fell sharply in the same month, a step back for two inputs tied to industrial and food costs.",
-   "source_name": "International Monetary Fund via FRED (PALUMUSDM, PWHEAMTUSDM)",
-   "source_url": "https://fred.stlouisfed.org/series/PALUMUSDM",
-   "checked": "2026-12-11T02:44:36Z"
-  },
-  {
-   "id": "2026-12-11-fred-yuan-6-67-dec4",
-   "time": "2026-12-11T01:41:41Z",
-   "tag": "FX",
-   "headline": "FRED: yuan 6.6701 per dollar on Dec. 4, 5.7% stronger than a year earlier",
-   "take": "The Federal Reserve's G.5 series on FRED (DEXCHUS) showed 6.6701 Chinese yuan per U.S. dollar on Dec. 4, up from 6.6633 on Dec. 1 and below 7.0714 on Dec. 4, 2025, a 5.7% lower yuan-per-dollar figure by AlphaGen calculation. AlphaGen read: a lower number means fewer yuan buy a dollar, so the yuan is stronger against the dollar than a year ago even with the slight uptick this week.",
-   "source_name": "Board of Governors of the Federal Reserve System via FRED (G.5, DEXCHUS)",
-   "source_url": "https://fred.stlouisfed.org/series/DEXCHUS",
-   "checked": "2026-12-11T01:38:41Z"
-  },
-  {
-   "id": "2026-12-11-imf-corn-oct-216-92",
-   "time": "2026-12-11T01:51:41Z",
-   "tag": "COMMODITIES",
-   "headline": "IMF via FRED: corn averaged $216.92 a tonne in October, down 8.4% from September",
-   "take": "The IMF's global maize price, published on FRED (PMAIZMTUSDM), averaged $216.92 per metric ton in October 2026, versus $236.92 in September, an 8.4% monthly decline by AlphaGen calculation. It was still 9.5% above the $198.02 of October 2025. AlphaGen read: the October pullback follows a September high but leaves corn above year-ago levels.",
-   "source_name": "International Monetary Fund via FRED (PMAIZMTUSDM)",
-   "source_url": "https://fred.stlouisfed.org/series/PMAIZMTUSDM",
-   "checked": "2026-12-11T01:38:41Z"
-  },
-  {
-   "id": "2026-12-11-oecd-germany-10y-oct",
-   "time": "2026-12-11T02:01:41Z",
-   "tag": "GLOBAL",
-   "headline": "OECD via FRED: German 10-year yield averaged 3.42% in October, down 6bp",
-   "take": "The OECD's German long-term government bond yield, as published by FRED (IRLTLT01DEM156N), averaged 3.4159% in October, down from 3.4741% in September and up from 2.6178% in October 2025, a rise of about 80bp by AlphaGen calculation. AlphaGen read: the German long end eased slightly in October but remains far above year-ago levels, similar to the direction of the U.K. series.",
-   "source_name": "OECD via FRED (IRLTLT01DEM156N)",
-   "source_url": "https://fred.stlouisfed.org/series/IRLTLT01DEM156N",
-   "checked": "2026-12-11T01:38:41Z"
   }
  ]
 }
