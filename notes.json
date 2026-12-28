@@ -1,6 +1,83 @@
 {
- "updated": "2026-12-28T17:39:48Z",
+ "updated": "2026-12-28T21:39:06Z",
  "items": [
+  {
+   "id": "2026-12-28-the-close",
+   "time": "2026-12-28T21:41:00Z",
+   "tag": "MACRO",
+   "series": "the-close",
+   "title": "The Close: Quiet calendar, with a 4.3% GDP read and 3.8% PCE inflation still in focus",
+   "dek": "Monday brought no major scheduled U.S. data; the official record was a Yum credit-facility filing, EIA energy analysis and the latest FRED readings.",
+   "key_points": [
+    "BEA (Dec. 23): real GDP grew at a 4.3% annual rate in Q3, with real GDI up 4.6%; the November PCE price index rose 3.8% on the year, 3.4% excluding food and energy.",
+    "BEA (Dec. 18): the Q3 current-account deficit widened to $361.4 billion, 4.4% of GDP, from $260.0 billion in Q2.",
+    "FRED: the 10-year Treasury yield was 5.02% on Dec. 22 versus 4.84% on Dec. 15; Brent was $93.05 and WTI $86.64 on Dec. 22.",
+    "SEC filing (Dec. 28): Yum Brands entered a $1.0 billion term loan A and $2.0 billion revolving facility.",
+    "EIA: EU gas storage began the winter about 75% full on Oct. 31 versus 81% a year earlier, the lowest for the time of year since 2012."
+   ],
+   "talking_points": [
+    "Is the economy still growing? Yes, on the latest official estimate. BEA's third estimate put real GDP growth at a 4.3% annual rate in the third quarter, up from 2.2% in the second, and real GDI rose 4.6%. This is a look backward at July through September. For everyday investors, it is a reminder to weigh several data points rather than one quarter.",
+    "Is inflation cooling? Not yet in the yearly figures. The PCE price index rose 0.1% in November but was up 3.8% from a year earlier, and 3.4% excluding food and energy. A small monthly gain does not erase a yearly rate above 3%. For everyday investors, it helps to plan around inflation that may stay above the Fed's usual comfort zone for a while.",
+    "Have long-term interest rates moved? Higher over the latest window. The 10-year Treasury yield was 5.02% on Dec. 22, versus 4.84% a week earlier, according to FRED. Yields tend to influence mortgage and loan rates, and the 30-year mortgage rate was 7.21% in the week of Dec. 24. For everyday investors, borrowing costs are worth comparing across lenders before locking in."
+   ],
+   "body": [
+    "Monday was a quiet day on the official U.S. calendar, so this recap draws on the latest releases and filings rather than a single headline event.",
+    {
+     "h": "Growth and inflation"
+    },
+    "BEA's third estimate of third-quarter GDP, released Dec. 23, showed real GDP rising at a 4.3% annual rate, unchanged from the second estimate and up from 2.2% in the second quarter. Real GDI increased 4.6%, revised up 0.2 percentage point, and the average of the two measures was 4.4%. Real final sales to private domestic purchasers rose 5.5%, revised down 0.3 point.",
+    "The same morning BEA reported that November personal income rose 0.3% and consumer spending 0.4%, with a saving rate of 4.2%. The PCE price index increased 0.1% on the month and 3.8% from a year earlier; excluding food and energy it rose 0.2% and 3.4%.",
+    "BEA's Dec. 18 international transactions release showed the current-account deficit widening by $101.4 billion to $361.4 billion in the third quarter, or 4.4% of GDP versus 3.2% in the second quarter. The net international investment position was -$23.18 trillion at the end of the quarter.",
+    {
+     "h": "Rates, oil and credit"
+    },
+    "FRED shows the 10-year Treasury yield at 5.02% on Dec. 22 against 4.84% on Dec. 15; by AlphaGen calculation, 15 basis points of that 18bp rise came by Dec. 17. Brent was $93.05 and WTI $86.64 on Dec. 22, a Brent-WTI gap of $6.41 versus $5.60 a week earlier. The ICE BofA high-yield spread was 3.53 points on Dec. 24 and the investment-grade spread 0.96.",
+    {
+     "h": "Energy and companies"
+    },
+    "EIA said EU natural gas inventories are the lowest for this time of year since 2012, with storage about 75% full on Oct. 31 versus 81% a year earlier. EIA separately reported that U.S. operators plan about 1,049 MW of nuclear uprates by 2034, about 60% of it in PJM.",
+    "In a Form 8-K filed Dec. 28, Yum Brands said its subsidiary borrowers entered Refinancing Amendment No. 8 on Dec. 22, replacing an approximately $484 million term loan A and a $1.5 billion revolving facility with a $1.0 billion term loan A and a $2.0 billion revolving credit facility.",
+    {
+     "h": "What to watch"
+    },
+    "With holiday-week trading thin on scheduled data, the next readings on yields, oil and credit spreads from FRED will show whether the early-week moves in the 10-year yield and Brent held. The inflation figures above remain the reference point for the Fed's next decisions."
+   ],
+   "sources": [
+    {
+     "name": "BEA, GDP (Third Estimate), 3rd Quarter 2026",
+     "url": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd"
+    },
+    {
+     "name": "BEA, Personal Income and Outlays, November 2026",
+     "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
+    },
+    {
+     "name": "BEA, U.S. International Transactions and Investment Position, 3rd Quarter 2026",
+     "url": "https://www.bea.gov/news/2026/us-international-transactions-and-investment-position-3rd-quarter-2026"
+    },
+    {
+     "name": "FRED, 10-Year Treasury (DGS10)",
+     "url": "https://fred.stlouisfed.org/series/DGS10"
+    },
+    {
+     "name": "FRED, Brent crude (DCOILBRENTEU)",
+     "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
+    },
+    {
+     "name": "EIA, EU natural gas storage levels are the lowest since 2012",
+     "url": "https://www.eia.gov/todayinenergy/detail.php?id=68645"
+    },
+    {
+     "name": "EIA, Operators plan to increase nuclear capacity by 1 gigawatt by 2034",
+     "url": "https://www.eia.gov/todayinenergy/detail.php?id=68644"
+    },
+    {
+     "name": "SEC EDGAR, Yum Brands Form 8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/1041061/000110465926140715/0001104659-26-140715.txt"
+    }
+   ],
+   "checked": "2026-12-28T21:39:06Z"
+  },
   {
    "id": "2026-12-28-strong-growth-sticky-core-inflation",
    "time": "2026-12-28T18:30:00Z",
