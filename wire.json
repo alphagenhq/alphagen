@@ -1,6 +1,57 @@
 {
- "updated": "2026-12-29T14:38:39Z",
+ "updated": "2026-12-29T15:46:22Z",
  "items": [
+  {
+   "id": "2026-12-29-richmond-fed-mfg-composite-4-dec-vs-3-nov-new-orders-minus-3",
+   "time": "2026-12-29T15:52:00Z",
+   "tag": "MACRO",
+   "headline": "Richmond Fed: Fifth District manufacturing index 4 in December vs 3 in November",
+   "take": "The Richmond Fed's Fifth District composite manufacturing index edged up to 4 in December from 3 in November; it was -2 in October. Shipments rose to 7 from 2 and employment to 10 from 6, while new orders fell to -3 from 2. AlphaGen read: the headline barely moved, but order volumes turned negative as shipments and hiring improved.",
+   "source_name": "Federal Reserve Bank of Richmond",
+   "source_url": "https://www.richmondfed.org/-/media/RichmondFedOrg/region_communities/regional_data_analysis/regional_economy/surveys_of_business_conditions/manufacturing/2026/pdf/mfg_12_22_26.pdf",
+   "checked": "2026-12-29T15:46:22Z"
+  },
+  {
+   "id": "2026-12-29-richmond-fed-expectations-new-orders-39-shipments-36-prices-paid-6p86",
+   "time": "2026-12-29T16:00:00Z",
+   "tag": "MACRO",
+   "headline": "Richmond Fed: six-month outlook for new orders 39, shipments 36; prices-paid growth 6.86",
+   "take": "In the Richmond Fed's Dec. 22 survey, the six-month-ahead expectations indexes were 39 for new orders (27 in November), 36 for shipments (28) and 18 for employment (13). Prices-paid growth over the last 12 months was 6.86 in December vs 7.59 in November, and prices received was 5.15 vs 5.27. AlphaGen read: firms were more upbeat about the next six months than their current new-orders reading of -3 suggests.",
+   "source_name": "Federal Reserve Bank of Richmond",
+   "source_url": "https://www.richmondfed.org/-/media/RichmondFedOrg/region_communities/regional_data_analysis/regional_economy/surveys_of_business_conditions/manufacturing/2026/pdf/mfg_12_22_26.pdf",
+   "checked": "2026-12-29T15:46:22Z"
+  },
+  {
+   "id": "2026-12-29-fangdd-agrees-96m-cayman-consumer-platform-share-purchase",
+   "time": "2026-12-29T16:08:00Z",
+   "tag": "DEALS",
+   "headline": "Fangdd agrees to buy Cayman Islands online-platform company for US$96 million",
+   "take": "Fangdd Network Group (Nasdaq: DUO) said on Dec. 28 it entered a share purchase agreement to acquire all issued and outstanding shares of a Cayman Islands company whose subsidiaries run an online lifestyle and consumer platform. The US$96 million price is payable without interest within three months after closing, and closing is subject to conditions including Fangdd's satisfaction with due diligence. AlphaGen read: the target is not named, so price and payment timing are the main disclosed terms.",
+   "source_name": "Fangdd Network Group Ltd. (GlobeNewswire release)",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/28/3427704/0/en/fangdd-announces-us-96-million-acquisition-agreement-to-deepen-synergies-between-its-online-platform-and-real-estate-transaction-business.html",
+   "ticker": "NASDAQ:DUO",
+   "checked": "2026-12-29T15:46:22Z"
+  },
+  {
+   "id": "2026-12-29-bea-nov-personal-income-0p3-after-0p8-oct-medicare-rebate-payments",
+   "time": "2026-12-29T16:16:00Z",
+   "tag": "MACRO",
+   "headline": "BEA: Nov personal income up 0.3% after 0.8% in Oct, which had one-time Medicare rebates",
+   "take": "BEA's table shows current-dollar personal income up 0.8% in October and 0.3% in November. BEA says November's rise reflected compensation, proprietors' income and income receipts on assets (led by personal interest income), partly offset by a decrease in government social benefits, and that October included one-time payments tied to the Medicare Improvement Fund premium rebate. AlphaGen read: November's smaller gain is measured against an October that included those payments.",
+   "source_name": "U.S. Bureau of Economic Analysis",
+   "source_url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+   "checked": "2026-12-29T15:46:22Z"
+  },
+  {
+   "id": "2026-12-29-bea-releases-html-only-from-january-2027",
+   "time": "2026-12-29T16:24:00Z",
+   "tag": "MACRO",
+   "headline": "BEA: news releases to be posted in HTML only starting January 2027",
+   "take": "BEA says that as part of efforts to modernize and streamline its news release packages, it will no longer produce identical versions of each release in both PDF and HTML. Starting in January 2027, releases such as Personal Income and Outlays will be posted to its website in HTML only. AlphaGen read: anyone who downloads BEA release PDFs on a schedule will need to point at the HTML pages from January.",
+   "source_name": "U.S. Bureau of Economic Analysis",
+   "source_url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+   "checked": "2026-12-29T15:46:22Z"
+  },
   {
    "id": "2026-12-29-bea-q3-real-gdp-4p3-third-estimate-vs-3p4-advance-q2-2p2",
    "time": "2026-12-29T14:40:00Z",
@@ -5032,56 +5083,6 @@
    "source_name": "FRED, Federal Reserve Bank of St. Louis",
    "source_url": "https://fred.stlouisfed.org/series/DGS10",
    "checked": "2026-12-11T19:48:00Z"
-  },
-  {
-   "id": "2026-12-11-treasury-fsoc-nonbank-designation-guidance-2026-annual-report",
-   "time": "2026-12-11T19:52:00Z",
-   "tag": "CREDIT",
-   "headline": "Treasury: FSOC issues nonbank designation guidance, releases 2026 annual report",
-   "take": "The U.S. Treasury listed a Dec. 10 press release titled \"Financial Stability Oversight Council Issues Guidance on Nonbank Financial Company Designations and Releases 2026 Annual Report.\" The Treasury listing shows the title only; the release text was not opened in this run. Designation guidance sets how the council would decide whether a nonbank firm could face Federal Reserve supervision, which matters to asset managers, insurers and other non-bank lenders.",
-   "source_name": "U.S. Department of the Treasury",
-   "source_url": "https://home.treasury.gov/news/press-releases",
-   "checked": "2026-12-11T19:48:00Z"
-  },
-  {
-   "id": "2026-12-11-bea-real-personal-income-2025-us-2p5-wv-5p7-iowa-minus-0p6",
-   "time": "2026-12-11T18:41:00Z",
-   "tag": "MACRO",
-   "headline": "BEA: real personal income rose 2.5% in 2025; West Virginia led at 5.7%, Iowa fell 0.6%",
-   "take": "BEA reported real personal income for the nation increased 2.5% in 2025, with current-dollar personal income up 5.2% and the national PCE price index up 2.6%. Real income rose in 47 states and D.C., from 5.7% in West Virginia (second: North Carolina, 5.5%) to -0.6% in Iowa, where current-dollar income rose 4.0% against a 4.6% increase in its implicit regional price deflator. The spread shows that regional price growth, not just nominal income, separated the best and worst states.",
-   "source_name": "U.S. Bureau of Economic Analysis",
-   "source_url": "https://www.bea.gov/news/2026/real-personal-consumption-expenditures-state-and-real-personal-income-state-2025",
-   "checked": "2026-12-11T18:39:00Z"
-  },
-  {
-   "id": "2026-12-11-fred-eur-jpy-implied-174p05-dec4-from-174p50-nov27",
-   "time": "2026-12-11T18:49:00Z",
-   "tag": "FX",
-   "headline": "FRED: implied euro-yen rate 174.05 on Dec. 4, from 174.50 on Nov. 27",
-   "take": "FRED shows the euro at $1.0841 and the yen at 160.55 per dollar on Dec. 4, versus $1.0939 and 159.52 on Nov. 27. Multiplying the two gives an implied euro-yen rate of about 174.05, from 174.50. The euro's slip against the dollar was largely offset by a weaker yen.",
-   "source_name": "Federal Reserve Bank of St. Louis (FRED)",
-   "source_url": "https://fred.stlouisfed.org/series/DEXUSEU",
-   "checked": "2026-12-11T18:39:00Z"
-  },
-  {
-   "id": "2026-12-11-fred-30y-minus-2y-spread-53bp-dec9-from-55bp",
-   "time": "2026-12-11T18:57:00Z",
-   "tag": "RATES",
-   "headline": "FRED: 30-year yield 53bp above 2-year on Dec. 9, from 55bp on Dec. 8",
-   "take": "FRED shows the 30-year Treasury yield at 5.31% and the 2-year at 4.78% on Dec. 9, a 53bp gap versus 55bp on Dec. 8 (5.38% and 4.83%). The 30-year fell 7bp on the day and the 2-year 5bp. Long-end yields fell slightly more than short-end yields, narrowing the gap by 2bp.",
-   "source_name": "Federal Reserve Bank of St. Louis (FRED)",
-   "source_url": "https://fred.stlouisfed.org/series/DGS30",
-   "checked": "2026-12-11T18:39:00Z"
-  },
-  {
-   "id": "2026-12-11-fred-hy-minus-ig-spread-2p70-dec9-from-2p65",
-   "time": "2026-12-11T19:05:00Z",
-   "tag": "CREDIT",
-   "headline": "FRED: high-yield premium over investment grade 2.70 pts on Dec. 9, from 2.65",
-   "take": "FRED shows the high-yield spread at 3.65 points and the investment-grade spread at 0.95 on Dec. 9, a 2.70-point gap versus 2.65 on Dec. 8 (3.60 and 0.95). High yield widened 5bp while investment grade was unchanged. Risk repricing on the day was confined to the lower-rated part of the market.",
-   "source_name": "Federal Reserve Bank of St. Louis (FRED)",
-   "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-   "checked": "2026-12-11T18:39:00Z"
   }
  ]
 }

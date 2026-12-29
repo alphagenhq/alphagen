@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-28T17:39:48Z",
+ "updated": "2026-12-29T15:46:22Z",
  "items": [
+  {
+   "id": "2026-12-28-fangdd-cayman-consumer-platform-96m",
+   "time": "2026-12-28T13:30:00Z",
+   "type": "M&A",
+   "headline": "Fangdd agrees to acquire Cayman Islands online-platform company for US$96 million",
+   "parties": "Acquirer: Fangdd Network Group Ltd.; Target: unnamed Cayman Islands company (subsidiaries operate an online lifestyle and consumer platform)",
+   "value": 0.096,
+   "value_text": "US$96 million, payable without interest within three months after closing",
+   "status": "Announced",
+   "announced": "2026-12-28",
+   "sector": "Internet / Real estate services",
+   "take": "Fangdd entered a share purchase agreement to acquire all issued and outstanding shares of the target. Closing is subject to the conditions in the agreement, including Fangdd's satisfaction with due diligence results.",
+   "source_name": "Fangdd Network Group Ltd. (GlobeNewswire release)",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/28/3427704/0/en/fangdd-announces-us-96-million-acquisition-agreement-to-deepen-synergies-between-its-online-platform-and-real-estate-transaction-business.html",
+   "tickers": [
+    "NASDAQ:DUO"
+   ],
+   "checked": "2026-12-29T15:46:22Z"
+  },
   {
    "id": "2026-12-28-yum-brands-credit-facility-refinancing",
    "time": "2026-12-28T17:45:00Z",
