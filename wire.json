@@ -1,6 +1,67 @@
 {
- "updated": "2026-12-29T12:44:26Z",
+ "updated": "2026-12-29T13:43:47Z",
  "items": [
+  {
+   "id": "2026-12-29-fred-30y-2y-spread-0p58-dec24",
+   "time": "2026-12-29T13:45:47Z",
+   "tag": "RATES",
+   "headline": "FRED: 30-year yield 0.58 point above 2-year on Dec. 24, from 0.57 on Dec. 17",
+   "take": "FRED shows the 30-year Treasury yield at 5.43% and the 2-year at 4.85% on Dec. 24, a 0.58-point gap; on Dec. 17 the readings were 5.38% and 4.81%, a 0.57-point gap. AlphaGen read: both ends of the curve rose by similar amounts over the week, so the shape barely changed.",
+   "source_name": "Federal Reserve Bank of St. Louis (FRED)",
+   "source_url": "https://fred.stlouisfed.org/series/DGS30",
+   "checked": "2026-12-29T13:43:47Z"
+  },
+  {
+   "id": "2026-12-29-fred-2y-yield-0p63-above-sofr-dec24",
+   "time": "2026-12-29T13:53:47Z",
+   "tag": "RATES",
+   "headline": "FRED: 2-year Treasury yield 4.85% sat 0.63 point above SOFR 4.22% on Dec. 24",
+   "take": "FRED lists the 2-year Treasury yield at 4.85% and the secured overnight financing rate at 4.22% on Dec. 24, a 0.63-point gap, versus 4.81% and 4.17% (0.64 point) on Dec. 17. AlphaGen read: the 2-year trading above overnight funding means the market is pricing a path for short rates above the current overnight level, and that gap held steady through the week.",
+   "source_name": "Federal Reserve Bank of St. Louis (FRED)",
+   "source_url": "https://fred.stlouisfed.org/series/DGS2",
+   "checked": "2026-12-29T13:43:47Z"
+  },
+  {
+   "id": "2026-12-29-bank-of-england-sap-minutes-iso-20022-cross-border",
+   "time": "2026-12-29T14:01:47Z",
+   "tag": "GLOBAL",
+   "headline": "BoE publishes Standards Advisory Panel minutes: ISO 20022 phases, cross-border payments",
+   "take": "The Bank of England published the Standards Advisory Panel minutes on Dec. 29; they record the meeting as dated Nov. 4, 2025. Pay.UK described a Foundation phase introducing ISO 20022 messaging on a like-for-like basis and a Foundation Plus phase adding richer data such as LEIs and structured remittance, and the Bank gave an overview of cross-border payments, noting slow speed, high costs, limited accessibility and poor transparency. AlphaGen read: this is payments-plumbing housekeeping rather than a monetary policy signal.",
+   "source_name": "Bank of England",
+   "source_url": "https://www.bankofengland.co.uk/minutes/2026/november/standards-advisory-panel-november-2026",
+   "checked": "2026-12-29T13:43:47Z"
+  },
+  {
+   "id": "2026-12-29-news-corp-8k-repurchase-asx-disclosures-1b",
+   "time": "2026-12-29T14:09:47Z",
+   "tag": "EQUITIES",
+   "headline": "News Corp 8-K attaches ASX buyback disclosures; program authorizes up to $1 billion",
+   "take": "News Corporation filed a Form 8-K (Items 8.01 and 9.01, event date Dec. 24) attaching four exhibits of information it provided to the Australian Securities Exchange on its share repurchase program. The filing says the program authorizes repurchases of up to $1 billion in aggregate of Class A and Class B common stock. AlphaGen read: the filing is routine ASX-driven disclosure; the transaction detail sits in the exhibits.",
+   "source_name": "SEC EDGAR, NWSA Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1564708/000156470826000290/0001564708-26-000290.txt",
+   "ticker": "NASDAQ:NWSA",
+   "checked": "2026-12-29T13:43:47Z"
+  },
+  {
+   "id": "2026-12-29-fred-mortgage-rate-range-7p15-7p28-six-weeks",
+   "time": "2026-12-29T14:17:47Z",
+   "tag": "HOUSING",
+   "headline": "FRED: 30-year mortgage rate ranged 7.15% to 7.28% across six weekly readings to Dec. 24",
+   "take": "FRED's weekly 30-year mortgage rate series reads 7.28% (Nov. 19), 7.21% (Nov. 25), 7.21% (Dec. 3), 7.23% (Dec. 10), 7.15% (Dec. 17) and 7.21% (Dec. 24), so the latest reading is 7 basis points below Nov. 19. AlphaGen read: borrowing costs have moved within a 13-basis-point band for six weeks.",
+   "source_name": "Federal Reserve Bank of St. Louis (FRED)",
+   "source_url": "https://fred.stlouisfed.org/series/MORTGAGE30US",
+   "checked": "2026-12-29T13:43:47Z"
+  },
+  {
+   "id": "2026-12-29-fred-initial-claims-181k-vs-202k-nov-14",
+   "time": "2026-12-29T14:25:47Z",
+   "tag": "MACRO",
+   "headline": "FRED: initial jobless claims 181,000 in week ended Dec. 19, 21,000 below Nov. 14",
+   "take": "FRED shows initial claims at 181,000 for the week ended Dec. 19, versus 202,000 for the week ended Nov. 14, a 21,000 drop (10.4%). The six weekly readings run 202,000, 191,000, 181,000, 195,000, 181,000 and 181,000. AlphaGen read: claims have held at or near 181,000 in three of the last four weeks.",
+   "source_name": "Federal Reserve Bank of St. Louis (FRED)",
+   "source_url": "https://fred.stlouisfed.org/series/ICSA",
+   "checked": "2026-12-29T13:43:47Z"
+  },
   {
    "id": "2026-12-29-bea-q3-gross-output-3p7-services-4p1-goods-2p9-government-2p8",
    "time": "2026-12-29T12:52:26Z",
@@ -5021,66 +5082,6 @@
    "source_name": "U.S. Bureau of Labor Statistics",
    "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
    "checked": "2026-12-11T17:45:07Z"
-  },
-  {
-   "id": "2026-12-11-bls-nov-cpi-household-furnishings-0p7-communication-0p5-personal-care-0p4",
-   "time": "2026-12-11T18:29:07Z",
-   "tag": "MACRO",
-   "headline": "BLS: November CPI household furnishings and operations up 0.7%, communication 0.5%",
-   "take": "Among indexes that increased in November, BLS reported household furnishings and operations up 0.7% after 0.2% in October, communication up 0.5% and personal care up 0.4%; the motor vehicle insurance index rose 0.8% and new vehicles 0.2%. The all items less food and energy index rose 0.2% on the month. Used cars and apparel were among the few major indexes that decreased.",
-   "source_name": "U.S. Bureau of Labor Statistics",
-   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-   "checked": "2026-12-11T17:45:07Z"
-  },
-  {
-   "id": "2026-12-11-fred-bb-and-ccc-spreads-dec10-ccc-above-13-bbb-1p21",
-   "time": "2026-12-11T17:12:57Z",
-   "tag": "DEBT",
-   "headline": "FRED: CCC-and-lower spread 13.81 on Dec 10; BB 2.27, BBB 1.21",
-   "take": "The ICE BofA CCC and lower option-adjusted spread was 13.81 percentage points on Dec 10, up from 13.69 on Dec 9 and 13.58 on Dec 4. The BB spread was 2.27 versus 2.17 on Dec 9, and the BBB spread was 1.21 versus 1.20. AlphaGen read: the BB-to-BBB gap is 1.06 points and the CCC-to-BB gap is 11.54 points, so the widest spread levels remain in the lowest-rated bonds.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis (ICE BofA indexes)",
-   "source_url": "https://fred.stlouisfed.org/series/BAMLH0A3HYC",
-   "checked": "2026-12-11T16:38:57Z"
-  },
-  {
-   "id": "2026-12-11-bls-nov-cpi-core-goods-0p7-yoy-vs-core-services-3p6-apparel-3p8",
-   "time": "2026-12-11T17:04:57Z",
-   "tag": "MACRO",
-   "headline": "BLS: November CPI core goods up 0.7% on year vs core services 3.6%",
-   "take": "The CPI index for commodities less food and energy commodities fell 0.1% in November and is up 0.7% over 12 months, while services less energy services rose 0.3% and are up 3.6%. Apparel fell 0.1% in November and is up 3.8% over 12 months; new vehicles rose 0.2% and are up 0.8%. AlphaGen read: the 2.9-point gap between services and core goods inflation shows the core CPI is being driven by services rather than goods.",
-   "source_name": "Bureau of Labor Statistics (CPI)",
-   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-   "checked": "2026-12-11T16:38:57Z"
-  },
-  {
-   "id": "2026-12-11-bls-nov-cpi-food-away-from-home-0p3-3p9-yoy-food-0p5-3p4",
-   "time": "2026-12-11T16:56:57Z",
-   "tag": "MACRO",
-   "headline": "BLS: November CPI food away from home up 0.3%, 3.9% over 12 months",
-   "take": "The CPI food away from home index rose 0.3% in November after 0.5% in October and is up 3.9% over 12 months (not seasonally adjusted). The overall food index rose 0.5% on the month and is up 3.4% over the year, with food at home up 3.1%. AlphaGen read: food-away-from-home prices are rising faster than grocery prices on a 12-month basis, which is a firmer read than the headline CPI decline of 0.1% suggests.",
-   "source_name": "Bureau of Labor Statistics (CPI)",
-   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-   "checked": "2026-12-11T16:38:57Z"
-  },
-  {
-   "id": "2026-12-11-bls-nov-cpi-medical-care-services-minus-0p1-2p5-yoy-commodities-0p4",
-   "time": "2026-12-11T16:48:57Z",
-   "tag": "MACRO",
-   "headline": "BLS: November CPI medical care services fell 0.1%; up 2.5% over 12 months",
-   "take": "The CPI index for medical care services fell 0.1% in November after rising 0.3% in October and is up 2.5% over the 12 months ending November. Medical care commodities rose 0.4% on the month but are down 2.6% over 12 months (not seasonally adjusted). Services less energy services overall are up 3.6% over 12 months. AlphaGen read: medical services are running below the broader services rate, which helps keep core CPI at 2.9% over the year.",
-   "source_name": "Bureau of Labor Statistics (CPI)",
-   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-   "checked": "2026-12-11T16:38:57Z"
-  },
-  {
-   "id": "2026-12-11-fred-hy-spread-3p76-dec10-up-11bp-ccc-13p81-bb-2p27",
-   "time": "2026-12-11T16:40:57Z",
-   "tag": "CREDIT",
-   "headline": "FRED: high-yield spread 3.76 pts on Dec 10, up 11bp in a day; CCC 13.81",
-   "take": "The ICE BofA US High Yield option-adjusted spread was 3.76 percentage points on Dec 10, up from 3.65 on Dec 9 and 3.48 on Dec 3. The BB spread was 2.27 (2.04 on Dec 3), CCC and lower was 13.81 (13.50) and the BBB spread was 1.21, while the investment-grade index spread was 0.97 (0.93). AlphaGen read: the high-yield spread has widened about 28bp in a week while investment grade moved only 4bp, so the stress is concentrated in lower-rated credit.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis (ICE BofA indexes)",
-   "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-   "checked": "2026-12-11T16:38:57Z"
   }
  ]
 }
