@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-29T02:39:24Z",
+ "updated": "2026-12-29T03:38:22Z",
  "items": [
+  {
+   "id": "2026-12-28-bea-q3-real-final-sales-private-domestic-5p5-revised-down-0p3",
+   "time": "2026-12-29T03:43:22Z",
+   "tag": "MACRO",
+   "headline": "BEA: Q3 real final sales to private domestic purchasers 5.5%, revised down 0.3 point",
+   "take": "Real final sales to private domestic purchasers, the sum of consumer spending and gross private fixed investment, rose 5.5% at an annual rate in Q3, revised down 0.3 percentage point from the second estimate (5.8%; advance 4.9%). Real gross output increased 3.7%. Real GDP was unchanged at 4.3%, so the demand mix was revised even though the headline was not.",
+   "source_name": "BEA",
+   "source_url": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+   "checked": "2026-12-29T03:38:22Z"
+  },
+  {
+   "id": "2026-12-28-bea-q3-gdp-revision-inventories-up-ip-investment-down",
+   "time": "2026-12-29T03:54:22Z",
+   "tag": "MACRO",
+   "headline": "BEA: Q3 GDP revision offset—inventories up, R&D investment and services spending down",
+   "take": "BEA said real GDP stayed at 4.3% as upward revisions to private inventory investment (led by other industries, retail and wholesale trade) and to exports, plus lower imports, offset a downward revision to consumer spending. Private fixed investment was revised down, led by intellectual property products (research and development). Within consumer services, transportation services was revised down, partly offset by health care. The inventory-driven mix is worth watching because inventory contributions can reverse.",
+   "source_name": "BEA",
+   "source_url": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+   "checked": "2026-12-29T03:38:22Z"
+  },
+  {
+   "id": "2026-12-28-bea-nov-real-pce-plus-0p3-goods-18p8b-services-70p4b-real-dpi-0p3",
+   "time": "2026-12-29T04:05:22Z",
+   "tag": "MACRO",
+   "headline": "BEA: Nov real consumer spending up 0.3%; services added $70.4B, goods $18.8B",
+   "take": "Current-dollar PCE rose $89.2 billion (0.4%) in November: $18.8 billion in goods and $70.4 billion in services. Real PCE increased $57.6 billion (0.3%), after -0.1% in October, and real disposable income rose 0.3% after 0.5%. Spending growing faster than prices (PCE prices +0.1%) left real PCE positive after -0.1% in October.",
+   "source_name": "BEA",
+   "source_url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+   "checked": "2026-12-29T03:38:22Z"
+  },
+  {
+   "id": "2026-12-28-fred-10y-yield-5p04-real-2p87-breakeven-2p17-dec24",
+   "time": "2026-12-29T04:16:22Z",
+   "tag": "RATES",
+   "headline": "FRED: 10-year yield 5.04% on Dec. 24 splits into 2.87% real yield and 2.17% breakeven",
+   "take": "On Dec. 24 the 10-year Treasury constant-maturity yield was 5.04%, the 10-year TIPS real yield was 2.87% and the 10-year breakeven inflation rate was 2.17%; the real yield rose 1bp from 2.86% on Dec. 22 and 2.84% on Dec. 18. The real component accounts for 2.87 of the 5.04 points, so the level of long yields is driven more by real rates than by inflation compensation.",
+   "source_name": "Federal Reserve Bank of St. Louis (FRED)",
+   "source_url": "https://fred.stlouisfed.org/series/DFII10",
+   "checked": "2026-12-29T03:38:22Z"
+  },
+  {
+   "id": "2026-12-28-fred-henry-hub-2p70-dec22-down-from-3p55-dec16",
+   "time": "2026-12-29T04:27:22Z",
+   "tag": "ENERGY",
+   "headline": "FRED: Henry Hub spot gas $2.70/MMBtu on Dec. 22, from $3.55 on Dec. 16",
+   "take": "Henry Hub natural gas spot was $2.70 per million Btu on Dec. 22, down from $3.55 on Dec. 16 and $3.26 on Dec. 17 — a $0.85 drop in four sessions in the latest FRED observations. The series stops at Dec. 22 in this data pull, so later sessions are not reflected. The drop sits alongside EIA's note that EU storage is the lowest since 2012, a reminder that U.S. and European gas pricing can diverge.",
+   "source_name": "Federal Reserve Bank of St. Louis (FRED)",
+   "source_url": "https://fred.stlouisfed.org/series/DHHNGSP",
+   "checked": "2026-12-29T03:38:22Z"
+  },
   {
    "id": "2026-12-28-treasury-26-week-bill-4p500-dec21-from-4p435-dec14",
    "time": "2026-12-29T03:21:24Z",
@@ -5033,57 +5083,6 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/costex9918-k121026.htm",
    "ticker": "NASDAQ:COST",
    "checked": "2026-12-11T14:44:36Z"
-  },
-  {
-   "id": "2026-12-11-c-8k-item-502-dec10-officer-director-change",
-   "time": "2026-12-11T15:22:36Z",
-   "tag": "EQUITIES",
-   "headline": "Citigroup files 8-K Item 5.02 on Dec. 10 reporting an officer or director change",
-   "take": "Citigroup reported a change among its officers or directors in a Form 8-K (Item 5.02) filed at 5:16 p.m. ET on Dec. 10. AlphaGen read: Item 5.02 covers departures, appointments and compensation arrangements, so the filing itself is the place to read the specifics.",
-   "source_name": "SEC EDGAR, Citigroup Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/831001/000110465926136290/0001104659-26-136290-index.htm",
-   "ticker": "NYSE:C",
-   "checked": "2026-12-11T14:44:36Z"
-  },
-  {
-   "id": "2026-12-11-census-qss-q3-2026-seasonally-adjusted-estimates-revised",
-   "time": "2026-12-11T15:31:36Z",
-   "tag": "MACRO",
-   "headline": "Census: Quarterly Services Survey revises seasonally adjusted estimates with Q3 2026",
-   "take": "Census says seasonally adjusted quarterly services estimates were revised with the December 2026 release for the third quarter of 2026, reflecting historical corrections, new seasonal factors and results of the 2023 and 2024 Annual Integrated Economic Survey. Not seasonally adjusted estimates were revised with the November advance release. AlphaGen read: BEA uses this survey in its GDP estimates, so revisions can matter for later GDP vintages.",
-   "source_name": "Census Bureau, Quarterly Services Survey",
-   "source_url": "https://www.census.gov/services/index.html",
-   "checked": "2026-12-11T14:44:36Z"
-  },
-  {
-   "id": "2026-12-11-cbo-nov-deficit-184b-fytd-588b-vs-458b",
-   "time": "2026-12-11T13:46:11Z",
-   "tag": "DEBT",
-   "headline": "CBO: November deficit $184B; first two months of FY2027 total $588B",
-   "take": "CBO estimates the federal government ran a $184 billion deficit in November 2026, $11 billion more than the deficit recorded for the previous November. The deficit for October and November together totals $588 billion, $130 billion more than the same period last fiscal year. Treasury's own monthly statement will give the official November tally.",
-   "source_name": "CBO Monthly Budget Review",
-   "source_url": "https://www.cbo.gov/system/files/2026-12/61987-MBR.pdf",
-   "checked": "2026-12-11T13:44:11Z"
-  },
-  {
-   "id": "2026-12-11-cbo-outlays-up-116b-10pct-revenues-down-14b-2pct",
-   "time": "2026-12-11T13:58:11Z",
-   "tag": "MACRO",
-   "headline": "CBO: first-two-months outlays up $116B (10%) while revenues fell $14B (2%)",
-   "take": "CBO says revenues decreased by $14 billion (2 percent) and outlays increased by $116 billion (10 percent) in October and November 2026 versus a year earlier, with receipts of $726 billion against outlays of $1,314 billion in its table. Falling revenue alongside rising spending accounts for the $130 billion wider deficit.",
-   "source_name": "CBO Monthly Budget Review",
-   "source_url": "https://www.cbo.gov/system/files/2026-12/61987-MBR.pdf",
-   "checked": "2026-12-11T13:44:11Z"
-  },
-  {
-   "id": "2026-12-11-cbo-net-interest-up-32b-17pct-larger-debt-higher-long-rates",
-   "time": "2026-12-11T14:10:11Z",
-   "tag": "RATES",
-   "headline": "CBO: net interest outlays up $32B (17%) in first two months of FY2027",
-   "take": "Outlays for net interest on the public debt rose by $32 billion (17 percent) in October and November, to $216 billion from $184 billion, which CBO attributes to a larger debt and higher long-term interest rates. The cost of carrying federal debt is tied to where long-term yields settle.",
-   "source_name": "CBO Monthly Budget Review",
-   "source_url": "https://www.cbo.gov/system/files/2026-12/61987-MBR.pdf",
-   "checked": "2026-12-11T13:44:11Z"
   }
  ]
 }
