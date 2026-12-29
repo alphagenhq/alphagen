@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-29T21:44:03Z",
+ "updated": "2026-12-29T22:44:56Z",
  "items": [
+  {
+   "id": "2026-12-29-eia-mexico-gov-140p9b-pesos-8p1b-pipeline-network-through-2030",
+   "time": "2026-12-29T22:46:56Z",
+   "tag": "ENERGY",
+   "headline": "EIA: Mexico plans 140.9B pesos for gas pipeline network through 2030",
+   "take": "EIA says Mexico's government announced in May 2026 investment of 140.9 billion pesos (about $8.1 billion) through 2030 to expand and rehabilitate the country's 21,149-kilometer (13,141-mile) natural gas pipeline network. EIA says more pipeline capacity within Mexico could ease bottlenecks and further increase imports of U.S. gas. AlphaGen read: public spending inside Mexico is a second leg of the buildout behind EIA's higher U.S. pipeline-export forecast.",
+   "source_name": "EIA Today in Energy",
+   "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68664",
+   "checked": "2026-12-29T22:44:56Z"
+  },
+  {
+   "id": "2026-12-29-eia-esentia-wahalajara-0p7-bcfd-three-phases-2027-2028",
+   "time": "2026-12-29T22:58:56Z",
+   "tag": "ENERGY",
+   "headline": "EIA: Esentia plans 0.7 Bcf/d expansion of Permian-to-Mexico pipeline",
+   "take": "EIA reports Esentia Energy Development plans to add 0.7 Bcf/d in three phases to its 1.2 Bcf/d Wahalajara system, which carries natural gas from the Permian Basin in West Texas to western Mexico, with the first two phases targeted for completion in 2027 and 2028. The addition equals about 58% of the system's current 1.2 Bcf/d, by AlphaGen's calculation. AlphaGen read: private developers are adding cross-border capacity alongside the Mexican government's network spending.",
+   "source_name": "EIA Today in Energy",
+   "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68664",
+   "checked": "2026-12-29T22:44:56Z"
+  },
+  {
+   "id": "2026-12-29-eia-fast-lng-altamira-110-mmcfd-2026-shut-oct-repairs",
+   "time": "2026-12-29T23:10:56Z",
+   "tag": "ENERGY",
+   "headline": "EIA: Mexico's Fast LNG Altamira averaged 110 MMcf/d in 2026, then shut in Oct.",
+   "take": "EIA says Fast LNG Altamira, offshore of Tamaulipas, began exporting in August 2024, averaged 73 MMcf/d in 2025 and 110 MMcf/d in 2026, and shut down for repairs in October 2026. EIA says both of Mexico's LNG terminals are supplied with U.S. natural gas and are expected to ramp up exports in January 2027. AlphaGen read: the 2026 average is about 51% above 2025 on EIA's figures, and the repair shutdown leaves the January ramp-up as the next thing to check.",
+   "source_name": "EIA Today in Energy",
+   "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68664",
+   "checked": "2026-12-29T22:44:56Z"
+  },
+  {
+   "id": "2026-12-29-eia-eu-gas-storage-april-1-lowest-since-2022-16pct-below-five-year",
+   "time": "2026-12-29T23:22:56Z",
+   "tag": "ENERGY",
+   "headline": "EIA: EU gas storage began refill season 16% below five-year average",
+   "take": "EIA says EU storage on April 1, 2026, the first day of the refill season, was at its lowest since 2022 and 16% below the five-year average. EIA says refill targets were hard to meet because disrupted LNG exports through the Strait of Hormuz and higher power-sector gas use in a hot summer compounded a narrowing list of import sources. AlphaGen read: EIA puts storage at about 75% full on Oct. 31, versus 81% a year earlier, so the gap that opened in spring had not closed by the start of winter.",
+   "source_name": "EIA Today in Energy",
+   "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68645",
+   "checked": "2026-12-29T22:44:56Z"
+  },
+  {
+   "id": "2026-12-29-bls-dec-cpi-release-jan-13-2027-830am",
+   "time": "2026-12-29T23:32:56Z",
+   "tag": "MACRO",
+   "headline": "BLS schedules December CPI for Jan. 13, 2027 at 8:30 a.m. ET",
+   "take": "BLS says the December 2026 Consumer Price Index is scheduled for publication Wednesday, Jan. 13, 2027, at 8:30 a.m. ET. The November report showed all items down 0.1% on the month and up 3.7% over 12 months, with all items less food and energy up 2.9% over the year. AlphaGen read: the January release is the next official inflation reading after the November figures.",
+   "source_name": "BLS",
+   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+   "checked": "2026-12-29T22:44:56Z"
+  },
   {
    "id": "2026-12-29-fed-fdic-cra-2027-small-bank-threshold-1p707b-cpiw-3p49",
    "time": "2026-12-29T21:51:03Z",
@@ -5030,56 +5080,6 @@
    "source_name": "BLS",
    "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
    "checked": "2026-12-12T00:44:37Z"
-  },
-  {
-   "id": "2026-12-11-bea-oct-goods-deficit-mexico-27p7b-china-18p5b-south-korea-15p0b",
-   "time": "2026-12-12T01:01:00Z",
-   "tag": "GLOBAL",
-   "headline": "BEA/Census: Oct goods deficit with Mexico $27.7B, China $18.5B, S. Korea $15.0B",
-   "take": "The October trade release lists monthly goods deficits of $33.7 billion with Vietnam, $27.7 billion with Mexico, $25.3 billion with Taiwan, $18.5 billion with China and $15.0 billion with South Korea. Surpluses were recorded with the Netherlands ($7.8 billion), South and Central America ($5.3 billion) and the United Kingdom ($3.4 billion). The overall goods deficit was $150.3 billion.",
-   "source_name": "BEA / U.S. Census Bureau",
-   "source_url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
-   "checked": "2026-12-12T00:44:37Z"
-  },
-  {
-   "id": "2026-12-11-bls-nov-cpi-all-items-compounded-may-nov-1p5-energy-swings",
-   "time": "2026-12-12T01:13:00Z",
-   "tag": "MACRO",
-   "headline": "BLS: monthly CPI changes since May compound to about 1.5% through November",
-   "take": "BLS's seasonally adjusted all-items CPI changes were +0.5% in May, -0.4% in June, +0.1% in July, +0.4% in August, +0.6% in September, +0.4% in October and -0.1% in November. Compounding those published monthly rates gives roughly +1.5% over the seven months (AlphaGen calculation from rounded figures). The path was uneven because the energy index moved from +5.2% in September to -4.6% in November, while core rose 0.2% in November after 0.3% in each of the three preceding months.",
-   "source_name": "BLS",
-   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-   "checked": "2026-12-12T00:44:37Z"
-  },
-  {
-   "id": "2026-12-11-bls-nov-jobs-workweek-34p4-manufacturing-40p5-overtime-3p2",
-   "time": "2026-12-12T01:25:00Z",
-   "tag": "MACRO",
-   "headline": "BLS: Nov workweek held at 34.4 hours; manufacturing 40.5 hours, overtime 3.2",
-   "take": "BLS reported the average workweek for all private nonfarm employees stayed at 34.4 hours in November. In manufacturing the workweek was unchanged at 40.5 hours and overtime edged up 0.1 hour to 3.2 hours. Production and nonsupervisory employees' workweek was unchanged at 33.8 hours. Steady hours alongside essentially flat payrolls (-6,000) point to little change in hours worked in November.",
-   "source_name": "BLS",
-   "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
-   "checked": "2026-12-12T00:44:37Z"
-  },
-  {
-   "id": "2026-12-11-bls-nov-cpi-other-food-at-home-1p0-soups-2p6-dairy-minus-0p7",
-   "time": "2026-12-12T01:36:00Z",
-   "tag": "MACRO",
-   "headline": "BLS: Nov grocery CPI — other food at home +1.0%, soups +2.6%, dairy -0.7%",
-   "take": "BLS said five of six major grocery food groups rose in November: other food at home +1.0% (soups +2.6%), nonalcoholic beverages +0.6%, cereals and bakery +0.5% and meats, poultry, fish and eggs +0.4%. Dairy and related products fell 0.7%. The food at home index rose 0.6% in the month.",
-   "source_name": "BLS",
-   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-   "checked": "2026-12-12T00:44:37Z"
-  },
-  {
-   "id": "2026-12-11-fred-wti-84p21-dec8-down-2p51-from-dec1",
-   "time": "2026-12-12T00:33:00Z",
-   "tag": "COMMODITIES",
-   "headline": "FRED: WTI crude $84.21 a barrel on Dec. 8, down $2.51 from Dec. 1",
-   "take": "FRED's WTI spot series shows $84.21 a barrel on Dec. 8, $2.51 below $86.72 on Dec. 1. The window's high was $87.39 on Dec. 2 and its low $83.58 on Dec. 7. WTI drifting lower while Brent held near $100 over the same period is what widened the Brent-WTI gap.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis",
-   "source_url": "https://fred.stlouisfed.org/series/DCOILWTICO",
-   "checked": "2026-12-11T23:46:00Z"
   }
  ]
 }
