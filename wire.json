@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-29T13:43:47Z",
+ "updated": "2026-12-29T14:38:39Z",
  "items": [
+  {
+   "id": "2026-12-29-bea-q3-real-gdp-4p3-third-estimate-vs-3p4-advance-q2-2p2",
+   "time": "2026-12-29T14:40:00Z",
+   "tag": "MACRO",
+   "headline": "BEA: Q3 real GDP 4.3% in third estimate, up from 3.4% advance; Q2 was 2.2%",
+   "take": "BEA's third estimate puts third-quarter real GDP growth at an annual rate of 4.3%, the same as the second estimate and 0.9 point above the 3.4% advance estimate; real GDP rose 2.2% in the second quarter. BEA says upward revisions to investment and exports were offset by a downward revision to consumer spending. AlphaGen read: the headline settled at 4.3% after the big step-up in the second estimate, so the latest revision changed the mix of growth rather than its pace.",
+   "source_name": "U.S. Bureau of Economic Analysis",
+   "source_url": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+   "checked": "2026-12-29T14:38:39Z"
+  },
+  {
+   "id": "2026-12-29-bea-next-gdp-q4-advance-and-dec-personal-income-jan-28-2027",
+   "time": "2026-12-29T14:48:00Z",
+   "tag": "MACRO",
+   "headline": "BEA: Q4 advance GDP and December personal income both due Jan. 28, 2027, 8:30 a.m. ET",
+   "take": "BEA's releases list the next GDP report, the advance estimate for the fourth quarter and year 2026, and the next Personal Income and Outlays report, for December 2026, both for January 28, 2027 at 8:30 a.m. EST. BEA also says that starting in January 2027 these news releases will be posted in HTML only, with no separate PDF. AlphaGen read: the fourth-quarter growth figure and the December PCE price readings will arrive together that morning.",
+   "source_name": "U.S. Bureau of Economic Analysis",
+   "source_url": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+   "checked": "2026-12-29T14:38:39Z"
+  },
+  {
+   "id": "2026-12-29-fred-ig-spread-0p96-dec24-from-0p99-dec17",
+   "time": "2026-12-29T14:56:00Z",
+   "tag": "CREDIT",
+   "headline": "FRED: investment-grade corporate spread 0.96 point on Dec. 24, from 0.99 on Dec. 17",
+   "take": "FRED's investment-grade corporate option-adjusted spread series (BAMLC0A0CM) read 0.96 on Dec. 24, versus 0.99 on Dec. 17, a 0.03-point drop; it was 0.97 on Dec. 18 and 0.96 on Dec. 21 and Dec. 23. AlphaGen read: the gap between investment-grade corporate yields and Treasuries held in a tight 0.03-point range through the week.",
+   "source_name": "Federal Reserve Bank of St. Louis (FRED)",
+   "source_url": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
+   "checked": "2026-12-29T14:38:39Z"
+  },
+  {
+   "id": "2026-12-29-eia-duke-six-nuclear-uprate-units-25pct-catawba-75mw-mcguire-150mw",
+   "time": "2026-12-29T15:05:00Z",
+   "tag": "ENERGY",
+   "headline": "EIA: Duke Energy's six uprate units are 25% of planned U.S. nuclear uprates through 2034",
+   "take": "EIA says six Duke Energy units in the Southeast will undergo uprates, about 25% of the reported nuclear uprates through 2034; the largest are Catawba Unit 1 at 75 MW and McGuire units 1 and 2 at 150 MW combined. EIA's EIA-860M data show operators planning about 1,049 MW of uprate additions by 2034. AlphaGen read: the Southeast is the second regional cluster of uprate projects after the mid-Atlantic PJM region, which holds about 60%.",
+   "source_name": "U.S. Energy Information Administration",
+   "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68644",
+   "checked": "2026-12-29T14:38:39Z"
+  },
+  {
+   "id": "2026-12-29-eia-nuclear-uprates-2740mw-added-2008-2025-vs-1049mw-planned-2034",
+   "time": "2026-12-29T15:14:00Z",
+   "tag": "ENERGY",
+   "headline": "EIA: U.S. nuclear uprates added 2,740 MW in 2008-2025; 1,049 MW planned through 2034",
+   "take": "EIA estimates operators added 2,740 MW of capacity from nuclear uprates between 2008 and 2025, close to two large reactors; the largest U.S. reactor, Grand Gulf in Mississippi, has a summer capacity of 1,401 MW. The 1,049 MW now planned through 2034 is about 38% of that historical total. AlphaGen read: planned uprates are smaller than the past 18 years of additions, so the planned uprates in the current EIA-860M inventory are smaller than the historical total.",
+   "source_name": "U.S. Energy Information Administration",
+   "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68644",
+   "checked": "2026-12-29T14:38:39Z"
+  },
   {
    "id": "2026-12-29-fred-30y-2y-spread-0p58-dec24",
    "time": "2026-12-29T13:45:47Z",
@@ -5032,56 +5082,6 @@
    "source_name": "Federal Reserve Bank of St. Louis (FRED)",
    "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
    "checked": "2026-12-11T18:39:00Z"
-  },
-  {
-   "id": "2026-12-11-fred-wti-27p3-times-henry-hub-dec8-from-27p6-dec1",
-   "time": "2026-12-11T19:13:00Z",
-   "tag": "COMMODITIES",
-   "headline": "FRED: WTI crude was 27.3 times Henry Hub gas on Dec. 8, from 27.6 on Dec. 1",
-   "take": "FRED shows WTI at $84.21 per barrel and Henry Hub gas at $3.09 per MMBtu on Dec. 8, a ratio of about 27.3, versus $86.72 and $3.14 on Dec. 1 (27.6). Both prices moved lower over the week, with crude down more in proportion. Oil remains priced at a high multiple of gas.",
-   "source_name": "Federal Reserve Bank of St. Louis (FRED)",
-   "source_url": "https://fred.stlouisfed.org/series/DCOILWTICO",
-   "checked": "2026-12-11T18:39:00Z"
-  },
-  {
-   "id": "2026-12-11-fred-mortgage-rate-7p23-2p31-pts-above-10y-dec10",
-   "time": "2026-12-11T19:21:00Z",
-   "tag": "HOUSING",
-   "headline": "FRED: 30-year mortgage rate 7.23% on Dec. 10 sits 2.31 pts above the Dec. 9 10-year yield",
-   "take": "Freddie Mac's 30-year mortgage rate, published via FRED, was 7.23% in the week to Dec. 10. The 10-year Treasury yield was 4.92% on Dec. 9, the latest observation in the same data, leaving a gap of 2.31 points versus 2.13 points at 7.21% and 5.08% on Dec. 3. The wider gap reflects a lower Treasury yield alongside a higher mortgage rate.",
-   "source_name": "Federal Reserve Bank of St. Louis (FRED)",
-   "source_url": "https://fred.stlouisfed.org/series/MORTGAGE30US",
-   "checked": "2026-12-11T18:39:00Z"
-  },
-  {
-   "id": "2026-12-11-bls-nov-cpi-recreation-4p3-education-3p8-medical-care-1p6-yoy",
-   "time": "2026-12-11T17:47:07Z",
-   "tag": "MACRO",
-   "headline": "BLS: November CPI recreation up 4.3% over 12 months, education 3.8%, medical care 1.6%",
-   "take": "BLS listed recreation (+4.3%), education (+3.8%) and medical care (+1.6%) among the indexes with notable increases over the 12 months ending in November, alongside airline fares (+29.7%). The all-items-less-food-and-energy index rose 2.9% over the same period. Medical care is the slowest of the four, which keeps it below the 2.9% core pace.",
-   "source_name": "U.S. Bureau of Labor Statistics",
-   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-   "checked": "2026-12-11T17:45:07Z"
-  },
-  {
-   "id": "2026-12-11-bls-nov-cpi-food-at-home-3p1-yoy-fruit-veg-6p7-meats-1p0-dairy-1p1",
-   "time": "2026-12-11T18:01:07Z",
-   "tag": "MACRO",
-   "headline": "BLS: November food at home up 3.1% on year; fruit and vegetables 6.7%, meats 1.0%",
-   "take": "The food at home index rose 3.1% over the 12 months ending in November, BLS said. Fruits and vegetables rose 6.7%, other food at home 3.5%, nonalcoholic beverages 3.5%, cereals and bakery 2.4%, dairy 1.1% and meats, poultry, fish and eggs 1.0%. The 5.7-point gap between fruit and vegetables and the meat group shows grocery inflation is concentrated in produce.",
-   "source_name": "U.S. Bureau of Labor Statistics",
-   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-   "checked": "2026-12-11T17:45:07Z"
-  },
-  {
-   "id": "2026-12-11-bls-nov-cpi-full-service-meals-4p2-yoy-limited-service-3p6",
-   "time": "2026-12-11T18:15:07Z",
-   "tag": "MACRO",
-   "headline": "BLS: November full-service meals up 4.2% on year, limited-service 3.6%",
-   "take": "The food away from home index rose 3.9% over the 12 months ending in November; full-service meals rose 4.2% and limited-service meals 3.6%, according to BLS. On the month, the food away from home index rose 0.3%, with full-service and limited-service meals each up 0.3%. Dining out is running 0.8 points hotter than groceries (3.9% vs 3.1%) over twelve months.",
-   "source_name": "U.S. Bureau of Labor Statistics",
-   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-   "checked": "2026-12-11T17:45:07Z"
   }
  ]
 }
