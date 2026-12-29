@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-28T16:57:04Z",
+ "updated": "2026-12-29T03:39:23Z",
  "items": [
+  {
+   "id": "live-0001193125-26-510730-5.02",
+   "time": "2026-12-28T21:11:05Z",
+   "tag": "EQUITIES",
+   "live": true,
+   "headline": "Devon Energy reports an executive or board change",
+   "take": "Devon Energy reported a change among its officers or directors in an SEC filing (Form 8-K, Item 5.02). Filed 4:11 PM ET, Dec 28.",
+   "source_name": "SEC EDGAR, DVN Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1090012/000119312526510730/0001193125-26-510730-index.htm",
+   "ticker": "NYSE:DVN"
+  },
   {
    "id": "live-0001104659-26-140715-1.01",
    "time": "2026-12-28T11:01:42Z",
@@ -3289,17 +3300,6 @@
    "source_name": "SEC EDGAR, DASH Form 8-K",
    "source_url": "https://www.sec.gov/Archives/edgar/data/1792789/000179278926000062/0001792789-26-000062-index.htm",
    "ticker": "NASDAQ:DASH"
-  },
-  {
-   "id": "live-0001654954-26-009199-2.02",
-   "time": "2026-10-29T11:10:44Z",
-   "tag": "EARNINGS",
-   "live": true,
-   "headline": "Linde releases financial results",
-   "take": "Linde filed its results announcement with the SEC (Form 8-K, Item 2.02). Filed 7:10 AM ET, Oct 29. AlphaGen's breakdown follows on the Wire.",
-   "source_name": "SEC EDGAR, LIN Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1707925/000165495426009199/0001654954-26-009199-index.htm",
-   "ticker": "NASDAQ:LIN"
   }
  ]
 }
