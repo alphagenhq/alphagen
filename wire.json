@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-29T15:46:22Z",
+ "updated": "2026-12-29T16:46:00Z",
  "items": [
+  {
+   "id": "2026-12-29-dallas-fed-tx-mfg-production-20p2-dec-vs-4p4-nov",
+   "time": "2026-12-29T16:46:00Z",
+   "tag": "MACRO",
+   "headline": "Dallas Fed: Texas factory production index 20.2 in Dec vs 4.4 in Nov",
+   "take": "The Dallas Fed's Texas Manufacturing Outlook Survey, released Dec. 28, put the December production index at 20.2, up 15.8 points from 4.4 in November. New orders rose to 5.1 from -1.0 and shipments to 16.2 from 11.7. The survey headline says output growth accelerated sharply, a pickup that contrasts with the weaker sentiment readings in the same report.",
+   "source_name": "Federal Reserve Bank of Dallas",
+   "source_url": "https://www.dallasfed.org/research/surveys/tmos/2026/2612",
+   "checked": "2026-12-29T16:45:00Z"
+  },
+  {
+   "id": "2026-12-29-dallas-fed-tx-general-business-activity-minus-1p9-dec",
+   "time": "2026-12-29T16:58:00Z",
+   "tag": "MACRO",
+   "headline": "Dallas Fed: Texas general business activity index falls to -1.9 in December",
+   "take": "The Dallas Fed's general business activity index for Texas manufacturers fell 8.7 points to -1.9 in December from 6.8 in November, slipping into negative territory. The current company outlook index was 2.7 (November 3.3), and outlook uncertainty was 18.0 (17.4). Production and sentiment moved in opposite directions this month, which makes the next reading worth watching.",
+   "source_name": "Federal Reserve Bank of Dallas",
+   "source_url": "https://www.dallasfed.org/research/surveys/tmos/2026/2612",
+   "checked": "2026-12-29T16:45:00Z"
+  },
+  {
+   "id": "2026-12-29-dallas-fed-tx-mfg-raw-material-prices-45p8-dec-from-41p7",
+   "time": "2026-12-29T17:10:00Z",
+   "tag": "MACRO",
+   "headline": "Dallas Fed: Texas factory input prices index 45.8 in Dec, up from 41.7",
+   "take": "In the Dallas Fed's December Texas manufacturing survey, the prices-paid-for-raw-materials index rose 4.1 points to 45.8 from 41.7, while prices received for finished goods eased to 25.7 from 29.4 and wages and benefits to 22.8 from 24.3. The Dallas Fed said input price pressures increased while selling price and wage pressures eased slightly. Input costs running well ahead of selling prices is the kind of gap that can squeeze factory margins.",
+   "source_name": "Federal Reserve Bank of Dallas",
+   "source_url": "https://www.dallasfed.org/research/surveys/tmos/2026/2612",
+   "checked": "2026-12-29T16:45:00Z"
+  },
+  {
+   "id": "2026-12-29-fred-brent-93p05-wti-86p64-dec22-up-from-dec15",
+   "time": "2026-12-29T17:22:00Z",
+   "tag": "COMMODITIES",
+   "headline": "FRED: Brent $93.05 and WTI $86.64 a barrel on Dec. 22, both up from Dec. 15",
+   "take": "FRED daily spot series show Brent at $93.05 a barrel on Dec. 22, up $9.72 from $83.33 on Dec. 15, and WTI at $86.64, up $8.91 from $77.73. Brent peaked at $92.59 on Dec. 17 before dipping to $90.39 on Dec. 18, then rose through Dec. 22. Higher crude is a direct input to gasoline and diesel costs, so the move bears on the inflation picture.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis",
+   "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+   "checked": "2026-12-29T16:45:00Z"
+  },
   {
    "id": "2026-12-29-richmond-fed-mfg-composite-4-dec-vs-3-nov-new-orders-minus-3",
    "time": "2026-12-29T15:52:00Z",
@@ -5043,46 +5083,6 @@
    "source_name": "Federal Reserve Board",
    "source_url": "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm",
    "checked": "2026-12-11T20:38:00Z"
-  },
-  {
-   "id": "2026-12-11-cook-financial-stability-conference-may-21-2027",
-   "time": "2026-12-11T20:39:00Z",
-   "tag": "FED",
-   "headline": "Fed's Cook announces new annual financial stability conference for May 21, 2027",
-   "take": "Governor Lisa Cook said in a Dec. 11 speech to the New York Association for Business Economics that the Board will hold a new annual financial stability conference on May 21, 2027, to be livestreamed for the public. She said that while the system is in a period of elevated volatility, it \"remains resilient,\" citing strong household and business balance sheets and high bank capital. The conference signals a bigger outside-research role in how the Fed monitors financial-system risk.",
-   "source_name": "Federal Reserve Board",
-   "source_url": "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm",
-   "checked": "2026-12-11T20:38:00Z"
-  },
-  {
-   "id": "2026-12-11-treasury-operation-economic-outcast-oil-network-dec8",
-   "time": "2026-12-11T20:35:00Z",
-   "tag": "ENERGY",
-   "headline": "Treasury: \"Operation Economic Outcast\" targets major oil network, Dec. 8 release",
-   "take": "The U.S. Treasury listed a Dec. 8 press release titled \"Operation Economic Outcast Targets Major Oil Network,\" and a separate Dec. 2 release titled \"100 Days of Operation Economic Outcast: The Dominoes Are Falling for the Iranian Regime.\" The listing shows titles only; the release text was not opened in this run. Sanctions actions aimed at oil networks are one of the official policy factors traders of energy and shipping watch.",
-   "source_name": "U.S. Department of the Treasury",
-   "source_url": "https://home.treasury.gov/news/press-releases",
-   "checked": "2026-12-11T19:48:00Z"
-  },
-  {
-   "id": "2026-12-11-fred-30y-minus-10y-spread-39bp-dec9-from-37bp",
-   "time": "2026-12-11T20:20:00Z",
-   "tag": "RATES",
-   "headline": "FRED: 30-year yield 39bp above 10-year on Dec. 9, from 37bp on Dec. 8",
-   "take": "The 30-year Treasury yield was 5.31% on Dec. 9 and the 10-year 4.92%, a 39bp gap versus 37bp on Dec. 8 (5.38% and 5.01%). Both yields fell, the 10-year by 9bp and the 30-year by 7bp, so the long end of the curve steepened slightly. A wider 30s-10s gap means investors are asking a little more extra yield for the longest maturity.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis",
-   "source_url": "https://fred.stlouisfed.org/series/DGS30",
-   "checked": "2026-12-11T19:48:00Z"
-  },
-  {
-   "id": "2026-12-11-fred-2y-87bp-10y-101bp-above-sofr-dec9",
-   "time": "2026-12-11T20:05:00Z",
-   "tag": "RATES",
-   "headline": "FRED: 2-year yield 87bp and 10-year 101bp above SOFR on Dec. 9, from 92bp and 110bp",
-   "take": "On Dec. 9 the 2-year Treasury yield was 4.78% and the 10-year 4.92%, against SOFR at 3.91%, putting them 87bp and 101bp above the overnight rate. On Dec. 8 the gaps were 92bp (2-year 4.83%) and 110bp (10-year 5.01%). The 10-year gap narrowed by 9bp in a day as long yields fell while SOFR was unchanged.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis",
-   "source_url": "https://fred.stlouisfed.org/series/DGS10",
-   "checked": "2026-12-11T19:48:00Z"
   }
  ]
 }
