@@ -1,6 +1,69 @@
 {
- "updated": "2026-12-28T21:39:06Z",
+ "updated": "2026-12-29T12:44:26Z",
  "items": [
+  {
+   "id": "2026-12-29-morning-brief",
+   "time": "2026-12-29T12:44:26Z",
+   "tag": "MACRO",
+   "series": "morning-brief",
+   "title": "Morning Brief: FOMC minutes arrive tomorrow as growth reads strong and PCE inflation runs 3.8%",
+   "dek": "A quiet stretch before year-end: the Fed's minutes are due Dec. 30, and the latest official data show 4.3% Q3 growth, 3.8% PCE inflation and a 10-year yield above 5%.",
+   "key_points": [
+    "The Federal Reserve's calendar lists the minutes of the Dec. 8-9 FOMC meeting for Dec. 30 at 2:00 p.m. ET.",
+    "BEA (Dec. 23): Q3 real GDP rose 4.3% at an annual rate; current-dollar GDP rose 6.3%; real gross output rose 3.7%.",
+    "BEA (Dec. 23): November PCE prices rose 0.1% in the month and 3.8% from a year earlier; excluding food and energy they rose 0.2% and 3.4%; the saving rate was 4.2%.",
+    "FRED: the 10-year Treasury yield was 5.04% on Dec. 24, the 2-year 4.85% and the 30-year 5.43%; the 30-year mortgage rate was 7.21%.",
+    "FRED: Brent was $93.05 and WTI $86.64 per barrel on Dec. 22; initial jobless claims were 181,000 in the week ended Dec. 19."
+   ],
+   "talking_points": [
+    "Is inflation still a problem? Yes, by BEA's measure. November's PCE price index was up 3.8% from a year earlier, and 3.4% excluding food and energy, though the monthly rise was only 0.1% (0.2% for the core measure). For your own budget, a slow monthly pace does not undo a year of higher prices, so check whether your income and savings rates are keeping up.",
+    "Is the economy still growing? Yes. BEA's third estimate put third-quarter real GDP growth at 4.3% at an annual rate, unchanged from the second estimate, and November real consumer spending rose 0.3%. If you are saving for a goal, strong growth data say little about your own timeline, so keep your plan tied to your own numbers.",
+    "Are mortgage rates falling? Not yet. FRED's weekly 30-year mortgage rate was 7.21% on Dec. 24, up from 7.15% a week earlier, while the 10-year Treasury yield was 5.04%. If you are shopping for a home, compare lender quotes and the total cost rather than one week's rate."
+   ],
+   "body": [
+    "Official calendars show no major U.S. data release confirmed for today, so the focus is on what has already come out and on tomorrow's 2:00 p.m. ET release of the minutes of the Dec. 8-9 FOMC meeting, which the Federal Reserve's calendar lists for Dec. 30.",
+    {
+     "h": "Growth and inflation"
+    },
+    "BEA's third estimate, released Dec. 23, put third-quarter real GDP growth at 4.3% at an annual rate, the same as the second estimate and up from 3.4% in the advance estimate. Current-dollar GDP rose 6.3%, and real gross output rose 3.7%. The PCE price index rose 2.2% in the quarter and 2.6% excluding food and energy, both revised up 0.1 point.",
+    "BEA's November personal income and outlays report, also released Dec. 23, showed personal income up 0.3%, real consumer spending up 0.3% and a personal saving rate of 4.2%. The PCE price index rose 0.1% in the month and 3.8% from a year earlier; excluding food and energy, it rose 0.2% and 3.4%.",
+    {
+     "h": "Rates and mortgages"
+    },
+    "FRED shows the 10-year Treasury yield at 5.04% on Dec. 24, up from 4.99% on Dec. 17, with the 2-year at 4.85% and the 30-year at 5.43%. The 10-year minus 2-year spread was 0.19 percentage points on Dec. 28. The weekly 30-year mortgage rate was 7.21% on Dec. 24, up from 7.15% on Dec. 17.",
+    {
+     "h": "Energy and labor"
+    },
+    "Brent was $93.05 per barrel and WTI $86.64 on Dec. 22, according to FRED, with Henry Hub natural gas at $2.70 per million Btu. EIA's December Short-Term Energy Outlook projects Brent averaging $96 in 2026 and $85 in 2027. Initial jobless claims were 181,000 in the week ended Dec. 19, unchanged from the prior week.",
+    {
+     "h": "What to watch"
+    },
+    "The minutes will show how Fed officials described the Dec. 8-9 meeting. This note does not forecast what they will say or how markets will react."
+   ],
+   "sources": [
+    {
+     "name": "Federal Reserve Board, December 2026 calendar",
+     "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+    },
+    {
+     "name": "BEA, GDP (Third Estimate), 3rd Quarter 2026",
+     "url": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd"
+    },
+    {
+     "name": "BEA, Personal Income and Outlays, November 2026",
+     "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
+    },
+    {
+     "name": "EIA, Short-Term Energy Outlook",
+     "url": "https://www.eia.gov/pressroom/releases/press595.php"
+    },
+    {
+     "name": "FRED, Federal Reserve Bank of St. Louis",
+     "url": "https://fred.stlouisfed.org/series/DGS10"
+    }
+   ],
+   "checked": "2026-12-29T12:44:26Z"
+  },
   {
    "id": "2026-12-28-the-close",
    "time": "2026-12-28T21:41:00Z",

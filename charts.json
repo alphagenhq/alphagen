@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-18T12:39:24Z",
+ "updated": "2026-12-29T12:44:26Z",
  "items": [
+  {
+   "id": "2026-12-29-brent-wti-dec22",
+   "time": "2026-12-29T12:44:26Z",
+   "title": "Brent crude $93.05 and WTI $86.64 per barrel on Dec. 22",
+   "subtitle": "Daily Brent and WTI spot prices, via FRED",
+   "series": [
+    {
+     "id": "DCOILBRENTEU",
+     "label": "Brent crude",
+     "t": "lvl"
+    },
+    {
+     "id": "DCOILWTICO",
+     "label": "WTI crude",
+     "t": "lvl"
+    }
+   ],
+   "start": "2026-01-01",
+   "units": "Dollars per barrel",
+   "take": "FRED shows Brent at $93.05 per barrel on Dec. 22, up $9.72 from $83.33 on Dec. 15, and WTI at $86.64, up $8.91 from $77.73 the same day. The Brent-WTI gap was $6.41 on Dec. 22. AlphaGen read: both series rose together over the week, and EIA's December Short-Term Energy Outlook projects Brent averaging $96 in 2026 and $85 in 2027.",
+   "source": "FRED, Federal Reserve Bank of St. Louis",
+   "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+   "checked": "2026-12-29T12:44:26Z"
+  },
   {
    "id": "2026-12-18-mortgage-10y-dec17",
    "time": "2026-12-18T12:39:24Z",
