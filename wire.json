@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-30T12:44:25Z",
+ "updated": "2026-12-30T13:38:42Z",
  "items": [
+  {
+   "id": "2026-12-30-bls-nov-lfpr-61p8-part-time-economic-4p5m-down-384k",
+   "time": "2026-12-30T13:41:00Z",
+   "tag": "MACRO",
+   "headline": "BLS: November participation 61.8%; part-time for economic reasons fell 384,000 to 4.5M",
+   "take": "BLS's November jobs report (released Dec. 4) put the labor force participation rate at 61.8% and the employment-population ratio at 59.3%, both little changed and showing little net change since January. People working part time for economic reasons fell 384,000 to 4.5 million, and people not in the labor force who want a job fell 547,000 to 5.5 million. AlphaGen read: the household data showed fewer people short of hours or sidelined, while the establishment survey showed payrolls of -6,000.",
+   "source_name": "BLS",
+   "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+   "checked": "2026-12-30T13:38:42Z"
+  },
+  {
+   "id": "2026-12-30-bls-nov-jobless-under-5-weeks-down-253k-long-term-28p0pct",
+   "time": "2026-12-30T13:52:00Z",
+   "tag": "MACRO",
+   "headline": "BLS: November jobless under 5 weeks fell 253,000 to 1.9M; long-term 28.0% of total",
+   "take": "BLS reported the number of people jobless less than 5 weeks declined by 253,000 to 1.9 million in November and is down 623,000 over the year. The long-term unemployed (27 weeks or more) were little changed at 1.9 million, accounting for 28.0% of all unemployed people. AlphaGen read: both duration groups stood at 1.9 million, with the long-term group making up 28.0% of the unemployed.",
+   "source_name": "BLS",
+   "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+   "checked": "2026-12-30T13:38:42Z"
+  },
+  {
+   "id": "2026-12-30-bls-nov-transportation-warehousing-minus-13k-couriers-minus-22k",
+   "time": "2026-12-30T14:03:00Z",
+   "tag": "MACRO",
+   "headline": "BLS: November transportation and warehousing -13,000 jobs; couriers -22,000 after +18,000",
+   "take": "BLS reported transportation and warehousing employment was little changed in November (-13,000), as couriers and messengers lost 22,000 jobs following an increase of 18,000 in October. The same report showed retail trade at -6,000 and manufacturing at +13,000 in the month. AlphaGen read: the courier swing of 40,000 jobs between October and November (+18,000 to -22,000) accounts for more than the whole -13,000 sector change.",
+   "source_name": "BLS",
+   "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+   "checked": "2026-12-30T13:38:42Z"
+  },
+  {
+   "id": "2026-12-30-bls-nov-avg-hourly-earnings-38p10-plus-8c-3p0pct-yoy",
+   "time": "2026-12-30T14:14:00Z",
+   "tag": "MACRO",
+   "headline": "BLS: November average hourly earnings rose 8 cents to $38.10, up 3.0% over 12 months",
+   "take": "BLS reported average hourly earnings for all private nonfarm employees increased 8 cents, or 0.2%, to $38.10 in November, and are up 3.0% over the past 12 months. For production and nonsupervisory employees, earnings rose 8 cents, or 0.2%, to $32.86. AlphaGen read: 3.0% wage growth over 12 months compares with the 3.7% rise in the CPI-U over the same period, so pay lagged consumer prices.",
+   "source_name": "BLS",
+   "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+   "checked": "2026-12-30T13:38:42Z"
+  },
+  {
+   "id": "2026-12-30-bls-nov-cpi-groceries-plus-0p6-tomatoes-11p5-dairy-minus-0p7",
+   "time": "2026-12-30T14:25:00Z",
+   "tag": "MACRO",
+   "headline": "BLS: November grocery prices up 0.6% on the month; tomatoes up 11.5%, dairy down 0.7%",
+   "take": "In the Dec. 10 CPI release, BLS reported the food at home index rose 0.6% in November, with five of six major grocery groups up and one down. Fruits and vegetables rose 1.5% as tomatoes rose 11.5%; other food at home rose 1.0% as soups rose 2.6%; dairy and related products fell 0.7% as cheese fell 2.6%. AlphaGen read: the food at home index has now risen 3.1% over 12 months, below the 3.7% rise in the all-items index.",
+   "source_name": "BLS",
+   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+   "checked": "2026-12-30T13:38:42Z"
+  },
   {
    "id": "2026-12-30-bls-nov-cpi-airline-fares-plus-29p7-yoy-flat-month",
    "time": "2026-12-30T12:45:25Z",
@@ -5026,56 +5076,6 @@
    "source_name": "BLS, Employment Situation (Nov 2026)",
    "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
    "checked": "2026-12-12T15:38:28Z"
-  },
-  {
-   "id": "2026-12-12-bls-nov-discouraged-workers-down-120k-to-328k-black-6p4-teens-13p5",
-   "time": "2026-12-12T15:56:28Z",
-   "tag": "MACRO",
-   "headline": "BLS: Discouraged workers fell 120,000 to 328,000; Black jobless rate 6.4%, teens 13.5%",
-   "take": "BLS says the number of discouraged workers, a subset of the marginally attached who believed no jobs were available for them, decreased by 120,000 in November to 328,000. Jobless rates were 6.4% for Black workers, 13.5% for teenagers and 3.5% for Asian workers; the rate for White workers (3.5%) edged down, and the overall rate was 4.0%. AlphaGen read: the drop in discouraged workers came in a month when total payrolls were essentially unchanged.",
-   "source_name": "BLS, Employment Situation (Nov 2026)",
-   "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
-   "checked": "2026-12-12T15:38:28Z"
-  },
-  {
-   "id": "2026-12-12-bls-next-jobs-report-jan-8-2027-household-survey-revisions",
-   "time": "2026-12-12T16:04:28Z",
-   "tag": "MACRO",
-   "headline": "BLS: December jobs report due Jan. 8, 2027, with annual household-survey revisions",
-   "take": "BLS says the Employment Situation for December 2026 is scheduled to be published Friday, Jan. 8, 2027, at 8:30 a.m. ET. That release will incorporate annual revisions to seasonally adjusted household survey data, and seasonally adjusted data for the most recent five years are subject to revision. AlphaGen read: the January report will update the household-survey history as well as adding a new month.",
-   "source_name": "BLS, Employment Situation (Nov 2026)",
-   "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
-   "checked": "2026-12-12T15:38:28Z"
-  },
-  {
-   "id": "2026-12-12-fred-30y-treasury-5p30-dec10-down-12bp-from-dec3",
-   "time": "2026-12-12T16:12:28Z",
-   "tag": "RATES",
-   "headline": "FRED: 30-year Treasury yield 5.30% on Dec. 10, down 12bp from 5.42% on Dec. 3",
-   "take": "The 30-year constant-maturity Treasury yield was 5.30% on Dec. 10, versus 5.42% on Dec. 3 and 5.37% on Dec. 4, per FRED series DGS30. The 12-basis-point decline was computed from the Dec. 3 and Dec. 10 observations. AlphaGen read: the long end moved lower along with the 10-year, which was 4.93% on Dec. 10.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis (DGS30)",
-   "source_url": "https://fred.stlouisfed.org/series/DGS30",
-   "checked": "2026-12-12T15:38:28Z"
-  },
-  {
-   "id": "2026-12-12-bls-nov-cpi-fuel-oil-minus-12p0-after-gains-51p9-yoy",
-   "time": "2026-12-12T14:44:32Z",
-   "tag": "ENERGY",
-   "headline": "BLS: Nov CPI fuel oil fell 12.0% on the month but is up 51.9% over 12 months",
-   "take": "BLS's November CPI table shows the fuel oil index fell 12.0 percent on the month, after rising 10.1 percent in August, 15.3 percent in September and 2.0 percent in October. Over the 12 months ended in November the index is up 51.9 percent, versus 22.2 percent for gasoline. The monthly drop reverses the August-to-October run of gains, but the 12-month figure shows fuel oil prices are still well above year-ago levels.",
-   "source_name": "BLS, Consumer Price Index (Nov 2026)",
-   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-   "checked": "2026-12-12T14:44:32Z"
-  },
-  {
-   "id": "2026-12-12-bls-nov-cpi-energy-commodities-minus-8p1-energy-services-plus-0p2",
-   "time": "2026-12-12T15:00:32Z",
-   "tag": "COMMODITIES",
-   "headline": "BLS: Nov CPI energy commodities -8.1% on month, +23.8% yoy; energy services +0.2%",
-   "take": "BLS reported the CPI energy commodities index fell 8.1 percent in November after rising 0.8 percent in October, and it is up 23.8 percent over the 12 months ended in November. Energy services rose 0.2 percent on the month and 3.7 percent over 12 months, with electricity up 0.7 percent and utility (piped) gas service down 1.7 percent. The 12-month rise in energy is concentrated in fuels rather than utility services.",
-   "source_name": "BLS, Consumer Price Index (Nov 2026)",
-   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-   "checked": "2026-12-12T14:44:32Z"
   }
  ]
 }
