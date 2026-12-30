@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-30T17:39:44Z",
+ "updated": "2026-12-30T18:38:21Z",
  "items": [
+  {
+   "id": "2026-12-30-eia-hormuz-bypass-pipeline-shipments-5p5m-bpd-march-nov-vs-2p4m-2025",
+   "time": "2026-12-30T18:40:21Z",
+   "tag": "COMMODITIES",
+   "headline": "EIA: Hormuz-bypass pipeline shipments averaged 5.5M b/d from March to November",
+   "take": "EIA says crude shipments from the ports of Yanbu (Saudi Arabia), Fujairah (UAE) and Ceyhan (Türkiye) that originated on pipelines avoiding the Strait of Hormuz more than doubled, from about 2.4 million b/d in 2025 to about 5.5 million b/d on average from March through November 2026, citing Vortexa data. AlphaGen read: that is about 2.3 times the 2025 pace, showing how much Middle East crude has rerouted since March.",
+   "source_name": "U.S. Energy Information Administration",
+   "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68684",
+   "checked": "2026-12-30T18:38:21Z"
+  },
+  {
+   "id": "2026-12-30-eia-yanbu-loadings-3p6m-bpd-march-nov-vs-1p3m-2025-east-west-pipeline-7m",
+   "time": "2026-12-30T18:51:21Z",
+   "tag": "ENERGY",
+   "headline": "EIA: Yanbu loadings averaged 3.6M b/d from March to November, from 1.3M in 2025",
+   "take": "EIA reports crude loadings from Saudi Arabia's Red Sea port of Yanbu averaged 3.6 million b/d from March through November, against 1.3 million b/d in 2025, even though an attack shut the East-West pipeline, which has 7.0 million b/d of capacity, for several weeks in September. AlphaGen read: the increase is 2.3 million b/d, so Yanbu has carried a large share of the extra bypass volume.",
+   "source_name": "U.S. Energy Information Administration",
+   "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68684",
+   "checked": "2026-12-30T18:38:21Z"
+  },
+  {
+   "id": "2026-12-30-eia-adcop-fujairah-exports-1p7m-bpd-march-nov-vs-1p0m-parallel-line-1p5m-2027",
+   "time": "2026-12-30T19:02:21Z",
+   "tag": "ENERGY",
+   "headline": "EIA: UAE pipeline exports from Fujairah rose to 1.7M b/d; new 1.5M b/d line due 2027",
+   "take": "EIA says Fujairah exports that originated on the Abu Dhabi Crude Oil Pipeline (ADCOP) rose from 1.0 million b/d in 2025 to an average of 1.7 million b/d from March through November 2026. The UAE is building a parallel pipeline to add 1.5 million b/d of capacity, with operations planned to begin in 2027. AlphaGen read: the 0.7 million b/d increase is smaller than at Yanbu, but the planned line would widen the route.",
+   "source_name": "U.S. Energy Information Administration",
+   "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68684",
+   "checked": "2026-12-30T18:38:21Z"
+  },
+  {
+   "id": "2026-12-30-eia-iraq-restarts-kirkuk-ceyhan-120k-bpd-ceyhan-exports-210k-vs-50k",
+   "time": "2026-12-30T19:13:21Z",
+   "tag": "GLOBAL",
+   "headline": "EIA: Iraq restarted Kirkuk-Ceyhan pipeline in November, exporting 120,000 b/d",
+   "take": "EIA reports Iraq restarted its portion of the Iraq to Türkiye pipeline (Kirkuk-Ceyhan) in November 2026 and began exporting 120,000 b/d of crude. Iraqi oil exports from the Turkish port of Ceyhan rose from 50,000 b/d in 2025 to an average of 210,000 b/d between March and November 2026. AlphaGen read: that is a 160,000 b/d increase, small beside the Saudi and UAE routes.",
+   "source_name": "U.S. Energy Information Administration",
+   "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68684",
+   "checked": "2026-12-30T18:38:21Z"
+  },
+  {
+   "id": "2026-12-30-eia-saudi-east-west-pipeline-could-add-3m-bpd-by-2030-1p2m-by-early-2027",
+   "time": "2026-12-30T19:24:21Z",
+   "tag": "COMMODITIES",
+   "headline": "EIA: Saudi Arabia could add 1.2M b/d of export capacity by early 2027",
+   "take": "EIA says Saudi Arabia announced it could raise East-West pipeline capacity by 3.0 million b/d by 2030, and could add 1.2 million b/d by the beginning of 2027 by temporarily converting a natural gas pipeline to carry oil. Yanbu's maximum port capacity is currently 5.0 million b/d, so exporting more would also require port expansion. AlphaGen read: on the announced figure, pipeline capacity would rise from 7.0 to 10.0 million b/d.",
+   "source_name": "U.S. Energy Information Administration",
+   "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68684",
+   "checked": "2026-12-30T18:38:21Z"
+  },
   {
    "id": "2026-12-30-bls-nov-sept-payrolls-revised-to-plus-3k-oct-plus-144k-combined-minus-78k",
    "time": "2026-12-30T17:41:44Z",
@@ -5021,56 +5071,6 @@
    "source_name": "U.S. Bureau of Labor Statistics",
    "source_url": "https://www.bls.gov/news.release/ppi.nr0.htm",
    "checked": "2026-12-12T20:38:40Z"
-  },
-  {
-   "id": "2026-12-12-ppi-oct-goods-102-pct-12-month",
-   "time": "2026-12-12T21:03:40Z",
-   "tag": "COMMODITIES",
-   "headline": "BLS: October PPI goods up 0.5%, 10.2% over 12 months; diesel fell 7.9%",
-   "take": "The BLS index for final demand goods increased 0.5% in October after a 2.5% rise in September, and rose 10.2% over the 12 months ended in October, the largest 12-month rise since 10.5% in October 2022. Final demand energy edged down 0.1%, final demand foods rose 1.3%, and diesel fuel prices fell 7.9%. AlphaGen read: the October monthly gain came from non-energy goods, with basic organic chemicals up 3.9%.",
-   "source_name": "U.S. Bureau of Labor Statistics",
-   "source_url": "https://www.bls.gov/news.release/ppi.nr0.htm",
-   "checked": "2026-12-12T20:38:40Z"
-  },
-  {
-   "id": "2026-12-12-ppi-oct-services-truck-freight-39",
-   "time": "2026-12-12T21:13:40Z",
-   "tag": "MACRO",
-   "headline": "BLS: October PPI services up 0.2%, fifth straight rise; truck freight +3.9%",
-   "take": "BLS reported the index for final demand services moved up 0.2% in October, the fifth consecutive advance, with transportation and warehousing services up 2.0% and margins for final demand trade services down 0.2%. Over 80% of the October increase in services is attributable to truck transportation of freight, which rose 3.9%. AlphaGen read: freight costs, not broad service inflation, drove the monthly services move.",
-   "source_name": "U.S. Bureau of Labor Statistics",
-   "source_url": "https://www.bls.gov/news.release/ppi.nr0.htm",
-   "checked": "2026-12-12T20:38:40Z"
-  },
-  {
-   "id": "2026-12-12-week-ahead-retail-sales-dec16-housing-starts-dec17",
-   "time": "2026-12-12T21:23:40Z",
-   "tag": "MACRO",
-   "headline": "Week ahead: retail sales and industrial production Dec. 16, housing starts Dec. 17",
-   "take": "Official schedules list Advance Retail Sales for November at 8:30 a.m. ET on Wednesday, Dec. 16 (Census), Industrial Production and Capacity Utilization for November at 9:15 a.m. ET the same day (Federal Reserve), and Housing Starts and Permits for November at 8:30 a.m. ET on Thursday, Dec. 17 (Census). Employer Costs for Employee Compensation for September follows at 10:00 a.m. ET on Dec. 16 (BLS). AlphaGen read: Wednesday is the busiest data day of the week.",
-   "source_name": "U.S. Census Bureau; Federal Reserve Board; BLS (official release schedules)",
-   "source_url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html",
-   "checked": "2026-12-12T20:38:40Z"
-  },
-  {
-   "id": "2026-12-12-powell-supports-both-final-bank-capital-rules-basel-iii-afs",
-   "time": "2026-12-12T19:46:59Z",
-   "tag": "FED",
-   "headline": "Fed Governor Powell: \"I support both final rules\" on bank capital",
-   "take": "In a Dec. 10 statement, Governor Jerome H. Powell said one final rule would implement the last piece of the Basel III capital standards in the United States, including requiring large regional banks to reflect the current value of their available-for-sale securities in capital levels. He said the second rule would improve how the Fed measures capital surcharges for the largest and most complex banks, and that capital requirements on large banks more than doubled following the global financial crisis. AlphaGen read: the statement frames the package as recalibration of risk sensitivity rather than a retreat from capital strength.",
-   "source_name": "Federal Reserve Board",
-   "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/powell-statement-20261210.htm",
-   "checked": "2026-12-12T19:43:59Z"
-  },
-  {
-   "id": "2026-12-12-fed-fednow-final-rule-intermediaries-effective-30-days-after-publication",
-   "time": "2026-12-12T19:55:59Z",
-   "tag": "FED",
-   "headline": "Fed finalizes FedNow rule letting banks and credit unions use intermediaries",
-   "take": "The Federal Reserve Board said Dec. 1 it finalized a rule allowing U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow Service. Before the amendments, a FedNow transfer could include only two U.S. banks; the final rule is consistent with the April 2026 proposal and becomes effective 30 days after Federal Register publication. AlphaGen read: the change widens the ways private-sector firms can plug into the instant-payments rail.",
-   "source_name": "Federal Reserve Board",
-   "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
-   "checked": "2026-12-12T19:43:59Z"
   }
  ]
 }
