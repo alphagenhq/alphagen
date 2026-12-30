@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-30T02:39:59Z",
+ "updated": "2026-12-30T03:38:20Z",
  "items": [
+  {
+   "id": "2026-12-30-fred-30y-treasury-5p44-dec28-up-7bp-since-dec18",
+   "time": "2026-12-30T03:46:20Z",
+   "tag": "RATES",
+   "headline": "FRED: 30-year Treasury yield 5.44% on Dec. 28, up 7 bp from Dec. 18",
+   "take": "FRED's constant-maturity 30-year Treasury yield was 5.44% on Dec. 28, up from 5.43% on Dec. 24, 5.41% on Dec. 21 and 5.37% on Dec. 18, a 7 basis point rise over the span. AlphaGen read: long-end yields crept higher through the holiday-thinned stretch, with each daily reading at or above the one before.",
+   "source_name": "Federal Reserve Bank of St. Louis (FRED)",
+   "source_url": "https://fred.stlouisfed.org/series/DGS30",
+   "checked": "2026-12-30T03:38:20Z"
+  },
+  {
+   "id": "2026-12-30-fred-10y-yield-5p04-splits-real-2p87-breakeven-2p17-dec28",
+   "time": "2026-12-30T03:54:20Z",
+   "tag": "RATES",
+   "headline": "FRED: 10-year yield 5.04% on Dec. 28 = 2.87% real plus 2.17% breakeven",
+   "take": "On Dec. 28, FRED showed the 10-year Treasury yield at 5.04%, the 10-year TIPS real yield at 2.87% and the 10-year breakeven inflation rate at 2.17%; the real yield and breakeven sum to 5.04. Versus Dec. 21 (5.02% nominal, 2.87% real, 2.15% breakeven), the 2 basis point rise in the nominal yield came entirely from breakeven inflation. AlphaGen read: the real-rate component has been flat for a week.",
+   "source_name": "Federal Reserve Bank of St. Louis (FRED)",
+   "source_url": "https://fred.stlouisfed.org/series/DFII10",
+   "checked": "2026-12-30T03:38:20Z"
+  },
+  {
+   "id": "2026-12-30-fred-fed-balance-sheet-6p758t-dec23-up-8p4b-wk-16p6b-since-nov18",
+   "time": "2026-12-30T04:04:20Z",
+   "tag": "FED",
+   "headline": "FRED: Fed total assets $6.758T on Dec. 23, up $8.4B on the week",
+   "take": "FRED's weekly series for Federal Reserve total assets (WALCL) showed $6,758,063 million on Dec. 23, up $8.4 billion from $6,749,679 million on Dec. 16 and $16.6 billion above the $6,741,452 million reported for Nov. 18. AlphaGen read: the balance sheet has risen in each of the last three weekly readings.",
+   "source_name": "Federal Reserve Bank of St. Louis (FRED)",
+   "source_url": "https://fred.stlouisfed.org/series/WALCL",
+   "checked": "2026-12-30T03:38:20Z"
+  },
+  {
+   "id": "2026-12-30-fred-2y-yield-4p85-10y-5p04-dec28-vs-dec18-up-4bp-6bp",
+   "time": "2026-12-30T04:14:20Z",
+   "tag": "RATES",
+   "headline": "FRED: 2-year yield 4.85%, 10-year 5.04% on Dec. 28, up 4 bp and 6 bp since Dec. 18",
+   "take": "FRED's Dec. 28 readings put the 2-year Treasury yield at 4.85%, up from 4.81% on Dec. 18, and the 10-year at 5.04%, up from 4.98%. That is a rise of 4 and 6 basis points, leaving the 10-year minus 2-year gap at 0.19 percentage points. AlphaGen read: the curve steepened by 2 basis points as the long end rose a bit more than the short end.",
+   "source_name": "Federal Reserve Bank of St. Louis (FRED)",
+   "source_url": "https://fred.stlouisfed.org/series/DGS10",
+   "checked": "2026-12-30T03:38:20Z"
+  },
+  {
+   "id": "2026-12-30-fred-sofr-4p22-dec28-vs-4p17-dec21-on-rrp-0p725b-dec29",
+   "time": "2026-12-30T04:24:20Z",
+   "tag": "RATES",
+   "headline": "FRED: SOFR 4.22% on Dec. 28, up from 4.17% on Dec. 21",
+   "take": "FRED shows the Secured Overnight Financing Rate at 4.22% on Dec. 28, matching Dec. 24 and up from 4.17% on Dec. 21, a 5 basis point rise into year-end. Overnight reverse repo take-up was $0.725 billion on Dec. 29, versus $0.850 billion on Dec. 28. AlphaGen read: funding rates edged up into the holiday while Fed reverse repo usage stayed under $2 billion.",
+   "source_name": "Federal Reserve Bank of St. Louis (FRED)",
+   "source_url": "https://fred.stlouisfed.org/series/SOFR",
+   "checked": "2026-12-30T03:38:20Z"
+  },
   {
    "id": "2026-12-30-treasury-26wk-bill-dec21-high-4p500-cover-2p69-82b",
    "time": "2026-12-30T02:44:59Z",
@@ -5026,59 +5076,6 @@
    "source_name": "FRED, Federal Reserve Bank of St. Louis (DFII10, T10YIE)",
    "source_url": "https://fred.stlouisfed.org/series/DFII10",
    "checked": "2026-12-12T12:38:42Z"
-  },
-  {
-   "id": "2026-12-12-bls-nov-unemployment-4p0-vs-4p5-year-ago-6p9m",
-   "time": "2026-12-12T13:04:42Z",
-   "tag": "MACRO",
-   "headline": "BLS: November unemployment rate 4.0% vs 4.5% a year earlier; 6.9M unemployed",
-   "take": "In its Dec. 4 Employment Situation release, BLS reported the November unemployment rate at 4.0%, with 6.9 million unemployed; a year earlier the rate was 4.5% and the count 7.8 million. The labor force participation rate was 61.8% and the employment-population ratio 59.3%, both little changed. AlphaGen read: a lower jobless rate alongside payrolls of -6,000 points to a labor market with little hiring and little shedding.",
-   "source_name": "BLS, Employment Situation (November 2026)",
-   "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
-   "checked": "2026-12-12T12:38:42Z"
-  },
-  {
-   "id": "2026-12-12-bls-nov-health-care-17k-vs-30k-avg-financial-minus-5k",
-   "time": "2026-12-12T13:16:42Z",
-   "tag": "MACRO",
-   "headline": "BLS: November health care +17,000 vs 30,000 average; financial activities -5,000",
-   "take": "BLS reported health care employment rose 17,000 in November versus an average monthly gain of 30,000 over the prior 12 months, with hospitals adding 8,000. Financial activities employment fell 5,000 and is down 129,000 since its May 2025 peak. AlphaGen read: health care grew more slowly than its recent average in the same month total payrolls slipped by 6,000.",
-   "source_name": "BLS, Employment Situation (November 2026)",
-   "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
-   "checked": "2026-12-12T12:38:42Z"
-  },
-  {
-   "id": "2026-12-12-well-new-7p5b-atm-program-replaces-july-agreement",
-   "time": "2026-12-12T11:40:27Z",
-   "tag": "EQUITIES",
-   "headline": "Welltower sets up equity distribution program of up to $7.5B",
-   "take": "Welltower said in an 8-K that on Dec. 11 it entered a new equity distribution agreement under which shares of common stock with an aggregate sales price of up to $7,500,000,000 may be offered through its sales agents, including through forward sale agreements, and terminated its prior agreement dated July 28, 2026. The filing says the company may elect to physically, cash or net share settle forwards. AlphaGen read: this is capacity, not a sale; the 8-K does not say how much will be used.",
-   "source_name": "SEC EDGAR, Welltower Inc. Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/766704/000162828026078686/0001628280-26-078686.txt",
-   "ticker": "NYSE:WELL",
-   "checked": "2026-12-12T11:38:27Z"
-  },
-  {
-   "id": "2026-12-12-epd-s3-2p5385b-equity-distribution-units",
-   "time": "2026-12-12T11:52:27Z",
-   "tag": "ENERGY",
-   "headline": "Enterprise Products files 8-K on up to $2.5385B common-unit ATM program",
-   "take": "Enterprise Products Partners said in an 8-K that under its Sept. 15, 2023 equity distribution agreement it may sell common units with an aggregate offering price of up to $2,538,500,000 through its managers, in brokers' transactions on the NYSE at market prices, block transactions or as agreed. The units would be issued under Form S-3 No. 333-298496, with a prospectus supplement to be filed Dec. 11, 2026. AlphaGen read: the filing refreshes the program's registration; it does not say any units have been sold.",
-   "source_name": "SEC EDGAR, Enterprise Products Partners L.P. Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1061219/000119312526494571/0001193125-26-494571.txt",
-   "ticker": "NYSE:EPD",
-   "checked": "2026-12-12T11:38:27Z"
-  },
-  {
-   "id": "2026-12-12-jci-blackwell-to-retire-at-mar-3-2027-agm",
-   "time": "2026-12-12T12:04:27Z",
-   "tag": "EQUITIES",
-   "headline": "Johnson Controls director Jean Blackwell to retire at Mar. 3, 2027 meeting",
-   "take": "Johnson Controls International said in an 8-K that director Jean Blackwell notified the board on Dec. 9 that she will not seek re-election and will retire at the 2027 Annual General Meeting, scheduled for Mar. 3, 2027. The filing says her decision was not due to any disagreement with the company on operations, policies or practices. AlphaGen read: a scheduled board departure with no stated dispute, so the filing carries little read-through.",
-   "source_name": "SEC EDGAR, Johnson Controls International plc Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/833444/000083344426000141/0000833444-26-000141.txt",
-   "ticker": "NYSE:JCI",
-   "checked": "2026-12-12T11:38:27Z"
   }
  ]
 }
