@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-30T11:39:05Z",
+ "updated": "2026-12-30T12:44:25Z",
  "items": [
+  {
+   "id": "2026-12-30-bls-nov-cpi-airline-fares-plus-29p7-yoy-flat-month",
+   "time": "2026-12-30T12:45:25Z",
+   "tag": "MACRO",
+   "headline": "BLS: November CPI airline fares up 29.7% on year, unchanged on the month",
+   "take": "BLS's November CPI (released Dec. 10) showed the airline fares index unchanged in November and up 29.7% over the 12 months, the largest 12-month gain BLS named among the notable core increases. Recreation rose 4.3% and education 3.8% over the same period, while the all-items index rose 3.7%. AlphaGen read: airline fares rose roughly eight times as fast as the overall index over the year (29.7 vs. 3.7), even though they were flat in the latest month.",
+   "source_name": "BLS",
+   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+   "checked": "2026-12-30T12:44:25Z"
+  },
+  {
+   "id": "2026-12-30-bls-nov-cpi-lodging-away-4p3-mv-insurance-0p8-furnishings-0p7",
+   "time": "2026-12-30T12:56:25Z",
+   "tag": "MACRO",
+   "headline": "BLS: November CPI lodging away from home up 4.3% on the month; auto insurance 0.8%",
+   "take": "In the Dec. 10 CPI release, BLS reported the lodging away from home index rose 4.3% in November after rising 0.6% in October. The motor vehicle insurance index rose 0.8% and household furnishings and operations rose 0.7% (after 0.2% in October), while the index for all items less food and energy rose 0.2%. AlphaGen read: lodging's 4.3% jump was the largest monthly move among the core components BLS cited, but the shelter index as a whole rose 0.4%.",
+   "source_name": "BLS",
+   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+   "checked": "2026-12-30T12:44:25Z"
+  },
+  {
+   "id": "2026-12-30-bls-nov-cpi-w-3p6-c-cpi-u-3p5-vs-cpi-u-3p7-yoy",
+   "time": "2026-12-30T13:07:25Z",
+   "tag": "MACRO",
+   "headline": "BLS: November CPI-U up 3.7% on year; CPI-W 3.6% and chained CPI 3.5%",
+   "take": "BLS reported that for the 12 months ended November the CPI-U rose 3.7% to an index level of 336.040 (1982-84=100), the CPI-W rose 3.6% to 328.896 and the Chained CPI-U rose 3.5%. Before seasonal adjustment, the CPI-U fell 0.4% in the month and the CPI-W fell 0.7%. AlphaGen read: the chained measure ran 0.2 percentage points below the CPI-U.",
+   "source_name": "BLS",
+   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+   "checked": "2026-12-30T12:44:25Z"
+  },
+  {
+   "id": "2026-12-30-bls-nov-cpi-recreation-4p3-education-3p8-medical-1p6-vs-shelter-3p7",
+   "time": "2026-12-30T13:18:25Z",
+   "tag": "MACRO",
+   "headline": "BLS: November CPI shows recreation up 4.3% on year, medical care just 1.6%",
+   "take": "Among the notable 12-month increases BLS listed in its November CPI, recreation rose 4.3%, education 3.8%, shelter 3.7% and medical care 1.6%; the index for all items less food and energy rose 2.9%. Medical care was unchanged in November, with prescription drugs up 0.3% and hospital services unchanged. AlphaGen read: medical care ran 1.3 percentage points below the 2.9% core pace.",
+   "source_name": "BLS",
+   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+   "checked": "2026-12-30T12:44:25Z"
+  },
+  {
+   "id": "2026-12-30-bls-nov-ppi-trade-margins-plus-0p8-transport-warehousing-plus-0p9",
+   "time": "2026-12-30T13:29:25Z",
+   "tag": "MACRO",
+   "headline": "BLS: November PPI final demand services up 0.5%, transportation and warehousing 0.9%",
+   "take": "BLS's November PPI (released Dec. 15) showed final demand services up 0.5% after a 0.2% decline in October, with trade margins up 0.8% and transportation and warehousing up 0.9%. Margins for fuels and lubricants retailing rose 27.4% and accounted for over 40% of the services increase; machinery and equipment wholesaling margins fell 2.0%. AlphaGen read: fuel-retail margins alone drove more than 40% of the services increase, so the broad-based gain was less even than the 0.5% headline suggests.",
+   "source_name": "BLS",
+   "source_url": "https://www.bls.gov/news.release/ppi.nr0.htm",
+   "checked": "2026-12-30T12:44:25Z"
+  },
   {
    "id": "2026-12-30-bls-nov-health-care-jobs-plus-17k-vs-30k-average",
    "time": "2026-12-30T11:42:05Z",
@@ -5026,56 +5076,6 @@
    "source_name": "BLS, Consumer Price Index (Nov 2026)",
    "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
    "checked": "2026-12-12T14:44:32Z"
-  },
-  {
-   "id": "2026-12-12-fred-10y-2y-spread-0p14-dec11-from-0p22-dec4",
-   "time": "2026-12-12T15:16:32Z",
-   "tag": "RATES",
-   "headline": "FRED: 10-year minus 2-year Treasury spread 0.14 pt on Dec. 11, from 0.22 on Dec. 4",
-   "take": "FRED's T10Y2Y series shows the 10-year minus 2-year Treasury spread at 0.14 percentage point on Dec. 11, down 0.08 point from 0.22 on Dec. 4. In between it read 0.22 on Dec. 7, 0.18 on Dec. 8, 0.14 on Dec. 9 and 0.15 on Dec. 10. Between Dec. 4 and Dec. 10 the 10-year yield fell from 5.01% to 4.93% while the 2-year moved from 4.79% to 4.78%, which accounts for the narrower spread.",
-   "source_name": "Federal Reserve Bank of St. Louis, FRED (T10Y2Y)",
-   "source_url": "https://fred.stlouisfed.org/series/T10Y2Y",
-   "checked": "2026-12-12T14:44:32Z"
-  },
-  {
-   "id": "2026-12-12-bls-nov-cpi-food-at-home-0p6-after-0p4-and-minus-0p1",
-   "time": "2026-12-12T15:32:32Z",
-   "tag": "MACRO",
-   "headline": "BLS: Nov grocery prices +0.6% after +0.4% in Oct and -0.1% in Sept; food +3.4% yoy",
-   "take": "BLS's November CPI shows the food at home index rose 0.6 percent, following 0.4 percent in October and a 0.1 percent decline in September, and is up 3.1 percent over 12 months. The overall food index rose 0.5 percent in both October and November and is up 3.4 percent over the year, while food away from home rose 0.3 percent on the month and 3.9 percent over 12 months. On a 12-month basis, restaurant prices are rising faster than grocery prices.",
-   "source_name": "BLS, Consumer Price Index (Nov 2026)",
-   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-   "checked": "2026-12-12T14:44:32Z"
-  },
-  {
-   "id": "2026-12-12-bls-nov-avg-hourly-earnings-38p10-up-8c-3p0-yoy",
-   "time": "2026-12-12T13:45:35Z",
-   "tag": "MACRO",
-   "headline": "November average hourly earnings rose 0.2% to $38.10, up 3.0% in 12 months",
-   "take": "BLS reported average hourly earnings for all private nonfarm employees rose 8 cents, or 0.2 percent, to $38.10 in November, and have increased 3.0 percent over the past 12 months. Production and nonsupervisory employees' hourly earnings also rose 8 cents, or 0.2 percent, to $32.86. Wage growth of 3.0 percent over 12 months is the pay figure to compare with the CPI inflation rate BLS reported separately this week.",
-   "source_name": "BLS, Employment Situation (Nov 2026)",
-   "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
-   "checked": "2026-12-12T13:43:35Z"
-  },
-  {
-   "id": "2026-12-12-bls-nov-participation-61p8-emp-pop-59p3-unchanged-since-january",
-   "time": "2026-12-12T13:53:35Z",
-   "tag": "MACRO",
-   "headline": "Labor force participation 61.8%, employment-population ratio 59.3% in November",
-   "take": "BLS said the labor force participation rate changed little at 61.8 percent in November and the employment-population ratio was unchanged at 59.3 percent; both have shown little net change since January. The number of people not in the labor force who currently want a job fell by 547,000 to 5.5 million, and discouraged workers fell by 120,000 to 328,000. With participation little changed, the 4.0 percent unemployment rate was not reflecting a shift in labor force participation this month.",
-   "source_name": "BLS, Employment Situation (Nov 2026)",
-   "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
-   "checked": "2026-12-12T13:43:35Z"
-  },
-  {
-   "id": "2026-12-12-bls-nov-long-term-unemployed-1p9m-28p0pct-short-term-down-253k",
-   "time": "2026-12-12T14:01:35Z",
-   "tag": "MACRO",
-   "headline": "Long-term unemployed 1.9M, 28.0% of jobless; under-5-week group down 253,000",
-   "take": "BLS reported the number of long-term unemployed (jobless 27 weeks or more) changed little in November at 1.9 million and accounted for 28.0 percent of all unemployed people. The number jobless less than 5 weeks declined by 253,000 to 1.9 million and is down 623,000 over the year. A larger share of the unemployed in long spells is a signal analysts watch for how hard it is to find work, separate from the headline rate.",
-   "source_name": "BLS, Employment Situation (Nov 2026)",
-   "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
-   "checked": "2026-12-12T13:43:35Z"
   }
  ]
 }
