@@ -1,6 +1,76 @@
 {
- "updated": "2026-12-30T18:38:21Z",
+ "updated": "2026-12-30T19:43:55Z",
  "items": [
+  {
+   "id": "2026-12-30-brent-wti-dec29",
+   "time": "2026-12-30T19:43:55Z",
+   "tag": "COMMODITIES",
+   "headline": "FRED: Brent $88.09 and WTI $80.90 a barrel on Dec. 29, both down since Dec. 22",
+   "take": "Brent crude was $88.09 a barrel on Dec. 29, down $4.96 from $93.05 on Dec. 22; WTI was $80.90, down $5.74 from $86.64. AlphaGen read: the Brent-WTI gap widened to $7.19 from $6.41.",
+   "source_name": "EIA via FRED",
+   "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+   "checked": "2026-12-30T19:43:55Z"
+  },
+  {
+   "id": "2026-12-30-henry-hub-2p62-dec29",
+   "time": "2026-12-30T19:50:55Z",
+   "tag": "ENERGY",
+   "headline": "FRED: Henry Hub spot gas $2.62/MMBtu on Dec. 29, from $3.55 on Dec. 16",
+   "take": "Henry Hub natural gas spot was $2.62 per million Btu on Dec. 29, down $0.93 from $3.55 on Dec. 16, a 26.2% decline. AlphaGen read: spot gas has dropped sharply across the second half of December.",
+   "source_name": "EIA via FRED",
+   "source_url": "https://fred.stlouisfed.org/series/DHHNGSP",
+   "checked": "2026-12-30T19:43:55Z"
+  },
+  {
+   "id": "2026-12-30-fred-bbb-bb-spreads-dec29",
+   "time": "2026-12-30T19:57:55Z",
+   "tag": "CREDIT",
+   "headline": "FRED: BBB bond spread 1.21 pts, BB 2.04 on Dec. 29; BB down 35 bp since Dec. 16",
+   "take": "ICE BofA option-adjusted spreads were 1.21 percentage points for BBB bonds and 2.04 for BB bonds on Dec. 29. BBB was 1.29 on Dec. 16 (down 8 bp) and BB was 2.39 (down 35 bp). AlphaGen read: the tightening was larger in the lower-rated BB tier.",
+   "source_name": "ICE Data Indices via FRED",
+   "source_url": "https://fred.stlouisfed.org/series/BAMLH0A1HYBB",
+   "checked": "2026-12-30T19:43:55Z"
+  },
+  {
+   "id": "2026-12-30-fred-dollar-index-125p37-dec24",
+   "time": "2026-12-30T20:04:55Z",
+   "tag": "FX",
+   "headline": "FRED: Broad dollar index 125.3748 on Dec. 24, lowest in readings since Dec. 14",
+   "take": "The Federal Reserve's nominal broad dollar index was 125.3748 on Dec. 24, down 0.1997 from 125.5745 on Dec. 14 and the lowest of the nine daily readings in that span. On the same date the pound was $1.2801 and the yuan 6.6785 per dollar. AlphaGen read: the broad measure drifted lower into the holiday.",
+   "source_name": "Federal Reserve Board via FRED",
+   "source_url": "https://fred.stlouisfed.org/series/DTWEXBGS",
+   "checked": "2026-12-30T19:43:55Z"
+  },
+  {
+   "id": "2026-12-30-fred-3m-bill-4p50-dec28",
+   "time": "2026-12-30T20:11:55Z",
+   "tag": "RATES",
+   "headline": "FRED: 3-month Treasury yield 4.50% on Dec. 28, up 11 bp since Dec. 15",
+   "take": "The 3-month constant-maturity Treasury yield was 4.50% on Dec. 28, up 4 bp from 4.46% on Dec. 24 and 11 bp from 4.39% on Dec. 15. AlphaGen read: the front end has moved higher through the month while the Fed's target range stayed at 4.00% to 4.25%.",
+   "source_name": "Board of Governors of the Federal Reserve System via FRED",
+   "source_url": "https://fred.stlouisfed.org/series/DGS3MO",
+   "checked": "2026-12-30T19:43:55Z"
+  },
+  {
+   "id": "2026-12-30-fred-effective-fed-funds-4p14-dec28",
+   "time": "2026-12-30T20:18:55Z",
+   "tag": "FED",
+   "headline": "FRED: Effective fed funds rate 4.14% on Dec. 28, inside the 4.00%-4.25% target range",
+   "take": "The effective federal funds rate was 4.14% on Dec. 28, unchanged in daily readings from Dec. 20, and the target range was 4.00% to 4.25% on Dec. 30. AlphaGen read: the rate sits 11 bp below the top of the range.",
+   "source_name": "Federal Reserve Bank of New York via FRED",
+   "source_url": "https://fred.stlouisfed.org/series/DFF",
+   "checked": "2026-12-30T19:43:55Z"
+  },
+  {
+   "id": "2026-12-30-fred-oecd-japan-10y-2p64-nov",
+   "time": "2026-12-30T20:25:55Z",
+   "tag": "GLOBAL",
+   "headline": "OECD via FRED: Japan 10-year yield averaged 2.64% in November, from 3.05% in Sept.",
+   "take": "Japan's long-term government bond yield averaged 2.64% in November, down 41 bp from 3.05% in September and from 2.755% in October. Germany's averaged 3.30%. AlphaGen read: Japan's yield was 66 bp below Germany's in November.",
+   "source_name": "OECD via FRED",
+   "source_url": "https://fred.stlouisfed.org/series/IRLTLT01JPM156N",
+   "checked": "2026-12-30T19:43:55Z"
+  },
   {
    "id": "2026-12-30-eia-hormuz-bypass-pipeline-shipments-5p5m-bpd-march-nov-vs-2p4m-2025",
    "time": "2026-12-30T18:40:21Z",
@@ -5001,76 +5071,6 @@
    "source_name": "BEA via Federal Reserve Bank of St. Louis (FRED), PCE Excluding Food and Energy",
    "source_url": "https://fred.stlouisfed.org/series/PCEPILFE",
    "checked": "2026-12-12T22:39:11Z"
-  },
-  {
-   "id": "2026-12-12-fred-3-month-bill-436-dec10-22bp-above-effective-fed-funds",
-   "time": "2026-12-12T23:21:00Z",
-   "tag": "RATES",
-   "headline": "FRED: 3-month Treasury yield 4.36% on Dec. 10, 22bp above effective fed funds rate",
-   "take": "The 3-month constant-maturity Treasury yield was 4.36% on Dec. 10, from 4.38% on Dec. 9, while the effective federal funds rate was 4.14% on Dec. 10, per FRED. AlphaGen computes the bill yield at 22bp above the effective rate and 11bp above the 4.25% top of the Fed's target range. Short bills are yielding more than the overnight policy rate.",
-   "source_name": "Federal Reserve Bank of St. Louis (FRED), 3-Month Treasury Constant Maturity",
-   "source_url": "https://fred.stlouisfed.org/series/DGS3MO",
-   "checked": "2026-12-12T22:39:11Z"
-  },
-  {
-   "id": "2026-12-12-cftc-gold-managed-money-net-long-92294-dec1-down-9117",
-   "time": "2026-12-12T21:46:29Z",
-   "tag": "COMMODITIES",
-   "headline": "CFTC: gold managed-money net long 92,294 contracts on Dec. 1, down 9,117 in a week",
-   "take": "In the CFTC's Dec. 1 report, managed-money traders held 120,824 long and 28,530 short COMEX gold contracts (100 troy oz), changes of -2,058 and +7,059 from Nov. 24; open interest was 349,733. AlphaGen computes net long at 92,294 versus 101,411 a week earlier. The shift came mostly from added shorts rather than long liquidation.",
-   "source_name": "CFTC",
-   "source_url": "https://www.cftc.gov/files/dea/cotarchives/2026/futures/other_sf120126.htm",
-   "checked": "2026-12-12T21:44:29Z"
-  },
-  {
-   "id": "2026-12-12-cftc-copper-managed-money-net-long-18341-dec1-down-5240",
-   "time": "2026-12-12T21:58:29Z",
-   "tag": "COMMODITIES",
-   "headline": "CFTC: copper managed-money net long 18,341 contracts on Dec. 1, down 5,240",
-   "take": "CFTC data as of Dec. 1 show managed-money traders with 43,281 long (-4,179) and 24,940 short (+1,061) COMEX copper contracts (25,000 lb); open interest was 287,487 and managed-money spreading 40,973 (+3,521). AlphaGen computes net long at 18,341 versus 23,581 on Nov. 24. Both fewer longs and more shorts drove the decline.",
-   "source_name": "CFTC",
-   "source_url": "https://www.cftc.gov/files/dea/cotarchives/2026/futures/other_sf120126.htm",
-   "checked": "2026-12-12T21:44:29Z"
-  },
-  {
-   "id": "2026-12-12-cftc-platinum-palladium-managed-money-net-short-dec1",
-   "time": "2026-12-12T22:10:29Z",
-   "tag": "COMMODITIES",
-   "headline": "CFTC: managed money net short in platinum (6,011) and palladium (17,458) on Dec. 1",
-   "take": "CFTC data as of Dec. 1 show managed money at 18,168 long (-1,913) and 24,179 short (+1,044) in NYMEX platinum, and 4,595 long (-612) and 22,053 short (+432) in palladium. AlphaGen computes net short positions of 6,011 in platinum, from 3,054 a week earlier, and 17,458 in palladium, from 16,414. Platinum open interest was 108,726 contracts and palladium 28,620.",
-   "source_name": "CFTC",
-   "source_url": "https://www.cftc.gov/files/dea/cotarchives/2026/futures/other_sf120126.htm",
-   "checked": "2026-12-12T21:44:29Z"
-  },
-  {
-   "id": "2026-12-12-cftc-silver-managed-money-net-short-1137-dec1",
-   "time": "2026-12-12T22:22:29Z",
-   "tag": "COMMODITIES",
-   "headline": "CFTC: silver managed-money net short 1,137 contracts on Dec. 1, from 915",
-   "take": "CFTC data as of Dec. 1 show managed money at 16,514 long (+939) and 17,651 short (+1,161) in COMEX silver (5,000 troy oz), with open interest of 107,794 contracts. AlphaGen computes a net short of 1,137 versus 915 on Nov. 24, so shorts were already ahead a week earlier. Managed-money spreading fell 344 to 12,577.",
-   "source_name": "CFTC",
-   "source_url": "https://www.cftc.gov/files/dea/cotarchives/2026/futures/other_sf120126.htm",
-   "checked": "2026-12-12T21:44:29Z"
-  },
-  {
-   "id": "2026-12-12-ppi-nov-due-oct-final-demand-65",
-   "time": "2026-12-12T20:43:40Z",
-   "tag": "MACRO",
-   "headline": "BLS PPI due Dec. 15; October final demand rose 0.3%, 6.5% over 12 months",
-   "take": "The Producer Price Index for final demand rose 0.3% in October (seasonally adjusted) after 1.4% in September, and was up 6.5% over the 12 months ended in October, the largest 12-month rise since 7.4% in November 2022, BLS reported on Nov. 13. The November PPI is scheduled for Monday, Dec. 15, at 8:30 a.m. ET. AlphaGen read: the October base is the benchmark against which the next print will be judged.",
-   "source_name": "U.S. Bureau of Labor Statistics",
-   "source_url": "https://www.bls.gov/news.release/ppi.nr0.htm",
-   "checked": "2026-12-12T20:38:40Z"
-  },
-  {
-   "id": "2026-12-12-ppi-oct-core-excl-food-energy-trade-49",
-   "time": "2026-12-12T20:53:40Z",
-   "tag": "MACRO",
-   "headline": "BLS: October PPI excluding food, energy and trade services up 0.5%, 4.9% in 12 months",
-   "take": "BLS said final demand less foods, energy, and trade services rose 0.5% in October, the same as in September, and advanced 4.9% for the 12 months ended in October. The measure was 3.5% a year earlier, per BLS Table A for October 2025. AlphaGen read: the underlying gauge rose 1.4 points over the year, so the 12-month pace is not only an energy story.",
-   "source_name": "U.S. Bureau of Labor Statistics",
-   "source_url": "https://www.bls.gov/news.release/ppi.nr0.htm",
-   "checked": "2026-12-12T20:38:40Z"
   }
  ]
 }
