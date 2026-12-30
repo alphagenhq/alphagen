@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-30T13:38:42Z",
+ "updated": "2026-12-30T14:39:15Z",
  "items": [
+  {
+   "id": "2026-12-30-bls-nov-discouraged-workers-down-120k-to-328k-marginally-attached-1p5m",
+   "time": "2026-12-30T14:44:00Z",
+   "tag": "MACRO",
+   "headline": "BLS: November discouraged workers fell 120,000 to 328,000; 5.5M want a job",
+   "take": "BLS's November jobs report (released Dec. 4) said the number of people not in the labor force who want a job decreased by 547,000 to 5.5 million. The marginally attached were little changed at 1.5 million, while discouraged workers, who believe no jobs are available for them, decreased by 120,000 to 328,000. AlphaGen read: the pool of people on the sidelines shrank in the household survey even as establishment payrolls were -6,000.",
+   "source_name": "BLS",
+   "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+   "checked": "2026-12-30T14:39:15Z"
+  },
+  {
+   "id": "2026-12-30-bls-nov-jobless-rates-men-3p7-women-3p6-teens-13p5-hispanic-4p5",
+   "time": "2026-12-30T14:58:00Z",
+   "tag": "MACRO",
+   "headline": "BLS: November jobless rates: men 3.7%, women 3.6%, teens 13.5%, Hispanic 4.5%",
+   "take": "BLS's November jobs report (released Dec. 4) put the unemployment rate at 4.0%, with 6.9 million unemployed. By group, the rates were 3.7% for adult men, 3.6% for adult women, 13.5% for teenagers and 4.5% for Hispanic workers, each showing little or no change over the month. AlphaGen read: the overall rate sits below the 4.5% of a year earlier, and teenagers had the highest rate among the groups BLS lists in the summary.",
+   "source_name": "BLS",
+   "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+   "checked": "2026-12-30T14:39:15Z"
+  },
+  {
+   "id": "2026-12-30-bls-nov-ppi-loan-services-plus-5p4-intermediate-services-plus-1p0",
+   "time": "2026-12-30T15:12:00Z",
+   "tag": "MACRO",
+   "headline": "BLS: November PPI loan services up 5.4%, driving rise in intermediate services",
+   "take": "BLS's November Producer Price Index (released Dec. 15) said prices for services for intermediate demand rose 1.0%, with loan services (partial) up 5.4% and accounting for 20% of the advance. Trade services for intermediate demand rose 1.5% and transportation and warehousing services 0.8%. AlphaGen read: the pickup in upstream services prices was led by financial services rather than freight.",
+   "source_name": "BLS",
+   "source_url": "https://www.bls.gov/news.release/ppi.nr0.htm",
+   "checked": "2026-12-30T14:39:15Z"
+  },
+  {
+   "id": "2026-12-30-bls-nov-ppi-unprocessed-energy-materials-minus-10p8-yoy-plus-11p2",
+   "time": "2026-12-30T15:26:00Z",
+   "tag": "MACRO",
+   "headline": "BLS: November PPI unprocessed energy materials -10.8%; unprocessed goods +11.2% y/y",
+   "take": "BLS's November Producer Price Index (released Dec. 15) showed unprocessed goods for intermediate demand down 6.2% on the month, with unprocessed energy materials down 10.8%, foodstuffs and feedstuffs down 4.9% and nonfood materials less energy down 2.0%. Over 12 months, unprocessed goods were still up 11.2%. AlphaGen read: the monthly drop in energy inputs came against a 12-month gain that remained in double digits.",
+   "source_name": "BLS",
+   "source_url": "https://www.bls.gov/news.release/ppi.nr0.htm",
+   "checked": "2026-12-30T14:39:15Z"
+  },
   {
    "id": "2026-12-30-bls-nov-lfpr-61p8-part-time-economic-4p5m-down-384k",
    "time": "2026-12-30T13:41:00Z",
@@ -5035,47 +5075,6 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603926000077/0001156039-26-000077.txt",
    "ticker": "NYSE:ELV",
    "checked": "2026-12-12T16:38:36Z"
-  },
-  {
-   "id": "2026-12-12-schw-board-expands-13-to-14-elects-stephen-klar-audit-committee",
-   "time": "2026-12-12T17:02:36Z",
-   "tag": "EQUITIES",
-   "headline": "Schwab expands board from 13 to 14 directors, elects ex-Wellington president Klar",
-   "take": "Charles Schwab's 8-K says the board approved an increase in its size from 13 to 14 directors on Dec. 10 and elected Stephen Klar to fill the vacancy, effective immediately, with a term expiring at the 2027 annual meeting and a seat on the Audit Committee. Klar was President of Wellington Management from 2021 to June 2026 and the board determined he is independent under NYSE standards. He also joins the board and audit committee of Charles Schwab Bank, SSB.",
-   "source_name": "SEC EDGAR, Charles Schwab Form 8-K (Item 5.02)",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/316709/000119312526493280/0001193125-26-493280.txt",
-   "ticker": "NYSE:SCHW",
-   "checked": "2026-12-12T16:38:36Z"
-  },
-  {
-   "id": "2026-12-12-fred-curve-10y-down-8bp-vs-2y-down-1bp-dec4-to-dec10",
-   "time": "2026-12-12T17:14:36Z",
-   "tag": "RATES",
-   "headline": "FRED: 10-year yield fell 8bp from Dec. 4 to Dec. 10 while 2-year slipped 1bp",
-   "take": "FRED shows the 10-year Treasury constant-maturity yield at 4.93% on Dec. 10 versus 5.01% on Dec. 4 (-8bp), while the 2-year was 4.78% versus 4.79% (-1bp). The 10-year minus 2-year spread was 0.14 point on Dec. 11, down from 0.22 on Dec. 7. AlphaGen read: over this window the move was concentrated in longer maturities rather than the front end.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis (DGS10, DGS2, T10Y2Y)",
-   "source_url": "https://fred.stlouisfed.org/series/DGS10",
-   "checked": "2026-12-12T16:38:36Z"
-  },
-  {
-   "id": "2026-12-12-bls-nov-jobs-sept-revised-to-3k-oct-144k-78k-lower",
-   "time": "2026-12-12T15:40:28Z",
-   "tag": "MACRO",
-   "headline": "BLS: Sept payrolls revised to +3,000, Oct to +144,000; two months 78,000 lower",
-   "take": "BLS revised September nonfarm payroll growth down by 57,000, from +60,000 to +3,000, and October down by 21,000, from +165,000 to +144,000. With those revisions, September and October combined are 78,000 lower than previously reported. November's first estimate is -6,000. AlphaGen read: most of the downward revision came from September.",
-   "source_name": "BLS, Employment Situation (Nov 2026)",
-   "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
-   "checked": "2026-12-12T15:38:28Z"
-  },
-  {
-   "id": "2026-12-12-bls-nov-financial-activities-down-129k-since-may-2025-peak",
-   "time": "2026-12-12T15:48:28Z",
-   "tag": "MACRO",
-   "headline": "BLS: Financial activities jobs down 129,000 since May 2025 peak; credit -6,000 in Nov",
-   "take": "BLS says employment in financial activities changed little in November (-5,000), with credit intermediation and related activities losing 6,000 jobs. Employment in financial activities is down 129,000 since reaching a peak in May 2025. AlphaGen read: the decline in finance jobs spans more than a single month.",
-   "source_name": "BLS, Employment Situation (Nov 2026)",
-   "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
-   "checked": "2026-12-12T15:38:28Z"
   }
  ]
 }
