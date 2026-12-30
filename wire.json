@@ -1,6 +1,68 @@
 {
-  "updated": "2026-12-30T22:43:28Z",
+  "updated": "2026-12-30T23:44:24Z",
   "items": [
+    {
+      "id": "2026-12-30-fred-gdpnow-q4-0p78",
+      "time": "2026-12-31T00:26:24Z",
+      "tag": "MACRO",
+      "headline": "FRED: Atlanta Fed GDPNow Q4 estimate 0.78%, from 3.27% for Q3",
+      "take": "FRED's Atlanta Fed GDPNow series shows a Q4 2026 estimate of 0.7758%, versus 3.2721% for Q3 and 1.5400% for Q2. AlphaGen's Dec. 18 Wire item cited a Q4 reading of 1.47%, so the latest value is 0.69 point lower. AlphaGen read: GDPNow is a model-based tracking estimate, not an official forecast, and it moves with each data release.",
+      "source_name": "FRED, Federal Reserve Bank of St. Louis (Atlanta Fed GDPNow)",
+      "source_url": "https://fred.stlouisfed.org/series/GDPNOW",
+      "checked": "2026-12-30T23:44:24Z"
+    },
+    {
+      "id": "2026-12-30-fred-fed-funds-vs-ecb-deposit-rate",
+      "time": "2026-12-31T00:18:24Z",
+      "tag": "GLOBAL",
+      "headline": "FRED: Fed funds 4.14% sits 139 bp above ECB deposit rate of 2.75%",
+      "take": "FRED shows the effective federal funds rate at 4.14% on Dec. 29 and the European Central Bank's deposit facility rate at 2.75% on Dec. 29, a gap of 139 basis points. The 2-year Treasury yield was 4.85% on Dec. 28, 71 bp above the 4.14% effective rate that day. AlphaGen read: the 2-year yield sits above the current policy rate, per FRED data.",
+      "source_name": "FRED, Federal Reserve Bank of St. Louis",
+      "source_url": "https://fred.stlouisfed.org/series/ECBDFR",
+      "checked": "2026-12-30T23:44:24Z"
+    },
+    {
+      "id": "2026-12-30-fred-30y-10y-gap-0p39-dec29",
+      "time": "2026-12-31T00:10:24Z",
+      "tag": "RATES",
+      "headline": "FRED: 30-year/10-year Treasury gap 39 bp on Dec. 29, same as Dec. 21",
+      "take": "FRED shows the 30-year Treasury yield at 5.46% and the 10-year at 5.07% on Dec. 29, a 39 basis point gap. On Dec. 21 the yields were 5.41% and 5.02%, also 39 bp apart; the gap was 40 bp on Dec. 28. AlphaGen read: both yields rose 5 bp over the period with no change in the gap.",
+      "source_name": "FRED, Federal Reserve Bank of St. Louis",
+      "source_url": "https://fred.stlouisfed.org/series/DGS30",
+      "checked": "2026-12-30T23:44:24Z"
+    },
+    {
+      "id": "2026-12-30-fred-brent-wti-gap-7p19-dec29",
+      "time": "2026-12-31T00:02:24Z",
+      "tag": "COMMODITIES",
+      "headline": "FRED: Brent-WTI gap $7.19 on Dec. 29, up from $6.21 on Dec. 23",
+      "take": "FRED shows Brent at $88.09 and WTI at $80.90 a barrel on Dec. 29, a gap of $7.19, up from $6.21 on Dec. 23, $6.93 on Dec. 24 and below $7.54 on Dec. 21. Brent was $88.09 against $90.23 on Dec. 23, while WTI fell to $80.90 from $84.02. AlphaGen read: the gap widened by 98 cents over those readings because Brent fell less than WTI.",
+      "source_name": "FRED, Federal Reserve Bank of St. Louis (EIA data)",
+      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "checked": "2026-12-30T23:44:24Z"
+    },
+    {
+      "id": "2026-12-30-fiserv-8k-gelb-chief-operating-officer",
+      "time": "2026-12-30T23:54:24Z",
+      "tag": "EQUITIES",
+      "headline": "Fiserv 8-K: Andrew Gelb appointed Chief Operating Officer effective Jan. 1",
+      "take": "Fiserv reported in an 8-K (Item 5.02) that Andrew Gelb, 56, was appointed Chief Operating Officer on Dec. 22, 2026, effective Jan. 1, 2027. He is currently Executive Vice President, Co-Head of Financial Solutions, a role held since July 2026, and joined First Data Corporation in 2014; Fiserv acquired First Data in 2019. AlphaGen read: the filing describes an internal appointment and discloses no compensation terms.",
+      "source_name": "SEC EDGAR, FISV Form 8-K",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/798354/000119312526515218/0001193125-26-515218-index.htm",
+      "ticker": "NASDAQ:FISV",
+      "checked": "2026-12-30T23:44:24Z"
+    },
+    {
+      "id": "2026-12-30-gpc-credit-facility-8th-amendment-motion-separation",
+      "time": "2026-12-30T23:46:24Z",
+      "tag": "DEALS",
+      "headline": "Genuine Parts 8-K: revolver to fall to $1.5B from $2.0B on Global Industrial separation",
+      "take": "Genuine Parts filed an 8-K (Item 1.01) on Dec. 30 reporting Amendment No. 8 to its syndicated credit facility, dated Dec. 28, 2026, whose primary purpose is to permit the planned separation of its Global Industrial business into an independent, publicly traded company. On consummation of the separation, aggregate revolving commitments are automatically and permanently reduced from $2.0 billion to $1.5 billion, and the company may incur short-term term loans of no more than 30 days' maturity, not exceeding $1.75 billion outstanding at any time, subject to a liquidity condition. AlphaGen read: the amendment is financing groundwork for the separation, not the separation itself.",
+      "source_name": "SEC EDGAR, GPC Form 8-K",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/40987/000119312526515311/0001193125-26-515311-index.htm",
+      "ticker": "NYSE:GPC",
+      "checked": "2026-12-30T23:44:24Z"
+    },
     {
       "id": "2026-12-30-fred-ig-spread-0p96-dec29",
       "time": "2026-12-30T23:30:28Z",
@@ -5014,66 +5076,6 @@
       "source_name": "U.S. Bureau of Labor Statistics",
       "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
       "checked": "2026-12-13T03:39:13Z"
-    },
-    {
-      "id": "2026-12-12-bls-cpi-energy-index-may-nov-compounded-minus-0p4-vs-13p9-yoy",
-      "time": "2026-12-13T04:05:00Z",
-      "tag": "ENERGY",
-      "headline": "BLS: CPI energy May-Nov changes compound to -0.4%, still +13.9% y/y",
-      "take": "BLS reported monthly seasonally adjusted energy index changes of +3.9, -5.7, -1.5, +2.1, +5.2, +0.7 and -4.6 percent for May through November 2026. Compounded by AlphaGen, those seven months net to about -0.4 percent, while the index remained up 13.9 percent over the 12 months ended in November. The year-over-year gain therefore reflects price increases earlier than May.",
-      "source_name": "U.S. Bureau of Labor Statistics",
-      "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-      "checked": "2026-12-13T03:39:13Z"
-    },
-    {
-      "id": "2026-12-12-bls-cpi-shelter-may-nov-compounded-1p9-vs-3p7-yoy",
-      "time": "2026-12-13T04:17:00Z",
-      "tag": "MACRO",
-      "headline": "BLS: CPI shelter May-Nov changes compound to 1.9%; 3.7% y/y",
-      "take": "BLS's November CPI table lists seasonally adjusted shelter changes of 0.3, 0.1, 0.1, 0.3, 0.4, 0.3 and 0.4 percent for May through November. Compounded by AlphaGen, the seven months come to about 1.9 percent, versus a 3.7 percent rise over the 12 months ended in November. Shelter rose 0.4 percent in November after 0.3 percent in October.",
-      "source_name": "U.S. Bureau of Labor Statistics",
-      "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-      "checked": "2026-12-13T03:39:13Z"
-    },
-    {
-      "id": "2026-12-12-bls-cpi-core-services-vs-goods-may-nov-compounded-1p8-vs-0p5",
-      "time": "2026-12-13T04:27:00Z",
-      "tag": "MACRO",
-      "headline": "BLS: CPI core services May-Nov compound to 1.8% vs core goods 0.5%",
-      "take": "BLS's November CPI table shows services less energy services rising 0.3, 0.0, 0.2, 0.3, 0.4, 0.3 and 0.3 percent for May through November, while commodities less food and energy commodities changed -0.1, -0.1, 0.2, 0.1, 0.3, 0.2 and -0.1 percent. Compounded by AlphaGen, that is about 1.8 percent for core services against about 0.5 percent for core goods. Over 12 months the two were up 3.6 percent and 0.7 percent.",
-      "source_name": "U.S. Bureau of Labor Statistics",
-      "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-      "checked": "2026-12-13T03:39:13Z"
-    },
-    {
-      "id": "2026-12-12-fred-germany-10y-yield-3p42-oct-up-51bp-since-march",
-      "time": "2026-12-13T02:43:11Z",
-      "tag": "GLOBAL",
-      "headline": "OECD: German long-term yield 3.42% in October, up 51bp since March",
-      "take": "The OECD's German long-term government bond yield, published by FRED (IRLTLT01DEM156N), averaged 3.42% in October, versus 3.47% in September and 2.91% in March. That is 6bp lower on the month but 51bp higher than in March. AlphaGen read: even after the October dip, euro-area long-term borrowing costs sit well above where they started the spring.",
-      "source_name": "OECD via FRED, Federal Reserve Bank of St. Louis (IRLTLT01DEM156N)",
-      "source_url": "https://fred.stlouisfed.org/series/IRLTLT01DEM156N",
-      "checked": "2026-12-13T02:39:11Z"
-    },
-    {
-      "id": "2026-12-12-fred-uk-germany-10y-gap-1p92-oct-from-1p77-sep",
-      "time": "2026-12-13T02:54:11Z",
-      "tag": "RATES",
-      "headline": "OECD: U.K. long yield 1.92 points above Germany's in October, from 1.77 in September",
-      "take": "Using OECD monthly long-term government bond yields on FRED, the U.K. yield of 5.34% in October was 1.92 percentage points above Germany's 3.42%, versus a gap of 1.77 points in September (5.24% vs. 3.47%). The U.K. yield rose 10bp while Germany's fell 6bp. AlphaGen read: the gap widened because the two moved in opposite directions in the same month.",
-      "source_name": "OECD via FRED, Federal Reserve Bank of St. Louis (IRLTLT01GBM156N, IRLTLT01DEM156N)",
-      "source_url": "https://fred.stlouisfed.org/series/IRLTLT01GBM156N",
-      "checked": "2026-12-13T02:39:11Z"
-    },
-    {
-      "id": "2026-12-12-fred-new-home-months-supply-8p0-oct-from-9p3-sep",
-      "time": "2026-12-13T03:05:11Z",
-      "tag": "HOUSING",
-      "headline": "FRED: months' supply of new houses 8.0 in October, down from 9.3 in September",
-      "take": "FRED's series for the monthly supply of new houses in the U.S. (MSACSR) read 8.0 months in October, versus 9.3 in September, 8.5 in August and 8.5 in June. October was the lowest of the last five readings shown. AlphaGen read: a lower months' supply figure means new homes for sale would take less time to sell at the current pace, though one month's reading can swing.",
-      "source_name": "Federal Reserve Bank of St. Louis (FRED), MSACSR",
-      "source_url": "https://fred.stlouisfed.org/series/MSACSR",
-      "checked": "2026-12-13T02:39:11Z"
     }
   ]
 }
