@@ -1,6 +1,51 @@
 {
- "updated": "2026-12-30T12:44:25Z",
+ "updated": "2026-12-30T17:39:44Z",
  "items": [
+  {
+   "id": "2026-12-30-real-pay-vs-falling-unemployment",
+   "time": "2026-12-30T17:39:44Z",
+   "tag": "MACRO",
+   "title": "Fewer people are unemployed, but real hourly pay is still down: reading November's jobs and price data together",
+   "dek": "The jobless rate is lower than a year ago, yet wage growth of 3.0% trails 3.7% inflation, and payroll growth has stalled.",
+   "key_points": [
+    "BLS: the unemployment rate was 4.0% in November, against 4.5% a year earlier; the number of unemployed was 6.9 million, against 7.8 million.",
+    "BLS: payrolls changed by -6,000 in November, after an average monthly gain of 67,000 over the prior 12 months; September and October were revised down by a combined 78,000.",
+    "BLS: average hourly earnings rose 3.0% over 12 months to $38.10, while the CPI-U rose 3.7%; real average hourly earnings fell 0.7% over the year.",
+    "BLS: real average hourly earnings rose 0.3% in November alone, as earnings rose 0.2% and the CPI-U fell 0.1%."
+   ],
+   "body": [
+    "Three November labor-market facts from BLS point in different directions. The unemployment rate was 4.0 percent, down from 4.5 percent a year earlier, and the number of unemployed people fell from 7.8 million to 6.9 million. Total nonfarm payrolls, however, changed by -6,000 in November, following an average monthly gain of 67,000 over the prior 12 months. And average hourly earnings, at $38.10, were up 3.0 percent over 12 months, below the 3.7 percent rise in the Consumer Price Index.",
+    {
+     "h": "Why unemployment can fall while payrolls stall"
+    },
+    "The two numbers come from different surveys. The unemployment rate is drawn from a survey of households, payrolls from a survey of employers, and BLS notes that labor force participation (61.8 percent) and the employment-population ratio (59.3 percent) have shown little net change since January. A lower unemployment rate with flat payrolls is consistent with a labor force that is not growing, though the two surveys can also simply diverge in a single month. BLS also said the number of people working part time for economic reasons fell by 384,000 to 4.5 million.",
+    "The payroll picture was also weaker after revisions. BLS cut September from +60,000 to +3,000 and October from +165,000 to +144,000. On the revised figures, September through November add up to +141,000, an average of 47,000 a month.",
+    {
+     "h": "Pay versus prices"
+    },
+    "BLS's real earnings release puts the wage and price figures together. From November 2025 to November 2026, real average hourly earnings for all employees decreased 0.7 percent, and real average weekly earnings decreased 0.4 percent because the average workweek rose 0.3 percent. For production and nonsupervisory employees, real hourly earnings were down 0.2 percent over the year.",
+    "November itself was better. Real average hourly earnings rose 0.3 percent from October, because average hourly earnings rose 0.2 percent while the CPI-U fell 0.1 percent. A single month of falling prices does not close a gap that has built up over a year, and the 12-month inflation rate of 3.7 percent is the figure that sets the comparison.",
+    {
+     "h": "What to watch"
+    },
+    "The December Employment Situation is due Friday, Jan. 8, 2027 at 8:30 a.m. ET, and BLS says it will incorporate annual revisions to seasonally adjusted household survey data, so the unemployment and participation figures cited here may be restated. December CPI follows on Jan. 13. For households, the practical point is the gap between pay growth and price growth: compare your own raise with the 3.7 percent inflation rate rather than with the headline unemployment rate."
+   ],
+   "sources": [
+    {
+     "name": "BLS, Employment Situation",
+     "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
+    },
+    {
+     "name": "BLS, Real Earnings",
+     "url": "https://www.bls.gov/news.release/realer.nr0.htm"
+    },
+    {
+     "name": "BLS, Consumer Price Index",
+     "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
+    }
+   ],
+   "checked": "2026-12-30T17:39:44Z"
+  },
   {
    "id": "2026-12-30-morning-brief",
    "time": "2026-12-30T12:44:25Z",
