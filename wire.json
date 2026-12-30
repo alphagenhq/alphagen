@@ -1,6 +1,56 @@
 {
-  "updated": "2026-12-29T23:44:29Z",
+  "updated": "2026-12-30T00:46:26Z",
   "items": [
+    {
+      "id": "2026-12-30-eia-steo-coal-consumption-420mmst-2026-402mmst-2027",
+      "time": "2026-12-30T00:46:00Z",
+      "tag": "ENERGY",
+      "headline": "EIA STEO: U.S. coal use 420 MMst in 2026, 7% below 2025; 402 MMst in 2027",
+      "take": "EIA's December Short-Term Energy Outlook expects coal consumption of 420 million short tons in 2026, 7% less than in 2025 but higher than previously forecast on warmer-than-average summer temperatures. It expects another 4% decline in 2027 to 402 MMst as renewable and nuclear generation rise and winter heating demand falls. AlphaGen read: EIA attributes the 2027 decline to the generation mix and weather rather than to weaker demand overall.",
+      "source_name": "U.S. Energy Information Administration",
+      "source_url": "https://www.eia.gov/outlooks/steo/pdf/steo_full.pdf",
+      "checked": "2026-12-30T00:46:26Z"
+    },
+    {
+      "id": "2026-12-30-eia-steo-generation-shares-solar-7-8-10pct-coal-17-16-15pct",
+      "time": "2026-12-30T00:57:00Z",
+      "tag": "ENERGY",
+      "headline": "EIA STEO: solar share of U.S. power 10% in 2027 vs 7% in 2025; coal 15% vs 17%",
+      "take": "EIA's December STEO shows shares of U.S. electricity generation for 2025, 2026 and 2027: solar 7%, 8%, 10%; wind 11%, 11%, 12%; coal 17%, 16%, 15%; natural gas 40%, 40%, 39%; nuclear 18% in all three years. AlphaGen read: by these shares, solar and wind together gain 4 points from 2025 to 2027 while coal and gas together lose 3.",
+      "source_name": "U.S. Energy Information Administration",
+      "source_url": "https://www.eia.gov/outlooks/steo/pdf/steo_full.pdf",
+      "checked": "2026-12-30T00:46:26Z"
+    },
+    {
+      "id": "2026-12-30-eia-steo-residential-electricity-18-cents-2026-19-cents-2027",
+      "time": "2026-12-30T01:08:00Z",
+      "tag": "MACRO",
+      "headline": "EIA STEO: residential power prices average 18 cents/kWh in 2026, 19 cents in 2027",
+      "take": "EIA's December STEO says nominal residential electricity prices have averaged 18 cents per kWh in 2026, a 5.3% increase from last year, and forecasts a 2.8% rise next year to 19 cents per kWh, citing higher transmission and distribution costs. AlphaGen read: EIA points to delivery costs, not generation, as the source of the forecast increase.",
+      "source_name": "U.S. Energy Information Administration",
+      "source_url": "https://www.eia.gov/outlooks/steo/pdf/steo_full.pdf",
+      "checked": "2026-12-30T00:46:26Z"
+    },
+    {
+      "id": "2026-12-30-eia-steo-global-oil-stocks-build-1p2m-bd-4q26-3p4m-bd-1h27",
+      "time": "2026-12-30T01:19:00Z",
+      "tag": "COMMODITIES",
+      "headline": "EIA STEO: global oil inventories building over 1.2M b/d in Q4, 3.4M b/d in 1H27",
+      "take": "EIA's December STEO estimates global oil inventories are building at more than 1.2 million b/d in the fourth quarter of 2026, and its forecast has inventories building by 3.4 million b/d in the first half of 2027, which it says pushes Brent below $90 per barrel in 2Q27. AlphaGen read: the 2027 figures are EIA's projection, not observed data.",
+      "source_name": "U.S. Energy Information Administration",
+      "source_url": "https://www.eia.gov/outlooks/steo/pdf/steo_full.pdf",
+      "checked": "2026-12-30T00:46:26Z"
+    },
+    {
+      "id": "2026-12-30-eia-steo-henry-hub-3p42-2026-2p91-2027-winter-33pct-lower",
+      "time": "2026-12-30T01:30:00Z",
+      "tag": "ENERGY",
+      "headline": "EIA STEO: Henry Hub averages $3.42 in 2026, $2.91 in 2027; winter spot 33% lower",
+      "take": "EIA's December STEO lists the Henry Hub natural gas price at $3.53 per MMBtu in 2025, $3.42 in 2026 and $2.91 in 2027, and expects the Henry Hub spot price to average 33% less this winter than last winter. By AlphaGen's calculation the 2027 figure is 14.9% below 2026. AlphaGen read: the outlook is for lower gas prices into 2027, as a forecast rather than an observed price.",
+      "source_name": "U.S. Energy Information Administration",
+      "source_url": "https://www.eia.gov/outlooks/steo/pdf/steo_full.pdf",
+      "checked": "2026-12-30T00:46:26Z"
+    },
     {
       "id": "2026-12-29-bea-q3-state-transfer-receipts-up-49-states-sc-12p4-dc-minus-2p6",
       "time": "2026-12-29T23:47:29Z",
@@ -5030,56 +5080,6 @@
       "source_name": "ECB",
       "source_url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
       "checked": "2026-12-12T02:38:38Z"
-    },
-    {
-      "id": "2026-12-12-cook-bank-commitments-to-private-credit-grew-rapidly-through-q2",
-      "time": "2026-12-12T03:24:38Z",
-      "tag": "CREDIT",
-      "headline": "Cook: bank commitments to private equity, BDC and private credit grew rapidly through Q2",
-      "take": "In a Dec. 11 speech, Fed Governor Lisa Cook said the Board's November Financial Stability Report showed bank lending commitments to the private equity, business development company and private credit category continued to grow rapidly through the second quarter. She said this suggested trouble in some private credit vehicles had not constrained growth of the sector overall. AlphaGen read: the Fed is highlighting bank-to-nonbank links as a monitored channel, which is consistent with its added data on that category.",
-      "source_name": "Federal Reserve Board",
-      "source_url": "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm",
-      "checked": "2026-12-12T02:38:38Z"
-    },
-    {
-      "id": "2026-12-11-bls-nov-core-cpi-0p2-after-three-0p3s-2p9-yoy-core-3m-annualized-3p2",
-      "time": "2026-12-12T02:30:00Z",
-      "tag": "MACRO",
-      "headline": "BLS: Nov core CPI +0.2% after three 0.3% gains; 2.9% over 12 months",
-      "take": "BLS said CPI less food and energy rose 0.2% in November after rising 0.3% in each of the three preceding months, and was up 2.9% over the 12 months ending November. Compounding the published, rounded monthly changes from Sep. through Nov. gives about 3.2% annualized (AlphaGen calculation). That three-month pace is above the 2.9% 12-month rate, though the latest monthly gain was the smallest of the three.",
-      "source_name": "BLS",
-      "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-      "checked": "2026-12-12T01:38:58Z"
-    },
-    {
-      "id": "2026-12-11-bls-nov-cpi-airline-fares-unchanged-month-29p7-yoy-recreation-4p3",
-      "time": "2026-12-12T02:22:00Z",
-      "tag": "MACRO",
-      "headline": "BLS: Nov airline fares unchanged on month but +29.7% over 12 months",
-      "take": "BLS said the airline fares index was unchanged in November. Over the last 12 months, airline fares rose 29.7%, recreation 4.3%, education 3.8% and medical care 1.6%, against 2.9% for CPI less food and energy. Airline fares are the largest of the notable 12-month increases BLS lists, ahead of the 2.9% core rate by a wide margin.",
-      "source_name": "BLS",
-      "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-      "checked": "2026-12-12T01:38:58Z"
-    },
-    {
-      "id": "2026-12-11-bls-nov-cpi-medical-care-unchanged-physicians-0p2-rx-0p3-dental-minus-0p4",
-      "time": "2026-12-12T02:13:00Z",
-      "tag": "MACRO",
-      "headline": "BLS: Nov CPI medical care unchanged; prescription drugs +0.3%, dental -0.4%",
-      "take": "BLS said the medical care index was unchanged in November after rising 0.3% in October. Physicians' services rose 0.2% and prescription drugs 0.3%, dental services fell 0.4%, and hospital services were unchanged. Medical care is up 1.6% over 12 months, below the 2.9% core rate.",
-      "source_name": "BLS",
-      "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-      "checked": "2026-12-12T01:38:58Z"
-    },
-    {
-      "id": "2026-12-11-bls-nov-cpi-w-3p6-yoy-index-328p896-c-cpi-u-3p5",
-      "time": "2026-12-12T02:05:00Z",
-      "tag": "MACRO",
-      "headline": "BLS: CPI-W up 3.6% over 12 months, chained CPI 3.5%, vs 3.7% for CPI-U",
-      "take": "BLS said CPI-W rose 3.6% over the 12 months ending November to an index level of 328.896, and fell 0.7% in the month before seasonal adjustment. The chained CPI-U (C-CPI-U) rose 3.5% over 12 months, and CPI-U rose 3.7% to 336.040. The three measures sit within 0.2 percentage point of each other, so the choice of index changes the annual figure only modestly this month.",
-      "source_name": "BLS",
-      "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-      "checked": "2026-12-12T01:38:58Z"
     }
   ]
 }
