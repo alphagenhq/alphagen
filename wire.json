@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-30T03:38:20Z",
+ "updated": "2026-12-30T11:39:05Z",
  "items": [
+  {
+   "id": "2026-12-30-bls-nov-health-care-jobs-plus-17k-vs-30k-average",
+   "time": "2026-12-30T11:42:05Z",
+   "tag": "MACRO",
+   "headline": "BLS: November health care added 17,000 jobs, below its 30,000 12-month average",
+   "take": "BLS's November jobs report (released Dec. 4) showed health care employment up 17,000, slower than the average monthly gain of 30,000 over the prior 12 months; hospitals added 8,000. Total nonfarm payrolls were essentially unchanged at -6,000. AlphaGen read: health care grew at 17,000 against a 30,000 trailing average, a 13,000 shortfall.",
+   "source_name": "BLS",
+   "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+   "checked": "2026-12-30T11:39:05Z"
+  },
+  {
+   "id": "2026-12-30-bls-nov-unemployed-6p9m-vs-7p8m-year-ago-rate-4p0-vs-4p5",
+   "time": "2026-12-30T11:53:05Z",
+   "tag": "MACRO",
+   "headline": "BLS: unemployed 6.9M in November vs 7.8M a year earlier; rate 4.0% vs 4.5%",
+   "take": "BLS reported the unemployment rate at 4.0% and the number of unemployed at 6.9 million in November (release of Dec. 4), both lower than a year earlier, when the rate was 4.5% and unemployment was 7.8 million. That is 0.9 million fewer unemployed and a 0.5-point lower rate. AlphaGen read: the lower jobless count sits alongside payrolls of -6,000 for the month, so the two surveys are telling different stories.",
+   "source_name": "BLS",
+   "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+   "checked": "2026-12-30T11:39:05Z"
+  },
+  {
+   "id": "2026-12-30-bls-nov-cpi-food-away-3p9-fruits-veg-6p7-yoy",
+   "time": "2026-12-30T12:04:05Z",
+   "tag": "MACRO",
+   "headline": "BLS: November CPI food away from home up 3.9% on year; fruits and vegetables 6.7%",
+   "take": "In BLS's November CPI release, the food away from home index was up 3.9% over 12 months and food at home up 3.1%. Within groceries, the fruits and vegetables index rose 6.7% on the year and other food at home 3.5%. AlphaGen read: restaurant prices are rising faster than grocery prices over the year, a 0.8-point gap, with fruits and vegetables the fastest-rising of the grocery groups the release gives 12-month changes for.",
+   "source_name": "BLS",
+   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+   "checked": "2026-12-30T11:39:05Z"
+  },
+  {
+   "id": "2026-12-30-fred-brent-92p59-dec17-jump-7p20-from-dec16",
+   "time": "2026-12-30T12:15:05Z",
+   "tag": "COMMODITIES",
+   "headline": "FRED: Brent jumped $7.20 to $92.59 on Dec. 17, then held in a $90-$93 range",
+   "take": "FRED's daily Brent spot series was $85.39 on Dec. 16 and $92.59 on Dec. 17, a $7.20 rise and the largest of the five day-to-day changes in the latest six readings. It then read $90.39 on Dec. 18, $92.01 on Dec. 21 and $93.05 on Dec. 22, up $9.72 from $83.33 on Dec. 15. AlphaGen read: the move came in a single session and has held since, rather than building gradually.",
+   "source_name": "Federal Reserve Bank of St. Louis (FRED)",
+   "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+   "checked": "2026-12-30T11:39:05Z"
+  },
+  {
+   "id": "2026-12-30-bea-nov-real-disposable-income-0p3-after-0p5-real-pce-0p3-after-minus-0p1",
+   "time": "2026-12-30T12:26:05Z",
+   "tag": "MACRO",
+   "headline": "BEA: November real disposable income up 0.3% after 0.5%; real spending up 0.3%",
+   "take": "BEA's November release shows real disposable personal income rose 0.3% on the month after 0.5% in October, while real PCE rose 0.3% after a 0.1% decline in October. The PCE price index rose 0.1% in November. AlphaGen read: real income and real spending grew at the same pace in November, after October's spending dip, which fits the 4.2% saving rate BEA reported.",
+   "source_name": "BEA",
+   "source_url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+   "checked": "2026-12-30T11:39:05Z"
+  },
   {
    "id": "2026-12-30-fred-30y-treasury-5p44-dec28-up-7bp-since-dec18",
    "time": "2026-12-30T03:46:20Z",
@@ -5026,56 +5076,6 @@
    "source_name": "BLS, Employment Situation (Nov 2026)",
    "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
    "checked": "2026-12-12T13:43:35Z"
-  },
-  {
-   "id": "2026-12-12-bls-nov-part-time-economic-reasons-4p5m-down-384k",
-   "time": "2026-12-12T14:09:35Z",
-   "tag": "MACRO",
-   "headline": "Part-time for economic reasons fell 384,000 to 4.5M in November, BLS says",
-   "take": "BLS reported the number of people employed part time for economic reasons decreased by 384,000 to 4.5 million in November, more than offsetting an increase in the prior month. These individuals would have preferred full-time work but were working part time because hours were cut or they could not find full-time jobs. The decline is a modest positive within a report where total payrolls were essentially unchanged (-6,000).",
-   "source_name": "BLS, Employment Situation (Nov 2026)",
-   "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
-   "checked": "2026-12-12T13:43:35Z"
-  },
-  {
-   "id": "2026-12-12-bls-nov-manufacturing-plus-13k-117k-since-dec-2025-low",
-   "time": "2026-12-12T14:17:35Z",
-   "tag": "MACRO",
-   "headline": "Manufacturing added 13,000 jobs in November, up 117,000 since Dec. 2025 low",
-   "take": "BLS said manufacturing employment continued to trend up in November (+13,000) and has increased by 117,000 since a recent low in December 2025. Semiconductor and other electronic component manufacturing added 3,000 jobs, primary metals 2,000 and machinery 2,000, while furniture and related products lost 3,000. BLS said employment in all major industries showed little or no change over the month.",
-   "source_name": "BLS, Employment Situation (Nov 2026)",
-   "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
-   "checked": "2026-12-12T13:43:35Z"
-  },
-  {
-   "id": "2026-12-12-bls-nov-transportation-warehousing-minus-13k-couriers-minus-22k",
-   "time": "2026-12-12T14:25:35Z",
-   "tag": "MACRO",
-   "headline": "Transportation and warehousing lost 13,000 jobs; couriers down 22,000",
-   "take": "BLS reported transportation and warehousing employment was little changed in November (-13,000), with couriers and messengers losing 22,000 jobs after an increase of 18,000 in October. Retail trade also changed little (-6,000), with losses in sporting goods, hobby, musical instrument, book and miscellaneous retailers (-17,000) mostly offset by gains in general merchandise (+10,000) and electronics and appliance retailers (+5,000). The courier decline reverses October's 18,000 gain in that category.",
-   "source_name": "BLS, Employment Situation (Nov 2026)",
-   "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
-   "checked": "2026-12-12T13:43:35Z"
-  },
-  {
-   "id": "2026-12-12-fred-10y-4p93-dec10-down-15bp-from-dec3-2y-4p78",
-   "time": "2026-12-12T12:40:42Z",
-   "tag": "RATES",
-   "headline": "FRED: 10-year yield 4.93% on Dec. 10, down 15bp from Dec. 3; 2-year 4.78%",
-   "take": "FRED constant-maturity Treasury data show the 10-year yield at 4.93% on Dec. 10 versus 5.08% on Dec. 3, a 15bp decline. The 2-year went from 4.86% to 4.78% (-8bp) and the 30-year from 5.42% to 5.30% (-12bp) over the same window. AlphaGen read: the long end fell more than the short end, which left the 10-year minus 2-year spread at 0.15 points on Dec. 10.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis (DGS10, DGS2, DGS30)",
-   "source_url": "https://fred.stlouisfed.org/series/DGS10",
-   "checked": "2026-12-12T12:38:42Z"
-  },
-  {
-   "id": "2026-12-12-fred-10y-real-yield-2p80-dec10-breakeven-2p09-dec11",
-   "time": "2026-12-12T12:52:42Z",
-   "tag": "RATES",
-   "headline": "FRED: 10-year real yield 2.80% Dec. 10, down 10bp from Dec. 4; breakeven 2.09% Dec. 11",
-   "take": "FRED shows the 10-year TIPS real yield at 2.80% on Dec. 10, down from 2.90% on Dec. 4, while the 10-year breakeven inflation rate was 2.13% on Dec. 10 versus 2.11% on Dec. 4, and 2.09% on Dec. 11. The nominal 10-year fell 8bp over Dec. 4-10 (5.01% to 4.93%). AlphaGen read: over that span the move in the nominal yield came from the real component, not from a rise in market-implied inflation.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis (DFII10, T10YIE)",
-   "source_url": "https://fred.stlouisfed.org/series/DFII10",
-   "checked": "2026-12-12T12:38:42Z"
   }
  ]
 }
