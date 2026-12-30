@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-30T01:39:01Z",
+ "updated": "2026-12-30T02:39:59Z",
  "items": [
+  {
+   "id": "2026-12-30-treasury-26wk-bill-dec21-high-4p500-cover-2p69-82b",
+   "time": "2026-12-30T02:44:59Z",
+   "tag": "DEBT",
+   "headline": "Treasury 26-week bill: high rate 4.500%, bid-to-cover 2.69 on $82B",
+   "take": "Treasury's Dec. 21 auction of 26-week (182-day) bills, issued Dec. 24, cleared at a 4.500% high rate (4.669% investment rate) with a bid-to-cover of 2.69 on an $82.0B offering. The prior week's 26-week sale (Dec. 14) had a 4.435% high rate and a 2.76 bid-to-cover, so the high rate was 6.5 basis points higher and cover slightly lower. AlphaGen read: bids of $220.9B for $82.0B awarded show demand remained deep.",
+   "source_name": "U.S. Treasury, Bureau of the Fiscal Service",
+   "source_url": "https://fiscaldata.treasury.gov/static-data/published-reports/auctions-query/results/R_20261221_2.pdf",
+   "checked": "2026-12-30T02:39:59Z"
+  },
+  {
+   "id": "2026-12-30-treasury-26wk-bill-dec21-indirect-bidders-42p3b-dealers-29p5b",
+   "time": "2026-12-30T02:57:59Z",
+   "tag": "DEBT",
+   "headline": "26-week bill sale: indirect bidders took $42.3B competitive, dealers $29.5B",
+   "take": "In Treasury's Dec. 21 26-week bill auction, indirect bidders were awarded $42.32B of competitive bids, primary dealers $29.51B and direct bidders $8.23B; noncompetitive awards totaled $1.93B, plus $7.07B to SOMA outside the offering. A week earlier, competitive awards were $45.06B to indirect bidders, $24.49B to dealers and $9.81B to direct bidders. AlphaGen read: dealers took a larger share of the $82.0B offering this time as indirect bidders took less.",
+   "source_name": "U.S. Treasury, Bureau of the Fiscal Service",
+   "source_url": "https://fiscaldata.treasury.gov/static-data/published-reports/auctions-query/results/R_20261221_2.pdf",
+   "checked": "2026-12-30T02:39:59Z"
+  },
+  {
+   "id": "2026-12-30-treasury-26wk-bill-dec21-10p68pct-at-high-vs-76p63-low-4p380",
+   "time": "2026-12-30T03:10:59Z",
+   "tag": "DEBT",
+   "headline": "26-week bill: 10.68% allotted at the 4.500% high rate, vs 76.63% a week earlier",
+   "take": "Treasury's Dec. 21 26-week bill auction allotted 10.68% of bids at the 4.500% high rate, with a 4.465% median and a 4.380% low. The Dec. 14 auction allotted 76.63% at its 4.435% high rate (median 4.400%, low 4.325%). AlphaGen read: the much smaller share filled at the top rate, with the median and low rates also higher, points to a pricier-to-fill sale than a week earlier.",
+   "source_name": "U.S. Treasury, Bureau of the Fiscal Service",
+   "source_url": "https://fiscaldata.treasury.gov/static-data/published-reports/auctions-query/results/R_20261221_2.pdf",
+   "checked": "2026-12-30T02:39:59Z"
+  },
+  {
+   "id": "2026-12-30-fred-10y-breakeven-2p18-10s2s-0p22-dec29-up-from-dec28",
+   "time": "2026-12-30T03:23:59Z",
+   "tag": "RATES",
+   "headline": "FRED: 10-year breakeven 2.18%, 10-year/2-year spread 0.22 points on Dec. 29",
+   "take": "FRED's Dec. 29 observations show the 10-year breakeven inflation rate at 2.18%, up 1 basis point from 2.17% on Dec. 28, and the 10-year minus 2-year Treasury spread at 0.22 percentage points, up from 0.19 on Dec. 28. AlphaGen read: the spread widened 3 basis points while the market-implied inflation measure barely moved.",
+   "source_name": "Federal Reserve Bank of St. Louis (FRED)",
+   "source_url": "https://fred.stlouisfed.org/series/T10Y2Y",
+   "checked": "2026-12-30T02:39:59Z"
+  },
   {
    "id": "2026-12-30-fhfa-hpi-oct-minus-0p6-month-plus-1p5-yoy",
    "time": "2026-12-30T01:55:00Z",
@@ -5039,47 +5079,6 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/833444/000083344426000141/0000833444-26-000141.txt",
    "ticker": "NYSE:JCI",
    "checked": "2026-12-12T11:38:27Z"
-  },
-  {
-   "id": "2026-12-12-para-aegis-atm-agreement-22p6m-eligible",
-   "time": "2026-12-12T12:16:27Z",
-   "tag": "EQUITIES",
-   "headline": "Parabolic Technologies signs ATM agreement with Aegis; $22.6M eligible",
-   "take": "Parabolic Technologies said in an 8-K that on Dec. 9 it entered an at-the-market sales agreement with Aegis Capital Corp. to sell Class A common stock from time to time. The aggregate market value of shares currently eligible for sale under the prospectus supplement dated Dec. 8 is $22,593,433, based on Form S-3 General Instruction I.B.6 limits, and the company has no obligation to sell. AlphaGen read: a small shelf-limited capacity, not an announced raise.",
-   "source_name": "SEC EDGAR, Parabolic Technologies, Inc. Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1826011/000143774926039534/0001437749-26-039534.txt",
-   "ticker": "NASDAQ:PARA",
-   "checked": "2026-12-12T11:38:27Z"
-  },
-  {
-   "id": "2026-12-12-bea-county-gdp-2025-real-gdp-rose-in-2131-counties",
-   "time": "2026-12-12T12:26:27Z",
-   "tag": "MACRO",
-   "headline": "BEA: 2025 real GDP rose in 2,131 counties, fell in 947 (Dec. 2 release)",
-   "take": "BEA's county estimates, released Dec. 2, show real GDP increased in 2,131 counties, decreased in 947 and was unchanged in 37 in 2025, and personal income rose in 3,087 counties and fell in 28. New York County, NY had the largest real GDP at $873.6 billion, and Los Angeles County, CA the largest personal income at $853.2 billion. AlphaGen read: the spread of growth and decline across 3,115 counties is wide, so national averages hide a lot of local variation.",
-   "source_name": "U.S. Bureau of Economic Analysis",
-   "source_url": "https://www.bea.gov/news/2026/gdp-county-and-personal-income-county-2025",
-   "checked": "2026-12-12T11:38:27Z"
-  },
-  {
-   "id": "2026-12-12-boc-next-decision-jan-27-2027-guidance-data-dependent",
-   "time": "2026-12-12T03:46:55Z",
-   "tag": "GLOBAL",
-   "headline": "BoC: next rate decision Jan. 27, 2027, with Monetary Policy Report",
-   "take": "The Bank of Canada, after raising its overnight target 25bp to 2.75% on Dec. 9, said the future path of the policy rate will be guided by incoming data on growth and inflation and its assessment of the risks. Its next scheduled decision is Jan. 27, 2027, released with the Monetary Policy Report. The Bank listed trade, developments in the Middle East and business responses to higher costs as the main uncertainties. AlphaGen read: the statement sets no path, so January data and the new MPR carry the weight.",
-   "source_name": "Bank of Canada",
-   "source_url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-   "checked": "2026-12-12T03:43:55Z"
-  },
-  {
-   "id": "2026-12-12-boc-macklem-businesses-largely-absorbed-input-costs-passthrough-ahead",
-   "time": "2026-12-12T03:58:55Z",
-   "tag": "GLOBAL",
-   "headline": "BoC's Macklem: firms largely absorbed input costs so far; more pass-through ahead",
-   "take": "In his Dec. 9 opening statement Governor Tiff Macklem said businesses have largely absorbed higher input costs so far, while past experience and Bank surveys suggest more cost pass-through over the next year, with timing and extent uncertain. He named elevated energy prices, trade restrictions, the AI buildout and a weaker Canadian dollar among cost pressures. AlphaGen read: the Bank is justifying its hike by pass-through risk rather than by current core readings, which it called little changed.",
-   "source_name": "Bank of Canada",
-   "source_url": "https://www.bankofcanada.ca/2026/12/opening-statement-2026-12-09/",
-   "checked": "2026-12-12T03:43:55Z"
   }
  ]
 }
