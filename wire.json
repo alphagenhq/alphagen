@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-31T13:50:00Z",
+ "updated": "2026-12-31T14:39:42Z",
  "items": [
+  {
+   "id": "2026-12-31-dol-insured-unemployment-1p652m-rate-1p1-week-dec-12",
+   "time": "2026-12-31T14:39:42Z",
+   "tag": "MACRO",
+   "headline": "DOL: insured unemployment 1.652M in week ended Dec. 12, rate 1.1%",
+   "take": "The Labor Department's advance seasonally adjusted insured unemployment was 1,652,000 for the week ending Dec. 12, down 19,000 from the prior week's revised 1,671,000. The insured unemployment rate was 1.1%, unchanged, and the 4-week average was 1,672,000. AlphaGen read: continuing claims are drifting lower alongside the 181,000 initial claims reading, which fits a low-layoff labor market.",
+   "source_name": "U.S. Department of Labor, ETA weekly claims release (Dec. 23)",
+   "source_url": "https://www.dol.gov/ui/data.pdf",
+   "checked": "2026-12-31T14:39:42Z"
+  },
+  {
+   "id": "2026-12-31-dol-unadjusted-initial-claims-218957-vs-264566-year-ago-minus-17p2",
+   "time": "2026-12-31T14:53:42Z",
+   "tag": "MACRO",
+   "headline": "DOL: unadjusted initial claims 218,957 in week ended Dec. 19, 17.2% below a year ago",
+   "take": "Unadjusted initial claims were 218,957 in the week ending Dec. 19, up 10,517 (5.0%) from the prior week, against 264,566 in the comparable 2025 week. That is 17.2% lower on the year by AlphaGen's calculation. AlphaGen read: the seasonal rise into late December is smaller than a year ago.",
+   "source_name": "U.S. Department of Labor, ETA weekly claims release (Dec. 23)",
+   "source_url": "https://www.dol.gov/ui/data.pdf",
+   "checked": "2026-12-31T14:39:42Z"
+  },
+  {
+   "id": "2026-12-31-real-fed-funds-0p34-vs-pce-3p8-0p74-vs-core-3p4",
+   "time": "2026-12-31T15:07:42Z",
+   "tag": "FED",
+   "headline": "Fed funds 4.14% sits 0.34 pt above 3.8% PCE inflation, 0.74 pt above core",
+   "take": "The effective federal funds rate was 4.14% on Dec. 29 (FRED), while BEA reported the November PCE price index up 3.8% from a year earlier and 3.4% excluding food and energy. Subtracting gives an inflation-adjusted policy rate of 0.34 point on headline and 0.74 point on core. AlphaGen read: the policy rate is only modestly above inflation, a backdrop for the minutes' discussion of possible hikes.",
+   "source_name": "Bureau of Economic Analysis; FRED (DFF)",
+   "source_url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+   "checked": "2026-12-31T14:39:42Z"
+  },
+  {
+   "id": "2026-12-31-fred-5y-breakeven-2p15-10y-2p16-dec30",
+   "time": "2026-12-31T15:21:42Z",
+   "tag": "RATES",
+   "headline": "FRED: 5-year breakeven inflation 2.15% on Dec. 30, 1 bp below the 10-year's 2.16%",
+   "take": "The 5-year breakeven inflation rate was 2.15% on Dec. 30, down from 2.17% on Dec. 28 and 2.16% on Dec. 29, FRED shows. The 10-year breakeven was 2.16% on Dec. 30. AlphaGen read: the two horizons are nearly identical, so the bond market is pricing little difference between near-term and longer-run inflation compensation.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis",
+   "source_url": "https://fred.stlouisfed.org/series/T5YIE",
+   "checked": "2026-12-31T14:39:42Z"
+  },
   {
    "id": "2026-12-30-ait-sima-450m-all-stock-merger",
    "time": "2026-12-31T13:52:00Z",
@@ -5037,46 +5077,6 @@
    "source_name": "FRED, Federal Reserve Bank of St. Louis",
    "source_url": "https://fred.stlouisfed.org/series/MORTGAGE30US",
    "checked": "2026-12-13T18:43:59Z"
-  },
-  {
-   "id": "2026-12-13-bls-nov-jobless-rates-adult-men-3p7-women-3p6-hispanic-4p5",
-   "time": "2026-12-13T19:27:59Z",
-   "tag": "MACRO",
-   "headline": "BLS: November jobless rates 3.7% adult men, 3.6% adult women, 4.5% Hispanic workers",
-   "take": "BLS's Dec. 4 Employment Situation release shows November unemployment rates of 3.7% for adult men, 3.6% for adult women and 4.5% for Hispanic workers, each little changed over the month, against 4.0% overall. White workers were at 3.5%. AlphaGen read: the Hispanic rate sat 0.5 point above the overall rate and 1.0 point above the White rate.",
-   "source_name": "BLS",
-   "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
-   "checked": "2026-12-13T18:43:59Z"
-  },
-  {
-   "id": "2026-12-13-cftc-emini-sp500-leveraged-funds-net-short-228878-dec8",
-   "time": "2026-12-13T17:39:12Z",
-   "tag": "EQUITIES",
-   "headline": "CFTC: leveraged funds net short 228,878 E-mini S&P 500 contracts on Dec. 8",
-   "take": "CFTC's financial futures report as of Dec. 8, 2026 shows leveraged funds with 223,014 long and 451,892 short E-mini S&P 500 contracts, a net short of 228,878. Asset managers held 1,133,748 long and 203,867 short, a net long of 929,881. AlphaGen notes the two groups sit on opposite sides of the contract.",
-   "source_name": "CFTC",
-   "source_url": "https://www.cftc.gov/dea/futures/financial_lf.htm",
-   "checked": "2026-12-13T17:39:12Z"
-  },
-  {
-   "id": "2026-12-13-cftc-euro-fx-asset-managers-net-long-241488-dec8",
-   "time": "2026-12-13T17:49:12Z",
-   "tag": "FX",
-   "headline": "CFTC: asset managers net long 241,488 euro FX contracts on Dec. 8",
-   "take": "CFTC's Dec. 8, 2026 report shows asset managers with 491,449 long and 249,961 short CME euro FX contracts, a net long of 241,488. Leveraged funds held 106,604 long and 188,184 short, a net short of 81,580. AlphaGen notes the two groups are positioned in opposite directions.",
-   "source_name": "CFTC",
-   "source_url": "https://www.cftc.gov/dea/futures/financial_lf.htm",
-   "checked": "2026-12-13T17:39:12Z"
-  },
-  {
-   "id": "2026-12-13-cftc-yen-leveraged-funds-near-flat-net-short-644-dec8",
-   "time": "2026-12-13T17:59:12Z",
-   "tag": "FX",
-   "headline": "CFTC: leveraged funds near flat in yen futures, net short 644 contracts on Dec. 8",
-   "take": "CFTC's Dec. 8, 2026 report shows leveraged funds with 93,423 long and 94,067 short CME Japanese yen contracts, a net short of 644. Asset managers held 69,185 long and 98,042 short, a net short of 28,857. AlphaGen notes that leveraged funds' near-balanced book contrasts with the net-short stance of asset managers.",
-   "source_name": "CFTC",
-   "source_url": "https://www.cftc.gov/dea/futures/financial_lf.htm",
-   "checked": "2026-12-13T17:39:12Z"
   }
  ]
 }

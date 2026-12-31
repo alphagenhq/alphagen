@@ -1,53 +1,53 @@
 {
-  "updated": "2026-12-29T17:45:15Z",
-  "items": [
-    {
-      "id": "2026-12-29-NWSA",
-      "time": "2026-12-29T17:45:15Z",
-      "ticker": "NWSA",
-      "name": "News Corp",
-      "headline": "8-K attaches ASX buyback disclosures; program up to $1B",
-      "catalyst": "SEC filing (Form 8-K, Item 8.01)",
-      "thesis": "News Corp filed an 8-K attaching Exhibits 99.1 through 99.4, information it gave the Australian Securities Exchange on its repurchase program. The filing says the program authorizes up to $1 billion of Class A and Class B common stock.",
-      "source_name": "SEC EDGAR, News Corp Form 8-K",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1564708/000156470826000290/0001564708-26-000290.txt",
-      "checked": "2026-12-29T17:45:15Z"
-    },
-    {
-      "id": "2026-12-29-DVN",
-      "time": "2026-12-29T17:45:15Z",
-      "ticker": "DVN",
-      "name": "Devon Energy",
-      "headline": "Non-executive Chair Jorden to retire from board in 2027",
-      "catalyst": "SEC filing (Form 8-K, Item 5.02)",
-      "thesis": "Devon said in a Dec. 28 8-K that non-executive Chair Thomas E. Jorden will retire at the end of his current term and not stand for re-election at the 2027 annual meeting. The filing says his decision is not the result of any disagreement with Devon.",
-      "source_name": "SEC EDGAR, Devon Energy Corp Form 8-K",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1090012/000119312526510730/0001193125-26-510730.txt",
-      "checked": "2026-12-29T17:45:15Z"
-    },
-    {
-      "id": "2026-12-29-XYZ",
-      "time": "2026-12-29T17:45:15Z",
-      "ticker": "XYZ",
-      "name": "Block",
-      "headline": "Derivative settlement with $150M insurer payment gets preliminary approval",
-      "catalyst": "SEC filing (Form 8-K, Item 8.01)",
-      "thesis": "Block's Dec. 28 8-K says the court entered an order on Dec. 17, 2026 granting preliminary approval of the proposed derivative-action settlement, which includes a $150 million payment from defendants' insurers to the company, less any fee award. A final approval hearing is set for Feb. 24, 2027.",
-      "source_name": "SEC EDGAR, Block Form 8-K",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1512673/000162828026081268/0001628280-26-081268.txt",
-      "checked": "2026-12-29T17:45:15Z"
-    },
-    {
-      "id": "2026-12-29-YUM",
-      "time": "2026-12-29T17:45:15Z",
-      "ticker": "YUM",
-      "name": "Yum! Brands",
-      "headline": "Refinances credit facility with $1.0B term loan A and $2.0B revolver",
-      "catalyst": "SEC filing (Form 8-K, Item 1.01)",
-      "thesis": "A Dec. 22 refinancing amendment replaced an approximately $484 million term loan A and a $1.5 billion revolving facility with a $1.0 billion term loan A and a $2.0 billion revolving credit facility. Both mature on the earliest of Dec. 22, 2031 or earlier dates tied to existing debt, per the 8-K.",
-      "source_name": "SEC EDGAR, YUM Brands Form 8-K",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1041061/000110465926140715/0001104659-26-140715.txt",
-      "checked": "2026-12-29T17:45:15Z"
-    }
-  ]
+ "updated": "2026-12-31T14:39:42Z",
+ "items": [
+  {
+   "id": "2026-12-31-APO",
+   "time": "2026-12-31T14:39:42Z",
+   "ticker": "APO",
+   "name": "Apollo Global Management",
+   "headline": "8-K: Rowan and Black waive board nomination rights",
+   "catalyst": "SEC filing (Form 8-K, Item 1.01), Dec. 30",
+   "thesis": "Apollo said Marc Rowan and Leon Black each irrevocably waived rights to nominate themselves or a designee to the board under the Stockholders Agreement. Joshua Harris keeps his nomination right.",
+   "source_name": "SEC EDGAR, Apollo Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1858681/000095014226003393/0000950142-26-003393.txt",
+   "checked": "2026-12-31T14:39:42Z"
+  },
+  {
+   "id": "2026-12-31-GPC",
+   "time": "2026-12-31T14:39:42Z",
+   "ticker": "GPC",
+   "name": "Genuine Parts",
+   "headline": "8-K: credit facility amended to permit Global Industrial separation",
+   "catalyst": "SEC filing (Form 8-K, Item 1.01), Dec. 30",
+   "thesis": "Genuine Parts entered Amendment No. 8 to its syndicated facility on Dec. 28 to permit the planned separation of Global Industrial. Revolving commitments drop from $2.0 billion to $1.5 billion upon consummation.",
+   "source_name": "SEC EDGAR, Genuine Parts Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/40987/000119312526515311/0001193125-26-515311.txt",
+   "checked": "2026-12-31T14:39:42Z"
+  },
+  {
+   "id": "2026-12-31-FISV",
+   "time": "2026-12-31T14:39:42Z",
+   "ticker": "FISV",
+   "name": "Fiserv",
+   "headline": "8-K: Andrew Gelb named chief operating officer",
+   "catalyst": "SEC filing (Form 8-K, Item 5.02), Dec. 30",
+   "thesis": "Fiserv appointed Andrew Gelb chief operating officer effective Jan. 1, 2027. He currently serves as Executive Vice President, Co-Head of Financial Solutions.",
+   "source_name": "SEC EDGAR, Fiserv Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/798354/000119312526515218/0001193125-26-515218.txt",
+   "checked": "2026-12-31T14:39:42Z"
+  },
+  {
+   "id": "2026-12-31-NWSA",
+   "time": "2026-12-31T14:39:42Z",
+   "ticker": "NWSA",
+   "name": "News Corp",
+   "headline": "8-K attaches ASX buyback disclosures; program up to $1B",
+   "catalyst": "SEC filing (Form 8-K, Item 8.01), Dec. 29",
+   "thesis": "News Corp attached information given to the ASX on its repurchase program, which authorizes up to $1 billion of Class A and Class B common stock.",
+   "source_name": "SEC EDGAR, News Corp Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1564708/000156470826000291/0001564708-26-000291.txt",
+   "checked": "2026-12-31T14:39:42Z"
+  }
+ ]
 }
