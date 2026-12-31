@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-30T12:44:25Z",
+ "updated": "2026-12-31T12:45:23Z",
  "items": [
+  {
+   "id": "2026-12-31-breakevens-5y-10y-dec30",
+   "time": "2026-12-31T12:45:23Z",
+   "title": "Breakeven inflation Dec. 30: 5-year 2.15%, 10-year 2.16%",
+   "subtitle": "Market-implied inflation from Treasury and TIPS yields, via FRED",
+   "series": [
+    {
+     "id": "T5YIE",
+     "label": "5-year breakeven",
+     "t": "lvl"
+    },
+    {
+     "id": "T10YIE",
+     "label": "10-year breakeven",
+     "t": "lvl"
+    }
+   ],
+   "start": "2026-01-01",
+   "units": "Percent",
+   "take": "FRED shows the 5-year breakeven inflation rate at 2.15% and the 10-year at 2.16% on Dec. 30, versus 2.25% and 2.24% on Dec. 30, 2025. On Dec. 22 they were 2.16% and 2.16%. AlphaGen read: the gap between the two horizons is 1 basis point, so the market-implied inflation path is nearly flat across five to ten years, and both measures are lower than a year earlier.",
+   "source": "FRED, Federal Reserve Bank of St. Louis",
+   "source_url": "https://fred.stlouisfed.org/series/T5YIE",
+   "checked": "2026-12-31T12:45:23Z"
+  },
   {
    "id": "2026-12-30-curve-2y-10y-30y-dec28",
    "time": "2026-12-30T12:44:25Z",
