@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-30T23:44:24Z",
+  "updated": "2026-12-31T00:44:24Z",
   "items": [
+    {
+      "id": "2026-12-30-fred-30y-2y-spread-0p61-dec29",
+      "time": "2026-12-31T00:49:24Z",
+      "tag": "RATES",
+      "headline": "FRED: 30-year/2-year Treasury gap 0.61 pt on Dec. 29, from 0.58 on Dec. 24",
+      "take": "FRED shows the 30-year Treasury constant-maturity yield at 5.46% and the 2-year at 4.85% on Dec. 29, a 0.61-point gap, versus 5.43% and 4.85% on Dec. 24, a 0.58-point gap (AlphaGen calculation). The 2-year reading was unchanged at 4.85% across the window while the 30-year rose 3 basis points. AlphaGen read: the long end, not the front end, accounted for the wider gap.",
+      "source_name": "FRED, Federal Reserve Bank of St. Louis",
+      "source_url": "https://fred.stlouisfed.org/series/DGS30",
+      "checked": "2026-12-31T00:44:24Z"
+    },
+    {
+      "id": "2026-12-30-fred-brent-wti-dec29-vs-dec21-down-3p92-3p57",
+      "time": "2026-12-31T01:04:24Z",
+      "tag": "COMMODITIES",
+      "headline": "FRED: Brent $88.09 and WTI $80.90 on Dec. 29, below Dec. 21 levels",
+      "take": "FRED shows Brent at $88.09 a barrel on Dec. 29 versus $92.01 on Dec. 21, a $3.92 decline, and WTI at $80.90 versus $84.47, a $3.57 decline (AlphaGen calculation). Both series are daily spot prices published by the U.S. Energy Information Administration via FRED. AlphaGen read: crude ended the observed window lower on both benchmarks, by similar dollar amounts.",
+      "source_name": "FRED, Federal Reserve Bank of St. Louis",
+      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "checked": "2026-12-31T00:44:24Z"
+    },
     {
       "id": "2026-12-30-fred-gdpnow-q4-0p78",
       "time": "2026-12-31T00:26:24Z",
@@ -5056,26 +5076,6 @@
       "source_name": "ICE Data Indices via FRED",
       "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
       "checked": "2026-12-13T11:44:07Z"
-    },
-    {
-      "id": "2026-12-12-bls-nov-cpi-full-service-meals-4p2-yoy-limited-3p6-food-away-3p9",
-      "time": "2026-12-13T03:41:00Z",
-      "tag": "MACRO",
-      "headline": "BLS: Nov CPI full-service meals +4.2% y/y, limited-service +3.6%",
-      "take": "BLS reported the November CPI index for food away from home rose 0.3 percent on the month and 3.9 percent over 12 months, with full-service meals up 4.2 percent and limited-service meals up 3.6 percent over the year. Each of the two meal categories rose 0.3 percent in November. Food at home rose 3.1 percent over the same 12 months, so restaurant prices are running 0.8 percentage point faster than grocery prices.",
-      "source_name": "U.S. Bureau of Labor Statistics",
-      "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-      "checked": "2026-12-13T03:39:13Z"
-    },
-    {
-      "id": "2026-12-12-bls-cpi-gasoline-may-nov-compounded-minus-1p8-after-9p1-sept",
-      "time": "2026-12-13T03:53:00Z",
-      "tag": "ENERGY",
-      "headline": "BLS: CPI gasoline May-Nov monthly changes compound to -1.8%",
-      "take": "BLS's November CPI table shows seasonally adjusted gasoline changes of +7.0, -9.7, -2.9, +3.9, +9.1, +1.0 and -8.6 percent for May through November. Compounded by AlphaGen, those seven months net to about -1.8 percent, even though gasoline was still up 22.2 percent over the 12 months ended in November. The November drop of 8.6 percent was the largest monthly decline in the table after June's 9.7 percent.",
-      "source_name": "U.S. Bureau of Labor Statistics",
-      "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-      "checked": "2026-12-13T03:39:13Z"
     }
   ]
 }
