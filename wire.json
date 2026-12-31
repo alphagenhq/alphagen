@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-31T14:39:42Z",
+ "updated": "2026-12-31T15:44:00Z",
  "items": [
+  {
+   "id": "2026-12-31-bls-real-weekly-earnings-nov-minus0p4-yoy",
+   "time": "2026-12-31T15:46:00Z",
+   "tag": "MACRO",
+   "headline": "BLS (released Dec. 10): real weekly earnings +0.3% in Nov, but down 0.4% on the year",
+   "take": "BLS reported real average weekly earnings for all employees rose 0.3% from October to November, seasonally adjusted, with no change in the average workweek. From November 2025 to November 2026, real average hourly earnings fell 0.7%, and a 0.3% increase in the average workweek left real weekly earnings down 0.4%. AlphaGen read: a longer workweek is cushioning, but not erasing, the year-over-year loss in purchasing power.",
+   "source_name": "U.S. Bureau of Labor Statistics, Real Earnings (Nov. 2026)",
+   "source_url": "https://www.bls.gov/news.release/realer.nr0.htm",
+   "checked": "2026-12-31T15:44:00Z"
+  },
+  {
+   "id": "2026-12-31-fred-fed-assets-plus26b-four-weeks-dec23",
+   "time": "2026-12-31T15:58:00Z",
+   "tag": "FED",
+   "headline": "FRED: Fed total assets up $26.0B over four weeks to $6.758T on Dec. 23",
+   "take": "The Fed's total assets were $6,758,063 million on Dec. 23, versus $6,732,044 million on Nov. 25, a rise of $26.0 billion over four weeks, FRED shows. Weekly readings in between were $6,737,773M (Dec. 2), $6,743,107M (Dec. 9) and $6,749,679M (Dec. 16). AlphaGen read: the balance sheet rose in each of the last four weekly readings, a steady drift higher rather than a single jump.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis (WALCL)",
+   "source_url": "https://fred.stlouisfed.org/series/WALCL",
+   "checked": "2026-12-31T15:44:00Z"
+  },
+  {
+   "id": "2026-12-31-bea-q2-iip-revised-assets-47p06t-liabilities-69p49t",
+   "time": "2026-12-31T16:10:00Z",
+   "tag": "GLOBAL",
+   "headline": "BEA revises Q2 U.S. foreign assets to $47.06T and liabilities to $69.49T",
+   "take": "Alongside its third-quarter release, BEA revised second-quarter U.S. international assets to $47.06 trillion from $46.97 trillion and liabilities to $69.49 trillion from $69.39 trillion. The net international investment position was revised to -$22.43 trillion from -$22.42 trillion. AlphaGen read: the revisions moved assets and liabilities by similar amounts, so the net position barely changed.",
+   "source_name": "U.S. Bureau of Economic Analysis, International Transactions, 3rd Quarter 2026",
+   "source_url": "https://www.bea.gov/news/2026/us-international-transactions-and-investment-position-3rd-quarter-2026",
+   "checked": "2026-12-31T15:44:00Z"
+  },
+  {
+   "id": "2026-12-31-fred-2y-flat-10y-30y-plus5bp-since-dec21",
+   "time": "2026-12-31T16:22:00Z",
+   "tag": "RATES",
+   "headline": "FRED: 2-year yield 4.85% on Dec. 29, 1 bp below Dec. 21; 10- and 30-year each up 5 bp",
+   "take": "The 2-year Treasury yield was 4.85% on Dec. 29 versus 4.86% on Dec. 21, FRED shows. Over the same dates the 10-year yield rose to 5.07% from 5.02% and the 30-year to 5.46% from 5.41%, each up 5 basis points. AlphaGen read: the move since Dec. 21 came at the long end, while the front end held steady.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis (DGS2, DGS10, DGS30)",
+   "source_url": "https://fred.stlouisfed.org/series/DGS10",
+   "checked": "2026-12-31T15:44:00Z"
+  },
+  {
+   "id": "2026-12-31-bea-q3-capital-transfers-receipts-69m",
+   "time": "2026-12-31T16:34:00Z",
+   "tag": "GLOBAL",
+   "headline": "BEA: Q3 capital-transfer receipts fell $2.2B to $69M; payments fell $0.3B to $0.8B",
+   "take": "BEA reported U.S. capital-transfer receipts decreased $2.2 billion to $69 million in the third quarter, while capital-transfer payments decreased $0.3 billion to $0.8 billion. These are small components of the release, whose $361.4 billion current-account deficit mostly reflected an expanded deficit on goods. AlphaGen read: the capital account is too small to drive the deficit story, which rests on goods.",
+   "source_name": "U.S. Bureau of Economic Analysis, International Transactions, 3rd Quarter 2026",
+   "source_url": "https://www.bea.gov/news/2026/us-international-transactions-and-investment-position-3rd-quarter-2026",
+   "checked": "2026-12-31T15:44:00Z"
+  },
   {
    "id": "2026-12-31-dol-insured-unemployment-1p652m-rate-1p1-week-dec-12",
    "time": "2026-12-31T14:39:42Z",
@@ -5027,56 +5077,6 @@
    "source_name": "BLS, Consumer Price Index news release",
    "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
    "checked": "2026-12-13T19:38:58Z"
-  },
-  {
-   "id": "2026-12-13-bls-nov-real-earnings-production-workers-minus-0p2-yoy-weekly-minus-0p3",
-   "time": "2026-12-13T20:03:50Z",
-   "tag": "MACRO",
-   "headline": "BLS: production workers' real hourly earnings down 0.2% y/y in November, weekly down 0.3%",
-   "take": "BLS reports real average hourly earnings for production and nonsupervisory employees decreased 0.2% from November 2025 to November 2026, seasonally adjusted, and real average weekly earnings decreased 0.3% with no change in the average workweek. For all employees the declines were 0.7% (hourly) and 0.4% (weekly). AlphaGen read: production and nonsupervisory pay has held up better than the all-employee measure over the year.",
-   "source_name": "BLS, Real Earnings news release",
-   "source_url": "https://www.bls.gov/news.release/realer.nr0.htm",
-   "checked": "2026-12-13T19:38:58Z"
-  },
-  {
-   "id": "2026-12-13-fred-brent-averaged-98p84-dec1-8-six-observations-wti-85p29",
-   "time": "2026-12-13T20:15:50Z",
-   "tag": "ENERGY",
-   "headline": "FRED: Brent spot averaged $98.84 over six readings Dec. 1-8; WTI averaged $85.29",
-   "take": "FRED daily spot data for Dec. 1 to Dec. 8 (six observations) put Brent between $95.19 (Dec. 7) and $101.81 (Dec. 2), averaging $98.84, with WTI averaging $85.29 over the same dates. The Dec. 8 readings were $101.36 for Brent and $84.21 for WTI. AlphaGen read: Brent averaged just under $100 over those dates, about $13.55 above the WTI average.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis (EIA data)",
-   "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
-   "checked": "2026-12-13T19:38:58Z"
-  },
-  {
-   "id": "2026-12-13-fred-10y-4p93-dec10-real-2p80-plus-breakeven-2p13",
-   "time": "2026-12-13T18:48:59Z",
-   "tag": "RATES",
-   "headline": "FRED: 10-year yield 4.93% on Dec. 10 splits into 2.80% real and 2.13% breakeven",
-   "take": "FRED data for Dec. 10 show the 10-year Treasury yield at 4.93%, the 10-year TIPS real yield at 2.80% and the 10-year breakeven inflation rate at 2.13%. The real yield is about 57% of the nominal yield (2.80 / 4.93). AlphaGen read: most of the 10-year level on that date was real yield rather than inflation compensation.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis",
-   "source_url": "https://fred.stlouisfed.org/series/DFII10",
-   "checked": "2026-12-13T18:43:59Z"
-  },
-  {
-   "id": "2026-12-13-fred-hy-spread-3p88x-ig-dec10-from-3p74x-dec3",
-   "time": "2026-12-13T19:01:59Z",
-   "tag": "CREDIT",
-   "headline": "FRED: high-yield spread 3.88 times investment-grade on Dec. 10, from 3.74 times on Dec. 3",
-   "take": "FRED's ICE BofA option-adjusted spreads show high yield at 3.76 points and investment grade at 0.97 on Dec. 10, versus 3.48 and 0.93 on Dec. 3. The ratio of the two rose to 3.88 from 3.74. AlphaGen read: high yield widened by more than investment grade in proportional terms over the week.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis",
-   "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-   "checked": "2026-12-13T18:43:59Z"
-  },
-  {
-   "id": "2026-12-13-fred-mortgage-spread-over-10y-2p30-dec10-from-2p13-dec3",
-   "time": "2026-12-13T19:14:59Z",
-   "tag": "HOUSING",
-   "headline": "FRED: 30-year mortgage rate 2.30 points above 10-year Treasury on Dec. 10, from 2.13",
-   "take": "Freddie Mac's 30-year mortgage rate, published on FRED, was 7.23% in the week of Dec. 10 and 7.21% on Dec. 3. The 10-year Treasury yield was 4.93% on Dec. 10 and 5.08% on Dec. 3, so the gap widened to 2.30 points from 2.13. AlphaGen read: the mortgage rate edged up while the 10-year yield fell, so the spread did the widening.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis",
-   "source_url": "https://fred.stlouisfed.org/series/MORTGAGE30US",
-   "checked": "2026-12-13T18:43:59Z"
   }
  ]
 }
