@@ -1,6 +1,56 @@
 {
-  "updated": "2026-12-31T01:39:23Z",
+  "updated": "2026-12-31T02:39:02Z",
   "items": [
+    {
+      "id": "2026-12-30-fomc-minutes-staff-pce-3p8-oct-core-3p3-inflation-2029-2pct",
+      "time": "2026-12-31T02:40:00Z",
+      "tag": "FED",
+      "headline": "Fed minutes: staff saw October PCE inflation at 3.8%, core 3.3%",
+      "take": "The Dec. 8-9 FOMC minutes say total PCE inflation moved up to 3.8 percent in October, led by a pickup in consumer energy prices, while core stepped up to 3.3 percent. Staff expected total inflation to step down sharply in 2027 as consumer energy prices decelerated, and to be about 2 percent in 2029. AlphaGen read: the staff path leans on energy prices easing rather than on core inflation falling quickly.",
+      "source_name": "Federal Reserve Board, FOMC minutes",
+      "source_url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+      "checked": "2026-12-31T02:39:02Z"
+    },
+    {
+      "id": "2026-12-30-fomc-minutes-staff-gdp-robust-q3-unemployment-4p0-nov",
+      "time": "2026-12-31T02:52:00Z",
+      "tag": "FED",
+      "headline": "Fed minutes: staff cite robust Q3 growth, 4.0% November unemployment",
+      "take": "The minutes say real GDP growth had been robust in the third quarter and was easing to a still-strong pace in the fourth, and that the unemployment rate moved down to 4.0 percent in November. Staff projected growth at about the same pace as potential through 2029 and unemployment remaining below its estimate of the longer-run rate. AlphaGen read: the staff baseline pairs firm growth with a tight labor market, which is the backdrop for the Committee's policy discussion.",
+      "source_name": "Federal Reserve Board, FOMC minutes",
+      "source_url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+      "checked": "2026-12-31T02:39:02Z"
+    },
+    {
+      "id": "2026-12-30-fomc-minutes-desk-survey-modal-path-two-hikes-march-2027",
+      "time": "2026-12-31T03:04:00Z",
+      "tag": "FED",
+      "headline": "Fed minutes: Desk survey modal path showed hikes in Dec and March 2027",
+      "take": "The minutes say the Desk survey's modal path indicated two rate increases, one at the December meeting and another in March 2027, and that a 25 basis point increase was viewed as the most likely outcome at both the December and January meetings. Market expectations also suggested a 25 basis point increase at the December meeting. AlphaGen read: the survey describes dealer and market expectations going into the meeting, not a Committee commitment.",
+      "source_name": "Federal Reserve Board, FOMC minutes",
+      "source_url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+      "checked": "2026-12-31T02:39:02Z"
+    },
+    {
+      "id": "2026-12-30-fomc-minutes-rmp-10b-planned-zero-four-months-srp-usage",
+      "time": "2026-12-31T03:16:00Z",
+      "tag": "FED",
+      "headline": "Fed minutes: Desk planned $10B of reserve management purchases",
+      "take": "The minutes say the Desk planned to conduct $10 billion of reserve management purchases for the coming period, after RMPs had been held at zero over the preceding four monthly purchasing periods. They also note that money-market conditions prompted significant usage of standing repo operations, and that future RMPs could be adjusted appropriately in light of evolving conditions. AlphaGen read: the plan marks a restart of purchases after four periods at zero.",
+      "source_name": "Federal Reserve Board, FOMC minutes",
+      "source_url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+      "checked": "2026-12-31T02:39:02Z"
+    },
+    {
+      "id": "2026-12-30-fred-fed-balance-sheet-6p758t-dec23-up-8p4b-week",
+      "time": "2026-12-31T03:28:00Z",
+      "tag": "FED",
+      "headline": "FRED: Fed total assets $6.758T on Dec. 23, up $8.4B on the week",
+      "take": "FRED's weekly series for Federal Reserve total assets shows $6,758,063 million on Dec. 23, up from $6,749,679 million on Dec. 16 and $6,743,107 million on Dec. 9. That is a gain of about $8.4 billion on the week and $16.6 billion from the Nov. 18 reading of $6,741,452 million. AlphaGen read: the balance sheet has risen for three straight weekly readings.",
+      "source_name": "Federal Reserve Board via FRED (WALCL)",
+      "source_url": "https://fred.stlouisfed.org/series/WALCL",
+      "checked": "2026-12-31T02:39:02Z"
+    },
     {
       "id": "2026-12-30-bls-nov-cpi-oer-plus-0p3-rent-plus-0p2-shelter-0p4",
       "time": "2026-12-31T01:41:00Z",
@@ -5026,56 +5076,6 @@
       "source_name": "U.S. Bureau of Labor Statistics",
       "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
       "checked": "2026-12-13T13:39:34Z"
-    },
-    {
-      "id": "2026-12-13-bls-cpi-used-cars-may-nov-compounded-minus-1p4-vs-minus-4p9-yoy",
-      "time": "2026-12-13T14:14:34Z",
-      "tag": "MACRO",
-      "headline": "BLS: CPI used cars May-Nov changes compound to -1.4%; -4.9% y/y",
-      "take": "BLS's November CPI table lists seasonally adjusted changes in the used cars and trucks index of 0.1, -0.2, 0.4, 0.4, 0.7, -1.2 and -1.6 percent for May through November. Compounded by AlphaGen, the seven months come to about -1.4 percent, versus a decline of 4.9 percent over the 12 months ended in November (not seasonally adjusted). The index fell 1.6 percent in November after falling 1.2 percent in October.",
-      "source_name": "U.S. Bureau of Labor Statistics",
-      "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-      "checked": "2026-12-13T13:39:34Z"
-    },
-    {
-      "id": "2026-12-13-bls-cpi-medical-care-services-may-nov-compounded-1p3-vs-2p5-yoy",
-      "time": "2026-12-13T14:25:34Z",
-      "tag": "MACRO",
-      "headline": "BLS: CPI medical care services May-Nov changes compound to 1.3%; 2.5% y/y",
-      "take": "BLS's November CPI table lists seasonally adjusted changes in the medical care services index of 0.5, -0.1, 0.6, -0.2, 0.3, 0.3 and -0.1 percent for May through November. Compounded by AlphaGen, the seven months come to about 1.3 percent, versus a rise of 2.5 percent over the 12 months ended in November (not seasonally adjusted). The index fell 0.1 percent in November after rising 0.3 percent in October.",
-      "source_name": "U.S. Bureau of Labor Statistics",
-      "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-      "checked": "2026-12-13T13:39:34Z"
-    },
-    {
-      "id": "2026-12-13-bls-ppi-unprocessed-intermediate-goods-down-3p1",
-      "time": "2026-12-13T12:51:00Z",
-      "tag": "MACRO",
-      "headline": "BLS: October PPI unprocessed intermediate goods fell 3.1%, most since June",
-      "take": "BLS reported prices for unprocessed goods for intermediate demand fell 3.1% in October, the largest decline since a 6.6% drop in June, with energy materials down 7.7%. Crude petroleum prices fell 10.3% in the month, and the index was still up 16.9% over the 12 months ended in October. AlphaGen's read: the monthly drop was led by crude, but the year-over-year gain remains large.",
-      "source_name": "U.S. Bureau of Labor Statistics",
-      "source_url": "https://www.bls.gov/news.release/ppi.nr0.htm",
-      "checked": "2026-12-13T12:38:48Z"
-    },
-    {
-      "id": "2026-12-13-bls-ppi-final-demand-6p5-highest-of-13-months",
-      "time": "2026-12-13T12:58:00Z",
-      "tag": "MACRO",
-      "headline": "BLS: PPI final demand 12-month rate 6.5% in October, from 3.1% in January",
-      "take": "BLS's Table A shows the 12-month change in final demand prices at 6.5% in October, up from 6.3% in September (revised) and 3.1% in January. Final demand less foods, energy, and trade was 4.9% over 12 months, down from 5.0% in September. AlphaGen's read: headline PPI inflation is the highest of the 13 monthly readings in the table (October 2025 to October 2026), while the core-style measure edged lower.",
-      "source_name": "U.S. Bureau of Labor Statistics",
-      "source_url": "https://www.bls.gov/news.release/ppi.nr0.htm",
-      "checked": "2026-12-13T12:38:48Z"
-    },
-    {
-      "id": "2026-12-13-bls-ppi-processed-intermediate-goods-materials-up-0p9",
-      "time": "2026-12-13T13:05:00Z",
-      "tag": "MACRO",
-      "headline": "BLS: October processed intermediate goods up 0.4%, third straight rise",
-      "take": "BLS said prices for processed goods for intermediate demand rose 0.4% in October, the third consecutive increase. Processed materials less foods and energy rose 0.9% and processed foods and feeds rose 1.0%, while processed energy goods fell 1.6%. AlphaGen's read: non-energy inputs drove the gain, offset in part by lower energy.",
-      "source_name": "U.S. Bureau of Labor Statistics",
-      "source_url": "https://www.bls.gov/news.release/ppi.nr0.htm",
-      "checked": "2026-12-13T12:38:48Z"
     }
   ]
 }
