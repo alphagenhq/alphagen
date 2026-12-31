@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-31T21:39:58Z",
+ "updated": "2026-12-31T23:38:35Z",
  "items": [
+  {
+   "id": "2026-12-31-fred-reverse-repo-22p276-dec31",
+   "time": "2026-12-31T23:48:35Z",
+   "tag": "FED",
+   "headline": "FRED: overnight reverse repo take-up jumps to $22.276B on Dec. 31 from $0.600B",
+   "take": "FRED's Overnight Reverse Repurchase Agreements series was $22.276 billion on Dec. 31, up from $0.600 billion on Dec. 30 and the highest of the six readings since Dec. 23 ($1.415 billion). By AlphaGen's calculation, that is about 37 times the prior day's figure. AlphaGen read: facility use was near zero for most of the week, so the final-day jump stands out against the recent run.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis",
+   "source_url": "https://fred.stlouisfed.org/series/RRPONTSYD",
+   "checked": "2026-12-31T23:38:35Z"
+  },
+  {
+   "id": "2026-12-31-fred-fed-assets-6p751t-dec30",
+   "time": "2026-12-31T23:58:35Z",
+   "tag": "FED",
+   "headline": "FRED: Fed total assets slip $7.4B to $6.751T on Dec. 30, after four weekly gains",
+   "take": "FRED's Federal Reserve total assets series was $6,750,637 million (about $6.751 trillion) on Dec. 30, down $7,426 million from $6,758,063 million on Dec. 23. The Dec. 23 reading was itself the latest in a run of weekly increases from $6,732,044 million on Nov. 25. AlphaGen read: the first weekly decline since late November is small against a balance sheet of this size.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis",
+   "source_url": "https://fred.stlouisfed.org/series/WALCL",
+   "checked": "2026-12-31T23:38:35Z"
+  },
+  {
+   "id": "2026-12-31-fred-treasury-yields-dec30",
+   "time": "2027-01-01T00:08:35Z",
+   "tag": "RATES",
+   "headline": "FRED: 2-year Treasury yield 4.83% on Dec. 30, down 2 bp; 10-year 5.06%, 30-year 5.47%",
+   "take": "FRED shows the 2-year constant-maturity Treasury yield at 4.83% on Dec. 30, down 2 basis points from 4.85% on Dec. 29. The 10-year was 5.06%, down 1 bp from 5.07%, and the 30-year was 5.47%, up 1 bp from 5.46%. AlphaGen read: the curve steepened slightly at the long end while the front end eased.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis",
+   "source_url": "https://fred.stlouisfed.org/series/DGS10",
+   "checked": "2026-12-31T23:38:35Z"
+  },
+  {
+   "id": "2026-12-31-fred-30y-2y-gap-0p64-dec30",
+   "time": "2027-01-01T00:18:35Z",
+   "tag": "RATES",
+   "headline": "FRED: 30-year minus 2-year Treasury gap widens to 0.64 pt on Dec. 30 from 0.61",
+   "take": "Using FRED's constant-maturity yields, the 30-year (5.47%) was 0.64 percentage point above the 2-year (4.83%) on Dec. 30, versus 0.61 point on Dec. 29 (5.46% and 4.85%). The 10-year minus 2-year spread (FRED series T10Y2Y) was 0.23 point on both Dec. 30 and Dec. 31. AlphaGen read: the long-end gap widened by 3 bp in a day while the 10s-2s spread held steady.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis",
+   "source_url": "https://fred.stlouisfed.org/series/DGS30",
+   "checked": "2026-12-31T23:38:35Z"
+  },
+  {
+   "id": "2026-12-31-fred-10y-breakeven-2p20-dec31",
+   "time": "2027-01-01T00:28:35Z",
+   "tag": "MACRO",
+   "headline": "FRED: 10-year breakeven inflation rate 2.20% on Dec. 31, up from 2.16% a day earlier",
+   "take": "FRED's 10-year breakeven inflation rate was 2.20% on Dec. 31, up 4 basis points from 2.16% on Dec. 30 and 2.18% on Dec. 29. The 10-year Treasury inflation-indexed (real) yield was 2.90% on Dec. 30, up 1 bp from 2.89%. AlphaGen read: the 2.16% breakeven plus the 2.90% real yield equals the 5.06% nominal 10-year from the same date.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis",
+   "source_url": "https://fred.stlouisfed.org/series/T10YIE",
+   "checked": "2026-12-31T23:38:35Z"
+  },
   {
    "id": "2026-12-31-bls-nov-jobless-rates-white-3p5-black-6p4-asian-3p5",
    "time": "2026-12-31T21:44:58Z",
@@ -5029,56 +5079,6 @@
    "source_name": "Federal Reserve Board, Governor Lisa D. Cook speech, \"Continuous Improvement in Financial Stability Analysis\", Dec. 11, 2026",
    "source_url": "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm",
    "checked": "2026-12-14T01:45:15Z"
-  },
-  {
-   "id": "2026-12-13-bea-q3-deficits-taiwan-57p3b-china-41p0b",
-   "time": "2026-12-14T00:52:00Z",
-   "tag": "GLOBAL",
-   "headline": "BEA: Q3 trade deficit with Taiwan was $57.3B, ahead of China at $41.0B",
-   "take": "BEA and Census list third-quarter goods and services deficits, in billions of dollars, of $57.3 with Taiwan and $41.0 with China, against $81.1 with Mexico and $72.4 with Vietnam; South Korea was $29.6. Taiwan and China together come to $98.3 billion by our sum, and Taiwan's deficit is about 1.4 times China's. AlphaGen read: on this balance-of-payments measure the Taiwan gap in the quarter was larger than the China gap.",
-   "source_name": "U.S. Bureau of Economic Analysis and Census Bureau, U.S. International Trade in Goods and Services, October 2026",
-   "source_url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
-   "checked": "2026-12-14T00:44:14Z"
-  },
-  {
-   "id": "2026-12-13-bea-q3-deficits-germany-20p0b-india-17p0b-malaysia-16p0b-italy-14p9b",
-   "time": "2026-12-14T01:04:00Z",
-   "tag": "MACRO",
-   "headline": "BEA: Q3 deficits with Germany $20.0B, India $17.0B, Malaysia $16.0B, Italy $14.9B",
-   "take": "In the October trade release, BEA and Census list third-quarter goods and services deficits, in billions of dollars, with Germany (20.0), India (17.0), Malaysia (16.0) and Italy (14.9). Those four sum to $67.9 billion by our calculation. AlphaGen read: the middle tier of bilateral gaps in the quarter sits well below the $81.1 billion with Mexico and $72.4 billion with Vietnam.",
-   "source_name": "U.S. Bureau of Economic Analysis and Census Bureau, U.S. International Trade in Goods and Services, October 2026",
-   "source_url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
-   "checked": "2026-12-14T00:44:14Z"
-  },
-  {
-   "id": "2026-12-13-bea-q3-deficits-japan-8p8b-canada-8p7b-france-4p7b-israel-2p0b-eu-1p0b",
-   "time": "2026-12-14T01:16:00Z",
-   "tag": "GLOBAL",
-   "headline": "BEA: Q3 deficits with Japan $8.8B, Canada $8.7B, France $4.7B, Israel $2.0B, EU $1.0B",
-   "take": "BEA and Census list third-quarter goods and services deficits, in billions of dollars, with Japan (8.8), Canada (8.7), France (4.7), Israel (2.0) and the European Union (1.0). Together the five come to $25.2 billion by our sum. AlphaGen read: these are the smallest bilateral deficits on the quarterly list, and the EU figure at $1.0 billion is the smallest of the group.",
-   "source_name": "U.S. Bureau of Economic Analysis and Census Bureau, U.S. International Trade in Goods and Services, October 2026",
-   "source_url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
-   "checked": "2026-12-14T00:44:14Z"
-  },
-  {
-   "id": "2026-12-13-bea-q3-surpluses-hong-kong-8p4b-australia-7p8b-switzerland-5p3b-saudi-4p5b-belgium-2p4b",
-   "time": "2026-12-14T01:28:00Z",
-   "tag": "GLOBAL",
-   "headline": "BEA: Q3 trade surpluses with Hong Kong $8.4B, Australia $7.8B, Switzerland $5.3B",
-   "take": "BEA and Census list third-quarter goods and services surpluses, in billions of dollars, with Hong Kong (8.4), Australia (7.8), Switzerland (5.3), Saudi Arabia (4.5) and Belgium (2.4), which sum to $28.4 billion by our calculation. Adding the larger surpluses reported in the same release (Netherlands 28.0 through Singapore 11.0) gives $126.4 billion in listed surpluses against $374.5 billion in listed deficits. AlphaGen read: the listed surpluses cover about a third of the listed deficits.",
-   "source_name": "U.S. Bureau of Economic Analysis and Census Bureau, U.S. International Trade in Goods and Services, October 2026",
-   "source_url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
-   "checked": "2026-12-14T00:44:14Z"
-  },
-  {
-   "id": "2026-12-13-eia-alaska-in-state-refineries-supply-most-transport-fuel",
-   "time": "2026-12-13T23:46:00Z",
-   "tag": "ENERGY",
-   "headline": "EIA: in-state refineries supply most of Alaska's transportation fuels",
-   "take": "EIA's Dec. 9 analysis says Alaska's transportation fuel supply comes primarily from in-state refineries, supplemented by marine shipments from Washington and California and imports from Canada. Two refineries at Prudhoe Bay make diesel for field operations, and crude shipped south on the Trans-Alaska Pipeline System goes to the Fairbanks refinery, the Petro Star Valdez refinery or tankers bound for other West Coast refineries. AlphaGen read: EIA ties jet and distillate demand to remote air travel, resource extraction and marine transport, so supply is organized around in-state refining.",
-   "source_name": "U.S. Energy Information Administration, Today in Energy",
-   "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68605",
-   "checked": "2026-12-13T23:44:11Z"
   }
  ]
 }
