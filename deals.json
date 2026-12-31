@@ -1,6 +1,23 @@
 {
- "updated": "2026-12-29T15:46:22Z",
+ "updated": "2026-12-31T13:50:00Z",
  "items": [
+  {
+   "id": "2026-12-30-ait-sima-spac-merger",
+   "time": "2026-12-31T13:52:00Z",
+   "type": "M&A",
+   "headline": "American Industrial Technologies to go public via $450M all-stock merger with SIM Acquisition Corp. I",
+   "parties": "Acquirer: SIM Acquisition Corp. I (SPAC); Target: American Industrial Technologies, Inc.",
+   "value": 0.45,
+   "value_text": "$450 million equity value (45,000,000 SIMA shares)",
+   "status": "Announced",
+   "announced": "2026-12-30",
+   "sector": "Industrials / SPAC",
+   "take": "AIT and SIM Acquisition Corp. I executed a definitive merger agreement; the all-stock deal values AIT's equity at $450 million through 45,000,000 SIMA shares. The release frames it as a route to a Nasdaq listing.",
+   "source_name": "American Industrial Technologies (PR Newswire release)",
+   "source_url": "https://www.prnewswire.com/news-releases/american-industrial-technologies-executes-definitive-merger-agreement-to-go-public-on-nasdaq-through-450-million-merger-with-sim-acquisition-corp-i-302976632.html",
+   "tickers": [],
+   "checked": "2026-12-31T13:50:00Z"
+  },
   {
    "id": "2026-12-28-fangdd-cayman-consumer-platform-96m",
    "time": "2026-12-28T13:30:00Z",
