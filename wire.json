@@ -1,6 +1,46 @@
 {
-  "updated": "2026-12-31T18:38:30Z",
+  "updated": "2026-12-31T19:55:00Z",
   "items": [
+    {
+      "id": "2026-12-31-fred-claims-4wk-avg-186p25k-dec26-vs-184p5k",
+      "time": "2026-12-31T19:44:00Z",
+      "tag": "MACRO",
+      "headline": "FRED: initial claims 4-week average 186,250 for week ended Dec. 26, up from 184,500",
+      "take": "Initial jobless claims were 188,000 in the week ended Dec. 26, after 182,000, 180,000 and 195,000 in the three prior weeks, per FRED (ICSA). The four-week average of those readings is 186,250, versus 184,500 for the four weeks ended Dec. 19. The average rose by 1,750, a small move that leaves claims in the 180,000-195,000 band for the period.",
+      "source_name": "FRED, Federal Reserve Bank of St. Louis (ICSA)",
+      "source_url": "https://fred.stlouisfed.org/series/ICSA",
+      "checked": "2026-12-31T19:55:00Z"
+    },
+    {
+      "id": "2026-12-31-fred-walcl-four-straight-weekly-gains-latest-8p4b-6p758t",
+      "time": "2026-12-31T19:56:00Z",
+      "tag": "FED",
+      "headline": "FRED: Fed total assets rose four straight weeks, latest +$8.4B to $6.758T on Dec. 23",
+      "take": "Federal Reserve total assets (WALCL) were $6.758T on Dec. 23, up $8.4B from Dec. 16 after weekly gains of $5.7B, $5.3B and $6.6B in the three prior weeks, per FRED. That follows a $9.4B decline in the week of Nov. 25. The latest weekly increase is the largest of the four, so the balance sheet has been growing at a slightly faster pace each week through December.",
+      "source_name": "FRED, Federal Reserve Bank of St. Louis (WALCL)",
+      "source_url": "https://fred.stlouisfed.org/series/WALCL",
+      "checked": "2026-12-31T19:55:00Z"
+    },
+    {
+      "id": "2026-12-31-fred-brent-wti-lowest-of-six-readings-dec29-brent-88p09-wti-80p90",
+      "time": "2026-12-31T20:08:00Z",
+      "tag": "COMMODITIES",
+      "headline": "FRED: Brent $88.09 and WTI $80.90 on Dec. 29 are the lowest of six readings, down about $5 from Dec. 22",
+      "take": "Brent was $88.09 per barrel on Dec. 29 and WTI $80.90, each the lowest of the six readings FRED shows since Dec. 18 and Dec. 21 respectively. Brent is $4.96 below its $93.05 on Dec. 22 and WTI is $5.74 below its $86.64 that day. Both benchmarks have eased since Dec. 22, though the six-reading window is short.",
+      "source_name": "FRED, Federal Reserve Bank of St. Louis (DCOILBRENTEU, DCOILWTICO)",
+      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "checked": "2026-12-31T19:55:00Z"
+    },
+    {
+      "id": "2026-12-31-fred-hy-minus-ig-gap-2p60-dec30-up-from-2p55",
+      "time": "2026-12-31T20:20:00Z",
+      "tag": "CREDIT",
+      "headline": "FRED: high-yield minus investment-grade spread 2.60 pts on Dec. 30, up from 2.55 a day earlier",
+      "take": "The ICE BofA high-yield option-adjusted spread was 3.56 percentage points on Dec. 30 and the investment-grade spread 0.96, per FRED, a gap of 2.60 points. The gap was 2.55 on Dec. 29, its narrowest of the six readings since Dec. 22, when it was 2.61. The widening came entirely from the high-yield side, as the investment-grade spread held at 0.96.",
+      "source_name": "FRED, Federal Reserve Bank of St. Louis (BAMLH0A0HYM2, BAMLC0A0CM)",
+      "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
+      "checked": "2026-12-31T19:55:00Z"
+    },
     {
       "id": "2026-12-31-xcel-8k-hyperscaler-data-center-4400mw-8b",
       "time": "2026-12-31T18:40:30Z",
@@ -5038,46 +5078,6 @@
       "source_url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/november-2026",
       "time": "2026-12-13T23:06:00Z",
       "checked": "2026-12-13T22:39:55Z"
-    },
-    {
-      "id": "2026-12-13-fed-h15-dec10-1y-4p70-6m-4p54-vs-effective-fed-funds-4p14",
-      "tag": "RATES",
-      "headline": "Fed H.15: 1-year Treasury 4.70% and 6-month 4.54% on Dec. 10, above fed funds 4.14%",
-      "take": "The Federal Reserve's H.15 release shows Treasury constant-maturity yields of 4.29% at 1 month, 4.36% at 3 months, 4.54% at 6 months, 4.70% at 1 year and 4.78% at 2 years on Dec. 10, with the effective federal funds rate at 4.14%. That puts the 6-month yield 0.40 point and the 1-year yield 0.56 point above the effective rate. The bill curve slopes upward by 0.41 point from 1 month to 1 year.",
-      "source_name": "Federal Reserve Board, H.15 Selected Interest Rates, release of December 11, 2026",
-      "source_url": "https://www.federalreserve.gov/releases/h15/",
-      "time": "2026-12-13T23:17:00Z",
-      "checked": "2026-12-13T22:39:55Z"
-    },
-    {
-      "id": "2026-12-13-boe-nov-minutes-gilt-stock-362b-held-for-monetary-policy-nov-4",
-      "tag": "GLOBAL",
-      "headline": "BoE minutes: UK government bond stock held for monetary policy was GBP 362B on Nov. 4",
-      "take": "The Bank of England's November minutes say the stock of UK government bonds held for monetary policy purposes on 4 November was £362 billion. The minutes were published Nov. 5 after an 8-1 vote to raise Bank Rate to 4%. The Bank's next Monetary Policy Summary and minutes are due Dec. 17.",
-      "source_name": "Bank of England, Monetary Policy Summary and minutes, November 2026",
-      "source_url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/november-2026",
-      "time": "2026-12-13T23:28:00Z",
-      "checked": "2026-12-13T22:39:55Z"
-    },
-    {
-      "id": "2026-12-13-trade-q3-canada-deficit-8p7b-exports-113p3b-imports-122p0b",
-      "time": "2026-12-13T21:46:36Z",
-      "tag": "MACRO",
-      "headline": "BEA: Q3 deficit with Canada narrowed $6.1B to $8.7B as imports fell $4.1B",
-      "take": "BEA and Census report the third-quarter deficit with Canada decreased $6.1 billion to $8.7 billion on a balance-of-payments basis. Exports increased $2.0 billion to $113.3 billion and imports decreased $4.1 billion to $122.0 billion. Both sides moved in the narrowing direction, and the $8.7 billion gap is small next to the $81.1 billion deficit with Mexico in the same release.",
-      "source_name": "BEA, U.S. International Trade in Goods and Services, October 2026",
-      "source_url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
-      "checked": "2026-12-13T21:44:36Z"
-    },
-    {
-      "id": "2026-12-13-trade-q3-south-korea-exports-26p5b-imports-56p1b",
-      "time": "2026-12-13T21:58:36Z",
-      "tag": "GLOBAL",
-      "headline": "BEA: Q3 South Korea deficit rose $15.4B to $29.6B on a $11.2B rise in imports",
-      "take": "BEA and Census report the third-quarter deficit with South Korea increased $15.4 billion to $29.6 billion. Exports decreased $4.2 billion to $26.5 billion while imports increased $11.2 billion to $56.1 billion. Imports are about 2.1 times exports in the quarter, so the widening came from both sides of the ledger.",
-      "source_name": "BEA, U.S. International Trade in Goods and Services, October 2026",
-      "source_url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
-      "checked": "2026-12-13T21:44:36Z"
     }
   ]
 }
