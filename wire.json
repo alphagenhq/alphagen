@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-31T20:38:50Z",
+ "updated": "2026-12-31T21:39:58Z",
  "items": [
+  {
+   "id": "2026-12-31-bls-nov-jobless-rates-white-3p5-black-6p4-asian-3p5",
+   "time": "2026-12-31T21:44:58Z",
+   "tag": "MACRO",
+   "headline": "BLS: November jobless rate 6.4% for Black workers, 3.5% for White and Asian",
+   "take": "BLS's November Employment Situation (released Dec. 4) puts the unemployment rate at 4.0% overall, with 3.5% for White workers (which edged down on the month), 6.4% for Black workers and 3.5% for Asian workers. BLS says the Black, Asian and Hispanic (4.5%) rates showed little or no change over the month. By AlphaGen's calculation, the Black rate is 2.9 percentage points above the White rate. AlphaGen read: the 4.0% headline covers wide differences between groups, so it is a rough guide to any one household's job market.",
+   "source_name": "BLS, Employment Situation (November 2026)",
+   "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+   "checked": "2026-12-31T21:39:58Z"
+  },
+  {
+   "id": "2026-12-31-bls-nov-cpi-communication-0p5-personal-care-0p4-new-vehicles-0p2",
+   "time": "2026-12-31T21:56:58Z",
+   "tag": "MACRO",
+   "headline": "BLS: November CPI communication +0.5%, personal care +0.4%, new vehicles +0.2%",
+   "take": "BLS's November CPI release (Dec. 10) shows the communication index up 0.5%, personal care up 0.4% and new vehicles up 0.2% on the month, while used cars and trucks and apparel were among the few major indexes that decreased. The all-items index rose 3.7% over the 12 months ending November and the index excluding food and energy rose 2.9%. AlphaGen read: gains were spread across several categories, with used cars and apparel the exceptions BLS names.",
+   "source_name": "BLS, Consumer Price Index (November 2026)",
+   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+   "checked": "2026-12-31T21:39:58Z"
+  },
+  {
+   "id": "2026-12-31-bls-nov-employment-population-59p3-participation-61p8",
+   "time": "2026-12-31T22:08:58Z",
+   "tag": "MACRO",
+   "headline": "BLS: November employment-population ratio unchanged at 59.3%; participation 61.8%",
+   "take": "BLS reports the employment-population ratio was unchanged at 59.3% in November and the labor force participation rate changed little at 61.8%; it adds that both measures have shown little net change since January. The unemployment rate was 4.0%, versus 4.5% a year earlier. AlphaGen read: the share of the population with a job has been roughly flat this year, so a lower jobless rate alone does not point to broader hiring.",
+   "source_name": "BLS, Employment Situation (November 2026)",
+   "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+   "checked": "2026-12-31T21:39:58Z"
+  },
+  {
+   "id": "2026-12-31-fred-30y-minus-10y-0p39-dec29-flat-since-dec21",
+   "time": "2026-12-31T22:20:58Z",
+   "tag": "RATES",
+   "headline": "FRED: 30-year minus 10-year Treasury spread 0.39 pt on Dec. 29, unchanged from Dec. 21",
+   "take": "FRED shows the 30-year Treasury yield at 5.46% and the 10-year at 5.07% on Dec. 29, a gap of 0.39 percentage point, the same as on Dec. 21 (5.41% and 5.02%). By AlphaGen's calculation the gap stayed between 0.39 and 0.40 point on all six readings from Dec. 21 to Dec. 29. AlphaGen read: both yields rose 5 bp over the period, so the slope between them did not change.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis (DGS30, DGS10)",
+   "source_url": "https://fred.stlouisfed.org/series/DGS30",
+   "checked": "2026-12-31T21:39:58Z"
+  },
   {
    "id": "2026-12-31-fred-mortgage-over-10y-2p17-dec24",
    "time": "2026-12-31T20:48:00Z",
@@ -5039,46 +5079,6 @@
    "source_name": "U.S. Energy Information Administration, Today in Energy",
    "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68605",
    "checked": "2026-12-13T23:44:11Z"
-  },
-  {
-   "id": "2026-12-13-eia-arizona-no-operating-refineries-pipeline-fuel",
-   "time": "2026-12-13T23:58:00Z",
-   "tag": "ENERGY",
-   "headline": "EIA: Arizona is the only PADD 5 state with no operating refinery",
-   "take": "EIA's Dec. 8 analysis says Arizona receives refined products by pipeline from Southern California, New Mexico and Texas, with more than half of its gasoline coming from PADD 3 refineries in Texas and New Mexico. Most distillate and jet fuel come from California refiners, and EIA says California refinery outages or closures can cause supply disruptions and short-term retail price spikes in Arizona. AlphaGen read: the state's fuel prices depend on pipeline flows from outside its borders.",
-   "source_name": "U.S. Energy Information Administration, Today in Energy",
-   "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68604",
-   "checked": "2026-12-13T23:44:11Z"
-  },
-  {
-   "id": "2026-12-13-eia-arizona-fuel-taxes-38-cents-vs-58-national-2024",
-   "time": "2026-12-14T00:10:00Z",
-   "tag": "COMMODITIES",
-   "headline": "EIA: Arizona's 2024 fuel taxes averaged 38 cents a gallon vs 58 nationally",
-   "take": "EIA's Dec. 8 analysis says combined state and federal taxes in Arizona averaged 38 cents per gallon in 2024, below the national average of 58 cents. EIA also says Arizona had the second-lowest average wholesale fuel prices and second-lowest taxes in PADD 5, and the highest estimated gasoline consumption per capita in the region in 2024. AlphaGen read: low taxes and wholesale prices coexist with heavy supply exposure to California.",
-   "source_name": "U.S. Energy Information Administration, Today in Energy",
-   "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68604",
-   "checked": "2026-12-13T23:44:11Z"
-  },
-  {
-   "id": "2026-12-13-eia-western-gateway-pipeline-proposal-arizona-supply",
-   "time": "2026-12-14T00:22:00Z",
-   "tag": "ENERGY",
-   "headline": "EIA: proposed Western Gateway pipeline would bring Midwest, Gulf Coast fuel to Arizona",
-   "take": "EIA says proposed pipeline projects including Western Gateway could bring refined products from the Midwest and Gulf Coast to Arizona and ease supply risk after California refinery closures. As part of the project, reversals on the Kinder Morgan West Line would let shipments continue to Kinder Morgan's Colton, California, terminal, reversing today's California-to-Arizona flow. AlphaGen read: the projects are proposals, so Arizona's present supply still runs through the two Kinder Morgan lines.",
-   "source_name": "U.S. Energy Information Administration, Today in Energy",
-   "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68604",
-   "checked": "2026-12-13T23:44:11Z"
-  },
-  {
-   "id": "2026-12-13-treasury-bill-auctions-week-dec14-13-26wk-mon-17wk-wed-4-8wk-thu",
-   "tag": "DEBT",
-   "headline": "Treasury tentative schedule: bill auctions run Dec. 14-17, 13- and 26-week bills first",
-   "take": "Treasury's tentative schedule lists 13-week and 26-week bills for Monday, Dec. 14, a 6-week bill for Tuesday, Dec. 15, a 17-week bill for Wednesday, Dec. 16, and 4-week and 8-week bills for Thursday, Dec. 17. The 13-, 26- and 6-week bills settle Dec. 17; the 17-, 4- and 8-week bills settle Dec. 22. The schedule is marked tentative, and this week has bill supply only, with the 20-year bond, 2-year FRN and 5-year TIPS following Dec. 22-23.",
-   "source_name": "U.S. Treasury, Tentative Auction Schedule",
-   "source_url": "https://home.treasury.gov/system/files/221/Tentative-Auction-Schedule.pdf",
-   "time": "2026-12-13T22:44:00Z",
-   "checked": "2026-12-13T22:39:55Z"
   }
  ]
 }
