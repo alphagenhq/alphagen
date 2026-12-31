@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-30T21:37:44Z",
+ "updated": "2026-12-31T01:57:18Z",
  "items": [
+  {
+   "id": "live-0000950142-26-003393-1.01",
+   "time": "2026-12-30T21:39:10Z",
+   "tag": "DEALS",
+   "live": true,
+   "headline": "Apollo Global Management discloses a material agreement",
+   "take": "Apollo Global Management reported entering a material definitive agreement in an SEC filing (Form 8-K, Item 1.01). Filed 4:39 PM ET, Dec 30.",
+   "source_name": "SEC EDGAR, APO Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1858681/000095014226003393/0000950142-26-003393-index.htm",
+   "ticker": "NYSE:APO"
+  },
   {
    "id": "live-0001193125-26-515311-1.01",
    "time": "2026-12-30T21:10:17Z",
@@ -3289,17 +3300,6 @@
    "source_name": "SEC EDGAR, LNG Form 8-K",
    "source_url": "https://www.sec.gov/Archives/edgar/data/3570/000000357026000040/0000003570-26-000040-index.htm",
    "ticker": "NYSE:LNG"
-  },
-  {
-   "id": "live-0001104659-26-119880-2.02",
-   "time": "2026-10-29T11:30:27Z",
-   "tag": "EARNINGS",
-   "live": true,
-   "headline": "Intercontinental Exchange releases financial results",
-   "take": "Intercontinental Exchange filed its results announcement with the SEC (Form 8-K, Item 2.02). Filed 7:30 AM ET, Oct 29. AlphaGen's breakdown follows on the Wire.",
-   "source_name": "SEC EDGAR, ICE Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1571949/000110465926119880/0001104659-26-119880-index.htm",
-   "ticker": "NYSE:ICE"
   }
  ]
 }
