@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-31T01:57:18Z",
+ "updated": "2026-12-31T22:44:40Z",
  "items": [
+  {
+   "id": "live-0000050863-26-000199-5.02",
+   "time": "2026-12-31T21:07:53Z",
+   "tag": "EQUITIES",
+   "live": true,
+   "headline": "Intel reports an executive or board change",
+   "take": "Intel reported a change among its officers or directors in an SEC filing (Form 8-K, Item 5.02). Filed 4:07 PM ET, Dec 31.",
+   "source_name": "SEC EDGAR, INTC Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000199/0000050863-26-000199-index.htm",
+   "ticker": "NASDAQ:INTC"
+  },
+  {
+   "id": "live-0001193125-26-516370-5.02",
+   "time": "2026-12-31T21:06:25Z",
+   "tag": "EQUITIES",
+   "live": true,
+   "headline": "AON reports an executive or board change",
+   "take": "AON reported a change among its officers or directors in an SEC filing (Form 8-K, Item 5.02). Filed 4:06 PM ET, Dec 31.",
+   "source_name": "SEC EDGAR, AON Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/315293/000119312526516370/0001193125-26-516370-index.htm",
+   "ticker": "NYSE:AON"
+  },
+  {
+   "id": "live-0001193125-26-516361-5.02",
+   "time": "2026-12-31T21:05:17Z",
+   "tag": "EQUITIES",
+   "live": true,
+   "headline": "American Airlines Group reports an executive or board change",
+   "take": "American Airlines Group reported a change among its officers or directors in an SEC filing (Form 8-K, Item 5.02). Filed 4:05 PM ET, Dec 31.",
+   "source_name": "SEC EDGAR, AAL Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/6201/000119312526516361/0001193125-26-516361-index.htm",
+   "ticker": "NASDAQ:AAL"
+  },
   {
    "id": "live-0000950142-26-003393-1.01",
    "time": "2026-12-30T21:39:10Z",
@@ -3267,39 +3300,6 @@
    "source_name": "SEC EDGAR, DASH Form 8-K",
    "source_url": "https://www.sec.gov/Archives/edgar/data/1792789/000114036126041111/0001140361-26-041111-index.htm",
    "ticker": "NASDAQ:DASH"
-  },
-  {
-   "id": "live-0001193125-26-437071-5.02",
-   "time": "2026-10-29T12:25:14Z",
-   "tag": "EQUITIES",
-   "live": true,
-   "headline": "US Bancorp \\De\\ reports an executive or board change",
-   "take": "US Bancorp \\De\\ reported a change among its officers or directors in an SEC filing (Form 8-K, Item 5.02). Filed 8:25 AM ET, Oct 29. AlphaGen's breakdown follows on the Wire.",
-   "source_name": "SEC EDGAR, USB Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/36104/000119312526437071/0001193125-26-437071-index.htm",
-   "ticker": "NYSE:USB"
-  },
-  {
-   "id": "live-0001141391-26-000122-2.02",
-   "time": "2026-10-29T12:04:22Z",
-   "tag": "EARNINGS",
-   "live": true,
-   "headline": "Mastercard releases financial results",
-   "take": "Mastercard filed its results announcement with the SEC (Form 8-K, Item 2.02). Filed 8:04 AM ET, Oct 29. AlphaGen's breakdown follows on the Wire.",
-   "source_name": "SEC EDGAR, MA Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1141391/000114139126000122/0001141391-26-000122-index.htm",
-   "ticker": "NYSE:MA"
-  },
-  {
-   "id": "live-0000003570-26-000040-2.02",
-   "time": "2026-10-29T11:31:19Z",
-   "tag": "EARNINGS",
-   "live": true,
-   "headline": "Cheniere Energy releases financial results",
-   "take": "Cheniere Energy filed its results announcement with the SEC (Form 8-K, Item 2.02). Filed 7:31 AM ET, Oct 29. AlphaGen's breakdown follows on the Wire.",
-   "source_name": "SEC EDGAR, LNG Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/3570/000000357026000040/0000003570-26-000040-index.htm",
-   "ticker": "NYSE:LNG"
   }
  ]
 }
