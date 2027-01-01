@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-31T12:45:23Z",
+ "updated": "2027-01-01T12:40:35Z",
  "items": [
+  {
+   "id": "2027-01-01-bbb-bb-spreads-dec30",
+   "time": "2027-01-01T12:40:35Z",
+   "title": "BBB spread 1.21 and BB spread 2.09 percentage points on Dec. 30",
+   "subtitle": "Corporate bond option-adjusted spreads by rating tier, via FRED",
+   "series": [
+    {
+     "id": "BAMLC0A4CBBB",
+     "label": "BBB spread",
+     "t": "lvl"
+    },
+    {
+     "id": "BAMLH0A1HYBB",
+     "label": "BB spread",
+     "t": "lvl"
+    }
+   ],
+   "start": "2026-01-01",
+   "units": "Percent",
+   "take": "FRED shows the BBB option-adjusted spread at 1.21 percentage points on Dec. 30 and the BB spread at 2.09, versus 1.01 and 1.71 on Dec. 30, 2025. Since the start of 2026 the BBB spread has ranged from 0.92 to 1.29 and the BB spread from 1.50 to 2.41. The BB spread rose 5 basis points on the day while BBB was unchanged. AlphaGen read: both tiers are below their 2026 highs but remain wider than a year ago, with the gap between them at 88 bp.",
+   "source": "FRED, Federal Reserve Bank of St. Louis",
+   "source_url": "https://fred.stlouisfed.org/series/BAMLH0A1HYBB",
+   "checked": "2027-01-01T12:40:35Z"
+  },
   {
    "id": "2026-12-31-breakevens-5y-10y-dec30",
    "time": "2026-12-31T12:45:23Z",

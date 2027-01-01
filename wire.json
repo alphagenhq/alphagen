@@ -1,6 +1,46 @@
 {
- "updated": "2027-01-01T11:38:25Z",
+ "updated": "2027-01-01T12:40:35Z",
  "items": [
+  {
+   "id": "2027-01-01-fred-sofr-6bp-above-effr-dec30",
+   "time": "2027-01-01T12:45:17Z",
+   "tag": "RATES",
+   "headline": "FRED: SOFR 4.20% on Dec. 30 ran 6 bp above the 4.14% effective fed funds rate",
+   "take": "FRED shows the secured overnight financing rate at 4.20% on Dec. 30, against an effective fed funds rate of 4.14%, a gap of 6 basis points. Over Dec. 22-30 the gap ranged from 3 bp to 8 bp, peaking at 8 bp on Dec. 24 and Dec. 28; the Fed's target range is 4.00% to 4.25%. AlphaGen read: overnight secured borrowing is pricing a few basis points over the unsecured policy rate and 5 bp below the top of the range.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis",
+   "source_url": "https://fred.stlouisfed.org/series/SOFR",
+   "checked": "2027-01-01T12:40:17Z"
+  },
+  {
+   "id": "2027-01-01-fred-3m-bill-4p46-above-fed-range-dec30",
+   "time": "2027-01-01T12:57:17Z",
+   "tag": "RATES",
+   "headline": "FRED: 3-month Treasury yield 4.46% on Dec. 30, 21 bp above the top of the Fed range",
+   "take": "FRED shows the 3-month Treasury constant-maturity yield at 4.46% on Dec. 30, 32 bp above the 4.14% effective fed funds rate and 21 bp above the 4.25% top of the target range. A year earlier, on Dec. 30, 2025, the 3-month yield was 3.65% against fed funds at 3.64%, a 1 bp gap. AlphaGen read: the short end of the bill curve now sits well above overnight policy rates, a much wider gap than a year ago.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis",
+   "source_url": "https://fred.stlouisfed.org/series/DGS3MO",
+   "checked": "2027-01-01T12:40:17Z"
+  },
+  {
+   "id": "2027-01-01-fred-bb-ccc-spreads-dec30-bbb-flat",
+   "time": "2027-01-01T13:09:17Z",
+   "tag": "CREDIT",
+   "headline": "FRED: BB spread 2.09 pts and CCC 13.44 on Dec. 30, up 5 bp and 9 bp; BBB flat at 1.21",
+   "take": "FRED's ICE BofA option-adjusted spread series show the BB index at 2.09 percentage points on Dec. 30, up 5 bp from 2.04 on Dec. 29, and the CCC-and-lower index at 13.44, up 9 bp from 13.35. The BBB index was unchanged at 1.21. A year earlier, on Dec. 30, 2025, the three stood at 1.71, 8.73 and 1.01. AlphaGen read: the day's widening was confined to the high-yield tiers, with CCC spreads still about 4.7 points wider than a year ago.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis",
+   "source_url": "https://fred.stlouisfed.org/series/BAMLH0A1HYBB",
+   "checked": "2027-01-01T12:40:17Z"
+  },
+  {
+   "id": "2027-01-01-fred-nfci-minus-0p458-week-dec25",
+   "time": "2027-01-01T13:21:17Z",
+   "tag": "MACRO",
+   "headline": "FRED: Chicago Fed financial conditions index -0.458 in week of Dec. 25, a fourth fall",
+   "take": "FRED shows the Chicago Fed National Financial Conditions Index at -0.458 for the week ended Dec. 25, down from -0.445 the week before and -0.424 on Nov. 27, its fourth straight weekly decline. The 2026 range in the series runs from -0.565 (Jan. 23) to -0.424 (Nov. 20 and Nov. 27), and the reading a year earlier, for the week of Dec. 26, 2025, was -0.534. AlphaGen read: the index, where negative values mean conditions looser than average, is still negative and has fallen four weeks running.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis",
+   "source_url": "https://fred.stlouisfed.org/series/NFCI",
+   "checked": "2027-01-01T12:40:17Z"
+  },
   {
    "id": "2027-01-01-bea-q3-current-account-deficit-361p4b-4p4pct-gdp",
    "time": "2027-01-01T11:40:25Z",
@@ -5038,46 +5078,6 @@
    "take": "The Consumer Price Index gasoline index fell 8.6 percent in November on a seasonally adjusted basis, after rising 1.0 percent in October; before seasonal adjustment, gasoline prices decreased 11.3 percent. Over the 12 months ended in November the gasoline index is still up 22.2 percent, and the energy index up 13.9 percent. AlphaGen read: the monthly drop was the largest contributor to the 0.1 percent decline in the all-items index, while the yearly energy gain remains well above the 2.9 percent core rate.",
    "source_name": "BLS, Consumer Price Index news release",
    "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-   "checked": "2026-12-14T13:45:00Z"
-  },
-  {
-   "id": "2026-12-14-cpi-nov-fruits-vegetables-1p5-tomatoes-11p5-cheese-2p6",
-   "time": "2026-12-14T13:51:00Z",
-   "tag": "MACRO",
-   "headline": "BLS: Nov CPI fruits and vegetables +1.5%, tomatoes +11.5%; cheese -2.6%",
-   "take": "BLS reported the fruits and vegetables index rose 1.5 percent in November as the tomatoes index rose 11.5 percent, while the dairy and related products index fell 0.7 percent as cheese fell 2.6 percent. Over 12 months, fruits and vegetables are up 6.7 percent and food at home up 3.1 percent. AlphaGen read: grocery price changes in November were uneven by category rather than uniform.",
-   "source_name": "BLS, Consumer Price Index news release",
-   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-   "checked": "2026-12-14T13:45:00Z"
-  },
-  {
-   "id": "2026-12-14-cpi-nov-transportation-services-0p3-yoy-4p3-services-3p6",
-   "time": "2026-12-14T14:00:00Z",
-   "tag": "MACRO",
-   "headline": "BLS: Nov CPI transportation services +0.3%, +4.3% yoy; services less energy +3.6%",
-   "take": "The transportation services index rose 0.3 percent in November after gains of 0.8 percent in October and 0.6 percent in September, BLS said, and is up 4.3 percent over the 12 months ended in November. Services less energy services rose 0.3 percent on the month and 3.6 percent on the year, versus 2.9 percent for all items less food and energy. AlphaGen read: services inflation is running above the core rate, which includes goods.",
-   "source_name": "BLS, Consumer Price Index news release",
-   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-   "checked": "2026-12-14T13:45:00Z"
-  },
-  {
-   "id": "2026-12-14-ppi-oct-final-demand-goods-10p2-yoy-largest-since-oct-2022",
-   "time": "2026-12-14T14:09:00Z",
-   "tag": "MACRO",
-   "headline": "BLS: Oct PPI final demand goods +10.2% in 12 months, largest since Oct. 2022",
-   "take": "BLS reported the Producer Price Index for final demand goods rose 0.5 percent in October after a 2.5 percent rise in September, and is up 10.2 percent over the 12 months ended in October, the largest 12-month rise since 10.5 percent in October 2022. Final demand overall is up 6.5 percent on the year, and final demand less foods, energy, and trade services up 4.9 percent. AlphaGen read: the goods index is rising faster than the broader final-demand measure.",
-   "source_name": "BLS, Producer Price Index news release",
-   "source_url": "https://www.bls.gov/news.release/ppi.nr0.htm",
-   "checked": "2026-12-14T13:45:00Z"
-  },
-  {
-   "id": "2026-12-14-ppi-oct-truck-freight-3p9-transportation-warehousing-2p0",
-   "time": "2026-12-14T14:18:00Z",
-   "tag": "MACRO",
-   "headline": "BLS: Oct PPI truck freight prices +3.9%; transportation and warehousing services +2.0%",
-   "take": "BLS said final demand services rose 0.2 percent in October, the fifth consecutive advance, with three-fourths of the rise tied to a 2.0 percent increase in transportation and warehousing services. Over 80 percent of the services increase came from truck transportation of freight, which rose 3.9 percent, while margins for final demand trade services fell 0.2 percent. AlphaGen read: freight costs, not retail margins, drove the October services gain at the producer level.",
-   "source_name": "BLS, Producer Price Index news release",
-   "source_url": "https://www.bls.gov/news.release/ppi.nr0.htm",
    "checked": "2026-12-14T13:45:00Z"
   }
  ]

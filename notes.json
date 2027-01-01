@@ -1,6 +1,69 @@
 {
- "updated": "2026-12-31T21:39:58Z",
+ "updated": "2027-01-01T12:40:35Z",
  "items": [
+  {
+   "id": "2027-01-01-morning-brief",
+   "time": "2027-01-01T12:40:35Z",
+   "tag": "MACRO",
+   "series": "morning-brief",
+   "title": "Morning Brief: No scheduled U.S. data on Jan. 1; CPI is 3.7%, the 10-year yield 5.06%",
+   "dek": "AlphaGen's agency calendar shows no BLS, BEA or Census release today, so the latest dated readings frame the week: inflation at 3.7%, flat payrolls and Treasury yields far above a year ago.",
+   "key_points": [
+    "Calendar: AlphaGen's agency-schedule calendar lists no BLS, BEA or Census release for Jan. 1. Next up: BEA's November trade report on Jan. 7, the December jobs report on Jan. 8 at 8:30 a.m. ET and December CPI on Jan. 13 at 8:30 a.m. ET.",
+    "BLS: November CPI rose 3.7% over 12 months before seasonal adjustment and 2.9% excluding food and energy; the shelter index rose 3.7% over the year.",
+    "BLS: November payrolls were essentially unchanged (-6,000) and unemployment was 4.0%; average hourly earnings rose 3.0% over 12 months to $38.10.",
+    "FRED: the 2-year Treasury yield was 4.83% on Dec. 30, the 10-year 5.06% and the 30-year 5.47%, versus 3.45%, 4.14% and 4.81% a year earlier.",
+    "FRED: the 30-year mortgage rate was 7.25% in the week of Dec. 31 versus 6.15% a year earlier; initial jobless claims were 188,000 in the week ended Dec. 26 versus 203,000."
+   ],
+   "talking_points": [
+    "Is inflation still a problem? Yes, by BLS's measure. November CPI was up 3.7% from a year earlier and 2.9% excluding food and energy, even though the energy index fell 4.6% in the month. If you hold cash for near-term goals, compare its yield with that pace of price increases.",
+    "Are interest rates coming down? Not in the latest data. FRED shows the 10-year Treasury yield at 5.06% on Dec. 30, up from 4.14% a year earlier, and the 30-year mortgage rate at 7.25%, up from 6.15%. If you are borrowing or refinancing, compare total costs across lenders rather than waiting on one week's move.",
+    "Is the job market falling apart? Not on the claims data. BLS reported November payrolls at -6,000 and unemployment at 4.0%, while FRED shows initial jobless claims at 188,000 in the week ended Dec. 26, below 203,000 a year earlier. If your income depends on one employer, keeping an emergency fund matters more than any single month's jobs figure."
+   ],
+   "body": [
+    "The official calendar is empty today: AlphaGen's calendar, built from agency schedules, lists no BLS, BEA or Census release for Jan. 1. The next scheduled releases are BEA's November trade report on Jan. 7, the December jobs report on Jan. 8 at 8:30 a.m. ET and December CPI on Jan. 13 at 8:30 a.m. ET. BLS says the Jan. 8 release will incorporate annual revisions to seasonally adjusted household survey data.",
+    {
+     "h": "Inflation and pay"
+    },
+    "BLS's November CPI rose 3.7% over 12 months before seasonal adjustment. The energy index declined 4.6% over the month and the gasoline index fell 8.6%, while the index for all items less food and energy rose 0.2% in November and 2.9% over the past 12 months. The shelter index rose 3.7% over the last year. At the producer level, BLS reported that final demand prices fell 0.1% in November on a seasonally adjusted basis and rose 5.7% over the 12 months ended in November on an unadjusted basis.",
+    {
+     "h": "Jobs"
+    },
+    "BLS's November Employment Situation reported nonfarm payrolls essentially unchanged (-6,000), after an average monthly gain of 67,000 over the prior 12 months, and an unemployment rate of 4.0%, down from 4.5% a year earlier. Average hourly earnings for private nonfarm employees increased 0.2% to $38.10 and are up 3.0% over 12 months. FRED shows initial claims at 188,000 in the week ended Dec. 26, versus 203,000 in the comparable week a year earlier.",
+    {
+     "h": "Rates and credit"
+    },
+    "FRED shows the 2-year Treasury yield at 4.83% on Dec. 30, the 10-year at 5.06% and the 30-year at 5.47%. A year earlier they were 3.45%, 4.14% and 4.81%. The 3-month Treasury yield was 4.46%, 21 basis points above the 4.25% top of the Fed's target range, versus 3.65% a year earlier. The 30-year mortgage rate was 7.25% in the week of Dec. 31 against 6.15% a year earlier. In credit, the BBB spread was 1.21 percentage points on Dec. 30 and the BB spread 2.09, versus 1.01 and 1.71 a year earlier.",
+    "There are no earnings releases or Treasury auction results in AlphaGen's source set for today. With few scheduled catalysts, the useful frame for clients is the level of rates and inflation rather than a single day's data: borrowing costs are about a percentage point higher than a year ago, and the next three official releases, trade, jobs and CPI, land within the next two weeks."
+   ],
+   "sources": [
+    {
+     "name": "U.S. Bureau of Labor Statistics, Consumer Price Index",
+     "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
+    },
+    {
+     "name": "U.S. Bureau of Labor Statistics, Employment Situation",
+     "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
+    },
+    {
+     "name": "U.S. Bureau of Labor Statistics, Producer Price Index",
+     "url": "https://www.bls.gov/news.release/ppi.nr0.htm"
+    },
+    {
+     "name": "FRED, Federal Reserve Bank of St. Louis: 10-year Treasury yield",
+     "url": "https://fred.stlouisfed.org/series/DGS10"
+    },
+    {
+     "name": "FRED, Federal Reserve Bank of St. Louis: 30-year mortgage rate",
+     "url": "https://fred.stlouisfed.org/series/MORTGAGE30US"
+    },
+    {
+     "name": "FRED, Federal Reserve Bank of St. Louis: initial claims",
+     "url": "https://fred.stlouisfed.org/series/ICSA"
+    }
+   ],
+   "checked": "2027-01-01T12:40:35Z"
+  },
   {
    "id": "2026-12-31-the-close-year-end-claims-mortgage-rates",
    "time": "2026-12-31T21:39:58Z",
