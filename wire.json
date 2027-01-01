@@ -1,6 +1,46 @@
 {
-  "updated": "2027-01-01T16:39:12Z",
+  "updated": "2027-01-01T17:43:56Z",
   "items": [
+    {
+      "id": "2027-01-01-fred-30y-yield-six-straight-rises-5p47-dec30",
+      "time": "2027-01-01T17:48:56Z",
+      "tag": "RATES",
+      "headline": "FRED: 30-year Treasury yield rose in all five steps to 5.47% on Dec. 30, up 6 bp since Dec. 22",
+      "take": "FRED shows the 30-year constant-maturity Treasury yield at 5.47% on Dec. 30, up from 5.41% on Dec. 22. It rose from one reading to the next across the six readings on Dec. 22, 23, 24, 28, 29 and 30. AlphaGen read: the long end edged up steadily through the holiday period while the 2-year yield slipped to 4.83%.",
+      "source_name": "Federal Reserve via FRED (DGS30)",
+      "source_url": "https://fred.stlouisfed.org/series/DGS30",
+      "checked": "2027-01-01T17:43:56Z"
+    },
+    {
+      "id": "2027-01-01-fred-2y-yield-4p83-dec30-lowest-of-six",
+      "time": "2027-01-01T18:00:56Z",
+      "tag": "RATES",
+      "headline": "FRED: 2-year Treasury yield 4.83% on Dec. 30, the lowest of six readings since Dec. 22",
+      "take": "FRED shows the 2-year constant-maturity Treasury yield at 4.83% on Dec. 30, below the 4.85% to 4.86% seen on Dec. 22, 23, 24, 28 and 29. That was the only reading below 4.85% in the window. AlphaGen read: combined with the 30-year at 5.47%, the gap between the two widened to 0.64 percentage point.",
+      "source_name": "Federal Reserve via FRED (DGS2)",
+      "source_url": "https://fred.stlouisfed.org/series/DGS2",
+      "checked": "2027-01-01T17:43:56Z"
+    },
+    {
+      "id": "2027-01-01-freddie-mortgage-7p25-top-of-six-week-range",
+      "time": "2027-01-01T18:12:56Z",
+      "tag": "HOUSING",
+      "headline": "Freddie Mac via FRED: 30-year mortgage rate 7.25% on Dec. 31, top of a 7.15%-7.25% six-week range",
+      "take": "Freddie Mac's 30-year fixed mortgage rate, published on FRED, was 7.25% in the week of Dec. 31. Across the six weekly readings from Nov. 25 to Dec. 31 it ranged from 7.15% on Dec. 17 to 7.25%, and the latest is the highest of the six and 10 bp above the Dec. 17 low. AlphaGen read: the rate has moved only within a 10 bp band over six weeks.",
+      "source_name": "Freddie Mac via FRED (MORTGAGE30US)",
+      "source_url": "https://fred.stlouisfed.org/series/MORTGAGE30US",
+      "checked": "2027-01-01T17:43:56Z"
+    },
+    {
+      "id": "2027-01-01-fred-fed-assets-plus-18p6b-five-weeks-dec30",
+      "time": "2027-01-01T18:24:56Z",
+      "tag": "FED",
+      "headline": "FRED: Fed total assets up $18.6B over five weeks to $6.751T on Dec. 30",
+      "take": "FRED's WALCL series shows Federal Reserve total assets at $6.751 trillion on Dec. 30, up $18.6 billion from $6.732 trillion on Nov. 25. Four weekly gains of $5.7 billion, $5.3 billion, $6.6 billion and $8.4 billion were followed by a $7.4 billion decline in the latest week. AlphaGen read: the five-week net change is small against a balance sheet of that size.",
+      "source_name": "Federal Reserve via FRED (WALCL)",
+      "source_url": "https://fred.stlouisfed.org/series/WALCL",
+      "checked": "2027-01-01T17:43:56Z"
+    },
     {
       "id": "2027-01-01-fred-reserve-balances-2p962t-dec30",
       "time": "2027-01-01T16:45:00Z",
@@ -5034,46 +5074,6 @@
       "take": "BLS's seasonally adjusted monthly all-items CPI changes were -0.4% in June, 0.1% in July, 0.4% in August, 0.6% in September, 0.4% in October and -0.1% in November. Compounded, by code, they come to 1.0% over six months, or about 2.0% annualized, against a 3.7% rise over the 12 months to November before seasonal adjustment. AlphaGen read: the 12-month rate still includes the 0.5% increase in May and earlier months, so it runs above the recent pace; the calculation uses rounded published monthly figures.",
       "source_name": "U.S. Bureau of Labor Statistics, Consumer Price Index (Nov. 2026)",
       "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-      "checked": "2026-12-14T22:46:00Z"
-    },
-    {
-      "id": "2026-12-14-eia-regular-gasoline-3p464-dec7-lowest-weekly-since-mar-2",
-      "time": "2026-12-14T23:24:00Z",
-      "tag": "COMMODITIES",
-      "headline": "EIA via FRED: regular gasoline $3.464 on Dec. 7, lowest weekly reading since March 2",
-      "take": "The EIA weekly U.S. regular gasoline price was $3.464 a gallon on Dec. 7. The last weekly reading at or below that level was $3.015 on March 2; the March 9 reading was $3.502. AlphaGen read: the price is back to where it stood in the second week of March, before the spring run-up that took weekly readings above $4.00 in April.",
-      "source_name": "U.S. Energy Information Administration via FRED",
-      "source_url": "https://fred.stlouisfed.org/series/GASREGW",
-      "checked": "2026-12-14T22:46:00Z"
-    },
-    {
-      "id": "2026-12-14-fred-hy-spread-3p80-dec11-widest-since-apr-30-2025",
-      "time": "2026-12-14T23:12:00Z",
-      "tag": "CREDIT",
-      "headline": "FRED: high-yield spread 3.80 pts on Dec. 11, widest since April 30, 2025",
-      "take": "The ICE BofA US High Yield option-adjusted spread was 3.80 percentage points on Dec. 11, versus 3.48 on Dec. 3. The last observation at or above 3.80 was 3.94 on April 30, 2025, and the series read 3.78 the next day. AlphaGen read: the BBB investment-grade spread (1.24 on Dec. 11) is at its Nov. 26 level, so the latest widening is concentrated in high yield.",
-      "source_name": "FRED, Federal Reserve Bank of St. Louis (ICE BofA indexes)",
-      "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-      "checked": "2026-12-14T22:46:00Z"
-    },
-    {
-      "id": "2026-12-14-unemployment-rate-nov-4p0-matches-jan-2025-lowest-since",
-      "time": "2026-12-14T23:00:00Z",
-      "tag": "MACRO",
-      "headline": "FRED: November unemployment rate 4.0%, equal to January 2025 and the lowest since",
-      "take": "The BLS unemployment rate was 4.0% in November, from 4.1% in October and 4.2% in September, as carried by FRED. The last month at or below 4.0% was January 2025, and November 2025 was 4.5%. AlphaGen read: the rate has fallen in each of the last three months even as BLS reported payrolls little changed, so the decline is a household-survey reading.",
-      "source_name": "BLS via FRED, Federal Reserve Bank of St. Louis",
-      "source_url": "https://fred.stlouisfed.org/series/UNRATE",
-      "checked": "2026-12-14T22:46:00Z"
-    },
-    {
-      "id": "2026-12-14-uk-10y-oct-5p34-highest-monthly-since-jul-2007",
-      "time": "2026-12-14T22:48:00Z",
-      "tag": "GLOBAL",
-      "headline": "OECD via FRED: UK 10-year yield averaged 5.34% in October, highest since July 2007",
-      "take": "The OECD's UK long-term government bond yield averaged 5.3393% in October, up from 5.2421% in September and 4.7960% in June. The last monthly reading at or above that level was 5.4084% in July 2007. AlphaGen read: the UK yield has risen in each of the four months from June to October, with the September-to-October step the smaller of the last two.",
-      "source_name": "OECD long-term interest rates via FRED, Federal Reserve Bank of St. Louis",
-      "source_url": "https://fred.stlouisfed.org/series/IRLTLT01GBM156N",
       "checked": "2026-12-14T22:46:00Z"
     }
   ]
