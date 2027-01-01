@@ -36,7 +36,7 @@
    "time": "2027-01-01T14:10:28Z",
    "tag": "ENERGY",
    "headline": "EIA: EU gas storage is the lowest for the time of year since 2012",
-   "take": "EIA says EU natural gas inventories are the lowest for this time of year since 2012, with storage about 75% full on October 31 against 81% a year earlier, per Gas Infrastructure Europe data through Dec. 14. EIA cites disrupted Strait of Hormuz LNG exports and higher summer power-sector gas use as factors in the tough refill season. AlphaGen read: Europe enters the new year with a thinner storage cushion than in any recent winter.",
+   "take": "EIA says EU natural gas inventories are the lowest for this time of year since 2012, with storage about 75% full on October 31 against 81% a year earlier, per Gas Infrastructure Europe data through Dec. 14. EIA cites disrupted Strait of Hormuz LNG exports and higher summer power-sector gas use as factors in the tough refill season. AlphaGen read: Europe enters the new year with a lower storage than at this point in any year since 2012.",
    "source_name": "EIA Today in Energy",
    "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68645",
    "checked": "2027-01-01T13:43:28Z"
@@ -46,7 +46,7 @@
    "time": "2027-01-01T14:19:28Z",
    "tag": "GLOBAL",
    "headline": "EIA: EU LNG imports from U.S. hit 8.8 Bcf/d in Nov., as Russian LNG ban starts Jan. 1",
-   "take": "EIA reports EU LNG imports from the United States rose to 8.8 Bcf/d in November, 61% above the five-year average for the month. The EU is scheduled to end all LNG imports from Russia beginning Jan. 1, 2027; Vortexa data show November Russian LNG imports at 2.02 Bcf/d, up 6% from November 2025. AlphaGen read: the ban takes effect today, with U.S. cargoes already the largest swing supplier named in EIA's analysis.",
+   "take": "EIA reports EU LNG imports from the United States rose to 8.8 Bcf/d in November, 61% above the five-year average for the month. The EU is scheduled to end all LNG imports from Russia beginning Jan. 1, 2027; Vortexa data show November Russian LNG imports at 2.02 Bcf/d, up 6% from November 2025. AlphaGen read: the ban takes effect today while U.S. LNG imports into the EU run well above their five-year average.",
    "source_name": "EIA Today in Energy",
    "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68645",
    "checked": "2027-01-01T13:43:28Z"
