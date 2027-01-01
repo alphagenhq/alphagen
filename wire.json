@@ -1,6 +1,56 @@
 {
- "updated": "2027-01-01T03:39:35Z",
+ "updated": "2027-01-01T11:38:25Z",
  "items": [
+  {
+   "id": "2027-01-01-bea-q3-current-account-deficit-361p4b-4p4pct-gdp",
+   "time": "2027-01-01T11:40:25Z",
+   "tag": "MACRO",
+   "headline": "BEA: Q3 current-account deficit widened $101.4B to $361.4B, 4.4% of GDP",
+   "take": "BEA's third-quarter 2026 release put the U.S. current-account deficit at $361.4 billion, up $101.4 billion, or 39.0%, from a revised $260.0 billion in the second quarter. The deficit was 4.4% of current-dollar GDP, up from 3.2% in Q2. BEA said the widening mostly reflected an expanded deficit on goods. AlphaGen read: the quarter's swing was driven by trade in goods rather than income flows.",
+   "source_name": "U.S. Bureau of Economic Analysis",
+   "source_url": "https://www.bea.gov/news/2026/us-international-transactions-and-investment-position-3rd-quarter-2026",
+   "checked": "2027-01-01T11:38:25Z"
+  },
+  {
+   "id": "2027-01-01-bea-q3-imports-plus-91p9b-1p80t-exports-minus-9p6b-1p44t",
+   "time": "2027-01-01T11:50:25Z",
+   "tag": "GLOBAL",
+   "headline": "BEA: Q3 imports rose $91.9B to $1.80T as exports fell $9.6B to $1.44T",
+   "take": "BEA reported that U.S. exports of goods and services and income received fell $9.6 billion to $1.44 trillion in Q3 2026, reflecting lower goods exports partly offset by higher primary income receipts and services exports. Imports and income paid rose $91.9 billion to $1.80 trillion on higher goods imports and primary income payments. AlphaGen read: the import increase was roughly ten times the export decline, which accounts for the wider current-account gap.",
+   "source_name": "U.S. Bureau of Economic Analysis",
+   "source_url": "https://www.bea.gov/news/2026/us-international-transactions-and-investment-position-3rd-quarter-2026",
+   "checked": "2027-01-01T11:38:25Z"
+  },
+  {
+   "id": "2027-01-01-bea-q3-net-iip-minus-23p18t-assets-47p27t-liabilities-70p45t",
+   "time": "2027-01-01T12:00:25Z",
+   "tag": "DEBT",
+   "headline": "BEA: U.S. net international investment position -$23.18T at end-Q3 vs -$22.43T",
+   "take": "BEA said the net U.S. international investment position was -$23.18 trillion at the end of Q3 2026, with assets of $47.27 trillion and liabilities of $70.45 trillion, versus -$22.43 trillion (revised) at the end of Q2. Assets rose $211.6 billion and liabilities rose $968.7 billion in the quarter. AlphaGen read: foreign claims on the U.S. grew far faster than U.S. holdings abroad.",
+   "source_name": "U.S. Bureau of Economic Analysis",
+   "source_url": "https://www.bea.gov/news/2026/us-international-transactions-and-investment-position-3rd-quarter-2026",
+   "checked": "2027-01-01T11:38:25Z"
+  },
+  {
+   "id": "2027-01-01-bea-q3-financial-account-minus-491p9b-liabilities-668p2b-assets-139p7b",
+   "time": "2027-01-01T12:10:25Z",
+   "tag": "RATES",
+   "headline": "BEA: Q3 net financial-account transactions -$491.9B as U.S. borrowed from abroad",
+   "take": "BEA reported net financial-account transactions of -$491.9 billion in Q3 2026, reflecting net U.S. borrowing from foreign residents. Transactions raised U.S. residents' foreign financial assets by $139.7 billion and U.S. liabilities to foreign residents by $668.2 billion. AlphaGen read: foreign investors financed the quarter's current-account gap through a $528.5 billion larger liability build than asset build.",
+   "source_name": "U.S. Bureau of Economic Analysis",
+   "source_url": "https://www.bea.gov/news/2026/us-international-transactions-and-investment-position-3rd-quarter-2026",
+   "checked": "2027-01-01T11:38:25Z"
+  },
+  {
+   "id": "2027-01-01-bea-q2-current-account-revised-260p0b-from-246p0b-goods-294p8b",
+   "time": "2027-01-01T12:20:25Z",
+   "tag": "MACRO",
+   "headline": "BEA revised Q2 current-account deficit to $260.0B from $246.0B; goods gap $294.8B",
+   "take": "With the Q3 release, BEA revised the second-quarter current-account balance to -$260.0 billion from a preliminary -$246.0 billion. The goods balance was revised to -$294.8 billion from -$291.3 billion, the primary income balance to -$18.3 billion from -$11.4 billion, and the services surplus to $90.9 billion from $91.5 billion. AlphaGen read: the revisions lifted the Q2 base, so the Q3 widening is measured from a larger deficit than first reported. BEA's next release is due March 24, 2027.",
+   "source_name": "U.S. Bureau of Economic Analysis",
+   "source_url": "https://www.bea.gov/news/2026/us-international-transactions-and-investment-position-3rd-quarter-2026",
+   "checked": "2027-01-01T11:38:25Z"
+  },
   {
    "id": "2027-01-01-bls-nov-cpi-medical-services-minus-0p1-yoy-2p5-commodities-plus-0p4-yoy-minus-2p6",
    "time": "2027-01-01T04:14:35Z",
@@ -5029,57 +5079,6 @@
    "source_name": "BLS, Producer Price Index news release",
    "source_url": "https://www.bls.gov/news.release/ppi.nr0.htm",
    "checked": "2026-12-14T13:45:00Z"
-  },
-  {
-   "id": "2026-12-14-cpi-nov-electricity-0p7-piped-gas-1p7-12m-3p7-3p5",
-   "time": "2026-12-14T14:27:00Z",
-   "tag": "ENERGY",
-   "headline": "BLS: Nov CPI electricity +0.7%, piped gas -1.7%; 12-month +3.7% and +3.5%",
-   "take": "The electricity index rose 0.7 percent in November, after 0.9 percent in October, while the utility (piped) natural gas service index fell 1.7 percent, BLS reported. Over the 12 months ending in November electricity is up 3.7 percent and natural gas up 3.5 percent. AlphaGen read: household utility prices moved opposite ways in November even as both are up on the year by a similar amount.",
-   "source_name": "BLS, Consumer Price Index news release",
-   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-   "checked": "2026-12-14T13:45:00Z"
-  },
-  {
-   "id": "2026-12-14-fed-note-iorb-4p15-onrrp-4p0-primary-credit-4p25-dec10",
-   "time": "2026-12-14T12:46:00Z",
-   "tag": "FED",
-   "headline": "Fed sets reserve-balance rate at 4.15%, ON RRP at 4.0%, primary credit at 4.25% from Dec. 10",
-   "take": "The Fed's Dec. 9 implementation note raised the interest rate on reserve balances to 4.15 percent and set the standing overnight reverse repo offering rate at 4.0 percent, with a per-counterparty limit of $160 billion a day. It also raised the primary credit rate by 1/4 percentage point to 4.25 percent, all effective Dec. 10, with the target range at 4 to 4-1/4 percent. AlphaGen read: the reverse repo rate sits at the bottom of the range and the primary credit rate at the top, so the three administered rates bracket the new range.",
-   "source_name": "Federal Reserve Board",
-   "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
-   "checked": "2026-12-14T12:44:35Z"
-  },
-  {
-   "id": "2026-12-14-fed-note-standing-repo-4p25-vs-fred-sofr-4p15-dec10",
-   "time": "2026-12-14T12:56:00Z",
-   "tag": "RATES",
-   "headline": "SOFR 4.15% on Dec. 10 sat 10 bp below the Fed's 4.25% standing repo rate",
-   "take": "The Fed's Dec. 9 implementation note set standing overnight repurchase agreement operations at a rate of 4.25 percent, effective Dec. 10. FRED shows SOFR at 4.15% on Dec. 10, up from 3.91% on Dec. 9. AlphaGen computes SOFR 10 basis points below the standing repo rate and equal to the 4.15 percent rate on reserve balances.",
-   "source_name": "Federal Reserve Board; FRED, Federal Reserve Bank of St. Louis",
-   "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
-   "checked": "2026-12-14T12:44:35Z"
-  },
-  {
-   "id": "2026-12-14-fed-note-effr-4p14-1bp-below-iorb-14bp-above-onrrp",
-   "time": "2026-12-14T13:06:00Z",
-   "tag": "FED",
-   "headline": "Effective fed funds 4.14% on Dec. 10 sat 1 bp below reserve-balance rate, 14 bp above ON RRP",
-   "take": "FRED shows the effective federal funds rate at 4.14% on Dec. 10. The Fed's implementation note sets the rate on reserve balances at 4.15 percent and the overnight reverse repo offering rate at 4.0 percent, effective that day. AlphaGen computes the effective rate 1 basis point under the reserve-balance rate and 14 basis points over the reverse repo rate.",
-   "source_name": "Federal Reserve Board; FRED, Federal Reserve Bank of St. Louis",
-   "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
-   "checked": "2026-12-14T12:44:35Z"
-  },
-  {
-   "id": "2026-12-14-bkr-sells-ssps-to-expro-3p5b",
-   "time": "2026-12-14T11:41:00Z",
-   "tag": "DEALS",
-   "headline": "Baker Hughes agrees to sell subsea and surface pressure unit to Expro in $3.5B deal",
-   "take": "Baker Hughes said in a Dec. 13 release that it signed a definitive agreement to sell its Subsea & Surface Pressure Systems business to Expro, in a transaction valued at approximately $3.5 billion that includes approximately $1.9 billion in total cash proceeds. Baker Hughes would retain approximately 47% ownership of the combined offshore technology and services company, and the release states the price is approximately 7x SSPS's 2026 expected EBITDA. AlphaGen read: taking about 47% of the buyer in stock means Baker Hughes is exiting the unit as an operator while keeping exposure to its results.",
-   "source_name": "Baker Hughes press release (GlobeNewswire)",
-   "source_url": "https://www.globenewswire.com/news-release/2026/12/14/3420393/0/en/baker-hughes-advances-portfolio-transformation-with-3-5-billion-agreement-to-sell-subsea-surface-pressure-systems-business-to-expro.html",
-   "ticker": "NASDAQ:BKR",
-   "checked": "2026-12-14T11:39:06Z"
   }
  ]
 }
