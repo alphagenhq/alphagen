@@ -1,6 +1,59 @@
 {
- "updated": "2026-12-31T23:38:35Z",
+ "updated": "2027-01-01T00:38:34Z",
  "items": [
+  {
+   "id": "2026-12-31-intel-8k-venkatesh-chief-accounting-officer-feb-1",
+   "time": "2027-01-01T00:44:00Z",
+   "tag": "EQUITIES",
+   "headline": "Intel names Vishnu Venkatesh chief accounting officer, effective Feb. 1, 2027",
+   "take": "Intel's 8-K says it appointed Vishnu Gangaswamy Venkatesh, 47, as corporate vice president and chief accounting officer on Dec. 24, effective Feb. 1, 2027; he will be principal accounting officer. He joins from Sanmina, where he was senior vice president, global controller and chief accounting officer. The offer letter sets a $575,000 base salary, a 90% target bonus, a $1,000,000 sign-on cash bonus and a make-whole RSU award targeted at about $5,000,000. AlphaGen read: a routine finance-leadership filing, not an earnings or guidance disclosure.",
+   "source_name": "SEC EDGAR, Intel Corp Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000199/0000050863-26-000199.txt",
+   "ticker": "NASDAQ:INTC",
+   "checked": "2027-01-01T00:38:34Z"
+  },
+  {
+   "id": "2026-12-31-aon-8k-case-dublin-assignment-virani-interim-cfo",
+   "time": "2027-01-01T00:56:00Z",
+   "tag": "EQUITIES",
+   "headline": "Aon 8-K: Gregory Case on Dublin assignment 2027-2030; Virani stays interim CFO",
+   "take": "Aon's Dec. 31 8-K says Gregory C. Case will be on international assignment from Chicago to Dublin, effective Jan. 1, 2027 through Dec. 31, 2030, with an annual international service allowance of $615,000; his London assignment ends Dec. 31, 2026. Nadin Virani continues as Global Head of Corporate Planning & Analytics and interim CFO at a $600,000 base salary, with his pay still stepping up by $50,000 a month until a permanent CFO takes the role, as previously disclosed. AlphaGen read: the filing keeps the CFO seat interim into the new year.",
+   "source_name": "SEC EDGAR, Aon plc Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/315293/000119312526516370/0001193125-26-516370.txt",
+   "ticker": "NYSE:AON",
+   "checked": "2027-01-01T00:38:34Z"
+  },
+  {
+   "id": "2026-12-31-aal-8k-johnson-retires-senior-advisor-mar-31",
+   "time": "2027-01-01T01:08:00Z",
+   "tag": "EQUITIES",
+   "headline": "American Airlines: Vice Chair Johnson retires Dec. 31, stays senior advisor to Mar. 31",
+   "take": "American Airlines' Dec. 31 8-K says Stephen L. Johnson, Vice Chair and Chief Strategy Officer, retires as an officer effective Dec. 31, 2026, as disclosed on June 16, 2026. He will stay available as a senior advisor until at least March 31, 2027, with compensation of about $71,000 a month and continued health and welfare plan participation. AlphaGen read: this finalizes a retirement announced in June rather than a new change.",
+   "source_name": "SEC EDGAR, American Airlines Group Form 8-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/6201/000119312526516361/0001193125-26-516361.txt",
+   "ticker": "NASDAQ:AAL",
+   "checked": "2027-01-01T00:38:34Z"
+  },
+  {
+   "id": "2026-12-31-fred-10y-2y-spread-0p23-dec31",
+   "time": "2027-01-01T01:16:00Z",
+   "tag": "RATES",
+   "headline": "FRED: 10-year minus 2-year Treasury spread 0.23 pt on Dec. 31, up from 0.17 on Dec. 23",
+   "take": "FRED's 10-year minus 2-year constant-maturity spread was 0.23 percentage point on Dec. 31, unchanged from Dec. 30 and up from 0.17 on Dec. 23 (0.19 on Dec. 24 and 28, 0.22 on Dec. 29). AlphaGen read: the gap has widened six points over the last six observations but remains narrow against the 30-year minus 2-year gap of 0.64 point on Dec. 30.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis",
+   "source_url": "https://fred.stlouisfed.org/series/T10Y2Y",
+   "checked": "2027-01-01T00:38:34Z"
+  },
+  {
+   "id": "2026-12-31-fred-10y-real-2p90-breakeven-2p16-dec30",
+   "time": "2027-01-01T01:26:00Z",
+   "tag": "RATES",
+   "headline": "FRED: 10-year yield 5.06% on Dec. 30 split into 2.90% real yield and 2.16% breakeven",
+   "take": "FRED showed the 10-year Treasury at 5.06% on Dec. 30, with the 10-year TIPS real yield at 2.90%, up from 2.89% on Dec. 29, and the 10-year breakeven at 2.16%, down from 2.18%. By AlphaGen's calculation, 5.06 less 2.90 is 2.16, matching the breakeven. AlphaGen read: the real yield, not inflation compensation, makes up most of the 10-year yield.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis",
+   "source_url": "https://fred.stlouisfed.org/series/DFII10",
+   "checked": "2027-01-01T00:38:34Z"
+  },
   {
    "id": "2026-12-31-fred-reverse-repo-22p276-dec31",
    "time": "2026-12-31T23:48:35Z",
@@ -5029,56 +5082,6 @@
    "source_name": "Federal Reserve Board, Senior Loan Officer Opinion Survey, via FRED (DRTSCILM)",
    "source_url": "https://fred.stlouisfed.org/series/DRTSCILM",
    "checked": "2026-12-14T02:38:41Z"
-  },
-  {
-   "id": "2026-12-14-fred-indpro-oct-102p24-up-1p7-yoy",
-   "time": "2026-12-14T03:38:00Z",
-   "tag": "MACRO",
-   "headline": "FRED: industrial production index 102.24 in October, up 1.7% from a year earlier",
-   "take": "The industrial production index was 102.2421 in October, down 0.4% from 102.6785 in September but up 1.7% from 100.5732 in October 2025, by AlphaGen calculation. AlphaGen read: the monthly dip leaves output higher than a year earlier; the November reading is due with the Dec. 16 release.",
-   "source_name": "Federal Reserve Board via FRED (INDPRO)",
-   "source_url": "https://fred.stlouisfed.org/series/INDPRO",
-   "checked": "2026-12-14T02:38:41Z"
-  },
-  {
-   "id": "2026-12-14-cook-fed-widens-outreach-markets-labor-unions-community-groups-scholars",
-   "time": "2026-12-14T01:48:00Z",
-   "tag": "FED",
-   "headline": "Cook: Fed stability work to draw on markets, unions, community groups, scholars",
-   "take": "In a Dec. 11 speech to the New York Association for Business Economics, Governor Lisa Cook said she sees a role for greater engagement with the public and meets with market participants, business owners, labor unions, community groups and scholars doing financial-stability research. She said market participants can explain emerging practices or products that matter for stability, and academic researchers may point to new data sources that help close data gaps. AlphaGen read: the Fed is presenting outside input as a way to improve its monitoring of opaque corners of the financial system.",
-   "source_name": "Federal Reserve Board, Governor Lisa D. Cook speech, \"Continuous Improvement in Financial Stability Analysis\", Dec. 11, 2026",
-   "source_url": "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm",
-   "checked": "2026-12-14T01:45:15Z"
-  },
-  {
-   "id": "2026-12-14-cook-fsr-near-term-risks-weaker-business-sector-corporate-asset-prices-ai-financing-box",
-   "time": "2026-12-14T02:02:00Z",
-   "tag": "FED",
-   "headline": "Cook: stability report weighs strains if business sector weakens, asset prices fall",
-   "take": "Governor Cook said the latest Financial Stability Report's near-term-risks section discussed potential strains from a material weakening in the business sector and related declines in corporate asset prices, reflecting the substantial role of business fixed investment as a driver of U.S. growth this year. She said the report also covered cyber-related risks, including those deepened by advanced models and agentic systems, and included a box on complex AI financing arrangements and increased leverage tied to the buildout. AlphaGen read: the Fed is linking AI-related investment to both growth and financial-stability risk.",
-   "source_name": "Federal Reserve Board, Governor Lisa D. Cook speech, \"Continuous Improvement in Financial Stability Analysis\", Dec. 11, 2026",
-   "source_url": "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm",
-   "checked": "2026-12-14T01:45:15Z"
-  },
-  {
-   "id": "2026-12-14-cook-fsr-boxes-ai-financing-latest-private-credit-may-report",
-   "time": "2026-12-14T02:16:00Z",
-   "tag": "FED",
-   "headline": "Cook: stability reports use boxes on risks: AI financing now, private credit in May",
-   "take": "Governor Cook said the Financial Stability Report uses boxes to point to specific trends, sectors and events that could precipitate and amplify shocks. She said the latest report's box covered complex AI financing arrangements, while the May report had a box on developments in private credit, which she described as a frequently cited risk in the survey conducted at that time. AlphaGen read: the Fed rotates its spotlight to whatever market contacts cite most, so a topic's appearance in a box signals what the survey is surfacing.",
-   "source_name": "Federal Reserve Board, Governor Lisa D. Cook speech, \"Continuous Improvement in Financial Stability Analysis\", Dec. 11, 2026",
-   "source_url": "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm",
-   "checked": "2026-12-14T01:45:15Z"
-  },
-  {
-   "id": "2026-12-14-cook-may-21-2027-conference-format-policymakers-panel-fireside-chat-junior-researchers",
-   "time": "2026-12-14T02:30:00Z",
-   "tag": "FED",
-   "headline": "Cook: Fed's May 2027 stability conference to have policymakers' panel, industry chat",
-   "take": "Governor Cook said the format of the Board's May 21, 2027 financial stability conference will include presentations from leaders in the field, an opportunity for junior researchers to present, a policymakers' panel and a fireside chat with representatives from industry. She said the Board is developing the program, including outreach for presenters and panelists, and that the conference will aim to test ideas and learn the data gaps scenarios reveal. AlphaGen read: the program is still being built, so the speakers and agenda are not yet set.",
-   "source_name": "Federal Reserve Board, Governor Lisa D. Cook speech, \"Continuous Improvement in Financial Stability Analysis\", Dec. 11, 2026",
-   "source_url": "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm",
-   "checked": "2026-12-14T01:45:15Z"
   }
  ]
 }
