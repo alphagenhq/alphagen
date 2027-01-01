@@ -1,6 +1,46 @@
 {
-  "updated": "2027-01-01T14:40:28Z",
+  "updated": "2027-01-01T16:39:12Z",
   "items": [
+    {
+      "id": "2027-01-01-fred-reserve-balances-2p962t-dec30",
+      "time": "2027-01-01T16:45:00Z",
+      "tag": "FED",
+      "headline": "FRED: Bank reserves $2.962T on Dec. 30, up $11.6B from $2.950T a week earlier",
+      "take": "Federal Reserve data on FRED show reserve balances held at Fed Banks were $2.962 trillion on Dec. 30, up $11.6 billion from $2.950 trillion on Dec. 23 (series WRESBAL). That recovers about a quarter of the $45.3 billion drop the week before. AlphaGen read: reserves have stayed between $2.95 trillion and $3.00 trillion in all four weekly readings since Dec. 9.",
+      "source_name": "Federal Reserve via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/WRESBAL",
+      "checked": "2027-01-01T16:39:12Z"
+    },
+    {
+      "id": "2027-01-01-fred-treasury-general-account-899p4b-dec30",
+      "time": "2027-01-01T17:00:00Z",
+      "tag": "DEBT",
+      "headline": "FRED: Treasury General Account $899.4B on Dec. 30, $31.9B above its Dec. 9 level",
+      "take": "The Treasury General Account at the Fed stood at $899.4 billion on Dec. 30, down $0.9 billion from $900.4 billion on Dec. 23 and up $31.9 billion from $867.5 billion on Dec. 9 (series WTREGEN). AlphaGen read: after a $50.7 billion jump the week of Dec. 23, Treasury cash held essentially flat over the final week of December.",
+      "source_name": "Federal Reserve via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/WTREGEN",
+      "checked": "2027-01-01T16:39:12Z"
+    },
+    {
+      "id": "2027-01-01-fred-5yr-breakeven-2p22-dec31",
+      "time": "2027-01-01T17:15:00Z",
+      "tag": "RATES",
+      "headline": "FRED: 5-year breakeven inflation 2.22% on Dec. 31, up 7 bp and above the 10-year's 2.20%",
+      "take": "The 5-year breakeven inflation rate rose to 2.22% on Dec. 31 from 2.15% on Dec. 30, while the 10-year breakeven was 2.20%, up from 2.16% (series T5YIE and T10YIE). The 5-year had been 1 bp below the 10-year a day earlier. AlphaGen read: the shorter breakeven moved above the longer one, so the year ended with the 5-year-to-10-year gap at +2 bp.",
+      "source_name": "Federal Reserve Bank of St. Louis (FRED)",
+      "source_url": "https://fred.stlouisfed.org/series/T5YIE",
+      "checked": "2027-01-01T16:39:12Z"
+    },
+    {
+      "id": "2027-01-01-fred-fed-assets-down-reserves-up-dec30",
+      "time": "2027-01-01T17:30:00Z",
+      "tag": "FED",
+      "headline": "FRED: Fed total assets fell $7.4B to $6.751T in week to Dec. 30 as reserves rose $11.6B",
+      "take": "Fed total assets were $6.751 trillion on Dec. 30, down $7.4 billion from $6.758 trillion on Dec. 23, while reserve balances rose $11.6 billion to $2.962 trillion (series WALCL and WRESBAL). AlphaGen read: reserves rose even as the balance sheet shrank, consistent with the Treasury General Account staying near $899 billion rather than absorbing more cash.",
+      "source_name": "Federal Reserve via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/WALCL",
+      "checked": "2027-01-01T16:39:12Z"
+    },
     {
       "id": "2027-01-01-china-pmi-dec-manufacturing-49p5",
       "time": "2027-01-01T14:42:28Z",
@@ -5035,46 +5075,6 @@
       "source_name": "OECD long-term interest rates via FRED, Federal Reserve Bank of St. Louis",
       "source_url": "https://fred.stlouisfed.org/series/IRLTLT01GBM156N",
       "checked": "2026-12-14T22:46:00Z"
-    },
-    {
-      "id": "2026-12-14-fred-hy-spread-3p80-dec11-up-32bp-from-dec3-bb-2p30",
-      "time": "2026-12-14T16:55:00Z",
-      "tag": "CREDIT",
-      "headline": "FRED: high-yield spread 3.80 pts on Dec. 11, up from 3.48 on Dec. 3",
-      "take": "The ICE BofA US High Yield option-adjusted spread was 3.80 percentage points on Dec. 11, versus 3.76 on Dec. 10 and 3.48 on Dec. 3, a 32 bp widening over six observations. The BB sub-index was 2.30 (2.04 on Dec. 3) and CCC and lower was 13.80 (13.50 on Dec. 3). AlphaGen read: the widening since Dec. 3 has come across the quality range, with BB up 26 bp and CCC up 30 bp.",
-      "source_name": "FRED, Federal Reserve Bank of St. Louis (ICE BofA indexes)",
-      "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-      "checked": "2026-12-14T16:39:08Z"
-    },
-    {
-      "id": "2026-12-14-fred-ig-spread-0p99-dec11-bbb-1p24-from-0p93-1p17-dec3",
-      "time": "2026-12-14T17:08:00Z",
-      "tag": "CREDIT",
-      "headline": "FRED: investment-grade spread 0.99 pts Dec. 11, BBB 1.24, both up since Dec. 3",
-      "take": "The ICE BofA US Corporate option-adjusted spread was 0.99 percentage points on Dec. 11, up from 0.93 on Dec. 3, while the BBB index was 1.24, up from 1.17. That is 6 bp wider for the broad index and 7 bp for BBB. AlphaGen read: investment-grade spreads moved far less than the 32 bp rise in high yield over the same dates.",
-      "source_name": "FRED, Federal Reserve Bank of St. Louis (ICE BofA indexes)",
-      "source_url": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
-      "checked": "2026-12-14T16:39:08Z"
-    },
-    {
-      "id": "2026-12-14-fred-fed-total-assets-6p743t-dec9-up-5b-wk-down-5b-since-nov4",
-      "time": "2026-12-14T17:21:00Z",
-      "tag": "FED",
-      "headline": "FRED: Fed total assets $6.743T on Dec. 9, up $5.3B on the week",
-      "take": "Federal Reserve total assets were $6,743,107 million on Dec. 9, up $5,334 million from $6,737,773 million on Dec. 2. They were $5,038 million below the $6,748,145 million recorded on Nov. 4. AlphaGen read: the balance sheet has moved within a narrow band across the six weekly readings since Nov. 4.",
-      "source_name": "FRED, Federal Reserve Bank of St. Louis (Federal Reserve H.4.1)",
-      "source_url": "https://fred.stlouisfed.org/series/WALCL",
-      "checked": "2026-12-14T16:39:08Z"
-    },
-    {
-      "id": "2026-12-14-bls-nov-semiconductor-mfg-plus-3k-furniture-minus-3k-primary-metals-machinery-plus-2k",
-      "time": "2026-12-14T17:34:00Z",
-      "tag": "MACRO",
-      "headline": "BLS: Nov manufacturing gains led by semiconductors +3,000; furniture -3,000",
-      "take": "Within November manufacturing, which rose by 13,000, BLS reported gains in semiconductor and other electronic component manufacturing (+3,000), primary metal manufacturing (+2,000) and machinery manufacturing (+2,000), while furniture and related product manufacturing lost 3,000 jobs. Manufacturing employment has increased by 117,000 since a low in December 2025. AlphaGen read: the three named gaining industries account for 7,000 of the 13,000 monthly gain.",
-      "source_name": "U.S. Bureau of Labor Statistics, Employment Situation (Nov. 2026)",
-      "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
-      "checked": "2026-12-14T16:39:08Z"
     }
   ]
 }
