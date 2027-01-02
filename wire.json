@@ -1,6 +1,36 @@
 {
- "updated": "2027-01-02T11:38:55Z",
+ "updated": "2027-01-02T12:39:08Z",
  "items": [
+  {
+   "id": "2027-01-02-sloos-ci-standards",
+   "time": "2027-01-02T13:25:00Z",
+   "tag": "CREDIT",
+   "headline": "Fed loan-officer survey: net 1.7% of banks tightened C&I standards, Q4",
+   "take": "The Federal Reserve's Senior Loan Officer survey, read through FRED series DRTSCILM, shows a net 1.7% of domestic banks tightening standards on commercial and industrial loans to large and middle-market firms in the observation dated Oct. 1, 2026. That compares with 0.0 in the July reading, 8.1 in April and 6.5 a year earlier. AlphaGen read: a reading near zero means tightening and easing banks roughly offset, a far cry from the 50.8 peak in July 2023.",
+   "source_name": "Federal Reserve Senior Loan Officer survey via FRED",
+   "source_url": "https://fred.stlouisfed.org/series/DRTSCILM",
+   "checked": "2027-01-02T12:39:08Z"
+  },
+  {
+   "id": "2027-01-02-curve-2s30s",
+   "time": "2027-01-02T13:05:00Z",
+   "tag": "RATES",
+   "headline": "FRED: 30-year yield 5.47% ran 0.64 pt above the 2-year's 4.83% on Dec. 30",
+   "take": "Treasury constant-maturity yields on FRED show the 30-year at 5.47% and the 2-year at 4.83% on Dec. 30, a 0.64-point gap by AlphaGen calculation. The gap was 0.56 on Dec. 22 (5.41% vs 4.85%) and 0.57 on Dec. 15 (5.24% vs 4.67%). AlphaGen read: the long end rose 23 bp over the stretch while the 2-year rose 16 bp, so most of the move was at the long end.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis (Treasury constant maturity)",
+   "source_url": "https://fred.stlouisfed.org/series/DGS30",
+   "checked": "2027-01-02T12:39:08Z"
+  },
+  {
+   "id": "2027-01-02-2yr-vs-3mo",
+   "time": "2027-01-02T12:45:00Z",
+   "tag": "RATES",
+   "headline": "FRED: 2-year yield 4.83% sat 37 bp above the 3-month bill's 4.46% on Dec. 30",
+   "take": "FRED's Treasury constant-maturity series show the 2-year at 4.83% and the 3-month at 4.46% on Dec. 30, a 0.37-point gap by AlphaGen calculation. The gap was 0.33 on Dec. 14 and reached 0.41 on Dec. 17 and Dec. 21. AlphaGen read: the gap narrowed slightly in the last week of December, as the 3-month held near 4.46% while the 2-year eased from 4.86%.",
+   "source_name": "FRED, Federal Reserve Bank of St. Louis (Treasury constant maturity)",
+   "source_url": "https://fred.stlouisfed.org/series/DGS2",
+   "checked": "2027-01-02T12:39:08Z"
+  },
   {
    "id": "2027-01-02-fred-10y-minus-3m-spread-0p60-dec30-from-0p56-dec18",
    "time": "2027-01-02T11:43:00Z",
@@ -5027,37 +5057,6 @@
    "source_name": "FRED, Federal Reserve Bank of St. Louis",
    "source_url": "https://fred.stlouisfed.org/series/RRPONTSYD",
    "checked": "2026-12-16T22:38Z"
-  },
-  {
-   "id": "2026-12-16-fred-30y-5p24-dec14-30y-10y-spread-0p38-vs-0p36",
-   "time": "2026-12-16T22:28:00Z",
-   "tag": "RATES",
-   "headline": "FRED: 30-year Treasury yield 5.24% on Dec. 14, down 13bp from Dec. 7; 30y-10y gap 0.38 pt",
-   "take": "The 30-year constant-maturity Treasury yield was 5.24% on Dec. 14, down 13bp from 5.37% on Dec. 7, per FRED; the 10-year fell 15bp to 4.86% from 5.01% over the same dates. The gap between the 30-year and 10-year yields was therefore 0.38 percentage points on Dec. 14, up from 0.36 on Dec. 7. AlphaGen read: over that week the long end fell slightly less than the 10-year.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis",
-   "source_url": "https://fred.stlouisfed.org/series/DGS30",
-   "checked": "2026-12-16T21:44:00Z"
-  },
-  {
-   "id": "2026-12-16-nwsa-8k-buyback-program-1b-asx-disclosures",
-   "time": "2026-12-16T22:18:00Z",
-   "tag": "EQUITIES",
-   "ticker": "NASDAQ:NWSA",
-   "headline": "News Corp 8-K attaches ASX buyback disclosures; program authorizes up to $1B",
-   "take": "News Corp filed an 8-K (Item 8.01) for Dec. 15 attaching two exhibits of information it provided to the Australian Securities Exchange on its stock repurchase program. The filing says the program authorizes the company to acquire up to $1 billion in aggregate of Class A and Class B common stock, and that ASX rules require daily disclosure of any transactions under it. The filing's text does not state the amounts bought in the attached notices.",
-   "source_name": "SEC EDGAR, News Corp Form 8-K",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1564708/000156470826000283/0001564708-26-000283.txt",
-   "checked": "2026-12-16T21:44:00Z"
-  },
-  {
-   "id": "2026-12-16-boe-index-linked-2030-coupon-6p4699-jul-22-2027",
-   "time": "2026-12-16T22:08:00Z",
-   "tag": "GLOBAL",
-   "headline": "BoE: 4 1/8% Index-linked Treasury Stock 2030 to pay £6.4699 per £100 on July 22, 2027",
-   "take": "The Bank of England announced on Dec. 16 that the interest payable on the 4 1/8% Index-linked Treasury Stock 2030 for the payment due on July 22, 2027 will be £6.4699 per £100 nominal of stock. The Bank describes index-linked gilts as paying twice a year, with the amount indexed to the Retail Prices Index. The announcement is a routine coupon notice under the 1992 prospectus.",
-   "source_name": "Bank of England",
-   "source_url": "https://www.bankofengland.co.uk/news/2026/december/index-linked-treasury-stock-dec-2026",
-   "checked": "2026-12-16T21:44:00Z"
   }
  ]
 }
