@@ -1,6 +1,46 @@
 {
-  "updated": "2027-01-02T00:39:24Z",
+  "updated": "2027-01-02T01:39:06Z",
   "items": [
+    {
+      "id": "2027-01-02-bls-nov-cpi-restaurant-meals-full-service-4p2-limited-4p2-vs-3p6",
+      "time": "2027-01-02T02:21:00Z",
+      "tag": "MACRO",
+      "headline": "Nov CPI: full-service meals up 4.2% on the year, limited-service 3.6%",
+      "take": "BLS reports the food away from home index rose 0.3% in November and 3.9% over the 12 months; full-service meals rose 4.2% and limited-service meals 3.6% over the year, and each rose 0.3% on the month. Food at home rose 3.1% over the same 12 months. AlphaGen read: restaurant prices are still running ahead of grocery prices, with sit-down meals the faster of the two.",
+      "source_name": "BLS, Consumer Price Index - November 2026",
+      "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+      "checked": "2027-01-02T01:39:06Z"
+    },
+    {
+      "id": "2027-01-02-bea-q2-financial-account-revised-minus-358p2b-from-minus-369p7b",
+      "time": "2027-01-02T02:09:00Z",
+      "tag": "MACRO",
+      "headline": "BEA revised Q2 net financial-account transactions to -$358.2B from -$369.7B",
+      "take": "With the third-quarter release, BEA revised second-quarter net financial-account transactions to -$358.2 billion from a preliminary -$369.7 billion, an $11.5 billion smaller net borrowing from foreign residents. The revised second-quarter current-account balance is -$260.0 billion. AlphaGen read: the financial-account revision moved the opposite way from the current-account revision, which made the Q2 deficit larger.",
+      "source_name": "BEA, U.S. International Transactions and Investment Position, 3rd Quarter 2026",
+      "source_url": "https://www.bea.gov/news/2026/us-international-transactions-and-investment-position-3rd-quarter-2026",
+      "checked": "2027-01-02T01:39:06Z"
+    },
+    {
+      "id": "2027-01-02-bls-nov-ppi-services-plus-0p5-after-minus-0p2-airline-legal-brokerage-up",
+      "time": "2027-01-02T01:57:00Z",
+      "tag": "MACRO",
+      "headline": "Nov PPI: final demand services up 0.5% after -0.2% in October",
+      "take": "BLS says the final demand services index rose 0.5% in November after declining 0.2% in October. Margins for trade services rose 0.8%, transportation and warehousing 0.9%, and final demand services less trade, transportation and warehousing 0.3%. Indexes for airline passenger services, legal services, and securities brokerage, dealing and investment advice also moved higher, while guestroom rental and furniture retailing decreased. AlphaGen read: the November producer-price decline came from goods, not services.",
+      "source_name": "BLS, Producer Price Index - November 2026",
+      "source_url": "https://www.bls.gov/news.release/ppi.nr0.htm",
+      "checked": "2027-01-02T01:39:06Z"
+    },
+    {
+      "id": "2027-01-02-bls-nov-ppi-goods-fruits-melons-cigarettes-up-vegetables-beef-oilseeds-down",
+      "time": "2027-01-02T01:45:00Z",
+      "tag": "MACRO",
+      "headline": "Nov PPI goods: fresh fruits and melons rose while vegetables, beef and oilseeds fell",
+      "take": "BLS says final demand goods fell 1.4% in November, with gasoline, down 15.6%, accounting for over 80% of the decrease. Indexes for fresh and dry vegetables, diesel fuel, beef and veal, home heating oil, and oilseeds also moved lower, while fresh fruits and melons and non-electronic cigarettes advanced. AlphaGen read: outside fuel, the goods declines were concentrated in a few food and energy categories.",
+      "source_name": "BLS, Producer Price Index - November 2026",
+      "source_url": "https://www.bls.gov/news.release/ppi.nr0.htm",
+      "checked": "2027-01-02T01:39:06Z"
+    },
     {
       "id": "2027-01-02-bls-jolts-november-due-tue-jan-5-10am",
       "time": "2027-01-02T00:52:00Z",
@@ -5018,47 +5058,6 @@
       "take": "Through October, the goods and services deficit is $10.3 billion, or 1.3%, below the same period of 2025, per BEA and Census. Exports rose $332.2 billion (11.6%) and imports rose $321.9 billion (8.8%) year to date. The October deficit alone was $120.3 billion, up from $104.5 billion in September, so the year-to-date narrowing hides a sharp monthly widening.",
       "source_name": "BEA / U.S. Census Bureau",
       "source_url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
-      "checked": "2026-12-16T19:50:00Z"
-    },
-    {
-      "id": "2026-12-16-fred-30y-mortgage-7p23-dec10-range-7p11-7p28-six-weeks",
-      "time": "2026-12-16T20:16:00Z",
-      "tag": "HOUSING",
-      "headline": "FRED: 30-year mortgage rate 7.23% on Dec. 10, within 7.11%-7.28% range over six weeks",
-      "take": "Freddie Mac's 30-year fixed mortgage rate, via FRED, was 7.23% on Dec. 10, versus 7.21% on both Dec. 3 and Nov. 25. Across the six weekly readings since Nov. 5 it ranged from 7.11% (Nov. 12) to 7.28% (Nov. 19). Rates have held in a narrow band of 0.17 point, so affordability is not improving quickly.",
-      "source_name": "FRED, Federal Reserve Bank of St. Louis (Freddie Mac series MORTGAGE30US)",
-      "source_url": "https://fred.stlouisfed.org/series/MORTGAGE30US",
-      "checked": "2026-12-16T19:50:00Z"
-    },
-    {
-      "id": "2026-12-16-fred-brent-wti-gap-17p15-dec8-from-11p56-dec1",
-      "time": "2026-12-16T20:07:00Z",
-      "tag": "ENERGY",
-      "headline": "FRED: Brent-WTI gap $17.15 on Dec. 8, widest of six readings since Dec. 1",
-      "take": "FRED shows Brent spot at $101.36 and WTI at $84.21 on Dec. 8, a $17.15 gap, versus $11.56 on Dec. 1 ($98.28 vs $86.72). The gap stood between $11.56 and $14.81 on the other four readings. A wider gap suggests the move was concentrated in the global benchmark rather than U.S. crude.",
-      "source_name": "FRED, Federal Reserve Bank of St. Louis (EIA series DCOILBRENTEU, DCOILWTICO)",
-      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
-      "checked": "2026-12-16T19:50:00Z"
-    },
-    {
-      "id": "2026-12-16-snps-chief-accounting-officer-kankanwadi-departs-jan-4",
-      "time": "2026-12-16T19:58:00Z",
-      "tag": "EQUITIES",
-      "headline": "Synopsys chief accounting officer to leave Jan. 4; CFO Glaser to serve as interim",
-      "take": "In an 8-K filed Dec. 14, Synopsys said Sudhindra Kankanwadi will no longer serve as Chief Accounting Officer and Deputy CFO effective Jan. 4, 2027, and the company said the departure is not the result of any disagreement over financial controls, statements, operations, policies or practices. CFO Shelagh Glaser becomes interim principal accounting officer until a successor is appointed. Disclosure of no disagreement is the standard point to watch in such filings.",
-      "source_name": "SEC EDGAR, Synopsys Form 8-K",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/883241/000119312526496038/0001193125-26-496038-index.htm",
-      "ticker": "NASDAQ:SNPS",
-      "checked": "2026-12-16T19:50:00Z"
-    },
-    {
-      "id": "2026-12-16-bea-county-personal-income-2025-3087-rose-28-fell",
-      "time": "2026-12-16T19:49:00Z",
-      "tag": "MACRO",
-      "headline": "BEA: county personal income rose in 3,087 counties in 2025, fell in 28",
-      "take": "Personal income, in current dollars, increased in 3,087 counties and decreased in 28 in 2025, per BEA. Los Angeles County, CA, had the highest level at $853.2 billion; changes ranged from up 49.5% in Cochran County, TX, to down 16.9% in Haskell County, KS. Income gains were far more widespread than GDP gains at the county level.",
-      "source_name": "BEA",
-      "source_url": "https://www.bea.gov/news/2026/gdp-county-and-personal-income-county-2025",
       "checked": "2026-12-16T19:50:00Z"
     }
   ]
