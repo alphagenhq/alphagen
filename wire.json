@@ -1,6 +1,56 @@
 {
- "updated": "2027-01-02T12:39:08Z",
+ "updated": "2027-01-02T13:39:46Z",
  "items": [
+  {
+   "id": "2027-01-02-eia-regular-gasoline-3p318-lowest-since-march",
+   "time": "2027-01-02T14:26:36Z",
+   "tag": "COMMODITIES",
+   "headline": "Regular gasoline $3.318 in week of Dec. 28, lowest weekly reading since March",
+   "take": "EIA's weekly U.S. regular gasoline price, via FRED, was $3.318 per gallon in the week of Dec. 28, down from $3.324 the week before. The last weekly reading at or below that level was $3.015 on Mar. 2, and the year-earlier figure was $2.811 (Dec. 29, 2025), so the latest is 18.0% higher than a year ago by AlphaGen calculation. AlphaGen read: pump prices have eased for weeks yet remain well above last winter.",
+   "source_name": "EIA via FRED (GASREGW)",
+   "source_url": "https://fred.stlouisfed.org/series/GASREGW",
+   "checked": "2027-01-02T13:39:36Z"
+  },
+  {
+   "id": "2027-01-02-census-retail-sales-nov-vs-aug-plus-1p1pct",
+   "time": "2027-01-02T14:15:36Z",
+   "tag": "MACRO",
+   "headline": "Retail and food services sales up 1.1% over three months to Nov.",
+   "take": "Census retail and food services sales, via FRED, were $748.738 billion in November versus $740.502 billion in August, a rise of $8.236 billion or 1.1% by AlphaGen calculation. Nearly all of that came in September and October; November added only $45 million. AlphaGen read: sales growth has flattened in the latest month while the BLS November CPI was up 3.7% on the year.",
+   "source_name": "Census Bureau via FRED (RSAFS)",
+   "source_url": "https://fred.stlouisfed.org/series/RSAFS",
+   "checked": "2027-01-02T13:39:36Z"
+  },
+  {
+   "id": "2027-01-02-freddie-mortgage-7p25-vs-2026-range",
+   "time": "2027-01-02T14:04:36Z",
+   "tag": "HOUSING",
+   "headline": "Mortgage rate 7.25% vs 2026 range of 5.98% in Feb. to 7.40% in Oct.",
+   "take": "Freddie Mac's 30-year fixed mortgage rate, published on FRED, was 7.25% in the week of Dec. 31. Weekly readings in 2026 ran from a low of 5.98% on Feb. 26 to a high of 7.40% on Oct. 8; the latest is 15 bp below the high and 127 bp above the low, by AlphaGen calculation. AlphaGen read: borrowing costs sit near the top of this year's range, a headwind for the existing-home sales and new-home supply readings already published for November.",
+   "source_name": "Freddie Mac via FRED (MORTGAGE30US)",
+   "source_url": "https://fred.stlouisfed.org/series/MORTGAGE30US",
+   "checked": "2027-01-02T13:39:36Z"
+  },
+  {
+   "id": "2027-01-02-fred-30y-5p47-dec30-2026-range-4p64-5p67",
+   "time": "2027-01-02T13:53:36Z",
+   "tag": "RATES",
+   "headline": "30-year Treasury yield 5.47% on Dec. 30, level last seen Nov. 13",
+   "take": "FRED's 30-year constant-maturity Treasury yield was 5.47% on Dec. 30. The last earlier reading at or above that level was also 5.47%, on Nov. 13; the 2026 high in the series is 5.67% on Oct. 7 and the low is 4.64% on Feb. 27. AlphaGen read: the long bond is about 20 bp below its autumn peak but 83 bp above its February low.",
+   "source_name": "Federal Reserve Board H.15 via FRED (DGS30)",
+   "source_url": "https://fred.stlouisfed.org/series/DGS30",
+   "checked": "2027-01-02T13:39:36Z"
+  },
+  {
+   "id": "2027-01-02-core-pce-annualized-3m-6m-12m-nov",
+   "time": "2027-01-02T13:42:36Z",
+   "tag": "FED",
+   "headline": "Core PCE prices: 3.7% annualized over 3 months vs 3.0% over 6, Nov.",
+   "take": "FRED's PCE price index excluding food and energy (PCEPILFE) read 131.710 in November, up from 130.516 in August and 129.796 in May. By AlphaGen calculation that is 3.7% annualized over three months, 3.0% over six months and 3.4% over twelve, matching the 3.4% year-over-year rate BEA reported. AlphaGen read: the shorter window runs above the longer ones, so recent monthly readings have been running hotter than the six-month pace.",
+   "source_name": "BEA via FRED (PCEPILFE)",
+   "source_url": "https://fred.stlouisfed.org/series/PCEPILFE",
+   "checked": "2027-01-02T13:39:36Z"
+  },
   {
    "id": "2027-01-02-sloos-ci-standards",
    "time": "2027-01-02T13:25:00Z",
@@ -5006,56 +5056,6 @@
    "take": "The Producer Price Index for final demand fell 0.1% in November (seasonally adjusted) after rising 0.1% in October and 1.4% in September; unadjusted, it was up 5.7% for the 12 months ended in November. Final demand goods fell 1.4% while final demand services rose 0.5%. AlphaGen read: the monthly dip was driven by energy goods, while services prices kept rising.",
    "source_name": "BLS, Producer Price Index (Nov. 2026)",
    "source_url": "https://www.bls.gov/news.release/ppi.nr0.htm",
-   "checked": "2026-12-16T22:38Z"
-  },
-  {
-   "id": "2026-12-16-ppi-nov-gasoline-minus-15p6-energy-minus-6p8-fuel-margins-plus-27p4",
-   "time": "2026-12-16T22:48:00Z",
-   "tag": "ENERGY",
-   "headline": "BLS: November PPI gasoline fell 15.6%; final demand energy down 6.8%",
-   "take": "Final demand energy prices dropped 6.8% in November, and over 80% of the decline in final demand goods traced to gasoline, which fell 15.6%, BLS said. Margins for fuels and lubricants retailing rose 27.4% and accounted for over 40% of the increase in final demand services. AlphaGen read: wholesale fuel prices and retail fuel margins moved in opposite directions in the month.",
-   "source_name": "BLS, Producer Price Index (Nov. 2026)",
-   "source_url": "https://www.bls.gov/news.release/ppi.nr0.htm",
-   "checked": "2026-12-16T22:38Z"
-  },
-  {
-   "id": "2026-12-16-ppi-nov-core-final-demand-less-food-energy-trade-plus-0p4-4p9-yoy",
-   "time": "2026-12-16T22:58:00Z",
-   "tag": "MACRO",
-   "headline": "BLS: November PPI less foods, energy and trade services rose 0.4%; 4.9% over 12 months",
-   "take": "The PPI for final demand less foods, energy, and trade services rose 0.4% in November, the same as in October, and advanced 4.9% for the 12 months ended in November. Final demand goods less foods and energy increased 0.4%. AlphaGen read: the measure that strips out the most volatile components rose by the same amount as the prior month.",
-   "source_name": "BLS, Producer Price Index (Nov. 2026)",
-   "source_url": "https://www.bls.gov/news.release/ppi.nr0.htm",
-   "checked": "2026-12-16T22:38Z"
-  },
-  {
-   "id": "2026-12-16-ppi-nov-intermediate-services-plus-1p0-7p5-yoy-unprocessed-minus-6p2",
-   "time": "2026-12-16T23:08:00Z",
-   "tag": "MACRO",
-   "headline": "BLS: November PPI services for intermediate demand up 1.0%, 7.5% over 12 months",
-   "take": "Prices for services for intermediate demand rose 1.0% in November after 0.4% in October; the 12-month increase of 7.5% was the largest since a 7.9% rise in May 2022, per BLS. Unprocessed goods for intermediate demand fell 6.2%, the largest decrease since a 6.6% drop in June, with crude petroleum down 13.0%. AlphaGen read: upstream goods prices fell sharply while upstream services prices accelerated.",
-   "source_name": "BLS, Producer Price Index (Nov. 2026)",
-   "source_url": "https://www.bls.gov/news.release/ppi.nr0.htm",
-   "checked": "2026-12-16T22:38Z"
-  },
-  {
-   "id": "2026-12-16-ppi-nov-printed-circuit-assemblies-plus-31p2-processed-goods-14p1-yoy",
-   "time": "2026-12-16T23:18:00Z",
-   "tag": "MACRO",
-   "headline": "BLS: November PPI printed circuit assemblies and modems up 31.2%",
-   "take": "Prices for printed circuit assemblies, boards, modules, and modems rose 31.2% in November, BLS reported, in both final demand goods and processed goods for intermediate demand. Processed goods for intermediate demand were unchanged on the month and up 14.1% for the 12 months ended in November. AlphaGen read: electronics components rose sharply in a month when fuel prices fell.",
-   "source_name": "BLS, Producer Price Index (Nov. 2026)",
-   "source_url": "https://www.bls.gov/news.release/ppi.nr0.htm",
-   "checked": "2026-12-16T22:38Z"
-  },
-  {
-   "id": "2026-12-16-fred-on-rrp-9p871b-dec16-vs-0p332b-dec15",
-   "time": "2026-12-16T23:28:00Z",
-   "tag": "FED",
-   "headline": "FRED: overnight reverse repo $9.871B on Dec. 16, up from $0.332B on Dec. 15",
-   "take": "Overnight reverse repurchase agreements at the Federal Reserve were $9.871 billion on Dec. 16, up from $0.332 billion on Dec. 15 and $2.645 billion on Dec. 10, per FRED. The Dec. 16 reading is the highest of the six observations since Dec. 9, when it was $0.281 billion. AlphaGen read: usage remains small but moved up sharply in one day.",
-   "source_name": "FRED, Federal Reserve Bank of St. Louis",
-   "source_url": "https://fred.stlouisfed.org/series/RRPONTSYD",
    "checked": "2026-12-16T22:38Z"
   }
  ]
